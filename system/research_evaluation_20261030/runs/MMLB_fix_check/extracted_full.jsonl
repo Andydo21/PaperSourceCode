@@ -1,0 +1,6 @@
+{"qid": "M001", "arm": "full", "extraction": "Extracted answer: generation-time generation\nAnswer format: String", "pred": "generation-time generation"}
+{"qid": "M002", "arm": "full", "extraction": "Extracted answer: ['3']\nAnswer format: List", "pred": "['3']"}
+{"qid": "M003", "arm": "full", "extraction": "Extracted answer: ['3', '2', '3']\nAnswer format: List", "pred": "['3', '2', '3']"}
+{"qid": "M009", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M096", "arm": "full", "extraction": "Extracted answer: []\nAnswer format: List", "pred": "[]"}
+{"qid": "M151", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}

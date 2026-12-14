@@ -1,0 +1,2 @@
+{"qid": "M001", "answer": "Not answerable", "pred": "Not answerable", "score": 1.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M000", "answer": "post-hoc correction", "pred": "Not answerable", "score": 0.0, "sources": ["Table"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}

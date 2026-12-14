@@ -1,0 +1,86 @@
+{
+  "all": {
+    "n": 152,
+    "accuracy": 0.2662,
+    "f1": 0.2204,
+    "evidence_page_recall": 0.7384
+  },
+  "source: (none)": {
+    "n": 34,
+    "accuracy": 0.5,
+    "f1": 0.1053,
+    "evidence_page_recall": 0.75
+  },
+  "source: Chart": {
+    "n": 24,
+    "accuracy": 0.0,
+    "f1": 0.0,
+    "evidence_page_recall": 0.8889
+  },
+  "source: Figure": {
+    "n": 34,
+    "accuracy": 0.1765,
+    "f1": 0.2143,
+    "evidence_page_recall": 0.8464
+  },
+  "source: Generalized-text (Layout)": {
+    "n": 8,
+    "accuracy": 0.197,
+    "f1": 0.2251,
+    "evidence_page_recall": 0.7667
+  },
+  "source: Pure-text (Plain-text)": {
+    "n": 40,
+    "accuracy": 0.2473,
+    "f1": 0.2603,
+    "evidence_page_recall": 0.8444
+  },
+  "source: Table": {
+    "n": 56,
+    "accuracy": 0.2067,
+    "f1": 0.2412,
+    "evidence_page_recall": 0.625
+  },
+  "type: Academic paper": {
+    "n": 43,
+    "accuracy": 0.2791,
+    "f1": 0.25,
+    "evidence_page_recall": 0.9167
+  },
+  "type: Administration/Industry file": {
+    "n": 7,
+    "accuracy": 0.5714,
+    "f1": 0.6154,
+    "evidence_page_recall": 0.8571
+  },
+  "type: Brochure": {
+    "n": 8,
+    "accuracy": 0.072,
+    "f1": 0.096,
+    "evidence_page_recall": 0.8571
+  },
+  "type: Financial report": {
+    "n": 26,
+    "accuracy": 0.2266,
+    "f1": 0.2678,
+    "evidence_page_recall": 0.2885
+  },
+  "type: Guidebook": {
+    "n": 8,
+    "accuracy": 0.125,
+    "f1": 0.0,
+    "evidence_page_recall": 0.86
+  },
+  "type: Research report / Introduction": {
+    "n": 52,
+    "accuracy": 0.2308,
+    "f1": 0.0597,
+    "evidence_page_recall": 0.8049
+  },
+  "type: Tutorial/Workshop": {
+    "n": 8,
+    "accuracy": 0.625,
+    "f1": 0.6667,
+    "evidence_page_recall": 0.9286
+  }
+}

@@ -1,0 +1,13 @@
+== MMLB-01 run 248: 23 pages, 235 chunks (10.2/page)
+   layout types: {'paragraph': 123, 'page_footer': 43, 'title': 28, 'list_group': 21, 'figure_caption': 9, 'page_header': 5, 'figure': 4, 'table': 2}
+   tables: 2 {'cell_aware': 2}
+     p5 cell_aware rows=42 cols=6 merged=4 | Method Feedback Model Refinement Application Source Format Strategy Learning Training-Time
+     p6 cell_aware rows=41 cols=7 merged=4 | Method Feedback Model Refinement Application Source Format Strategy Learning Iter. Post-ho
+   heading nodes: 86 | e.g. ['Automatically Correcting Large Language ', 'Abstract', '1 Introduction', '484', 'Transactions of the Association for Comp', 'page_footer']
+   failed OCR regions: 0
+
+== reference links: 13 (status complete) by method {'identifier': 13}
+   auto-checked right 13, wrong 0; to read 0
+
+== coverage of numbered Table/Fig mentions whose caption exists: 13/13
+   captions found: ['figure 1', 'figure 2', 'figure 3', 'figure 4', 'table 1', 'table 2']

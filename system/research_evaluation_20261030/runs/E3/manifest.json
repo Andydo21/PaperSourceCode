@@ -1,0 +1,13 @@
+{
+ "chunk_tokens": 256,
+ "chunk_overlap": 32,
+ "first_stage": 100,
+ "rerank_pool": 50,
+ "rrf_k": 60,
+ "cover": 0.9,
+ "tokenizer": "D:\\Django_project\\Contract_DL\\Contract_DL\\runtime\\models\\qwen-tokenizer\\tokenizer.json",
+ "runtime": "http://localhost:8010",
+ "generator": "Qwen/Qwen2.5-VL-7B-Instruct-AWQ",
+ "documents": 201,
+ "chunks": 2510
+}

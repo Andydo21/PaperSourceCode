@@ -1,0 +1,4 @@
+﻿blind_id,field,old,new,reason
+G038,leaked_claims,1,0,"label correct and answer identical to reference: a wrong-cell value is impossible; mechanical fix, label unchanged"
+*,reviewer,,An,reviewer field left empty on export; name given by the project lead in chat
+"G032,G041,G045,G057",note,,,partial without note: left blank (no notes written on the annotator's behalf); labels unchanged

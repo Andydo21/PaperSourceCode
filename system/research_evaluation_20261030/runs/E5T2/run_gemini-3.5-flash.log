@@ -1,0 +1,102 @@
+=== pass 1
+gemini: 600 calls (0 cached)
+  20/600 ok=True
+  40/600 ok=True
+  60/600 ok=True
+D:\Django_project\Contract_DL\MultiModelAndExtract\evaluation\exp_protocol.py:103: UserWarning: tokenizers not installed: using char/4 token estimate, results are not comparable
+  total += 4 + count_text_tokens(text)
+  80/600 ok=False
+  100/600 ok=False
+  120/600 ok=False
+=== pass 1
+gemini: 519 calls (81 cached)
+D:\Django_project\Contract_DL\MultiModelAndExtract\evaluation\exp_protocol.py:103: UserWarning: tokenizers not installed: using char/4 token estimate, results are not comparable
+  total += 4 + count_text_tokens(text)
+  20/519 ok=False
+=== pass 1 (paid key)
+=== pass (4 new keys)
+gemini: 477 calls (123 cached)
+  20/477 ok=True
+  40/477 ok=True
+  60/477 ok=True
+  80/477 ok=True
+D:\Django_project\Contract_DL\MultiModelAndExtract\evaluation\exp_protocol.py:103: UserWarning: tokenizers not installed: using char/4 token estimate, results are not comparable
+  total += 4 + count_text_tokens(text)
+  100/477 ok=False
+  120/477 ok=False
+  140/477 ok=False
+=== pass 1 (prepaid key)
+gemini: 378 calls (222 cached)
+  20/378 ok=True
+  40/378 ok=True
+  60/378 ok=True
+  80/378 ok=True
+  100/378 ok=True
+  120/378 ok=True
+  140/378 ok=True
+  160/378 ok=True
+  180/378 ok=True
+  200/378 ok=True
+  220/378 ok=True
+  240/378 ok=True
+  260/378 ok=True
+  280/378 ok=True
+  300/378 ok=True
+  320/378 ok=True
+  340/378 ok=True
+  360/378 ok=True
+  378/378 ok=True
+grading 493 unique answers (0 cached)
+  graded 20/493
+  graded 40/493
+  graded 60/493
+  graded 80/493
+  graded 100/493
+  graded 120/493
+  graded 140/493
+  graded 160/493
+  graded 180/493
+  graded 200/493
+  graded 220/493
+  graded 240/493
+  graded 260/493
+  graded 280/493
+  graded 300/493
+  graded 320/493
+  graded 340/493
+  graded 360/493
+  graded 380/493
+  graded 400/493
+  graded 420/493
+  graded 440/493
+  graded 460/493
+  graded 480/493
+  graded 493/493
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-C', 'd_correct': 58, 'base_correct': 60, 'd_only': 0, 'base_only': 2, 'p': 0.5, 'primary': True, 'p_holm': 0.9062}
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-B', 'd_correct': 58, 'base_correct': 55, 'd_only': 5, 'base_only': 2, 'p': 0.4531, 'primary': True, 'p_holm': 0.9062}
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-A', 'd_correct': 58, 'base_correct': 59, 'd_only': 2, 'base_only': 3, 'p': 1.0, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-C', 'd_correct': 58, 'base_correct': 60, 'd_only': 0, 'base_only': 2, 'p': 0.5, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-B', 'd_correct': 58, 'base_correct': 55, 'd_only': 5, 'base_only': 2, 'p': 0.4531, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-A', 'd_correct': 58, 'base_correct': 59, 'd_only': 2, 'base_only': 3, 'p': 1.0, 'primary': False}
+{'mode': 'retrieved', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-C', 'd_correct': 50, 'base_correct': 50, 'd_only': 1, 'base_only': 1, 'p': 1.0, 'primary': False}
+{'mode': 'retrieved', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-B', 'd_correct': 50, 'base_correct': 49, 'd_only': 2, 'base_only': 1, 'p': 1.0, 'primary': False}
+{'mode': 'retrieved', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-A', 'd_correct': 50, 'base_correct': 47, 'd_only': 4, 'base_only': 1, 'p': 0.375, 'primary': False}
+{'mode': 'retrieved', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-C', 'd_correct': 49, 'base_correct': 49, 'd_only': 1, 'base_only': 1, 'p': 1.0, 'primary': False}
+{'mode': 'retrieved', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-B', 'd_correct': 49, 'base_correct': 48, 'd_only': 2, 'base_only': 1, 'p': 1.0, 'primary': False}
+{'mode': 'retrieved', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-A', 'd_correct': 49, 'base_correct': 46, 'd_only': 4, 'base_only': 1, 'p': 0.375, 'primary': False}
+=== pass 2 (prepaid key)
+gemini: 0 calls (600 cached)
+grading 0 unique answers (493 cached)
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-C', 'd_correct': 58, 'base_correct': 60, 'd_only': 0, 'base_only': 2, 'p': 0.5, 'primary': True, 'p_holm': 0.9062}
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-B', 'd_correct': 58, 'base_correct': 55, 'd_only': 5, 'base_only': 2, 'p': 0.4531, 'primary': True, 'p_holm': 0.9062}
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-A', 'd_correct': 58, 'base_correct': 59, 'd_only': 2, 'base_only': 3, 'p': 1.0, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-C', 'd_correct': 58, 'base_correct': 60, 'd_only': 0, 'base_only': 2, 'p': 0.5, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-B', 'd_correct': 58, 'base_correct': 55, 'd_only': 5, 'base_only': 2, 'p': 0.4531, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-A', 'd_correct': 58, 'base_correct': 59, 'd_only': 2, 'base_only': 3, 'p': 1.0, 'primary': False}
+{'mode': 'retrieved', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-C', 'd_correct': 50, 'base_correct': 50, 'd_only': 1, 'base_only': 1, 'p': 1.0, 'primary': False}
+{'mode': 'retrieved', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-B', 'd_correct': 50, 'base_correct': 49, 'd_only': 2, 'base_only': 1, 'p': 1.0, 'primary': False}
+{'mode': 'retrieved', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-A', 'd_correct': 50, 'base_correct': 47, 'd_only': 4, 'base_only': 1, 'p': 0.375, 'primary': False}
+{'mode': 'retrieved', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-C', 'd_correct': 49, 'base_correct': 49, 'd_only': 1, 'base_only': 1, 'p': 1.0, 'primary': False}
+{'mode': 'retrieved', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-B', 'd_correct': 49, 'base_correct': 48, 'd_only': 2, 'base_only': 1, 'p': 1.0, 'primary': False}
+{'mode': 'retrieved', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-A', 'd_correct': 49, 'base_correct': 46, 'd_only': 4, 'base_only': 1, 'p': 0.375, 'primary': False}
+=== RUN FINISHED

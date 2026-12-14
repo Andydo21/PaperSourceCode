@@ -1,0 +1,87 @@
+{
+  "E5T2_068||For the DSBC-...-C cylinder with a piston diameter of 32 mm, the SA dimension is 187 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct SA dimension of 187 mm for the DSBC-...-C cylinder with a 32 mm piston diameter, matching the gold answer and tuple without any errors or leaked claims."
+  },
+  "E5T2_089||The Part No. for Clevis foot LBG-32 is 31761, and it is ATEX-compliant.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the Part No. (31761) and the compliance information (ATEX-compliant) for the Clevis foot LBG-32, matching the gold answer exactly."
+  },
+  "E5T2_010||For DSBC-... with piston diameter 32, the maximum impact energy in the end positions is 0.4 J, and in combination with the trunnion mounting kit DAMT, it is 0.1 J.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly provides both the standard maximum impact energy (0.4 J) and the value in combination with the trunnion mounting kit DAMT (0.1 J) for the DSBC-... with piston diameter 32, perfectly matching the gold answer and tuple."
+  },
+  "E5T2_033||The built-in EtherCAT port communications cycle for the NX1P2-9B24DT is 4,000 μs to 8,000 μs in 250-μs increments [a3:v238:r310:block:36259:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the communications cycle for the specified NX1P2-9B24DT model, matching the exact value, unit, and increments specified in the gold answer without any leaked claims."
+  },
+  "E5T2_096||The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 2.5 μs max. [a3:v238:r310:block:36312:1:0]. Added to this fixed hardware response time is a value from 0 to 32 ms (default: 1 ms) that is set on the Support Software [a3:v238:r310:block:36313:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the ON/OFF response time of 2.5 μs max. and mentions the added value of 0 to 32 ms (default 1 ms) set in the Support Software, matching the gold answer in all material aspects."
+  },
+  "E5T2_001||For the Wall mounted robot configuration, the Force xy Max. load (emergency stop) is \\pm 1940 \\text{ N} (±1940 N).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the Force xy Max. load (emergency stop) for the Wall mounted robot configuration matching the gold answer of \u0017\u0017\u0017\u00171940 N (\u0017\u0017\u0017\u00171940 N)."
+  },
+  "E5T2_071||The provided evidence does not contain information for the swivel flange SNCL. However, for swivel flange type SNCS-32 with a piston diameter of 32 mm, the XC dimension under the DSBC-... column is 141.1 mm [a3:v243:r315:block:36731:1:0].": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate correctly identifies the value 141.1 mm and the piston diameter 32, but mixes up the subject model from swivel flange SNCL to SNCS-32."
+  },
+  "E5T2_001||For the Wall mounted robot configuration, the Force xy Max. load under emergency stop is \\pm 1940 N [a3:v245:r317:block:36860:1:0][a3:v245:r317:block:36880:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the subject (Wall mounted robot configuration), the attribute (Force xy Max. load, emergency stop), and the exact value (±1940 N)."
+  },
+  "E5T2_030||The PNP output model for the Diffuse-reflective wide-beam sensor type is E3Z-D81/D86.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately identifies the PNP output model for the Diffuse-reflective wide-beam sensor type as E3Z-D81/D86, matching the gold answer exactly without any leaked claims or missing information."
+  },
+  "E5T2_095||The NX1P2-[] CPU Unit does not provide an I/O power supply to NX units. When using an I/O power supply from the NX bus, an additional I/O power supply unit is required, which has a maximum I/O power supply current of 4 A.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately captures the gold answer and all components of the gold tuple, noting that the CPU unit does not provide I/O power supply to NX units, that an additional I/O power supply unit is required when using power from the NX bus, and that the maximum current is 4 A."
+  },
+  "E5T2_071||The provided evidence is insufficient to determine the XC dimension for swivel flange SNCL with a piston diameter of 32, as the supplied datasheet tables only cover swivel flange type SNCS.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer due to insufficient evidence, stating the datasheet only covers swivel flange SNCS."
+  },
+  "E5T2_001||For the Wall mounted robot configuration, the Force xy Max. load (emergency stop) is \\pm 1940 \\text{ N}.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately matches the subject, attribute, and value of the gold answer without any omissions or hallucinations."
+  },
+  "E5T2_096||The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 2.5 Ιs max. Added to this hardware response time is a value from 0 to 32 ms (default: 1 ms) that is set on the Support Software.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the 2.5 μs max fixed hardware response time and the additional 0 to 32 ms (default 1 ms) set in the Support Software, matching the gold answer and tuple within minor typographical variation (Ιs vs μs)."
+  },
+  "E5T2_010||For DSBC-... with a piston diameter of 32, the maximum impact energy in the end positions is 0.4 J. When used in combination with the trunnion mounting kit DAMT, the maximum energy is 0.1 J.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the maximum impact energy for the DSBC-... with piston diameter 32 (0.4 J) and the impact energy in combination with the trunnion mounting kit DAMT (0.1 J), matching the gold answer and gold tuple without any errors or leaked claims."
+  },
+  "E5T2_095||For the NX1P2-[] CPU Unit, the I/O power supply to NX units is not provided. When using the I/O power supply from the NX bus, an additional I/O power supply unit is required, and the maximum I/O power supply current from an additional I/O power supply unit is 4 A.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately captures both parts of the gold answer: that the I/O power supply to NX units is not provided, and that an additional I/O power supply unit (max. 4 A) is required when using the power supply from the NX bus."
+  },
+  "E5T2_033||The communications cycle for the built-in EtherCAT port of the NX1P2-9B24DT controller is 4,000 μs to 8,000 μs in 250-μs increments.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the communications cycle range and increments for the NX1P2-9B24DT controller, matching the gold answer exactly."
+  },
+  "E5T2_001||For the Wall mounted robot configuration, the Force xy Max. load (emergency stop) is \\pm 1940 \\text{ N} [a3:v245:r317:block:36860:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the requested Force xy Max. load (emergency stop) for the Wall mounted robot configuration as \u0017\u00171940 N, which is an exact match to the gold answer."
+  }
+}

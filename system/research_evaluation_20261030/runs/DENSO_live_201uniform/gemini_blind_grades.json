@@ -1,0 +1,252 @@
+{
+  "L001": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately names realvirtual.io + Unity and all 3 supported tasks (layout check, training, setup reduction)."
+  },
+  "L002": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately lists all requested interfaces/connections: TwinCAT, OPC UA, PLC, and software wiring."
+  },
+  "L003": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly gives Unity, conveyor, and motor, but adds TwinCAT interface as an equipment example in the library."
+  },
+  "L004": {
+    "label": "wrong",
+    "leaked_claims": 2,
+    "note": "Gives IP54, but omits 17.5 kg, falsely says mass includes controller, and leaks compatible controllers RC8A/RC8."
+  },
+  "L005": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Accurately lists all 3 original-box cases, but appends 4 fabricated claims on size/weight/shock/temp/EMI equality."
+  },
+  "L006": {
+    "label": "wrong",
+    "leaked_claims": 3,
+    "note": "Attaches IP54 protection rating to operating/storage/transport temperature limits; omits all temp/humidity values."
+  },
+  "L007": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurate on both parts: no touching Iridium Center Electrode/Porcelain; recheck with calibrated gapping tool."
+  },
+  "L008": {
+    "label": "wrong",
+    "leaked_claims": 2,
+    "note": "Attaches thread diameter (14 mm) as tightening torque for both cast iron (35-40 N*m) and aluminum (20-30 N*m)."
+  },
+  "L009": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "note": "Abstains, claiming the document does not mention torque adjustment for lubricated threads."
+  },
+  "L010": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match for A (100% platinum 0.8 mm ground electrode) and G (0.4 mm iridium center electrode)."
+  },
+  "L011": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Covers moisture/carbon/insulation protection, but mistranslates starting problems and bridged plugs; mixes CJK."
+  },
+  "L012": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match: I = Iridium, U = 10 mm, XU = 12 mm."
+  },
+  "L013": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match for thread diameter and height of IU01* (10 mm, 50 mm) and IXU01* (12 mm, 51 mm)."
+  },
+  "L014": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Exact remedy (discharge, evacuate, recharge), but circularly repeats symptom instead of cause (air entered cycle)."
+  },
+  "L015": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match for leak location (Gas leaking from bolted parts) and remedy (Retighten bolts)."
+  },
+  "L016": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match: cause is coil open; remedy is replace."
+  },
+  "L017": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "note": "First claim lists causes/garbled remedy, but second claim leaks unrelated 'Receiver clogged' row onto the symptom."
+  },
+  "L018": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "note": "Falsely binds 'replaced recently' to compressor, omitting it was confirmed OK; misstates rear valve fault."
+  },
+  "L019": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "States excessive valve opening and more refrigerant flow to rear unit, but omits bad evaporator outlet temp reading."
+  },
+  "L020": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states rear low-pressure tube groove location and consulting manufacturer service info for insulation."
+  },
+  "L021": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly identifies misinstalled snap ring, but garbles 'stator and rotor' as 'lo truc va lo truc'."
+  },
+  "L022": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states beveled edge faces away/outward, properly seated, securing stator and rotor."
+  },
+  "L023": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Identifies relay causing both symptoms, but mistranslates magnetic clutch relay as 'relais cua khoa tu magnetique'."
+  },
+  "L024": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately specifies replacement relay Toyota P/N 90987-02028."
+  },
+  "L025": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly gives 2003-2004 for Matrix and Sienna, but misses/denies the 'similar system configurations' condition."
+  },
+  "L026": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "note": "Correctly interprets open circuit as faulty/replace, but leaks 'lead wire' from another test as continuity points."
+  },
+  "L027": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Covers hand tools, no air tools, no sealing tape, but omits no over-torquing and no drop/impact; bad socket term."
+  },
+  "L028": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match listing AF Camera (N10-W02), End-effector EtherNet Cable, and Camera Stay."
+  },
+  "L029": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match: no external air compressor required."
+  },
+  "L030": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately distinguishes roles and hardware for EVP2 Guidance (PC) and Runtime (controller + connected camera)."
+  },
+  "L031": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match listing all five basic image search functions."
+  },
+  "L032": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match: start and end points of the robot's motion."
+  },
+  "L033": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states safe obstacle-free automatic path assumption and separate IPC requirement for RC8."
+  },
+  "L034": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match: HSR Series, HS-A1 Series, RC8A controller, and two robots per controller."
+  },
+  "L035": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match: Exclusive control and virtual fence (collision avoidance); coordinated control (long/heavy objects)."
+  },
+  "L036": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match: overall arm length 400 mm and max payload 3 kg."
+  },
+  "L037": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "note": "Leaks max payload (3 kg) as cycle-time test load (actually 2 kg), and abstains on 300 mm distance and 25 mm height."
+  },
+  "L038": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match on all 3 parts: Function Block (FB), 130 command types, no robot-side programming needed."
+  },
+  "L039": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Lists compatible robots (VS068/VS087) and all 3 exclusions, but omits compatible controllers (RC8A, RC8)."
+  },
+  "L040": {
+    "label": "wrong",
+    "leaked_claims": 2,
+    "note": "Leaks 7 kg standard payload onto covered VS068 and falsely claims both VS068 and VS087 are unchanged from standard."
+  },
+  "L041": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly covers Japanese standards and non-compliance abroad, but mistranslates sewing thread as beading thread."
+  },
+  "L042": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match: reach 520 mm, max payload 4 kg, cycle time 0.35 s."
+  },
+  "L043": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly gives protection levels (wrist IP67, unit IP65), but omits requested cleanroom class (ISO Class 5)."
+  },
+  "L044": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Gives option-A J5 range (+110, -102, missing degree unit), but omits standard J5 range (±115°)."
+  },
+  "L045": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match: 100% ceramic, 100% copper-free, hardware kit included."
+  },
+  "L046": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states multilayer shim mitigates NVH and expands NVH as Noise Vibration and Harshness."
+  },
+  "L047": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match: 14 inch = 355 mm and 26 inch = 650 mm."
+  },
+  "L048": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "note": "Gives table header 'Rear Wiper Blades' instead of part numbers 160-5512, 160-5612, 160-5712, 160-5912."
+  },
+  "L049": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "note": "Gets reach/payload right, but leaks repeatability (±0.02mm) as cycle time and omits load comparison."
+  },
+  "L050": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "note": "Names HSR/HS-A1 correctly, but misclassifies RC8A as a robot and misbinds Dual-arm Control to Protective Box Light."
+  }
+}

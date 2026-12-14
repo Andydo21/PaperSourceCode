@@ -1,0 +1,896 @@
+{
+ "MMLB-01_m001": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 1\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 2 shows the in-text mention \"Figure 1\" and page 2 shows the matching target."
+ },
+ "MMLB-01_m002": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 1\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 2 shows the in-text mention \"Figure 1\" and page 2 shows the matching target."
+ },
+ "MMLB-01_m003": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "Generic \"following sections\" reference spans several sections, so no single target exists and no_target is acceptable.",
+  "image_observation": "Page 3 text \"elaborated in the following sections\" precedes the 2.1-2.5 headings."
+ },
+ "MMLB-01_m004": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Section 3\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 4 shows the in-text mention \"Section 3\" and page 5 shows the matching target."
+ },
+ "MMLB-01_m005": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 1\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 4 shows the in-text mention \"Table 1\" and page 5 shows the matching target."
+ },
+ "MMLB-01_m006": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 2\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 4 shows the in-text mention \"Table 2\" and page 6 shows the matching target."
+ },
+ "MMLB-01_m007": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Section 4.1\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 5 shows the in-text mention \"Section 4.1\" and page 10 shows the matching target."
+ },
+ "MMLB-01_m008": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Section 2.4\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 5 shows the in-text mention \"Section 2.4\" and page 4 shows the matching target."
+ },
+ "MMLB-01_m009": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 2\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 5 shows the in-text mention \"Figure 2\" and page 6 shows the matching target."
+ },
+ "MMLB-01_m010": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 2(a)\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 6 shows the in-text mention \"Figure 2(a)\" and page 6 shows the matching target."
+ },
+ "MMLB-01_m011": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 2(b)\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Figure 2(b)\" and page 6 shows the matching target."
+ },
+ "MMLB-01_m012": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 2(c)\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Figure 2(c)\" and page 6 shows the matching target."
+ },
+ "MMLB-01_m013": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 3(a)\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Figure 3(a)\" and page 7 shows the matching target."
+ },
+ "MMLB-01_m014": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 3(b)\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 8 shows the in-text mention \"Figure 3(b)\" and page 7 shows the matching target."
+ },
+ "MMLB-01_m015": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 4\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 8 shows the in-text mention \"Figure 4\" and page 9 shows the matching target."
+ },
+ "MMLB-01_m016": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 4(a)\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 9 shows the in-text mention \"Figure 4(a)\" and page 9 shows the matching target."
+ },
+ "MMLB-01_m017": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 4(b)\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 9 shows the in-text mention \"Figure 4(b)\" and page 9 shows the matching target."
+ },
+ "MMLB-05_m001": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 1\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 2 shows the in-text mention \"Figure 1\" and page 2 shows the matching target."
+ },
+ "MMLB-05_m002": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 2\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 5 shows the in-text mention \"Figure 2\" and page 7 shows the matching target."
+ },
+ "MMLB-05_m003": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 2\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 6 shows the in-text mention \"Figure 2\" and page 7 shows the matching target."
+ },
+ "MMLB-05_m004": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"section A.4\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 9 shows the in-text mention \"section A.4\" and page 23 shows the matching target."
+ },
+ "MMLB-05_m005": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 1\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 9 shows the in-text mention \"Table 1\" and page 9 shows the matching target."
+ },
+ "MMLB-05_m006": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 1\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 10 shows the in-text mention \"Table 1\" and page 9 shows the matching target."
+ },
+ "MMLB-05_m007": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 2\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 10 shows the in-text mention \"Table 2\" and page 10 shows the matching target."
+ },
+ "MMLB-05_m008": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 3\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 10 shows the in-text mention \"Figure 3\" and page 11 shows the matching target."
+ },
+ "MMLB-05_m009": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Section 3.2\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 10 shows the in-text mention \"Section 3.2\" and page 6 shows the matching target."
+ },
+ "MMLB-05_m010": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Fig. 4\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 11 shows the in-text mention \"Fig. 4\" and page 12 shows the matching target."
+ },
+ "MMLB-05_m011": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"table 3\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 12 shows the in-text mention \"table 3\" and page 13 shows the matching target."
+ },
+ "MMLB-05_m012": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"table 4\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 12 shows the in-text mention \"table 4\" and page 13 shows the matching target."
+ },
+ "MMLB-05_m013": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Fig. 7\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 14 shows the in-text mention \"Fig. 7\" and page 14 shows the matching target."
+ },
+ "MMLB-05_m014": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 8\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 15 shows the in-text mention \"Figure 8\" and page 15 shows the matching target."
+ },
+ "MMLB-05_m015": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"supplement\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 15 shows the in-text mention \"supplement\" and page 20 shows the matching target."
+ },
+ "MMLB-05_m016": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Equation 8\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 20 shows the in-text mention \"Equation 8\" and page 20 shows the matching target."
+ },
+ "MMLB-05_m017": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"equation 6\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 21 shows the in-text mention \"equation 6\" and page 20 shows the matching target."
+ },
+ "MMLB-05_m018": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Fig. 10\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 22 shows the in-text mention \"Fig. 10\" and page 22 shows the matching target."
+ },
+ "MMLB-05_m019": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Fig.11\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 23 shows the in-text mention \"Fig.11\" and page 24 shows the matching target."
+ },
+ "MMLB-05_m020": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Fig. 12\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 24 shows the in-text mention \"Fig. 12\" and page 25 shows the matching target."
+ },
+ "MMLB-05_link001": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:25303:1:0",
+  "reason": "Real reference to Table 1 in the Technical details paragraph; caption block is the right target and gold lacks it.",
+  "image_observation": "Page 8 text says \"given in Table 1\"; Table 1 and its caption are on page 9."
+ },
+ "MMLB-05_link002": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:25344:1:0",
+  "reason": "Real reference to Fig. 6 (decoder attention) missing from gold; caption block is correct.",
+  "image_observation": "Page 11 text cites Fig. 6 as a link; Fig. 6 caption with elephant/zebra images is on page 13."
+ },
+ "MMLB-05_link003": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:25332:1:0",
+  "reason": "Real reference to Figure 5 (synthetic giraffe image) missing from gold; caption block is correct.",
+  "image_observation": "Page 14 text says \"see Figure 5\"; Fig. 5 giraffe caption is on page 12."
+ },
+ "MMLB-05_link004": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:25370:1:0",
+  "reason": "Real reference to Table 5 missing from gold; caption block is correct.",
+  "image_observation": "Page 16 \"In table 5 we compare ...\" and Table 5 with caption sits at top of same page."
+ },
+ "MMLB-05_link005": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:25365:1:0",
+  "reason": "Real reference to Figure 9 missing from gold; caption block is correct.",
+  "image_observation": "Page 16 \"Qualitative results are shown in Figure 9\"; Fig. 9 is on page 15 with its caption."
+ },
+ "MMLB-05_r0m_block:25299:1:0_1066": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:25303:1:0",
+  "reason": "Real reference to Table 1 in the Technical details paragraph; caption block is the right target and gold lacks it.",
+  "image_observation": "Page 8 text says \"given in Table 1\"; Table 1 and its caption are on page 9."
+ },
+ "MMLB-05_r0m_block:25325:1:0_79": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:25344:1:0",
+  "reason": "Real reference to Fig. 6 (decoder attention) missing from gold; caption block is correct.",
+  "image_observation": "Page 11 text cites Fig. 6 as a link; Fig. 6 caption with elephant/zebra images is on page 13."
+ },
+ "MMLB-05_r0m_block:25356:1:0_308": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:25332:1:0",
+  "reason": "Real reference to Figure 5 (synthetic giraffe image) missing from gold; caption block is correct.",
+  "image_observation": "Page 14 text says \"see Figure 5\"; Fig. 5 giraffe caption is on page 12."
+ },
+ "MMLB-05_r0m_block:25374:1:0_60": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:25370:1:0",
+  "reason": "Real reference to Table 5 missing from gold; caption block is correct.",
+  "image_observation": "Page 16 \"In table 5 we compare ...\" and Table 5 with caption sits at top of same page."
+ },
+ "MMLB-05_r0m_block:25374:1:0_47": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:25365:1:0",
+  "reason": "Real reference to Figure 9 missing from gold; caption block is correct.",
+  "image_observation": "Page 16 \"Qualitative results are shown in Figure 9\"; Fig. 9 is on page 15 with its caption."
+ },
+ "MMLB-08_m001": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Contributions\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 1 shows the in-text mention \"Contributions\" and page 18 shows the matching target."
+ },
+ "MMLB-08_m002": {
+  "verdict": "wrong_target",
+  "correct_target": "block:26375:1:0",
+  "reason": "Figures 2-4 exist in the document (Figure 2 caption on p3), so no_target is wrong; Figure 2 is the first target of the range.",
+  "image_observation": "Page 1 intro cites (Figures 2-4); Figures 2, 3, 4 appear on pages 3-5 with captions."
+ },
+ "MMLB-08_m003": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 1\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 1 shows the in-text mention \"Figure 1\" and page 2 shows the matching target."
+ },
+ "MMLB-08_m004": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Section 2.3\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 1 shows the in-text mention \"Section 2.3\" and page 6 shows the matching target."
+ },
+ "MMLB-08_m005": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Section 3\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 1 shows the in-text mention \"Section 3\" and page 9 shows the matching target."
+ },
+ "MMLB-08_m006": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Section 4\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 2 shows the in-text mention \"Section 4\" and page 11 shows the matching target."
+ },
+ "MMLB-08_m007": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 6b\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 6 shows the in-text mention \"Figure 6b\" and page 7 shows the matching target."
+ },
+ "MMLB-08_m008": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 5a\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 6 shows the in-text mention \"Figure 5a\" and page 6 shows the matching target."
+ },
+ "MMLB-08_m009": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 5b\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Figure 5b\" and page 6 shows the matching target."
+ },
+ "MMLB-08_m010": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 5c\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Figure 5c\" and page 6 shows the matching target."
+ },
+ "MMLB-08_m011": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 6c\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Figure 6c\" and page 7 shows the matching target."
+ },
+ "MMLB-08_m012": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 6a\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Figure 6a\" and page 7 shows the matching target."
+ },
+ "MMLB-08_m013": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 5c\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Figure 5c\" and page 6 shows the matching target."
+ },
+ "MMLB-08_m014": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"6c\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"6c\" and page 7 shows the matching target."
+ },
+ "MMLB-08_m015": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 6c\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Figure 6c\" and page 7 shows the matching target."
+ },
+ "MMLB-08_m016": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 6a\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 8 shows the in-text mention \"Figure 6a\" and page 7 shows the matching target."
+ },
+ "MMLB-08_m017": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 2\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 8 shows the in-text mention \"Table 2\" and page 8 shows the matching target."
+ },
+ "MMLB-08_m018": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 7\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 9 shows the in-text mention \"Figure 7\" and page 10 shows the matching target."
+ },
+ "MMLB-08_m019": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 3\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 9 shows the in-text mention \"Table 3\" and page 9 shows the matching target."
+ },
+ "MMLB-08_m020": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 8\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 12 shows the in-text mention \"Figure 8\" and page 11 shows the matching target."
+ },
+ "MMLB-08_m021": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 9a\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 12 shows the in-text mention \"Figure 9a\" and page 12 shows the matching target."
+ },
+ "MMLB-08_m022": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Appendix B\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 12 shows the in-text mention \"Appendix B\" and page 24 shows the matching target."
+ },
+ "MMLB-08_m023": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 2\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 13 shows the in-text mention \"Figure 2\" and page 3 shows the matching target."
+ },
+ "MMLB-08_m024": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 9b\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 13 shows the in-text mention \"Figure 9b\" and page 12 shows the matching target."
+ },
+ "MMLB-08_m025": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 10\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 13 shows the in-text mention \"Figure 10\" and page 13 shows the matching target."
+ },
+ "MMLB-08_m026": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 4\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 14 shows the in-text mention \"Table 4\" and page 14 shows the matching target."
+ },
+ "MMLB-08_m027": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 6\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 15 shows the in-text mention \"Table 6\" and page 15 shows the matching target."
+ },
+ "MMLB-08_m028": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 7\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 16 shows the in-text mention \"Table 7\" and page 17 shows the matching target."
+ },
+ "MMLB-08_m029": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 8\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 24 shows the in-text mention \"Table 8\" and page 24 shows the matching target."
+ },
+ "MMLB-08_m030": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 9\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 24 shows the in-text mention \"Table 9\" and page 25 shows the matching target."
+ },
+ "MMLB-08_m031": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 10\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 24 shows the in-text mention \"Table 10\" and page 25 shows the matching target."
+ },
+ "MMLB-08_m032": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 11\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 24 shows the in-text mention \"Table 11\" and page 26 shows the matching target."
+ },
+ "MMLB-08_m033": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 12\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 24 shows the in-text mention \"Table 12\" and page 26 shows the matching target."
+ },
+ "MMLB-08_m034": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 13\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 24 shows the in-text mention \"Table 13\" and page 27 shows the matching target."
+ },
+ "MMLB-08_m035": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 14\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 24 shows the in-text mention \"Table 14\" and page 27 shows the matching target."
+ },
+ "MMLB-08_link001": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:26375:1:0",
+  "reason": "\"Figures 2-4\" refers to existing figures; gold gives no_target although Figure 2 exists, so the Figure 2 caption is a valid target for the range start.",
+  "image_observation": "Page 1 intro cites (Figures 2-4); Figure 2 caption is on page 3."
+ },
+ "MMLB-08_link002": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:26578:1:0",
+  "reason": "Real reference \"(Section 5.2)\" to the Image-To-Text section heading, missing from gold.",
+  "image_observation": "Page 2 text has link-colored \"5.2\"; heading 5.2 Image-To-Text is on page 16."
+ },
+ "MMLB-08_link003": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:26566:1:0",
+  "reason": "Real reference \"(Section 5.1)\" to the Text section heading, missing from gold.",
+  "image_observation": "Page 2 text has link-colored \"5.1\"; heading 5.1 Text is on page 15."
+ },
+ "MMLB-08_link004": {
+  "verdict": "wrong_prediction",
+  "correct_target": "",
+  "reason": "\"<img>\" is a placeholder token in the sample output, not a reference to Figure 1.",
+  "image_observation": "Page 3 shows red <img> markers inside the Figure 2 sample text where images were generated."
+ },
+ "MMLB-08_link005": {
+  "verdict": "wrong_prediction",
+  "correct_target": "",
+  "reason": "\"<img>\" is a placeholder token in the sample output, not a reference to Figure 1.",
+  "image_observation": "Page 3 red <img> marker after the Puffin text."
+ },
+ "MMLB-08_link006": {
+  "verdict": "wrong_prediction",
+  "correct_target": "",
+  "reason": "\"<img>\" is a placeholder token in the sample output, not a reference to Figure 1.",
+  "image_observation": "Page 3 red <img> marker after the Golden Pheasant text."
+ },
+ "MMLB-08_link007": {
+  "verdict": "wrong_prediction",
+  "correct_target": "",
+  "reason": "\"<img>\" is a placeholder token in the sample recipe, not a reference to Figure 7(a).",
+  "image_observation": "Page 5 red <img> marker at end of the banana bread recipe sample."
+ },
+ "MMLB-08_link008": {
+  "verdict": "wrong_prediction",
+  "correct_target": "",
+  "reason": "\"<img>\" is a placeholder in an example prompt, not a cross-reference.",
+  "image_observation": "Page 11 Figure 8 example prompt contains red <img> marker."
+ },
+ "MMLB-08_link009": {
+  "verdict": "wrong_prediction",
+  "correct_target": "",
+  "reason": "\"<img1>\" is a placeholder in an example prompt, not a cross-reference.",
+  "image_observation": "Page 11 Brainstorming example prompt contains red <img1> <img2>."
+ },
+ "MMLB-08_link010": {
+  "verdict": "wrong_prediction",
+  "correct_target": "",
+  "reason": "\"<img2>\" is a placeholder in an example prompt, not a cross-reference.",
+  "image_observation": "Page 11 Comparison example prompt contains red <img1> <img2>."
+ },
+ "MMLB-08_link011": {
+  "verdict": "wrong_prediction",
+  "correct_target": "",
+  "reason": "\"<img>\" is a placeholder token in the sample response, not a cross-reference.",
+  "image_observation": "Page 23 red <img> marker in the mountain cur sample response."
+ },
+ "MMLB-08_link012": {
+  "verdict": "wrong_prediction",
+  "correct_target": "",
+  "reason": "\"<img>\" is a placeholder token in the sample response, not a cross-reference.",
+  "image_observation": "Page 23 red <img> marker in the polar bear sample response."
+ },
+ "MMLB-08_r0m_block:26360:1:0_277": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:26578:1:0",
+  "reason": "Real reference \"(Section 5.2)\" to the Image-To-Text section heading, missing from gold.",
+  "image_observation": "Page 2 text has link-colored \"5.2\"; heading 5.2 Image-To-Text is on page 16."
+ },
+ "MMLB-08_r0m_block:26360:1:0_478": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:26566:1:0",
+  "reason": "Real reference \"(Section 5.1)\" to the Text section heading, missing from gold.",
+  "image_observation": "Page 2 text has link-colored \"5.1\"; heading 5.1 Text is on page 15."
+ },
+ "MMLB-16_m001": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 1\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 3 shows the in-text mention \"Figure 1\" and page 1 shows the matching target."
+ },
+ "MMLB-16_m002": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 2\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 3 shows the in-text mention \"Figure 2\" and page 2 shows the matching target."
+ },
+ "MMLB-16_m003": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 2 bottom\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 3 shows the in-text mention \"Figure 2 bottom\" and page 2 shows the matching target."
+ },
+ "MMLB-16_m004": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 2 (left)\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 3 shows the in-text mention \"Figure 2 (left)\" and page 2 shows the matching target."
+ },
+ "MMLB-16_m005": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Appendix C\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 4 shows the in-text mention \"Appendix C\" and page 13 shows the matching target."
+ },
+ "MMLB-16_m007": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Appendix D.1\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 5 shows the in-text mention \"Appendix D.1\" and page 14 shows the matching target."
+ },
+ "MMLB-16_m008": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 1\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 5 shows the in-text mention \"Table 1\" and page 5 shows the matching target."
+ },
+ "MMLB-16_m009": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 3\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 5 shows the in-text mention \"Figure 3\" and page 5 shows the matching target."
+ },
+ "MMLB-16_m010": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 4\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 5 shows the in-text mention \"Figure 4\" and page 6 shows the matching target."
+ },
+ "MMLB-16_m011": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Appendix E.1\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 5 shows the in-text mention \"Appendix E.1\" and page 19 shows the matching target."
+ },
+ "MMLB-16_m012": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 4\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 6 shows the in-text mention \"Figure 4\" and page 6 shows the matching target."
+ },
+ "MMLB-16_m013": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 2\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Figure 2\" and page 2 shows the matching target."
+ },
+ "MMLB-16_m014": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Appendix D.2\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Appendix D.2\" and page 17 shows the matching target."
+ },
+ "MMLB-16_m015": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 12\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Table 12\" and page 18 shows the matching target."
+ },
+ "MMLB-16_m016": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 2\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Table 2\" and page 6 shows the matching target."
+ },
+ "MMLB-16_m017": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 5\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 7 shows the in-text mention \"Figure 5\" and page 7 shows the matching target."
+ },
+ "MMLB-16_m018": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Appendix A\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 8 shows the in-text mention \"Appendix A\" and page 12 shows the matching target."
+ },
+ "MMLB-16_m019": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Section 5\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 8 shows the in-text mention \"Section 5\" and page 6 shows the matching target."
+ },
+ "MMLB-16_m020": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 3\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 8 shows the in-text mention \"Table 3\" and page 8 shows the matching target."
+ },
+ "MMLB-16_m021": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Appendix A.2\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 8 shows the in-text mention \"Appendix A.2\" and page 12 shows the matching target."
+ },
+ "MMLB-16_m022": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 6\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 12 shows the in-text mention \"Figure 6\" and page 12 shows the matching target."
+ },
+ "MMLB-16_m023": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Figure 7\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 12 shows the in-text mention \"Figure 7\" and page 12 shows the matching target."
+ },
+ "MMLB-16_m024": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 4\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 13 shows the in-text mention \"Table 4\" and page 13 shows the matching target."
+ },
+ "MMLB-16_m025": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 5\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 13 shows the in-text mention \"Table 5\" and page 13 shows the matching target."
+ },
+ "MMLB-16_m026": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 7\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 14 shows the in-text mention \"Table 7\" and page 14 shows the matching target."
+ },
+ "MMLB-16_m027": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Tables 8\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 14 shows the in-text mention \"Tables 8\" and page 15 shows the matching target."
+ },
+ "MMLB-16_m028": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"9\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 14 shows the in-text mention \"9\" and page 16 shows the matching target."
+ },
+ "MMLB-16_m029": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 10\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 17 shows the in-text mention \"Table 10\" and page 17 shows the matching target."
+ },
+ "MMLB-16_m030": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 11\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 17 shows the in-text mention \"Table 11\" and page 17 shows the matching target."
+ },
+ "MMLB-16_m031": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 12\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 17 shows the in-text mention \"Table 12\" and page 18 shows the matching target."
+ },
+ "MMLB-16_m032": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 13\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 18 shows the in-text mention \"Table 13\" and page 18 shows the matching target."
+ },
+ "MMLB-16_m033": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 14\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 19 shows the in-text mention \"Table 14\" and page 19 shows the matching target."
+ },
+ "MMLB-16_m034": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"Table 15\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 19 shows the in-text mention \"Table 15\" and page 20 shows the matching target."
+ },
+ "MMLB-16_m035": {
+  "verdict": "wrong_target",
+  "correct_target": "block:31793:1:0",
+  "reason": "Tables 20-24 exist (Table 20 caption on p25), so no_target is wrong; Table 20 is the range start.",
+  "image_observation": "Page 19 E.1 cites Tables 20-24; Table 20 with caption is on page 25."
+ },
+ "MMLB-16_m036": {
+  "verdict": "wrong_target",
+  "correct_target": "block:31813:1:0",
+  "reason": "Tables 25-27 exist (Table 25 caption on p30), so no_target is wrong; Table 25 is the range start.",
+  "image_observation": "Page 19 E.2 cites Tables 25-27, 28-29, 30 and 31; Table 25 is on page 30."
+ },
+ "MMLB-16_m037": {
+  "verdict": "wrong_target",
+  "correct_target": "block:31825:1:0",
+  "reason": "Tables 28-29 exist (Table 28 caption on p33), so no_target is wrong; Table 28 is the range start.",
+  "image_observation": "Page 19 E.2 cites 28-29; Tables 28 and 29 follow Table 27 on pages 33-34."
+ },
+ "MMLB-16_m038": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"30\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 19 shows the in-text mention \"30\" and page 35 shows the matching target."
+ },
+ "MMLB-16_m039": {
+  "verdict": "ok",
+  "correct_target": "",
+  "reason": "\"31\" is a real internal reference and the target block is the referenced element, heading or caption.",
+  "image_observation": "Page 19 shows the in-text mention \"31\" and page 36 shows the matching target."
+ },
+ "MMLB-16_link001": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:31611:1:0",
+  "reason": "Real reference to Figure 5 (right) missing from gold; caption block is correct.",
+  "image_observation": "Page 7 \"Figure 5 (right) shows the breakdown ...\" with the Figure 5 caption just above on the same page."
+ },
+ "MMLB-16_link002": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:31585:1:0",
+  "reason": "Real reference \"Similar to Section 4.3\" to the ablation/analysis heading, missing from gold.",
+  "image_observation": "Page 7 bullets after Error Analysis cite Section 4.3; heading 4.3 ABLATION AND ANALYSIS is on page 5."
+ },
+ "MMLB-16_link003": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:31698:1:0",
+  "reason": "Real reference to Table 6 prompt missing from gold; caption block is correct.",
+  "image_observation": "Page 14 \"shown in Table 6\"; Table 6 caption is a few lines above on the same page."
+ },
+ "MMLB-16_link004": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:31777:1:0",
+  "reason": "\"Tables 16, 17, 18, and 19\" is a real internal reference; Table 16 caption is the target for the first number, gold lacks it.",
+  "image_observation": "Page 19 D.5 text cites Tables 16-19; Table 16 exemplar and caption are on page 21."
+ },
+ "MMLB-16_link005": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:31793:1:0",
+  "reason": "\"Tables 20-24\" is a real range reference; gold wrongly says no_target although Table 20 exists, so this link to Table 20 is valid.",
+  "image_observation": "Page 19 E.1 text cites Tables 20-24; Table 20 caption is on page 25."
+ },
+ "MMLB-16_link006": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:31813:1:0",
+  "reason": "\"Tables 25-27\" is a real range reference; gold wrongly says no_target although Table 25 exists, so this link is valid.",
+  "image_observation": "Page 19 E.2 cites Tables 25-27 ...; Table 25 caption is on page 30."
+ },
+ "MMLB-16_link007": {
+  "verdict": "wrong_prediction",
+  "correct_target": "",
+  "reason": "\"<Passage from original retrieval augmentation>\" is a prompt template placeholder, not a reference to an appendix section.",
+  "image_observation": "Page 18 Table 12 prompt box lists angle-bracket placeholders."
+ },
+ "MMLB-16_r0m_block:31568:1:0_686": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:31598:1:0",
+  "reason": "\"For Sections 5 and 6\" is a real internal reference; Section 5 heading \"5 KNOWLEDGE QA\" is the target for the first number.",
+  "image_observation": "Page 4 baseline bullet \"For Sections 5 and 6\"; heading 5 KNOWLEDGE QA is on page 6."
+ },
+ "MMLB-16_r0m_block:31614:1:0_16": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:31611:1:0",
+  "reason": "Real reference to Figure 5 (right) missing from gold; caption block is correct.",
+  "image_observation": "Page 7 \"Figure 5 (right) shows the breakdown ...\" with the Figure 5 caption just above on the same page."
+ },
+ "MMLB-16_r0m_block:31614:1:0_137": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:31585:1:0",
+  "reason": "Real reference \"Similar to Section 4.3\" to the ablation/analysis heading, missing from gold.",
+  "image_observation": "Page 7 bullets after Error Analysis cite Section 4.3; heading 4.3 ABLATION AND ANALYSIS is on page 5."
+ },
+ "MMLB-16_r0m_block:31715:1:0_303": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:31698:1:0",
+  "reason": "Real reference to Table 6 prompt missing from gold; caption block is correct.",
+  "image_observation": "Page 14 \"shown in Table 6\"; Table 6 caption is a few lines above on the same page."
+ },
+ "MMLB-16_r0m_block:31762:1:0_159": {
+  "verdict": "missing_gold_reference",
+  "correct_target": "block:31777:1:0",
+  "reason": "\"Tables 16, 17, 18, and 19\" is a real internal reference; Table 16 caption is the target for the first number, gold lacks it.",
+  "image_observation": "Page 19 D.5 text cites Tables 16-19; Table 16 exemplar and caption are on page 21."
+ },
+ "MMLB-16_r0m_block:31796:1:0_1071": {
+  "verdict": "wrong_prediction",
+  "correct_target": "",
+  "reason": "\"* 2\" is a multiplication asterisk in a formula (m = 2 * m_earth), not a reference.",
+  "image_observation": "Page 26 Table 21 answer shows physics formulas with \"2 * m_earth\"."
+ },
+ "MMLB-16_r0m_block:31808:1:0_1228": {
+  "verdict": "wrong_prediction",
+  "correct_target": "",
+  "reason": "\"* 9\" is a multiplication in a numeric formula (0.5 * 9.8), not a reference.",
+  "image_observation": "Page 29 Table 24 answer shows \"6 m = 0.5 * 9.8 m/s^2 * t^2\"."
+ },
+ "MMLB-16_r0m_block:31808:1:0_1656": {
+  "verdict": "wrong_prediction",
+  "correct_target": "",
+  "reason": "\"* 5\" is a multiplication in a numeric formula (1.2 * 5.36), not a reference.",
+  "image_observation": "Page 29 Table 24 answer shows \"1.2 * 5.36 m/s = 6.43 m/s\"."
+ }
+}

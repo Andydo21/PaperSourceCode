@@ -1,0 +1,170 @@
+[transformers] You are using a model of type `extractor` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+===== base
+  vi          paragraph      ['Bảng 2', 'Hình 3'] -> [[('table', '2')], [('figure', '3')]]
+  vi          figure_caption ['Hình 3'] -> [[('figure', '3')]]
+  vi          table          [] -> []
+  vi          labels=[('figure', '3')] refs=[('figure', '3'), ('table', '2')] links=1/2
+  fr          paragraph      ['tableau 2', 'figure 3'] -> [[('table', '2')], [('figure', '3')]]
+  fr          figure_caption ['Figure 3'] -> [[('figure', '3')]]
+  fr          table          [] -> []
+  fr          labels=[('figure', '3')] refs=[('figure', '3'), ('table', '2')] links=1/2
+  de          paragraph      ['Tabelle 2', 'Abbildung 3'] -> [[('table', '2')], [('figure', '3')]]
+  de          figure_caption ['Abbildung 3'] -> [[('figure', '3')]]
+  de          table          ['Tabelle 2'] -> [[('table', '2')]]
+  de          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  ja          paragraph      [] -> []
+  ja          figure_caption ['図3'] -> [[]]
+  ja          table          [] -> []
+  ja          labels=[] refs=[] links=0/2
+  zh          paragraph      [] -> []
+  zh          figure_caption ['图3'] -> [[]]
+  zh          table          ['表2 滤波器参数'] -> [[]]
+  zh          labels=[] refs=[] links=0/2
+  en-1000048  paragraph      ['Table 1'] -> [[('table', '1')]]
+  en-1000048  figure_caption [] -> []
+  en-1000048  labels=[] refs=[('table', '1')] links=0/1
+===== L1
+  vi          paragraph      ['Bảng 2', 'Hình 3'] -> [[('table', '2')], [('figure', '3')]]
+  vi          figure_caption ['Hình 3'] -> [[('figure', '3')]]
+  vi          table          [] -> []
+  vi          labels=[('figure', '3')] refs=[('figure', '3'), ('table', '2')] links=1/2
+  fr          paragraph      ['tableau 2', 'figure 3'] -> [[('table', '2')], [('figure', '3')]]
+  fr          figure_caption ['Figure 3'] -> [[('figure', '3')]]
+  fr          table          ['Tableau 2 : Caractéristiques des filtres'] -> [[('table', '2')]]
+  fr          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  de          paragraph      ['Tabelle 2', 'Abbildung 3'] -> [[('table', '2')], [('figure', '3')]]
+  de          figure_caption ['Abbildung 3'] -> [[('figure', '3')]]
+  de          table          ['Tabelle 2'] -> [[('table', '2')]]
+  de          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  ja          paragraph      [] -> []
+  ja          figure_caption [] -> []
+  ja          table          ['表2'] -> [[]]
+  ja          labels=[] refs=[] links=0/2
+  zh          paragraph      [] -> []
+  zh          figure_caption ['图3'] -> [[]]
+  zh          table          ['表2 滤波器参数'] -> [[]]
+  zh          labels=[] refs=[] links=0/2
+  en-1000048  paragraph      ['Table 1'] -> [[('table', '1')]]
+  en-1000048  figure_caption [] -> []
+  en-1000048  labels=[] refs=[('table', '1')] links=0/1
+===== L1_all
+  vi          paragraph      ['Bảng 2', 'Hình 3'] -> [[('table', '2')], [('figure', '3')]]
+  vi          figure_caption ['Hình 3'] -> [[('figure', '3')]]
+  vi          table          [] -> []
+  vi          labels=[('figure', '3')] refs=[('figure', '3'), ('table', '2')] links=1/2
+  fr          paragraph      ['tableau 2', 'figure 3'] -> [[('table', '2')], [('figure', '3')]]
+  fr          figure_caption ['Figure 3'] -> [[('figure', '3')]]
+  fr          table          ['Tableau 2 : Caractéristiques des filtres'] -> [[('table', '2')]]
+  fr          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  de          paragraph      ['Tabelle 2', 'Abbildung 3'] -> [[('table', '2')], [('figure', '3')]]
+  de          figure_caption ['Abbildung 3'] -> [[('figure', '3')]]
+  de          table          ['Tabelle 2'] -> [[('table', '2')]]
+  de          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  ja          paragraph      [] -> []
+  ja          figure_caption [] -> []
+  ja          table          ['表2'] -> [[]]
+  ja          labels=[] refs=[] links=0/2
+  zh          paragraph      [] -> []
+  zh          figure_caption ['图3'] -> [[]]
+  zh          table          ['表2 滤波器参数'] -> [[]]
+  zh          labels=[] refs=[] links=0/2
+  en-1000048  paragraph      ['Table 1'] -> [[('table', '1')]]
+  en-1000048  figure_caption [] -> []
+  en-1000048  labels=[] refs=[('table', '1')] links=0/1
+===== L2
+  vi          paragraph      ['Bảng 2', 'Hình 3'] -> [[('table', '2')], [('figure', '3')]]
+  vi          figure_caption ['Hình 3'] -> [[('figure', '3')]]
+  vi          table          ['Bảng 2'] -> [[('table', '2')]]
+  vi          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  fr          paragraph      ['tableau 2', 'figure 3'] -> [[('table', '2')], [('figure', '3')]]
+  fr          figure_caption ['Figure 3'] -> [[('figure', '3')]]
+  fr          table          ['Tableau 2'] -> [[('table', '2')]]
+  fr          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  de          paragraph      ['Tabelle 2', 'Abbildung 3'] -> [[('table', '2')], [('figure', '3')]]
+  de          figure_caption ['Abbildung 3'] -> [[('figure', '3')]]
+  de          table          ['Tabelle 2'] -> [[('table', '2')]]
+  de          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  ja          paragraph      [] -> []
+  ja          figure_caption ['図3'] -> [[]]
+  ja          table          [] -> []
+  ja          labels=[] refs=[] links=0/2
+  zh          paragraph      [] -> []
+  zh          figure_caption ['图3'] -> [[]]
+  zh          table          ['表2'] -> [[]]
+  zh          labels=[] refs=[] links=0/2
+  en-1000048  paragraph      ['Table 1'] -> [[('table', '1')]]
+  en-1000048  figure_caption ['Table 1'] -> [[('table', '1')]]
+  en-1000048  labels=[('table', '1')] refs=[('table', '1')] links=1/1
+===== L2_all
+  vi          paragraph      ['Bảng 2', 'Hình 3'] -> [[('table', '2')], [('figure', '3')]]
+  vi          figure_caption ['Hình 3'] -> [[('figure', '3')]]
+  vi          table          ['Bảng 2'] -> [[('table', '2')]]
+  vi          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  fr          paragraph      ['tableau 2', 'figure 3'] -> [[('table', '2')], [('figure', '3')]]
+  fr          figure_caption ['Figure 3'] -> [[('figure', '3')]]
+  fr          table          ['Tableau 2'] -> [[('table', '2')]]
+  fr          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  de          paragraph      ['Tabelle 2', 'Abbildung 3'] -> [[('table', '2')], [('figure', '3')]]
+  de          figure_caption ['Abbildung 3'] -> [[('figure', '3')]]
+  de          table          ['Tabelle 2'] -> [[('table', '2')]]
+  de          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  ja          paragraph      [] -> []
+  ja          figure_caption ['図3'] -> [[]]
+  ja          table          [] -> []
+  ja          labels=[] refs=[] links=0/2
+  zh          paragraph      [] -> []
+  zh          figure_caption ['图3'] -> [[]]
+  zh          table          ['表2'] -> [[]]
+  zh          labels=[] refs=[] links=0/2
+  en-1000048  paragraph      ['Table 1'] -> [[('table', '1')]]
+  en-1000048  figure_caption ['Table 1'] -> [[('table', '1')]]
+  en-1000048  labels=[('table', '1')] refs=[('table', '1')] links=1/1
+===== L3
+  vi          paragraph      ['Bảng 2', 'Hình 3'] -> [[('table', '2')], [('figure', '3')]]
+  vi          figure_caption ['Hình 3'] -> [[('figure', '3')]]
+  vi          table          ['Bảng 2'] -> [[('table', '2')]]
+  vi          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  fr          paragraph      ['tableau 2', 'figure 3'] -> [[('table', '2')], [('figure', '3')]]
+  fr          figure_caption ['Figure 3'] -> [[('figure', '3')]]
+  fr          table          ['Tableau 2'] -> [[('table', '2')]]
+  fr          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  de          paragraph      ['Tabelle 2', 'Abbildung 3'] -> [[('table', '2')], [('figure', '3')]]
+  de          figure_caption ['Abbildung 3'] -> [[('figure', '3')]]
+  de          table          ['Tabelle 2'] -> [[('table', '2')]]
+  de          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  ja          paragraph      [] -> []
+  ja          figure_caption ['図3'] -> [[]]
+  ja          table          ['表2'] -> [[]]
+  ja          labels=[] refs=[] links=0/2
+  zh          paragraph      [] -> []
+  zh          figure_caption ['图3'] -> [[]]
+  zh          table          ['表2'] -> [[]]
+  zh          labels=[] refs=[] links=0/2
+  en-1000048  paragraph      ['Table 1'] -> [[('table', '1')]]
+  en-1000048  figure_caption ['Table 1'] -> [[('table', '1')]]
+  en-1000048  labels=[('table', '1')] refs=[('table', '1')] links=1/1
+===== L3_all
+  vi          paragraph      ['Bảng 2', 'Hình 3'] -> [[('table', '2')], [('figure', '3')]]
+  vi          figure_caption ['Hình 3'] -> [[('figure', '3')]]
+  vi          table          ['Bảng 2'] -> [[('table', '2')]]
+  vi          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  fr          paragraph      ['tableau 2', 'figure 3'] -> [[('table', '2')], [('figure', '3')]]
+  fr          figure_caption ['Figure 3'] -> [[('figure', '3')]]
+  fr          table          ['Tableau 2'] -> [[('table', '2')]]
+  fr          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  de          paragraph      ['Tabelle 2', 'Abbildung 3'] -> [[('table', '2')], [('figure', '3')]]
+  de          figure_caption ['Abbildung 3'] -> [[('figure', '3')]]
+  de          table          ['Tabelle 2'] -> [[('table', '2')]]
+  de          labels=[('figure', '3'), ('table', '2')] refs=[('figure', '3'), ('table', '2')] links=2/2
+  ja          paragraph      [] -> []
+  ja          figure_caption ['図3'] -> [[]]
+  ja          table          ['表2'] -> [[]]
+  ja          labels=[] refs=[] links=0/2
+  zh          paragraph      [] -> []
+  zh          figure_caption ['图3'] -> [[]]
+  zh          table          ['表2'] -> [[]]
+  zh          labels=[] refs=[] links=0/2
+  en-1000048  paragraph      ['Table 1'] -> [[('table', '1')]]
+  en-1000048  figure_caption ['Table 1'] -> [[('table', '1')]]
+  en-1000048  labels=[('table', '1')] refs=[('table', '1')] links=1/1
+TOTAL {'base': '4/11', 'L1': '5/11', 'L1_all': '5/11', 'L2': '7/11', 'L2_all': '7/11', 'L3': '7/11', 'L3_all': '7/11'}

@@ -1,0 +1,9 @@
+=== pass 1
+gemini: 9 calls (591 cached)
+  9/9 ok=True
+grading 25 unique answers (304 cached)
+  graded 20/25
+  graded 25/25
+=== pass 2
+gemini: 0 calls (600 cached)
+grading 0 unique answers (329 cached)

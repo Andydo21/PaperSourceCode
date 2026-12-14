@@ -1,0 +1,155 @@
+M002 full completed generated 76.3
+M003 full completed generated 57.1
+M004 full completed generated 130.6
+M005 full completed generated 97.7
+M006 full completed generated 114.1
+M007 full completed generated 94.0
+M008 full completed generated 36.8
+M009 full completed generated 39.7
+M010 full completed generated 51.4
+M011 full completed generated 48.6
+M012 full completed generated 40.2
+M013 full completed generated 49.2
+M014 full completed generated 37.0
+M015 full completed generated 28.9
+M016 full completed generated 26.6
+M017 full completed generated 33.9
+M018 full completed generated 47.8
+M019 full completed generated 37.8
+M020 full completed generated 74.4
+M021 full completed generated 50.6
+M022 full completed generated 37.4
+M023 full completed generated 36.7
+M024 full completed generated 160.1
+M025 full completed generated 48.0
+M026 full completed generated 78.9
+M027 full completed generated 113.8
+M028 full completed generated 146.3
+M029 full completed generated 76.9
+M030 full completed generated 225.1
+M031 full completed generated 47.0
+M032 full completed generated 55.1
+M033 full completed generated 51.4
+M034 full completed generated 32.3
+M035 full completed generated 59.2
+M036 full completed generated 62.2
+M037 full completed generated 46.6
+M038 full completed generated 57.3
+M039 full completed generated 58.6
+M040 full completed generated 43.0
+M041 full completed generated 84.9
+M042 full completed generated 71.5
+M043 full completed generated 63.1
+M044 full completed generated 83.6
+M045 full completed generated 47.0
+M046 full completed generated 58.4
+M047 full completed generated 38.9
+M048 full completed generated 46.9
+M049 full completed generated 63.1
+M050 full completed generated 39.1
+M051 full completed generated 43.8
+M052 full completed generated 36.1
+M053 full completed generated 46.0
+M054 full completed generated 62.2
+M055 full completed generated 45.2
+M056 full completed generated 81.6
+M057 full completed generated 51.3
+M058 full completed generated 46.8
+M059 full completed generated 60.0
+M060 full completed generated 54.7
+M061 full completed generated 61.2
+M062 full completed generated 57.0
+M063 full completed generated 62.0
+M064 full completed generated 54.8
+M065 full completed generated 56.3
+M066 full completed generated 36.7
+M067 full completed generated 48.4
+M068 full completed generated 72.6
+M069 full completed generated 64.3
+M070 full completed generated 92.8
+M071 full completed generated 33.4
+M072 full completed generated 40.0
+M073 full completed generated 50.4
+M074 full completed generated 48.0
+M075 full completed generated 42.7
+M076 full completed generated 47.4
+M077 full completed generated 47.4
+M078 full completed generated 58.7
+M079 full completed generated 49.6
+M080 full completed generated 93.5
+M081 full completed generated 59.3
+M082 full completed generated 340.0
+M083 full completed generated 82.1
+M084 full completed generated 66.9
+M085 full completed generated 62.2
+M086 full completed generated 69.1
+M087 full completed generated 77.3
+M088 full completed generated 61.0
+M089 full completed generated 76.1
+M090 full completed generated 59.2
+M091 full completed generated 31.8
+M092 full completed generated 58.5
+M093 full completed generated 55.7
+M094 full completed generated 79.7
+M095 full completed source_excerpt 20.7
+M096 full completed source_excerpt 104.7
+M097 full completed source_excerpt 96.4
+M098 full completed generated 47.5
+M099 full completed generated 50.5
+M100 full completed generated 113.2
+M101 full completed generated 118.2
+M102 full completed generated 51.2
+M103 full completed generated 70.7
+M113 full completed generated 59.4
+M114 full completed generated 83.7
+M115 full completed generated 74.1
+M116 full completed generated 87.0
+M117 full completed generated 70.8
+M118 full completed generated 49.9
+M119 full completed generated 72.8
+M120 full completed generated 50.2
+M121 full completed generated 68.4
+M122 full completed generated 76.6
+M123 full completed generated 72.0
+M124 full completed generated 79.0
+M125 full completed generated 60.1
+M126 full completed generated 59.8
+M127 full completed generated 45.8
+M128 full completed generated 49.2
+M129 full completed generated 44.1
+M130 full completed generated 49.5
+M131 full completed generated 43.2
+M132 full completed generated 48.3
+M133 full completed generated 53.4
+M134 full completed source_excerpt 49.8
+M135 full completed generated 47.3
+M136 full completed generated 32.2
+M137 full completed generated 54.1
+M138 full completed generated 66.3
+M139 full completed generated 38.9
+M140 full completed generated 79.1
+M141 full completed generated 57.0
+M142 full completed generated 66.1
+M143 full completed generated 68.1
+M144 full completed generated 74.3
+M145 full completed generated 37.0
+M146 full completed generated 49.9
+M147 full completed generated 56.1
+M148 full completed generated 56.7
+M149 full completed generated 85.4
+M150 full completed generated 44.9
+M151 full completed source_excerpt 72.4
+all                                           {'n': 143, 'accuracy': 0.1748, 'f1': 0.1659, 'evidence_page_recall': 0.7372}
+source: (none)                                {'n': 32, 'accuracy': 0.2188, 'f1': 0.0, 'evidence_page_recall': 0.75}
+source: Chart                                 {'n': 22, 'accuracy': 0.0, 'f1': 0.0, 'evidence_page_recall': 0.8788}
+source: Figure                                {'n': 30, 'accuracy': 0.1, 'f1': 0.1304, 'evidence_page_recall': 0.8822}
+source: Generalized-text (Layout)             {'n': 8, 'accuracy': 0.125, 'f1': 0.1429, 'evidence_page_recall': 0.7667}
+source: Pure-text (Plain-text)                {'n': 38, 'accuracy': 0.2368, 'f1': 0.2571, 'evidence_page_recall': 0.8588}
+source: Table                                 {'n': 55, 'accuracy': 0.1636, 'f1': 0.1915, 'evidence_page_recall': 0.6182}
+type: Academic paper                          {'n': 43, 'accuracy': 0.186, 'f1': 0.2121, 'evidence_page_recall': 0.9167}
+type: Administration/Industry file            {'n': 7, 'accuracy': 0.4286, 'f1': 0.5, 'evidence_page_recall': 0.8571}
+type: Brochure                                {'n': 8, 'accuracy': 0.125, 'f1': 0.0, 'evidence_page_recall': 0.8571}
+type: Financial report                        {'n': 26, 'accuracy': 0.1538, 'f1': 0.186, 'evidence_page_recall': 0.2885}
+type: Guidebook                               {'n': 8, 'accuracy': 0.125, 'f1': 0.0, 'evidence_page_recall': 0.86}
+type: Research report / Introduction          {'n': 43, 'accuracy': 0.1395, 'f1': 0.0952, 'evidence_page_recall': 0.8161}
+type: Tutorial/Workshop                       {'n': 8, 'accuracy': 0.25, 'f1': 0.1667, 'evidence_page_recall': 0.9286}

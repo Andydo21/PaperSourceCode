@@ -1,0 +1,19 @@
+﻿set,subset,n,comparison,d_correct,base_correct,d_only,base_only,p_exact,p_holm
+Qwen Gold,all,75,D vs C,36,32,4,0,0.125,0.125
+Qwen Gold,all,75,D vs B,36,27,10,1,0.0117,0.0234
+Qwen Gold,all,75,D vs A,36,28,8,0,0.0078,
+Qwen Retrieved,all,75,D vs C,24,23,3,2,1.0,1.0
+Qwen Retrieved,all,75,D vs B,24,18,10,4,0.1796,0.3591
+Qwen Retrieved,all,75,D vs A,24,19,6,1,0.125,
+Gemini Lite Gold,all,75,D vs C,57,58,0,1,1.0,1.0
+Gemini Lite Gold,all,75,D vs B,57,49,8,0,0.0078,0.0156
+Gemini Lite Gold,all,75,D vs A,57,52,6,1,0.125,
+Gemini Lite Retrieved,all,75,D vs C,51,43,9,1,0.0215,0.0215
+Gemini Lite Retrieved,all,75,D vs B,51,32,21,2,0.0001,0.0001
+Gemini Lite Retrieved,all,75,D vs A,51,33,19,1,0.0,
+Gemini Flash Gold,all,75,D vs C,58,60,0,2,0.5,1.0
+Gemini Flash Gold,all,75,D vs B,58,60,0,2,0.5,1.0
+Gemini Flash Gold,all,75,D vs A,58,58,3,3,1.0,
+Gemini Flash Retrieved,all,75,D vs C,52,45,7,0,0.0156,0.0156
+Gemini Flash Retrieved,all,75,D vs B,52,31,21,0,0.0,0.0
+Gemini Flash Retrieved,all,75,D vs A,52,39,15,2,0.0023,

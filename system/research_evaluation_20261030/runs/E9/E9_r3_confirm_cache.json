@@ -1,0 +1,754 @@
+{
+  "block:26369:1:0->block:26359:1:0|<img>": {
+    "refers": false,
+    "reason": "The expression '<img>' in the source passage refers to an image within the same section about the Keel-Billed Toucan, not to the target passage about the Chameleon model."
+  },
+  "block:26370:1:0->block:26359:1:0|<img>": {
+    "refers": false,
+    "reason": "The expression '<img>' in the source passage refers to an image of a puffin located immediately after the text, whereas the target passage discusses Figure 1 regarding Chameleon and multimodal tokens. They are completely unrelated."
+  },
+  "block:26373:1:0->block:26359:1:0|<img>": {
+    "refers": false,
+    "reason": "The expression '<img>' in the source passage refers to an image within the same document about the Golden Pheasant, whereas the target passage describes the Chameleon model and its figure, making them completely unrelated."
+  },
+  "block:26403:1:0->block:26473:1:0|<img>": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:26497:1:0->block:26487:1:0|<img>": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:26501:1:0->block:26487:1:0|<img1>": {
+    "refers": false,
+    "reason": "The expression <img1> in the source passage refers to an image within the document, not to the target passage about interleaved text/image generation."
+  },
+  "block:26509:1:0->block:26487:1:0|<img2>": {
+    "refers": false,
+    "reason": "The expression '<img2>' in the source passage refers to an image within the context of the user prompt, whereas the target passage is a section header '(e) Interleaved Text/Image Generation' in a document. They are unrelated."
+  },
+  "block:26622:1:0->block:26487:1:0|<img>": {
+    "refers": false,
+    "reason": "The expression '<img>' in the source passage is a placeholder for an image of a mountain cur dog, whereas the target passage refers to a section title or topic about 'Interleaved Text/Image Generation'. They are unrelated."
+  },
+  "block:26631:1:0->block:26487:1:0|<img>": {
+    "refers": false,
+    "reason": "The expression in the source passage refers to a local image placeholder within the same text response, not to the target passage about Interleaved Text/Image Generation."
+  },
+  "block:27148:1:0->block:27142:1:0|TABLE OF CONTENTS": {
+    "refers": false,
+    "reason": "The expression 'TABLE OF CONTENTS' is a section heading in the document, not a directional reference pointing to the specific Target table containing class stock data."
+  },
+  "block:27195:1:0->block:27686:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard section heading rather than an internal cross-reference pointing to the specific financial table provided in the target passage."
+  },
+  "block:27245:1:0->block:27686:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a structural heading and does not refer to the specific financial table provided in the target passage."
+  },
+  "block:27277:1:0->block:27686:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a document-level structural heading, not a reference pointing to the specific financial obligations table in the target passage."
+  },
+  "block:27283:1:0->block:27686:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a general document heading and does not point to the specific financial table data provided in the target."
+  },
+  "block:27324:1:0->block:27686:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:27334:1:0->block:27686:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:27347:1:0->block:27686:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document section header and does not point to the specific financial data table provided in the target."
+  },
+  "block:27360:1:0->block:27686:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document heading and does not point to the specific financial data table provided in the target."
+  },
+  "block:27383:1:0->block:27686:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a general document heading and does not point to the specific financial data table provided in the target passage."
+  },
+  "block:27395:1:0->block:27686:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a document-level structural heading, not a cross-reference pointing to the specified financial data table."
+  },
+  "block:27409:1:0->block:27686:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a document-level structural heading, not a reference to the specific table of financial obligations provided in the target passage."
+  },
+  "block:27446:1:0->block:27573:1:0|performance graph": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:27447:1:0->block:27144:1:0|performance graph": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:27449:1:0->block:27686:1:0|Table of contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:27474:1:0->block:27686:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document heading and does not point to the specific financial table data provided in the target."
+  },
+  "block:27475:1:0->block:27438:1:0|table below": {
+    "refers": false,
+    "reason": "The source expression 'table below' refers to the ROIC calculation table, whereas the target passage displays a share repurchase activity table."
+  },
+  "block:27498:1:0->block:27438:1:0|tables present NIKE Brand revenues disaggregated by report": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:27674:1:0->block:27686:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:27690:1:0->block:27936:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:27711:1:0->block:27936:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a document-level section heading or title, not an internal cross-reference pointing to the specific property, plant and equipment table."
+  },
+  "block:27739:1:0->block:27936:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a document-level section heading or title, not an internal cross-reference pointing to the specific property, plant, and equipment table."
+  },
+  "block:27755:1:0->block:27936:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a section heading in the document and does not genuinely point to the property, plant and equipment table as a cross-reference."
+  },
+  "block:27757:1:0->block:27686:1:0|table below": {
+    "refers": true,
+    "reason": "The expression 'table below' in the source passage directly points to the subsequent table containing debt and obligation details, which corresponds to the target passage."
+  },
+  "block:27793:1:0->block:27936:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a document-level heading and does not refer to the specific property, plant and equipment table provided in the target."
+  },
+  "block:27808:1:0->block:27839:1:0|Notes to the Consolidated Financial Statements": {
+    "refers": true,
+    "reason": "The expression 'Notes to the Consolidated Financial Statements' in the source passage points directly to the financial statement notes, which begin with the target passage 'NOTE 1 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES'."
+  },
+  "block:27814:1:0->block:27839:1:0|Notes to the Consolidated Financial Statements": {
+    "refers": true,
+    "reason": "The expression 'Notes to the Consolidated Financial Statements' in the source passage directly refers to the subsequent detailed financial notes, such as the target passage 'NOTE 1 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES'."
+  },
+  "block:27820:1:0->block:27839:1:0|Notes to the Consolidated Financial Statements": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:27826:1:0->block:27839:1:0|Notes to the Consolidated Financial Statements": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:27832:1:0->block:27839:1:0|Notes to the Consolidated Financial Statements": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:27835:1:0->block:27839:1:0|NOTES TO CONSOLIDATED FINANCIAL STATEMENTS": {
+    "refers": true,
+    "reason": "The expression 'NOTES TO CONSOLIDATED FINANCIAL STATEMENTS' serves as the heading and entry point for the notes section, genuinely referring to the subsequent notes such as 'NOTE 1 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES'."
+  },
+  "block:27854:1:0->block:27936:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a document-level section heading or title, not an internal cross-reference pointing to the specific property, plant, and equipment table."
+  },
+  "block:27898:1:0->block:27936:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard section header, not a cross-reference pointing to the specific property, plant, and equipment table."
+  },
+  "block:27930:1:0->block:27936:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document section heading rather than an internal cross-reference pointing to the specified property, plant, and equipment table."
+  },
+  "block:27949:1:0->block:27936:1:0|tables": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:28000:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:28009:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:28027:1:0->block:27971:1:0|table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:28046:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:28058:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:28066:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The source expression 'Table of Contents' is a generic heading and does not specifically point to the target passage as an intra-document reference."
+  },
+  "block:28067:1:0->block:27936:1:0|tables": {
+    "refers": false,
+    "reason": "The source passage refers to tables presenting the fair values of derivative instruments, whereas the target passage displays property, plant, and equipment data."
+  },
+  "block:28070:1:0->block:27971:1:0|table": {
+    "refers": true,
+    "reason": "The phrase 'The following table' is a direct demonstrative reference pointing to the immediately succeeding table detailing borrowings and interest rates."
+  },
+  "block:28073:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The source expression 'Table of Contents' is a general heading and does not specifically point to the provided target passage as an internal navigational reference."
+  },
+  "block:28084:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:28141:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:28148:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:28151:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a document-level heading or section title rather than a directional reference pointing specifically to the provided Target passage."
+  },
+  "block:28169:1:0->block:28078:1:0|table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:28173:1:0->block:28078:1:0|table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:28193:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:28236:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a running header or section title rather than a specific directional reference to the target financial statements."
+  },
+  "block:28239:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a section heading rather than an internal directional reference pointing to the specific target passage."
+  },
+  "block:28252:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a document-level heading or section title rather than a direct directional reference pointing to the specific target text passage."
+  },
+  "block:28257:1:0->block:28234:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29623:1:0->block:29669:1:0|Scientific Tables": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29629:1:0->block:29669:1:0|evidence-containing scientific tables": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29633:1:0->block:29670:1:0|tables": {
+    "refers": false,
+    "reason": "The expression 'tables' in the source passage is used as a generic plural noun in prose discussing dataset limitations, rather than an internal reference pointing to the specific Target table."
+  },
+  "block:29634:1:0->block:29669:1:0|scientific tables": {
+    "refers": false,
+    "reason": "The expression 'scientific tables' in the source passage is a generic mention used in the discussion of the dataset's composition, rather than a specific directional pointer referring to the target table."
+  },
+  "block:29663:1:0->block:29639:1:0|original table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29664:1:0->block:29639:1:0|table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29666:1:0->block:29639:1:0|table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29667:1:0->block:29639:1:0|table": {
+    "refers": false,
+    "reason": "The term \"table\" in the source passage refers generically to the data source used in the annotation task rather than pointing to a specific table like Table 2 in the target passage."
+  },
+  "block:29680:1:0->block:29670:1:0|table caption": {
+    "refers": false,
+    "reason": "The expression 'the table caption' in the source passage refers generally to a caption associated with the reasoning graph example or a generic table, rather than pointing specifically to Target which is Table 1."
+  },
+  "block:29698:1:0->block:29670:1:0|TabFact": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29699:1:0->block:30014:1:0|table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29700:1:0->block:30034:1:0|\\tilde{T}": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29709:1:0->block:29670:1:0|scientific tables": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29727:1:0->block:29670:1:0|SEM-TAB-FACTS": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29727:1:0->block:29652:1:0|SCITAB": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29728:1:0->block:29705:1:0|Table-BERT": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29728:1:0->block:29652:1:0|SCITAB": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29730:1:0->block:30046:1:0|tables": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29735:1:0->block:29705:1:0|tables": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29749:1:0->block:29670:1:0|scientific tables": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29767:1:0->block:29705:1:0|tables and figures": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29768:1:0->block:29649:1:0|figure/table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29790:1:0->block:29705:1:0|table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29797:1:0->block:29705:1:0|table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29818:1:0->block:29787:1:0|Annotatio": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29837:1:0->block:30014:1:0|Table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29852:1:0->block:29825:1:0|Table understanding": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29854:1:0->block:29639:1:0|Table understanding-vocabulary": {
+    "refers": false,
+    "reason": "The expression 'Table understanding-vocabulary' in the source passage is a participant's response describing a difficulty category in a questionnaire, not a structural cross-reference pointing to the specified target table in the document."
+  },
+  "block:29858:1:0->block:29825:1:0|input_table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29860:1:0->block:29705:1:0|Table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29863:1:0->block:30014:1:0|table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29865:1:0->block:29705:1:0|Table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29873:1:0->block:29705:1:0|Table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29880:1:0->block:30072:1:0|- Hierarchical-Attn": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29881:1:0->block:29705:1:0|Table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29888:1:0->block:29705:1:0|Table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29897:1:0->block:29825:1:0|input_table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29902:1:0->block:30014:1:0|table": {
+    "refers": true,
+    "reason": "The expression 'the following table' in the source passage serves as an explicit forward reference pointing directly to the target table that immediately follows it."
+  },
+  "block:29904:1:0->block:29705:1:0|Table": {
+    "refers": true,
+    "reason": "The expression 'Table' in the source passage acts as a label introducing the subsequent table, which corresponds to Target passage 'Table 4'."
+  },
+  "block:29919:1:0->block:29705:1:0|Table": {
+    "refers": true,
+    "reason": "The expression 'Table:' in the source passage directly introduces the target table."
+  },
+  "block:29933:1:0->block:29705:1:0|Table": {
+    "refers": true,
+    "reason": "The expression 'Table:' in the source passage directly introduces and points to the target table (Table 4) as part of the same document layout."
+  },
+  "block:29948:1:0->block:29705:1:0|Table": {
+    "refers": true,
+    "reason": "The expression 'Table' in the source passage directly introduces the target table containing Macro-F1 scores."
+  },
+  "block:29967:1:0->block:29825:1:0|input_table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29973:1:0->block:30014:1:0|table": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:29976:1:0->block:29824:1:0|- Hierarchical-Attn": {
+    "refers": false,
+    "reason": "The expression `- Hierarchical-Attn` refers to a specific model variant or ablation setting described in the text, not to the target table itself."
+  },
+  "block:29978:1:0->block:29705:1:0|Table": {
+    "refers": true,
+    "reason": "The expression 'Table:' in the source passage directly points to the subsequent table data described in the target passage."
+  },
+  "block:29982:1:0->block:29705:1:0|table": {
+    "refers": true,
+    "reason": "The expression 'the table' in the source passage refers to the specific table provided in the document, which is detailed in the target passage."
+  },
+  "block:29984:1:0->block:30014:1:0|table": {
+    "refers": true,
+    "reason": "The expression 'the following table' directly refers to the target table that immediately follows in the document."
+  },
+  "block:29986:1:0->block:29705:1:0|Table": {
+    "refers": true,
+    "reason": "The expression 'Table:' in the source passage directly introduces the target passage, which is a table with a caption."
+  },
+  "block:29988:1:0->block:29705:1:0|table": {
+    "refers": false,
+    "reason": "The word 'table' in the source is a generic reference to a data table being discussed in the text, rather than a specific intra-document pointer to Target (Table 4) using an explicit locational qualifier like 'the following table' or 'Table 4'."
+  },
+  "block:29989:1:0->block:29705:1:0|table": {
+    "refers": true,
+    "reason": "The expression 'the table' in the source passage refers directly to the target passage, which is Table 4, containing the baseline results for SCITAB."
+  },
+  "block:29991:1:0->block:30014:1:0|table": {
+    "refers": true,
+    "reason": "The expression 'the following table' directly refers to the target table that immediately follows in the document."
+  },
+  "block:29993:1:0->block:29705:1:0|Table": {
+    "refers": true,
+    "reason": "The expression 'Table:' in the source passage acts as a label introducing the target table that immediately follows."
+  },
+  "block:29996:1:0->block:29705:1:0|table": {
+    "refers": true,
+    "reason": "The expression 'the table' in the source passage genuinely refers to the target table as the data source being queried in the same document."
+  },
+  "block:29999:1:0->block:30014:1:0|table": {
+    "refers": true,
+    "reason": "The expression 'table' in the source passage refers directly to the subsequent target table containing scores for different training objectives."
+  },
+  "block:30001:1:0->block:29825:1:0|input_table": {
+    "refers": true,
+    "reason": "The expression 'input_table' in the source passage directly labels the table block that corresponds to the target passage describing the results of fine-tuned models."
+  },
+  "block:30003:1:0->block:29705:1:0|table": {
+    "refers": true,
+    "reason": "The expression 'the table' in the source passage refers directly to the target passage, which is Table 4."
+  },
+  "block:30083:1:0->block:30072:1:0|-Hierarchical-Attn": {
+    "refers": false,
+    "reason": "The expression '-Hierarchical-Attn' in the source passage refers to a specific ablation variant discussed within the text of Table 4, whereas the Target passage is about a completely different table (Table 1) concerning thread summarization."
+  },
+  "block:30434:1:0->block:30665:1:0|TABLE OF CONTENTS": {
+    "refers": false,
+    "reason": "The expression 'TABLE OF CONTENTS' is a section heading and does not genuinely refer to the specific target table of membership fees as a structural reference."
+  },
+  "block:30448:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard heading or structural reference, not a pointer to the specific target data table regarding membership fees."
+  },
+  "block:30461:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a section heading and does not genuinely refer to the specific financial target table as a directional pointer within the document body."
+  },
+  "block:30471:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document section heading and does not specifically refer to the financial membership fees table."
+  },
+  "block:30481:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document heading or navigational element, not a specific cross-reference pointing to the target passage about membership fees."
+  },
+  "block:30491:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document section heading rather than an internal cross-reference pointing to the specified target passage containing membership fees."
+  },
+  "block:30496:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a section heading and does not genuinely refer to the specific financial target table as a directional pointer within the document."
+  },
+  "block:30507:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a section heading and does not genuinely point to the specified Target passage of financial data as an intra-document reference."
+  },
+  "block:30519:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard heading or structural element and does not genuinely refer to the specific financial data table in the target passage."
+  },
+  "block:30525:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard heading or structural reference, not a direct pointer to the specific target table containing membership fees data."
+  },
+  "block:30533:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document section heading rather than an internal cross-reference pointing to the specified membership fees table."
+  },
+  "block:30545:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a section heading/title rather than a directional reference pointing to the specific target table containing membership fees."
+  },
+  "block:30554:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document section heading rather than an internal cross-reference pointing to the specified membership fees table."
+  },
+  "block:30565:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a section heading/title rather than a directional reference pointing to the specific target data table."
+  },
+  "block:30576:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document section title and does not genuinely refer to the specific financial data table for membership fees."
+  },
+  "block:30587:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a section heading and does not genuinely refer to the specific financial target table as a directional pointer within the document."
+  },
+  "block:30594:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document section heading and does not specifically refer to the financial membership fees table."
+  },
+  "block:30615:1:0->block:30468:1:0|table": {
+    "refers": false,
+    "reason": "The source passage refers to a stock repurchase activity table, whereas the target passage contains data about offices, members, and household cards unrelated to stock repurchase activity."
+  },
+  "block:30628:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a section heading/title, not a directional reference pointing to the specific target table of membership fees."
+  },
+  "block:30635:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a section heading/title, not a directional reference pointing to the specific target table of membership fees."
+  },
+  "block:30644:1:0->block:30665:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a section heading rather than an internal cross-reference pointing to the specific target table containing membership fees data."
+  },
+  "block:30673:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:30684:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard heading or section title rather than an internal cross-reference pointing to the specified target table."
+  },
+  "block:30692:1:0->block:30665:1:0|table": {
+    "refers": true,
+    "reason": "The expression 'The following table' directly points to the subsequent table summarizing sources and uses of cash, which contains the target financial data."
+  },
+  "block:30698:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard heading or running mention rather than a specific intra-document reference pointing to the provided target table."
+  },
+  "block:30712:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard heading or section title rather than an internal reference pointing specifically to the provided target data table."
+  },
+  "block:30727:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a common heading or section title rather than an internal cross-reference pointing to the specific target table."
+  },
+  "block:30738:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document section title and does not refer to the specific financial data table provided in the target passage."
+  },
+  "block:30742:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a common heading or running title, not a specific cross-reference pointing to the target data table."
+  },
+  "block:30758:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard heading or section title rather than a directional reference pointing to the target table passage."
+  },
+  "block:30769:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard heading or section name rather than a directional reference to the specific target data table."
+  },
+  "block:30825:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard heading or section title rather than an internal cross-reference pointing to the specific target data table."
+  },
+  "block:30838:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a common document heading or running element, not a directional reference pointing to the specified target passage."
+  },
+  "block:30850:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document section title and does not refer to the specific data table provided in the target passage."
+  },
+  "block:30860:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a common heading or section title rather than an internal reference pointing to the target table passage."
+  },
+  "block:30870:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a common document heading or running element and does not genuinely refer to the specific data table provided in the target passage."
+  },
+  "block:30880:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document heading and does not genuinely point to the specified financial data table as a structural internal reference."
+  },
+  "block:30892:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document section title and does not genuinely refer to the specific data table provided in the target passage."
+  },
+  "block:30906:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a common heading or section title rather than an internal cross-reference pointing specifically to the provided target data table."
+  },
+  "block:30931:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a general heading and does not refer to the specific target table provided in the source passage."
+  },
+  "block:30934:1:0->block:30951:1:0|table": {
+    "refers": false,
+    "reason": "The source passage refers to a table about financial assets and liabilities measured at fair value, whereas the target passage shows a table of long-term debt and senior notes."
+  },
+  "block:30948:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard heading or running mention rather than a specific structural pointer to the target table."
+  },
+  "block:30956:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:30958:1:0->block:30954:1:0|tables below": {
+    "refers": true,
+    "reason": "The expression 'tables below' in the source passage genuinely points to the following data tables, which include the Target passage containing the lease asset and liability information."
+  },
+  "block:30970:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a common heading or section title rather than an internal cross-reference pointing to the specific data table provided in the target passage."
+  },
+  "block:30978:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a common heading or section title rather than an internal directional reference pointing to the specific target table provided in the source."
+  },
+  "block:30983:1:0->block:31069:1:0|table": {
+    "refers": false,
+    "reason": "The expression 'table' in the source passage refers to a stock repurchase activity table which is not provided in the target passage."
+  },
+  "block:30990:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a common heading or section title rather than an internal cross-reference pointing to the specific data table provided in the target passage."
+  },
+  "block:30995:1:0->block:30951:1:0|table": {
+    "refers": false,
+    "reason": "The source passage refers to a table summarizing RSU transactions during 2021, whereas the target passage displays a table of long-term debt and senior notes."
+  },
+  "block:30999:1:0->block:30951:1:0|table": {
+    "refers": false,
+    "reason": "The source passage refers to a table summarizing stock-based compensation expense, whereas the target passage contains data on senior notes and long-term debt, which are entirely different topics."
+  },
+  "block:31002:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a common heading or running reference and does not genuinely point to the specific data table provided in the target passage."
+  },
+  "block:31013:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a common heading or running title and does not genuinely refer to the specific data table provided in the target passage as a structural cross-reference."
+  },
+  "block:31022:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a common heading or section title rather than an internal cross-reference pointing to the specific data table provided in the target passage."
+  },
+  "block:31032:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard heading or section title rather than a directional reference pointing to the specified target table."
+  },
+  "block:31034:1:0->block:31069:1:0|table": {
+    "refers": true,
+    "reason": "The expression 'The following table' explicitly introduces and points directly to the data table provided in the target passage."
+  },
+  "block:31042:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a common heading or section title rather than an internal cross-reference pointing to the specific target table provided in the source."
+  },
+  "block:31050:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard heading or running mention rather than a specific structural reference pointing to the target passage."
+  },
+  "block:31057:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard heading or running mention rather than a specific internal reference to the target table."
+  },
+  "block:31062:1:0->block:31069:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document section title and does not genuinely refer to the specific data table provided in the target passage."
+  },
+  "block:31065:1:0->block:30951:1:0|table": {
+    "refers": false,
+    "reason": "The source passage refers to a table providing information for the Company's reportable segments, whereas the target passage displays financial data about Senior Notes and long-term debt, which does not correspond to a segment report table."
+  },
+  "block:31071:1:0->block:31109:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "error"
+  },
+  "block:31085:1:0->block:31109:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a document-level heading or running title, not a specific pointer to the target exhibit list passage."
+  },
+  "block:31107:1:0->block:31109:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a document-level heading or navigation label rather than an internal cross-reference pointing specifically to the provided Exhibit Index target."
+  },
+  "block:31111:1:0->block:31112:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document heading and does not specifically refer to the provided target passage as an intra-document cross-reference."
+  },
+  "block:31114:1:0->block:31115:1:0|Table of Contents": {
+    "refers": false,
+    "reason": "The expression 'Table of Contents' is a standard document heading and does not specifically refer to the provided exhibit list passage as an intra-document pointer."
+  },
+  "block:31740:1:0->block:31650:1:0|Passage from original retrieval augmentation": {
+    "refers": false,
+    "reason": "The source passage describes a technical measurement technique and does not point to the target passage, which is an appendix heading for error analysis."
+  }
+}

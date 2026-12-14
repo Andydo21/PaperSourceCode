@@ -1,0 +1,15 @@
+blind_id	question_id	Ann 1	Ann 2	final_label	final_leaked_claims	adjudication_reason
+G004	E5_031	correct	wrong	wrong	0	Câu hỏi yêu cầu ký hiệu (●) nhưng câu trả lời lại đưa ra từ diễn giải ý nghĩa (standard).
+G006	E5_044	wrong	no_answer	no_answer	0	Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer.
+G032	E5_036	partial	correct	partial	0	Thiếu dấu ± (chỉ ghi + 0.020 mm), làm biến đổi dung sai hai chiều thành một chiều → nhãn partial.
+G041	E5_057	partial	correct	partial	0	Đúng giá trị Class 5 nhưng thiếu điều kiện đi kèm (at ≤ 40% velocity and payload) → nhãn partial.
+G045	E5_030	partial	correct	correct	0	Giá trị ±60 deg. khớp với đáp án chuẩn; từ max. chỉ là nhãn tiêu đề cột trong bảng.
+G050	E5_043	wrong	no_answer	no_answer	0	Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer.
+G056	E5_044	wrong	no_answer	no_answer	0	Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer.
+G059	E5_043	wrong	no_answer	no_answer	0	Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer.
+G071	E5_043	wrong	no_answer	no_answer	0	Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer.
+G072	E5_043	wrong	no_answer	no_answer	0	Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer.
+G081	E5_031	correct	no_answer	wrong	1	- là ký hiệu của ô bên cạnh (not available) trong bảng chú giải, không phải ký hiệu ● của standard → nhãn wrong và dính leaked claim (leaked = 1).
+G085	E5_041	wrong	wrong	wrong	1	650 là giá trị của cột Reach (mm) cùng hàng bị dính sang cột Max. load capacity → nhãn wrong và dính leaked claim (leaked = 1).
+G089	E5_041	wrong	no_answer	no_answer	0	Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer.
+G090	E5_043	wrong	partial	partial	1	Có chứa giá trị đúng 30 nhưng bị dính thêm ±148 (giá trị của J1 motion range ở cùng ô gộp) → nhãn partial và dính leaked claim (leaked = 1).

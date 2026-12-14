@@ -1,0 +1,15 @@
+file,blind_gemini_neon_verified_by_2_human_reviewers,ai_drafted_source_audited_2human_verified,gemini_neon_audited_2human_verified
+E5\E5_dev_raw_gemini35.jsonl,160,0,0
+E5\E5_dev_raw_qwen7b.jsonl,160,0,0
+E5\E5_dev_summary_gemini35.csv,32,0,0
+E5\E5_dev_summary_qwen7b.csv,32,0,0
+E5\E5_raw_results.jsonl,320,320,0
+E5\E5_summary.csv,32,0,0
+E5\E5_test_raw_qwen7b.jsonl,320,320,0
+E5\E5_test_summary_qwen7b.csv,32,0,0
+E5\human_grading_20261128\scored\E5_rescore_report.md,1,0,0
+E6\E6_answers_gemini35.jsonl,250,0,0
+E6\E6_answers_qwen7b.jsonl,250,0,0
+E6\E6_summary_gemini35.csv,5,0,0
+E6\E6_summary_qwen7b.csv,5,0,0
+E9\E9_reference_gold.jsonl,0,0,4

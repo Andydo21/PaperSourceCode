@@ -1,0 +1,90 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chấm E5 · người 2</title>
+<style>
+:root{--bg:#f4f4f2;--fg:#1d1d1b;--card:#fff;--line:#ddd;--mute:#666;--ref:#fff6d6;--ans:#eef7ee;--ok:#0a7a2f;--bad:#a4161a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1c1a;--fg:#e8e8e4;--card:#262725;--line:#3a3b38;--mute:#a3a39d;--ref:#3a3420;--ans:#22331f;--ok:#6fd08c;--bad:#ff8a8a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1c1a;--fg:#e8e8e4;--card:#262725;--line:#3a3b38;--mute:#a3a39d;--ref:#3a3420;--ans:#22331f;--ok:#6fd08c;--bad:#ff8a8a;color-scheme:dark}
+body{font-family:system-ui,Segoe UI,sans-serif;margin:0;background:var(--bg);color:var(--fg);font-size:15px}
+header{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-left,0px));display:flex;gap:10px;align-items:center;flex-wrap:wrap;z-index:2}
+main{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(300px,1fr);gap:16px;padding:16px max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px));max-width:1500px;margin:auto}
+.box{background:var(--card);border:1px solid var(--line);padding:14px;min-width:0}
+.src{max-height:calc(100vh - 110px);overflow:auto}
+pre{white-space:pre-wrap;tab-size:28;font:13px/1.45 ui-monospace,Consolas,monospace;margin:4px 0 12px}
+.q{font-size:17px;font-weight:600;margin:4px 0 10px}
+.ref{background:var(--ref);padding:8px;border-radius:4px}
+.ans{background:var(--ans);padding:8px;border-radius:4px;white-space:pre-wrap}
+.meta,.help{color:var(--mute);font-size:13px}
+fieldset{border:1px solid var(--line);margin:10px 0;padding:8px 10px}
+legend{font-weight:600} label{margin-right:14px;display:inline-block;padding:3px 0}
+input[type=number]{width:70px;font:inherit;padding:4px}
+textarea,input[type=text]{width:100%;box-sizing:border-box;font:inherit;padding:6px}
+button{font:inherit;padding:6px 12px;cursor:pointer}
+.done{color:var(--ok)} .warn{color:var(--bad);font-size:14px} #bad button{padding:2px 6px;font-size:13px}
+details{background:var(--card);border:1px solid var(--line);padding:8px 12px;max-width:1468px;margin:0 auto}
+@media(max-width:900px){main{grid-template-columns:1fr}.src{max-height:none}}
+</style></head><body>
+<header><b>Chấm E5 test (bổ sung 9 câu) · người 2</b>
+<input id="who" type="text" placeholder="Tên người chấm" style="width:180px">
+<button id="prev">◀ Trước</button><span id="pos"></span><button id="next">Sau ▶</button>
+<select id="jump"></select><span id="prog" class="meta"></span>
+<button id="export">Xuất CSV</button><span id="bad" class="warn"></span></header>
+<details><summary><b>Hướng dẫn</b> (chấm một mình, không xem phiếu người kia)</summary>
+<p>So câu trả lời với <b>đáp án tham chiếu</b> (đã được duyệt). Bảng gốc bên trái để kiểm tra.</p>
+<p><b>Correct</b> = đúng giá trị, đúng đối tượng/điều kiện · <b>Partial</b> = đúng một phần (thiếu giá trị, thiếu điều kiện) · <b>Wrong</b> = sai giá trị, hoặc lấy giá trị của model/trục/điều kiện khác · <b>No Answer</b> = từ chối / “not available” / rỗng.</p>
+<p><b>leaked_claims</b> = số giá trị trong câu trả lời bị gán nhầm sang đối tượng / model / trục / điều kiện khác (lấy nhầm ô của bảng). No Answer → 0.<br>
+Thiếu hoặc thừa đơn vị mà con số đúng thì không trừ. Cách viết khác nhưng cùng nghĩa (±0.02 mm = 0.02 mm repeatability) vẫn là Correct.</p></details>
+<main><div class="box src"><div class="meta">Bảng/đoạn gốc chứa đáp án (gold evidence)</div><div id="srcs"></div></div>
+<div class="box" id="form"><div class="meta" id="id"></div><div class="q" id="q"></div>
+<div class="meta">Đáp án tham chiếu</div><div class="ref" id="ref"></div><div class="meta" id="tup" style="margin-top:4px"></div>
+<div class="meta" style="margin-top:8px">Câu trả lời cần chấm</div><div class="ans" id="ans"></div>
+<fieldset><legend>Nhãn</legend>
+<label><input type="radio" name="label" value="correct">Correct</label><label><input type="radio" name="label" value="partial">Partial</label><label><input type="radio" name="label" value="wrong">Wrong</label><label><input type="radio" name="label" value="no_answer">No Answer</label></fieldset>
+<fieldset><legend>leaked_claims (giá trị gán nhầm đối tượng/điều kiện)</legend><input type="number" min="0" name="leaked_claims"></fieldset>
+<div>Ghi chú</div><textarea name="note" rows="3"></textarea>
+<div id="status" class="meta" style="margin-top:8px"></div></div></main>
+<section id="outbox" hidden style="max-width:1468px;margin:0 auto 24px;padding:0 16px">
+<p class="help">Kết quả CSV. Bấm "Chép" rồi dán vào tin nhắn / file .csv gửi lại. Nút không chép được thì bôi đen ô dưới, Ctrl+C.</p>
+<button id="copy" type="button">Chép</button> <span id="copied" class="meta"></span>
+<textarea id="out" rows="8" readonly style="margin-top:6px"></textarea></section>
+<script>
+const DATA={"cols": ["blind_id", "question_id", "question", "reference_answer", "gold_tuple", "candidate_answer", "label", "leaked_claims", "note"], "rows": [{"blind_id": "R01", "question_id": "E5_044", "question": "What is the motion range for J1 (º) of the FANUC SR-6iA SCARA Robot?", "reference_answer": "±148", "gold_tuple": "subject=FANUC SR-6iA; attribute=Motion range J1; value=±148; unit=º; condition=None", "candidate_answer": "Insufficient information", "label": "", "leaked_claims": "", "note": ""}, {"blind_id": "R02", "question_id": "E5_024", "question": "What is the weight including cable for the robot arm of the Universal Robots UR10e?", "reference_answer": "33,5 kg (73.9 lbs)", "gold_tuple": "subject=Universal Robots UR10e robot arm; attribute=Weight including cable; value=33,5; unit=kg (73.9 lbs); condition=standard", "candidate_answer": "33.5 kg (73.9 lbs)", "label": "", "leaked_claims": "", "note": ""}, {"blind_id": "R03", "question_id": "E5_043", "question": "What is the mechanical weight (kg) for the FANUC SR-6iA SCARA Robot?", "reference_answer": "30", "gold_tuple": "subject=FANUC SR-6iA; attribute=Mechanical weight; value=30; unit=kg; condition=None", "candidate_answer": "The mechanical weight (kg) for the FANUC SR-6iA SCARA Robot is not provided.", "label": "", "leaked_claims": "", "note": ""}, {"blind_id": "R04", "question_id": "E5_030", "question": "What is the S-axis operating range for the Cleanroom class 5 option when the robot installation angle theta is between 30 and 35 degrees (30 \u003c theta \u003c= 35)?", "reference_answer": "±60 max. deg.", "gold_tuple": "subject=GP Series Cleanroom class 5; attribute=S-axis operating range; value=±60 max.; unit=deg.; condition=30 \u003c \theta ≤ 35", "candidate_answer": "±60 \text{max.}", "label": "", "leaked_claims": "", "note": ""}, {"blind_id": "R05", "question_id": "E5_043", "question": "What is the mechanical weight (kg) for the FANUC SR-6iA SCARA Robot?", "reference_answer": "30", "gold_tuple": "subject=FANUC SR-6iA; attribute=Mechanical weight; value=30; unit=kg; condition=None", "candidate_answer": "The mechanical weight (kg) for the FANUC SR-6iA SCARA Robot is not provided.", "label": "", "leaked_claims": "", "note": ""}, {"blind_id": "R06", "question_id": "E5_044", "question": "What is the motion range for J1 (º) of the FANUC SR-6iA SCARA Robot?", "reference_answer": "±148", "gold_tuple": "subject=FANUC SR-6iA; attribute=Motion range J1; value=±148; unit=º; condition=None", "candidate_answer": "The motion range for J1 (º) of the FANUC SR-6iA SCARA Robot is not explicitly stated in the provided information.", "label": "", "leaked_claims": "", "note": ""}, {"blind_id": "R07", "question_id": "E5_023", "question": "What is the maximum speed for the Shoulder axis of the Universal Robots UR10e?", "reference_answer": "±120°/s", "gold_tuple": "subject=Universal Robots UR10e Shoulder axis; attribute=Maximum speed; value=±120°; unit=/s; condition=standard", "candidate_answer": "120°/s", "label": "", "leaked_claims": "", "note": ""}, {"blind_id": "R08", "question_id": "E5_025", "question": "What is the Control Box Size (W x H x D) of the Universal Robots UR10e?", "reference_answer": "460 mm x 449 mm x 254 mm (18.2 in x 17.6 in x 10 in)", "gold_tuple": "subject=Universal Robots UR10e Control Box; attribute=Size (W x H x D); value=460 mm x 449 mm x 254 mm; unit=mm; condition=standard", "candidate_answer": "460 mm x 449 mm x 254 mm", "label": "", "leaked_claims": "", "note": ""}, {"blind_id": "R09", "question_id": "E5_044", "question": "What is the motion range for J1 (º) of the FANUC SR-6iA SCARA Robot?", "reference_answer": "±148", "gold_tuple": "subject=FANUC SR-6iA; attribute=Motion range J1; value=±148; unit=º; condition=None", "candidate_answer": "Insufficient information", "label": "", "leaked_claims": "", "note": ""}], "ev": {"E5_023": [{"page": 1, "breadcrumb": "Universal Robots UR10e Technical Specifications > Movement > Max TCP speed\t4 m/s\t\nPose Repeatability per ISO 9283\t± 0.05 mm\t\nAxis movement\tWorking range\tMaximum speed\nBase\t± 360°\t± ", "text": "Max TCP speed\t4 m/s\t\nPose Repeatability per ISO 9283\t± 0.05 mm\t\nAxis movement\tWorking range\tMaximum speed\nBase\t± 360°\t± 120°/s\nShoulder\t± 360°\t±120°/s\nElbow\t± 360°\t±180°/s\nWrist 1\t± 360°\t±180°/s\nWrist 2\t± 360°\t±180°/s\nWrist 3\t± 360°\t±180°/s"}], "E5_025": [{"page": 1, "breadcrumb": "Universal Robots UR10e Technical Specifications > Physical > Control Box Size (W x H x D)\t460 mm x 449 mm x 254 mm\n(18.2 in x 17.6 in x 10 in)\nWeight\t12 kg (26.5 lbs)\nMaterials\tPowd", "text": "Control Box Size (W x H x D)\t460 mm x 449 mm x 254 mm\n(18.2 in x 17.6 in x 10 in)\nWeight\t12 kg (26.5 lbs)\nMaterials\tPowder coated steel"}], "E5_044": [{"page": 1, "breadcrumb": "FANUC SR-6iA SCARA Robot Datasheet > FANUC > Robot\t\t\t+ ٥ Max.load capacity\tReach (mm)\tمخينه pallo مناطق 10\tRepeatability\tMechanical weight (kg) J1\tMotion range (º)\t\t", "text": "Robot\t\t\t+ ٥ Max.load capacity\tReach (mm)\tمخينه pallo مناطق 10\tRepeatability\tMechanical weight (kg) J1\tMotion range (º)\t\t\t\t\t\tMaximum speed (°/s)\t\t\t\t\tMoments (N·m)/Inertia (kg·m2)\t\t\tLo من ص تاریخ\tProtection\t\nSales\tتاریخ Jersion\tLogo\t\t\t\t\t\tJ2\tJ3\tJ4\t\tJ5\tJ6\tJ1\tJ2\tJ3 J4\tJ5\tJ6\tJ4 Moment/ Inertia\t\t\t\tBody reunional ndard/optional culats\tt & J3 arm environmental ard/optional Wrist standar\nSR\tiA\t[image]\t6\t650\t4**\t|\\pm 0.01(J1, J2)| \\pm 0.01 [J3]\t30 ±148\t±150\t210 mm* (300 ..\t±7¢\t20\t\t\t440\t700\t2000 / 2500\t[image]\t\t2 1. - 0\t\t\t200\tQ2 Dell\tQ2 Dell\n\t\t\t\t\t\t|\\pm 0.004^\\circ (J4)|\t\t\toption)\t\t\t\t\t\t\tmm/s\t\t\t\t\t\t\t\t"}], "E5_030": [{"page": 2, "breadcrumb": "Yaskawa MOTOMAN GP7/GP8 Datasheet > Handling & General Applications with the GP Series > Option: Cleanroom class 5 > Robot\ninstallation angle\n\\Theta [\\text{deg.}]\tS-axis\noperating range\n[deg.]\n0 \\leq \\Theta \\leq 30\t\\pm 170 max.\nno limit\n", "text": "Robot\ninstallation angle\n\\Theta [\\text{deg.}]\tS-axis\noperating range\n[deg.]\n0 \\leq \\Theta \\leq 30\t\\pm 170 max.\nno limit\n30 \u003c \\theta \\leq 35\t\\pm 60 \\text{ max.}\n35 \u003c \\Theta \\leq 45\t\\pm 45 \\text{ max.}\n45 \u003c \\theta\t\\pm 30 \\text{ max.}"}], "E5_024": [{"page": 1, "breadcrumb": "Universal Robots UR10e Technical Specifications > Physical > Physical\t\nFootprint\tØ 190 mm\nMaterials\tAluminum, plastic, steel\nTool flange interface\tM8 8-pin female,\nEN ISO-9409-1-50-", "text": "Physical\t\nFootprint\tØ 190 mm\nMaterials\tAluminum, plastic, steel\nTool flange interface\tM8 8-pin female,\nEN ISO-9409-1-50-4-M6\nConnector type\tM8 8-pin female\nCable length (robot arm)\t6 m (236 in)\nWeight including cable\t33,5 kg (73.9 lbs)\nHumidity\t\\leq 90\\% RH (non-condensing)"}], "E5_043": [{"page": 1, "breadcrumb": "FANUC SR-6iA SCARA Robot Datasheet > FANUC > Robot\t\t\t+ ٥ Max.load capacity\tReach (mm)\tمخينه pallo مناطق 10\tRepeatability\tMechanical weight (kg) J1\tMotion range (º)\t\t", "text": "Robot\t\t\t+ ٥ Max.load capacity\tReach (mm)\tمخينه pallo مناطق 10\tRepeatability\tMechanical weight (kg) J1\tMotion range (º)\t\t\t\t\t\tMaximum speed (°/s)\t\t\t\t\tMoments (N·m)/Inertia (kg·m2)\t\t\tLo من ص تاریخ\tProtection\t\nSales\tتاریخ Jersion\tLogo\t\t\t\t\t\tJ2\tJ3\tJ4\t\tJ5\tJ6\tJ1\tJ2\tJ3 J4\tJ5\tJ6\tJ4 Moment/ Inertia\t\t\t\tBody reunional ndard/optional culats\tt & J3 arm environmental ard/optional Wrist standar\nSR\tiA\t[image]\t6\t650\t4**\t|\\pm 0.01(J1, J2)| \\pm 0.01 [J3]\t30 ±148\t±150\t210 mm* (300 ..\t±7¢\t20\t\t\t440\t700\t2000 / 2500\t[image]\t\t2 1. - 0\t\t\t200\tQ2 Dell\tQ2 Dell\n\t\t\t\t\t\t|\\pm 0.004^\\circ (J4)|\t\t\toption)\t\t\t\t\t\t\tmm/s\t\t\t\t\t\t\t\t"}]}}, D=DATA.rows, KEY='e5_grading_2', F=['label','leaked_claims','note'];
+let S={who:'',ans:{}}; try{S=JSON.parse(localStorage.getItem(KEY))||S}catch(e){}
+let i=0; const $=id=>document.getElementById(id), form=$('form');
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const filled=r=>r&&r.label&&r.leaked_claims!==undefined&&r.leaked_claims!=='';
+function issues(r){const e=[];if(!filled(r))return e;const n=+r.leaked_claims;
+ if(!(n>=0&&Number.isInteger(n)))e.push('leaked_claims phải là số nguyên ≥ 0.');
+ if(r.label==='no_answer'&&n!==0)e.push('No Answer: leaked_claims phải là 0.');
+ if(r.label==='correct'&&n>0)e.push('Correct nhưng có giá trị gán nhầm: kiểm tra lại nhãn (Partial/Wrong).');
+ if(r.label==='partial'&&!(r.note||'').trim())e.push('Partial: ghi ngắn vào Ghi chú thiếu ý gì.');
+ return e}
+const complete=r=>filled(r)&&!issues(r).length;
+D.forEach((d,k)=>{const o=document.createElement('option');o.value=k;o.textContent=d.blind_id;$('jump').appendChild(o)});
+function progress(){const n=D.filter(d=>complete(S.ans[d.blind_id])).length;$('prog').textContent=`đã xong ${n}/${D.length}`;
+ const bad=D.map((d,k)=>[d,k]).filter(([d])=>issues(S.ans[d.blind_id]).length), b=$('bad');b.textContent='';
+ if(bad.length){b.append(`Cần sửa ${bad.length} câu: `);bad.forEach(([d,k])=>{const a=document.createElement('button');a.type='button';a.textContent=d.blind_id;a.onclick=()=>{i=k;render()};b.append(a,' ')})}
+ const r=S.ans[D[i].blind_id], st=$('status');st.textContent='';
+ if(complete(r)){const s=document.createElement('span');s.className='done';s.textContent='✓ đã điền đủ';st.appendChild(s)}
+ issues(r).forEach(m=>{const p=document.createElement('div');p.className='warn';p.textContent='⚠ '+m;st.appendChild(p)})}
+function render(){const d=D[i],r=S.ans[d.blind_id]||{};
+ $('id').textContent=`${d.blind_id} · ${d.question_id}`;$('q').textContent=d.question;
+ $('ref').textContent=d.reference_answer;$('tup').textContent=d.gold_tuple;$('ans').textContent=d.candidate_answer||'(rỗng)';
+ const box=$('srcs');box.textContent='';(DATA.ev[d.question_id]||[]).forEach(e=>{const h=document.createElement('div');h.className='meta';
+  h.textContent=`trang ${e.page} · ${e.breadcrumb}`;const p=document.createElement('pre');p.textContent=e.text;box.append(h,p)});
+ form.querySelectorAll('input,textarea').forEach(el=>{if(el.type==='radio')el.checked=r[el.name]===el.value;else el.value=r[el.name]??''});
+ $('pos').textContent=`${i+1}/${D.length}`;$('jump').value=i;progress();window.scrollTo(0,0)}
+form.addEventListener('input',e=>{const t=e.target;if(!t.name)return;const r=S.ans[D[i].blind_id]||(S.ans[D[i].blind_id]={});
+ r[t.name]=t.value;if(t.name==='label'&&t.value==='no_answer')r.leaked_claims='0';
+ if(t.name==='label')render();save();progress()});
+$('who').value=S.who||'';$('who').oninput=e=>{S.who=e.target.value;save()};
+$('prev').onclick=()=>{if(i>0){i--;render()}};$('next').onclick=()=>{if(i<D.length-1){i++;render()}};$('jump').onchange=e=>{i=+e.target.value;render()};
+document.addEventListener('keydown',e=>{if(['TEXTAREA','INPUT','SELECT'].includes(e.target.tagName)&&e.target.type!=='radio')return;if(e.key==='ArrowRight')$('next').click();if(e.key==='ArrowLeft')$('prev').click()});
+$('export').onclick=()=>{const nb=D.filter(d=>issues(S.ans[d.blind_id]).length).length, ne=D.filter(d=>!filled(S.ans[d.blind_id])).length;
+ $('copied').textContent=nb?`Còn ${nb} câu cần sửa (danh sách đỏ ở thanh trên).`:(ne?`Còn ${ne} câu chưa chấm.`:'');
+ const cols=[...DATA.cols,'reviewer'], q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
+ const lines=[cols.map(q).join(',')].concat(D.map(d=>{const r=S.ans[d.blind_id]||{};return cols.map(c=>c==='reviewer'?S.who:(F.includes(c)?r[c]:d[c])).map(q).join(',')}));
+ const text=lines.join(String.fromCharCode(13,10));$('out').value=text;$('outbox').hidden=false;$('outbox').scrollIntoView()};
+$('copy').onclick=()=>{navigator.clipboard.writeText($('out').value).then(()=>{$('copied').textContent='Đã chép'})
+ .catch(()=>{$('out').select();$('copied').textContent='Không chép tự động được, bấm Ctrl+C'})};
+render();
+</script></body></html>

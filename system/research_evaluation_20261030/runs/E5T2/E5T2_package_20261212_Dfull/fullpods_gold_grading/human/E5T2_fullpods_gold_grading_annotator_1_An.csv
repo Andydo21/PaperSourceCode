@@ -1,0 +1,32 @@
+﻿blind_id,question_id,label,leaked_claims,note,reviewer
+F01,E5T2_096,correct,0,"Đúng giá trị và phần cộng thêm từ Support Software",An
+F02,E5T2_051,correct,0,"Đúng ±1210 N cho Wall mounted, Force xy",An
+F03,E5T2_100,correct,0,"Đầy đủ cả giá trị 150 kHz và điều kiện giảm tần số",An
+F04,E5T2_086,correct,0,"Đúng mã linh kiện 67148790",An
+F05,E5T2_096,wrong,0,"Chuỗi ký tự escape/control bị hỏng, không trích xuất được giá trị đúng và thiếu phần còn lại",An
+F06,E5T2_095,correct,0,"Đúng cả Not provided, yêu cầu cấp nguồn bổ sung và giới hạn 4 A",An
+F07,E5T2_047,correct,0,"Đúng mã diode 50WQ05",An
+F08,E5T2_056,correct,0,"Khớp bảng gốc: Pos1, Z = 1102 mm",An
+F09,E5T2_001,correct,0,"Đúng ±1940 N (có ký tự điều khiển đầu chuỗi nhưng giá trị và đơn vị đúng)",An
+F10,E5T2_097,correct,0,"Đúng 16 points, PNP transistor và điều kiện load short-circuit protection",An
+F11,E5T2_091,correct,0,"Đúng kiểu lắp và điều kiện chỉ dùng với DSBC-...-D3",An
+F12,E5T2_016,correct,0,"Đúng 235.8 mm",An
+F13,E5T2_016,correct,0,"Đúng 235.8 mm",An
+F14,E5T2_069,correct,0,"Đúng XA = 173.8 mm cho DSBC-... (50 mm); có nêu thêm 240.8 mm của DSBC-...-C nhưng ghi rõ điều kiện riêng",An
+F15,E5T2_097,correct,0,"Đúng đầy đủ thông số và điều kiện bảo vệ ngắn mạch tải",An
+F16,E5T2_068,correct,0,"Khớp bảng gốc: Ø32, SA của DSBC-...-C là 187 mm",An
+F17,E5T2_051,correct,0,"Đúng ±1210 N",An
+F18,E5T2_011,correct,0,"Đúng vật liệu High-alloy stainless steel",An
+F19,E5T2_010,correct,0,"Đúng 0.4 J và 0.1 J với DAMT",An
+F20,E5T2_001,correct,0,"Đúng ±1940 N",An
+F21,E5T2_088,correct,0,"Đúng cả 3 điều kiện của E1, E2, E3",An
+F22,E5T2_069,correct,0,"Đúng 173.8 mm cho DSBC-...; có nêu thêm 240.8 mm của DSBC-...-C nhưng tách biệt rõ ràng",An
+F23,E5T2_095,partial,0,"Đúng Not provided và yêu cầu cấp nguồn bổ sung, nhưng thiếu giới hạn dòng tối đa 4 A",An
+F24,E5T2_068,correct,0,"Đúng 187 mm",An
+F25,E5T2_088,correct,0,"Đúng cả 3 điều kiện của E1, E2, E3",An
+F26,E5T2_092,correct,0,"Đúng 4 m, khoảng cách tối thiểu 100 mm và nội dung footnote *4",An
+F27,E5T2_012,correct,0,"Đúng 70 mm",An
+F28,E5T2_010,correct,0,"Đúng 0.4 J và 0.1 J với DAMT",An
+F29,E5T2_100,correct,0,"Đúng 150 kHz và điều kiện giảm tần số khi kích hoạt second stage current limit",An
+F30,E5T2_047,partial,0,"Có nhắc 50WQ05 nhưng liệt kê thêm SB550 và 50SQ080 không khớp đáp án chuẩn",An
+F31,E5T2_033,correct,0,"Đúng dải 4,000 μs đến 8,000 μs theo bước 250 μs",An

@@ -1,0 +1,13 @@
+{
+  "items": 9,
+  "source": "retrieved_rerun_20261211/raw.jsonl",
+  "key_file": "human_grading_9_key.json",
+  "gold_file": "E5_questions.csv",
+  "gold_sha256": "04fd03a3a52b3cf2389572bae9733313137e72866abec869c0efed89c3957d11",
+  "hidden": [
+    "config_id",
+    "evidence_mode",
+    "AI grade"
+  ],
+  "rule": "same rubric as human_grading_20261128; disagreements adjudicated as before"
+}

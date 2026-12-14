@@ -1,0 +1,15 @@
+[transformers] You are using a model of type `extractor` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+21 table blocks; true marks in tables: 27
+F1 thr=0.4: marks 6 (LPH ['(*3)']) | other 46 ['1', '4', '16', '1', 'K', '8', 'MG', 'FN', '± 0.14', '± 0.10', '± 0.13', '0.778']
+F1 thr=0.3: marks 10 (LPH ['(*2)', '(*3)']) | other 72 ['1', 'Filter number', '4', '16', '1', 'K', '8', 'needle/post', 'MG', 'FN', 'ET barrier', 'SN barrier']
+F1 thr=0.2: marks 12 (LPH ['(*2)', '(*3)']) | other 106 ['1', 'Filter number', '4', '16', '1', 'K', '8', '2.91', '5.92', '3.58', 'needle/post', 'E']
+F2 thr=0.4: marks 1 (LPH []) | other 89 ['1', '4', '5.92', '2.91', '33.3', '53.5', '74.6', '3.58', '133.3', '16', '31.18', '8']
+F2 thr=0.3: marks 3 (LPH []) | other 126 ['1', '21', 'α-terpineol', '4', '5.92', '2.91', '33.3', '53.5', '74.6', '3.58', '133.3', '16']
+F2 thr=0.2: marks 8 (LPH ['3']) | other 168 ['1', '21', 'α-terpineol', 'Filter number', '4', '5.92', '2.91', '33.3', '53.5', '74.6', '3.58', '133.3']
+F3 thr=0.4: marks 0 (LPH []) | other 69 ['2.91', '5.92', '3.58', '4', '33.3', '133.3', '53.5', '74.6', '1.9 × 10−3', '8', '0.62', 'not known']
+F3 thr=0.3: marks 1 (LPH []) | other 109 ['2.91', '5.92', '3.58', '4', '33.3', '133.3', '53.5', '74.6', '1.9 × 10−3', '8', '16', '31.18']
+F3 thr=0.2: marks 12 (LPH []) | other 178 ['2.91', '5.92', '3.58', '4', '33.3', '133.3', '53.5', '74.6', '1.9 × 10−3', '8', '16', '31.18']
+F4 thr=0.4: marks 5 (LPH []) | other 118 ['1', '4', '16', '8', 'K', '1', '× 10−3', 'SN', 'needle/post', 'not known', 'not known', 'not known']
+F4 thr=0.3: marks 15 (LPH ['(*3)']) | other 207 ['1', 'α-terpineol', 'Filter number', '21', 'Bottom electrode', '4', '16', '8', 'K', '1', '× 10−3', '10^{-3}']
+F4 thr=0.2: marks 20 (LPH ['(*2)', '(*3)']) | other 280 ['1', 'α-terpineol', 'Filter number', '21', 'Bottom electrode', '°C', 'Fluoropolymer\tAg paste', 'Top electrode', 'Solvent', '4', '16', '8']
+identify on marks: {'(*2)': [{'kind': None, 'number': '2'}], '*2': [{'kind': None, 'number': '2'}], '(*3)': [{'kind': None, 'number': '3'}]}

@@ -1,0 +1,152 @@
+{"qid": "M000", "answer": "post-hoc correction", "pred": "Training-time correction", "score": 0.0, "sources": ["Table"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M004", "answer": "5", "pred": "10", "score": 0.0, "sources": ["Table", "Pure-text (Plain-text)"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M001", "answer": "Not answerable", "pred": "generation-time generation", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M005", "answer": "2", "pred": "12.0", "score": 0.0, "sources": ["Table", "Pure-text (Plain-text)"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M003", "answer": "Not answerable", "pred": "[\"3\", \"2\", \"3\"]", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M002", "answer": "['3', '2', '3']", "pred": "[\"1\", \"Multiple\", \"Major\"]", "score": 0.0, "sources": ["Figure"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M007", "answer": "Yes", "pred": "No", "score": 0.0, "sources": ["Pure-text (Plain-text)"], "doc_type": "Academic paper", "evidence_page_recall": 0.6666666666666666}
+{"qid": "M006", "answer": "1", "pred": "0", "score": 0.0, "sources": ["Table"], "doc_type": "Academic paper", "evidence_page_recall": 0.5}
+{"qid": "M008", "answer": "12", "pred": "12", "score": 1.0, "sources": ["Table"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M010", "answer": "41", "pred": "41", "score": 1.0, "sources": ["Table"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M011", "answer": "Not answerable", "pred": "500000", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M009", "answer": "Not answerable", "pred": "1000000", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M013", "answer": "5", "pred": "7", "score": 0.0, "sources": ["Figure", "Pure-text (Plain-text)"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M015", "answer": "Not answerable", "pred": "6", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M017", "answer": "3", "pred": "4", "score": 0.0, "sources": ["Figure"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M016", "answer": "yes", "pred": "Not answerable", "score": 0.0, "sources": ["Figure"], "doc_type": "Research report / Introduction", "evidence_page_recall": 0.3333333333333333}
+{"qid": "M014", "answer": "14:04 CET", "pred": "09:00", "score": 0.0, "sources": ["Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M012", "answer": "['yellow', 'black and white']", "pred": "['black and white', 'black and white']", "score": 0.0, "sources": ["Figure"], "doc_type": "Research report / Introduction", "evidence_page_recall": 0.5}
+{"qid": "M018", "answer": "18", "pred": "Not answerable", "score": 0.0, "sources": ["Figure"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M019", "answer": "Not answerable", "pred": "5", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M020", "answer": "4", "pred": "Not answerable", "score": 0.0, "sources": ["Figure"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M023", "answer": "Not answerable", "pred": "42.86", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M022", "answer": "41.67", "pred": "42.86", "score": 0.0, "sources": ["Pure-text (Plain-text)", "Table"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M021", "answer": "['2015-03-24', '2015-03-25']", "pred": "['2015-03-24', '2015-05-24']", "score": 0.0, "sources": ["Pure-text (Plain-text)"], "doc_type": "Research report / Introduction", "evidence_page_recall": 0.5}
+{"qid": "M025", "answer": "Not answerable", "pred": "-5%", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M026", "answer": "14%", "pred": "14", "score": 1.0, "sources": ["Table", "Chart", "Pure-text (Plain-text)"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M029", "answer": "computer science", "pred": "healthcare practitioners and technicians", "score": 0.0, "sources": ["Table", "Pure-text (Plain-text)"], "doc_type": "Research report / Introduction", "evidence_page_recall": 0.0}
+{"qid": "M024", "answer": "15%", "pred": "133.4%", "score": 0.0, "sources": ["Chart", "Pure-text (Plain-text)"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M030", "answer": "Not answerable", "pred": "Not answerable", "score": 1.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M034", "answer": "Direct", "pred": "62.67", "score": 0.0, "sources": ["Table", "Figure"], "doc_type": "Tutorial/Workshop", "evidence_page_recall": 1.0}
+{"qid": "M032", "answer": "00:04:14", "pred": "00:04:14", "score": 1.0, "sources": ["Table"], "doc_type": "Tutorial/Workshop", "evidence_page_recall": 1.0}
+{"qid": "M033", "answer": "Not answerable", "pred": "00:01:12", "score": 0.0, "sources": [], "doc_type": "Tutorial/Workshop", "evidence_page_recall": null}
+{"qid": "M036", "answer": "1", "pred": "Not answerable", "score": 0.0, "sources": ["Figure", "Table"], "doc_type": "Tutorial/Workshop", "evidence_page_recall": 1.0}
+{"qid": "M031", "answer": "58%", "pred": "66.0", "score": 0.0, "sources": ["Pure-text (Plain-text)", "Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 0.3333333333333333}
+{"qid": "M038", "answer": "137", "pred": "137", "score": 1.0, "sources": ["Table"], "doc_type": "Tutorial/Workshop", "evidence_page_recall": 1.0}
+{"qid": "M035", "answer": "AWS", "pred": "['AWS', 'Cargo', 'Manta']", "score": 0.0, "sources": ["Figure"], "doc_type": "Tutorial/Workshop", "evidence_page_recall": 0.5}
+{"qid": "M028", "answer": "Not answerable", "pred": "['earning less than a man doing the same job (29%)', 'being treated as incompetent due to their gender (29%)', 'experiencing repeated small slights in their workplace (20%)', 'receiving less support from senior leaders than a man who was doing the same job (18%)']", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M039", "answer": "/video/videocat/video9201", "pred": "Not answerable", "score": 0.0, "sources": ["Figure", "Table"], "doc_type": "Tutorial/Workshop", "evidence_page_recall": 0.0}
+{"qid": "M040", "answer": "92", "pred": "92", "score": 1.0, "sources": ["Table", "Generalized-text (Layout)"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M041", "answer": "Person", "pred": "Not answerable", "score": 0.0, "sources": ["Figure"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M037", "answer": "Recreation / Travel", "pred": "['Business / Transportation and Logistics']", "score": 0.0, "sources": ["Figure"], "doc_type": "Tutorial/Workshop", "evidence_page_recall": 1.0}
+{"qid": "M042", "answer": "57.3", "pred": "Not answerable", "score": 0.0, "sources": ["Table"], "doc_type": "Academic paper", "evidence_page_recall": 0.0}
+{"qid": "M027", "answer": "Were treated as if they were not competent and they feel the need to prove themselves at work all/some of the time.", "pred": "['earning less than a man doing the same job (29%)', 'being treated as if they are not competent because of their gender (29%)', 'experiencing repeated, small slights in their workplace (20%)', 'receiving less support from senior leaders than a man who was doing the same job (18%)']", "score": 0.0, "sources": ["Pure-text (Plain-text)", "Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 0.5}
+{"qid": "M044", "answer": "Red", "pred": "Not answerable", "score": 0.0, "sources": ["Figure"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M043", "answer": "Not answerable", "pred": "62.4", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M045", "answer": "36", "pred": "1", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": 0.5}
+{"qid": "M047", "answer": "Latinos interviewed by cellphone", "pred": "Not answerable", "score": 0.0, "sources": ["Table"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M046", "answer": "Less well-off", "pred": "5%", "score": 0.0, "sources": ["Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M048", "answer": "Some college or more", "pred": "Not answerable", "score": 0.0, "sources": ["Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M049", "answer": "8", "pred": "3", "score": 0.0, "sources": ["Pure-text (Plain-text)"], "doc_type": "Research report / Introduction", "evidence_page_recall": 0.6666666666666666}
+{"qid": "M050", "answer": "6", "pred": "1", "score": 0.0, "sources": ["Chart", "Generalized-text (Layout)"], "doc_type": "Research report / Introduction", "evidence_page_recall": 0.3333333333333333}
+{"qid": "M051", "answer": "Poor Financial Condition", "pred": "0", "score": 0.0, "sources": ["Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M052", "answer": "['White', '10%']", "pred": "Hispanic adults", "score": 0.0, "sources": ["Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M053", "answer": "541", "pred": "36%", "score": 0.0, "sources": ["Pure-text (Plain-text)", "Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M057", "answer": "21%", "pred": "6%", "score": 0.0, "sources": ["Chart", "Pure-text (Plain-text)"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M058", "answer": "Not answerable", "pred": "19", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M054", "answer": "Not answerable", "pred": "36%", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M056", "answer": "Not answerable", "pred": "[\"trade agreements with other countries\", \"economic policy\", \"military force\"]", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M055", "answer": "['Make good decisions about economic policy ', 'Make wise decisions about immigration policy ']", "pred": "['negotiate favorable trade agreements with other countries', 'make good decisions about economic policy']", "score": 0.0, "sources": ["Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M062", "answer": "Not answerable", "pred": "0", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M061", "answer": "7.0", "pred": "2.0", "score": 0.0, "sources": ["Pure-text (Plain-text)", "Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 0.5}
+{"qid": "M059", "answer": "92%", "pred": "48%", "score": 0.0, "sources": ["Chart", "Pure-text (Plain-text)"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M060", "answer": "Not answerable", "pred": "48%", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M063", "answer": "128", "pred": "31%", "score": 0.0, "sources": ["Table", "Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 0.5}
+{"qid": "M070", "answer": "no", "pred": "no", "score": 1.0, "sources": ["Table"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M066", "answer": "text tokens", "pred": "Text tokens", "score": 1.0, "sources": ["Figure", "Pure-text (Plain-text)"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M064", "answer": "Not answerable", "pred": "31%", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M067", "answer": "Not answerable", "pred": "['Start Image', 'End Image']", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M065", "answer": "['Figure 5', 'Figure 6']", "pred": "['Figure 1', 'Figures 13', 'Figures 14']", "score": 0.0, "sources": ["Chart"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M071", "answer": "Not answerable", "pred": "False", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M072", "answer": "150k", "pred": "20%", "score": 0.0, "sources": ["Chart"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M068", "answer": "18", "pred": "Not answerable", "score": 0.0, "sources": ["Figure"], "doc_type": "Academic paper", "evidence_page_recall": 0.4}
+{"qid": "M073", "answer": "3.46", "pred": "1.50", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M074", "answer": " 12.35", "pred": "20,962", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.5}
+{"qid": "M079", "answer": "1.02", "pred": "0.39", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M080", "answer": "1.85", "pred": "Not answerable", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M078", "answer": " 2.72", "pred": "1.02", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 1.0}
+{"qid": "M076", "answer": "1.02", "pred": "0.57", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M075", "answer": "9.67", "pred": "Not answerable", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M069", "answer": "1", "pred": "['Advice', 'Article', 'Brainstorming', 'Comparison', 'Explanation', 'How-to', 'Hypothetical', 'Identification', 'Other', 'Reasoning', 'Report', 'Story']", "score": 0.0, "sources": ["Figure"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M081", "answer": "6063.00", "pred": "6063", "score": 1.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 1.0}
+{"qid": "M077", "answer": "97.40", "pred": "1.45", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M083", "answer": "2.92", "pred": "2.30", "score": 0.0, "sources": ["Table", "Pure-text (Plain-text)"], "doc_type": "Guidebook", "evidence_page_recall": 1.0}
+{"qid": "M084", "answer": "Not answerable", "pred": "2.30", "score": 0.0, "sources": [], "doc_type": "Guidebook", "evidence_page_recall": null}
+{"qid": "M085", "answer": "Operate the unit on 100-240V AC only. ", "pred": "Compliance with the Healthcare Device Directive 93/42/EEC", "score": 0.0, "sources": ["Table", "Pure-text (Plain-text)"], "doc_type": "Guidebook", "evidence_page_recall": 1.0}
+{"qid": "M082", "answer": "['Running', 'Nike Basketball', 'the Jordan Brand', 'Football (Soccer)', 'Training', 'Sportswear (sports-inspired lifestyle products)']", "pred": "['Running', 'NIKE Basketball', 'the Jordan Brand', 'Football (Soccer)', 'Training', 'Sportswear']", "score": 1.0, "sources": ["Pure-text (Plain-text)"], "doc_type": "Financial report", "evidence_page_recall": 1.0}
+{"qid": "M090", "answer": "3", "pred": "1", "score": 0.0, "sources": ["Pure-text (Plain-text)", "Generalized-text (Layout)", "Table"], "doc_type": "Guidebook", "evidence_page_recall": 0.5}
+{"qid": "M088", "answer": "Not answerable", "pred": "'3.6 About the LCD Display Panel'", "score": 0.0, "sources": [], "doc_type": "Guidebook", "evidence_page_recall": null}
+{"qid": "M087", "answer": "3.6.8  Flat surface for better maintenance ", "pred": "'3.5.6 Precautions for using this unit safely'", "score": 0.0, "sources": ["Generalized-text (Layout)", "Figure", "Pure-text (Plain-text)"], "doc_type": "Guidebook", "evidence_page_recall": 0.8}
+{"qid": "M089", "answer": "\"3840 x 2160\" at 30 Hz", "pred": "30 Hz for 3840 x 2160", "score": 0.0, "sources": ["Table"], "doc_type": "Guidebook", "evidence_page_recall": 1.0}
+{"qid": "M086", "answer": "Not answerable", "pred": "RoHS-2, REACH, WEEE compliant", "score": 0.0, "sources": [], "doc_type": "Guidebook", "evidence_page_recall": null}
+{"qid": "M092", "answer": "6", "pred": "6", "score": 1.0, "sources": ["Chart", "Pure-text (Plain-text)"], "doc_type": "Academic paper", "evidence_page_recall": 0.6666666666666666}
+{"qid": "M095", "answer": "CoT w. logical constraints ", "pred": "18.0", "score": 0.0, "sources": ["Table"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M091", "answer": "['event relation extraction', 'deductive reasoning']", "pred": "['Event Relation Extraction (ERE)', 'deductive reasoning']", "score": 1.0, "sources": ["Pure-text (Plain-text)"], "doc_type": "Academic paper", "evidence_page_recall": 0.0}
+{"qid": "M096", "answer": "['3', '1']", "pred": "[\"2\", \"1\"]", "score": 0.0, "sources": ["Figure", "Pure-text (Plain-text)"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M098", "answer": "5", "pred": "3", "score": 0.0, "sources": ["Pure-text (Plain-text)", "Figure"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M097", "answer": "Not answerable", "pred": "[\"50\", \"50\"]", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M093", "answer": "Not answerable", "pred": "['coreference', 'temporal', 'causal', 'subevent']", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M099", "answer": "197940", "pred": "112,139", "score": 0.0, "sources": ["Table", "Pure-text (Plain-text)"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M094", "answer": "Not answerable", "pred": "['Generative-based approach', 'Retrieval-based approach', 'Pretraining-based approach', 'Pretraining-based approach']", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M103", "answer": "10", "pred": "1", "score": 0.0, "sources": ["Figure", "Generalized-text (Layout)"], "doc_type": "Academic paper", "evidence_page_recall": 0.1111111111111111}
+{"qid": "M102", "answer": "245", "pred": "1225", "score": 0.0, "sources": ["Chart", "Table", "Pure-text (Plain-text)"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M100", "answer": "Not answerable", "pred": "30,828", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M101", "answer": "453.25", "pred": "454.25", "score": 1.0, "sources": ["Pure-text (Plain-text)", "Table"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M113", "answer": "18078", "pred": "155810963274", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M114", "answer": "11749", "pred": "7531", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M115", "answer": "8489", "pred": "6708", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.5}
+{"qid": "M116", "answer": "10314", "pred": "7531", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M117", "answer": "11407", "pred": "7531", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M118", "answer": "1.344", "pred": "1.091", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M119", "answer": "41190", "pred": "18078", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M120", "answer": "0.25", "pred": "1.00", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M121", "answer": "0.715", "pred": "1.000", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M123", "answer": "0.192", "pred": "1", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.5}
+{"qid": "M122", "answer": "41190", "pred": "18705", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.5}
+{"qid": "M124", "answer": "0.304", "pred": "39.355", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M125", "answer": "1358000", "pred": "1,358,000", "score": 0.0, "sources": ["Pure-text (Plain-text)"], "doc_type": "Financial report", "evidence_page_recall": 1.0}
+{"qid": "M126", "answer": "495.00", "pred": "495", "score": 1.0, "sources": ["Pure-text (Plain-text)"], "doc_type": "Financial report", "evidence_page_recall": 1.0}
+{"qid": "M129", "answer": "2", "pred": "Not answerable", "score": 0.0, "sources": ["Figure", "Generalized-text (Layout)"], "doc_type": "Brochure", "evidence_page_recall": 1.0}
+{"qid": "M128", "answer": "815", "pred": "815", "score": 1.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 1.0}
+{"qid": "M127", "answer": "the financial performance of our U.S. and Canadian operations.", "pred": "Not answerable", "score": 0.0, "sources": ["Pure-text (Plain-text)"], "doc_type": "Financial report", "evidence_page_recall": 1.0}
+{"qid": "M130", "answer": "Not answerable", "pred": "Not answerable", "score": 1.0, "sources": [], "doc_type": "Brochure", "evidence_page_recall": null}
+{"qid": "M132", "answer": "['0', '0']", "pred": "Not answerable", "score": 0.0, "sources": ["Figure"], "doc_type": "Brochure", "evidence_page_recall": 1.0}
+{"qid": "M131", "answer": "['3', '4']", "pred": "Not answerable", "score": 0.0, "sources": ["Figure"], "doc_type": "Brochure", "evidence_page_recall": 1.0}
+{"qid": "M134", "answer": "1", "pred": "0", "score": 0.0, "sources": ["Figure"], "doc_type": "Brochure", "evidence_page_recall": 0.0}
+{"qid": "M135", "answer": "Leaders in Education Programme", "pred": "7", "score": 0.0, "sources": ["Table", "Generalized-text (Layout)"], "doc_type": "Brochure", "evidence_page_recall": 1.0}
+{"qid": "M133", "answer": "4", "pred": "12", "score": 0.0, "sources": ["Figure", "Generalized-text (Layout)"], "doc_type": "Brochure", "evidence_page_recall": 1.0}
+{"qid": "M138", "answer": "73.2% ", "pred": "73.2", "score": 1.0, "sources": ["Table"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M136", "answer": "['MA (Humanities Education)', 'MSc (Exercise & Sport Studies)', 'MSc (Life Science)', 'MSc (Mathematics for Education)']", "pred": "MA (Applied Linguistics)", "score": 0.0, "sources": ["Table", "Pure-text (Plain-text)"], "doc_type": "Brochure", "evidence_page_recall": 1.0}
+{"qid": "M137", "answer": "6", "pred": "0", "score": 0.0, "sources": ["Figure"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M140", "answer": "15.9%", "pred": "0", "score": 0.0, "sources": ["Table"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M139", "answer": "Not answerable", "pred": "73.2", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M141", "answer": "16.7%", "pred": "21.7", "score": 0.0, "sources": ["Table"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M143", "answer": "5", "pred": "Not answerable", "score": 0.0, "sources": ["Chart"], "doc_type": "Academic paper", "evidence_page_recall": 0.5}
+{"qid": "M142", "answer": "Not answerable", "pred": "-7.7", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M144", "answer": "60.4%", "pred": "112", "score": 0.0, "sources": ["Chart"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M146", "answer": "Not answerable", "pred": "9", "score": 0.0, "sources": ["Figure", "Pure-text (Plain-text)"], "doc_type": "Administration/Industry file", "evidence_page_recall": 1.0}
+{"qid": "M148", "answer": "no", "pred": "No", "score": 1.0, "sources": ["Figure", "Pure-text (Plain-text)"], "doc_type": "Administration/Industry file", "evidence_page_recall": 1.0}
+{"qid": "M149", "answer": "2", "pred": "1", "score": 0.0, "sources": [], "doc_type": "Administration/Industry file", "evidence_page_recall": 1.0}
+{"qid": "M145", "answer": "1954", "pred": "1954", "score": 1.0, "sources": ["Pure-text (Plain-text)"], "doc_type": "Administration/Industry file", "evidence_page_recall": 1.0}
+{"qid": "M147", "answer": "2003-10-07", "pred": "2003-10-07", "score": 1.0, "sources": ["Pure-text (Plain-text)"], "doc_type": "Administration/Industry file", "evidence_page_recall": 0.0}
+{"qid": "M150", "answer": "1", "pred": "2", "score": 0.0, "sources": ["Figure"], "doc_type": "Administration/Industry file", "evidence_page_recall": 1.0}
+{"qid": "M151", "answer": "1", "pred": "3", "score": 0.0, "sources": ["Pure-text (Plain-text)", "Table"], "doc_type": "Administration/Industry file", "evidence_page_recall": 1.0}
+{"qid": "M104", "answer": "6", "pred": "Not answerable", "score": 0.0, "sources": ["Figure"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M105", "answer": "6", "pred": "Not answerable", "score": 0.0, "sources": ["Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M106", "answer": "23", "pred": "88", "score": 0.0, "sources": ["Table"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M107", "answer": "['Physical albums', 'Digital albums', 'Digital tracks']", "pred": "['rock', 'pop', 'R&B/hip-hop']", "score": 0.0, "sources": ["Figure"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M110", "answer": "3", "pred": "1", "score": 0.0, "sources": ["Pure-text (Plain-text)", "Figure"], "doc_type": "Research report / Introduction", "evidence_page_recall": 0.14285714285714285}
+{"qid": "M109", "answer": "Not answerable", "pred": "-117,412", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M112", "answer": "Not answerable", "pred": "'Nothing Was the Allied'", "score": 0.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M108", "answer": "1194000", "pred": "149,647,000", "score": 0.0, "sources": ["Chart", "Pure-text (Plain-text)"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M111", "answer": "7", "pred": "15", "score": 0.0, "sources": ["Figure"], "doc_type": "Research report / Introduction", "evidence_page_recall": 0.16666666666666666}

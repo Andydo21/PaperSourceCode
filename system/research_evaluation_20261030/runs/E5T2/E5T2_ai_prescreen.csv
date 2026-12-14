@@ -1,0 +1,206 @@
+﻿draft_id,drafted_stratum,ai_prescreen,ai_suggested_stratum,ai_reason,screened_by
+T2D_001,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_002,MLH,keep,heading_scope,"answer checked (printed with ±: ±1940 N / ±280 Nm); depends on the table heading (Wall mounted vs Suspended), not MLH",Claude (AI) from the rendered page image; NOT a human review
+T2D_003,MLH,keep,heading_scope,"answer checked (printed with ±: ±1940 N / ±280 Nm); depends on the table heading (Wall mounted vs Suspended), not MLH",Claude (AI) from the rendered page image; NOT a human review
+T2D_004,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_005,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_006,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_007,FN,keep,FN,answer checked; the value or its condition is only in the linked footnote,Claude (AI) from the rendered page image; NOT a human review
+T2D_008,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_009,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_010,FN,keep,FN,answer checked; the value or its condition is only in the linked footnote,Claude (AI) from the rendered page image; NOT a human review
+T2D_011,FN,reject,FN,value is in the table; the footnote is not needed for the answer,Claude (AI) from the rendered page image; NOT a human review
+T2D_012,FN,keep,FN,"value 0.4 J is in the table; footnote (0.1 J with trunnion kit DAMT) only matters if the question asks for that case | rewritten by Claude, see E5T2_claude_edits.csv",Claude (AI) from the rendered page image; NOT a human review
+T2D_013,MC,reject,MC,"the row key is unique on the page, so structure is not needed",Claude (AI) from the rendered page image; NOT a human review
+T2D_014,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_015,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_016,MLH,reject,MLH,"the competing column/group has the same value, so structure is not needed",Claude (AI) from the rendered page image; NOT a human review
+T2D_017,MC,reject,MC,"E1/E2/E3 tables give identical L4/L5 values, so the answer does not depend on the group",Claude (AI) from the rendered page image; NOT a human review
+T2D_018,MC,reject,MC,"E1/E2/E3 tables give identical L4/L5 values, so the answer does not depend on the group",Claude (AI) from the rendered page image; NOT a human review
+T2D_019,MLH,reject,MLH,"the row key is unique on the page, so structure is not needed",Claude (AI) from the rendered page image; NOT a human review
+T2D_020,MLH,reject,MLH,"the row key is unique on the page, so structure is not needed",Claude (AI) from the rendered page image; NOT a human review
+T2D_021,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_022,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_023,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_024,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_025,FN,reject,FN,value is in the table; the footnote is not needed for the answer,Claude (AI) from the rendered page image; NOT a human review
+T2D_026,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_027,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_028,MLH,reject,MLH,single value in the row; no structure needed,Claude (AI) from the rendered page image; NOT a human review
+T2D_029,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_030,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_031,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_032,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_033,MLH,keep,MC,"answer checked; depends on row group / sub-row condition, not a header or footnote",Claude (AI) from the rendered page image; NOT a human review
+T2D_034,MLH,keep,MC,"answer checked; depends on row group / sub-row condition, not a header or footnote",Claude (AI) from the rendered page image; NOT a human review
+T2D_035,MLH,weak,MLH,only Min/Max header separates -40 and 175; near-trivial,Claude (AI) from the rendered page image; NOT a human review
+T2D_036,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_037,MLH,reject,MLH,ambiguous: the question omits a key (slit width / VIN vs EN vs FB / BOOT-SW vs SW),Claude (AI) from the rendered page image; NOT a human review
+T2D_038,FN,keep,MC,"answer checked; depends on row group / sub-row condition, not a header or footnote",Claude (AI) from the rendered page image; NOT a human review
+T2D_039,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_040,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_041,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_042,MLH,reject,MLH,circular: the answer is the column header named in the question,Claude (AI) from the rendered page image; NOT a human review
+T2D_043,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_044,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_045,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_046,MLH,reject,MLH,answer wrong: housing (case) is PBT; methacrylate resin is the lens,Claude (AI) from the rendered page image; NOT a human review
+T2D_047,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_048,FN,keep,FN,answer checked; the value or its condition is only in the linked footnote,Claude (AI) from the rendered page image; NOT a human review
+T2D_049,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_050,FN,reject,FN,value is in the table; the footnote is not needed for the answer,Claude (AI) from the rendered page image; NOT a human review
+T2D_051,MC,reject,MC,"the row key is unique on the page, so structure is not needed",Claude (AI) from the rendered page image; NOT a human review
+T2D_052,MC,reject,MC,"the row key is unique on the page, so structure is not needed",Claude (AI) from the rendered page image; NOT a human review
+T2D_053,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_054,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_055,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_056,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_057,FN,reject,FN,value is in the table; the footnote is not needed for the answer,Claude (AI) from the rendered page image; NOT a human review
+T2D_058,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_059,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_060,MC,keep,MC,"answer correct, but the named memory-capacity group does not disambiguate anything | rewritten by Claude, see E5T2_claude_edits.csv",Claude (AI) from the rendered page image; NOT a human review
+T2D_061,FN,keep,FN,answer checked; the value or its condition is only in the linked footnote,Claude (AI) from the rendered page image; NOT a human review
+T2D_062,MC,reject,MC,model NX-ID3256 does not exist on the page,Claude (AI) from the rendered page image; NOT a human review
+T2D_063,MC,reject,MC,"the row key is unique on the page, so structure is not needed",Claude (AI) from the rendered page image; NOT a human review
+T2D_064,FN,keep,FN,answer checked; the value or its condition is only in the linked footnote,Claude (AI) from the rendered page image; NOT a human review
+T2D_065,FN,keep,FN,answer checked; the value or its condition is only in the linked footnote,Claude (AI) from the rendered page image; NOT a human review
+T2D_066,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_067,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_068,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_069,MC,keep,MC,answer checked on page image; sub-row label repeats under several row groups,Claude (AI) from the rendered page image; NOT a human review
+T2D_070,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_071,FN,reject,FN,value is in the table; the footnote is not needed for the answer,Claude (AI) from the rendered page image; NOT a human review
+T2D_072,MLH,reject,MLH,answer wrong: 1N5820 is through-hole Schottky; the ultra-fast column says all diodes are rated >= 50 V,Claude (AI) from the rendered page image; NOT a human review
+T2D_073,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_074,MLH,reject,MLH,"the competing column/group has the same value, so structure is not needed",Claude (AI) from the rendered page image; NOT a human review
+T2D_075,MLH,reject,MLH,"the competing column/group has the same value, so structure is not needed",Claude (AI) from the rendered page image; NOT a human review
+T2D_076,MLH,reject,MLH,single value in the row; no structure needed,Claude (AI) from the rendered page image; NOT a human review
+T2D_077,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_078,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_079,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_080,MC,reject,MC,ambiguous: the question omits a key (slit width / VIN vs EN vs FB / BOOT-SW vs SW),Claude (AI) from the rendered page image; NOT a human review
+T2D_081,MC,reject,MC,ambiguous: the question omits a key (slit width / VIN vs EN vs FB / BOOT-SW vs SW),Claude (AI) from the rendered page image; NOT a human review
+T2D_082,FN,keep,FN,answer checked; the value or its condition is only in the linked footnote,Claude (AI) from the rendered page image; NOT a human review
+T2D_083,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_084,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_085,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_086,FN,reject,FN,value is in the table; the footnote is not needed for the answer,Claude (AI) from the rendered page image; NOT a human review
+T2D_087,MC,keep,heading_scope,answer checked; depends on the table heading (Floor/Wall/Suspended),Claude (AI) from the rendered page image; NOT a human review
+T2D_088,MC,reject,MC,"Floor and Suspended give the same value (±580 Nm), so the heading is not needed",Claude (AI) from the rendered page image; NOT a human review
+T2D_089,MLH,keep,heading_scope,answer checked; depends on the table heading (Floor/Wall/Suspended),Claude (AI) from the rendered page image; NOT a human review
+T2D_090,MLH,keep,heading_scope,answer checked; depends on the table heading (Floor/Wall/Suspended),Claude (AI) from the rendered page image; NOT a human review
+T2D_091,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_092,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_093,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_094,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_095,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_096,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_097,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_098,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_099,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_100,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_101,MC,keep,MC,"answer checked; sub-row/row group repeats, value depends on the merged group or spanning cell",Claude (AI) from the rendered page image; NOT a human review
+T2D_102,MC,keep,MC,"answer checked; sub-row/row group repeats, value depends on the merged group or spanning cell",Claude (AI) from the rendered page image; NOT a human review
+T2D_103,MLH,weak,MLH,"answer correct but the Type string follows a visible pattern, guessable without the header",Claude (AI) from the rendered page image; NOT a human review
+T2D_104,MLH,keep,MLH,"answer checked; sub-row/row group repeats, value depends on the merged group or spanning cell",Claude (AI) from the rendered page image; NOT a human review
+T2D_105,MC,keep,MC,"answer checked; sub-row/row group repeats, value depends on the merged group or spanning cell",Claude (AI) from the rendered page image; NOT a human review
+T2D_106,MLH,reject,MLH,"the row key is unique on the page, so structure is not needed",Claude (AI) from the rendered page image; NOT a human review
+T2D_107,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_108,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_109,FN,reject,FN,value is in the table; the footnote is not needed for the answer,Claude (AI) from the rendered page image; NOT a human review
+T2D_110,MLH,keep,MLH,"answer correct (186.1) but the question names a non-existent model ""DSCL-32"" | rewritten by Claude, see E5T2_claude_edits.csv",Claude (AI) from the rendered page image; NOT a human review
+T2D_111,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_112,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_113,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_114,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_115,MC,reject,MC,"the row key is unique on the page, so structure is not needed",Claude (AI) from the rendered page image; NOT a human review
+T2D_116,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_117,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_118,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_119,FN,reject,FN,value is in the table; the footnote is not needed for the answer,Claude (AI) from the rendered page image; NOT a human review
+T2D_120,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_121,FN,keep,MLH,"condition is inside the cell, not in the footnote; better as MLH | rewritten by Claude, see E5T2_claude_edits.csv",Claude (AI) from the rendered page image; NOT a human review
+T2D_122,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_123,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_124,MC,reject,MC,"the row key is unique on the page, so structure is not needed",Claude (AI) from the rendered page image; NOT a human review
+T2D_125,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_126,FN,reject,FN,value is in the table; the footnote is not needed for the answer,Claude (AI) from the rendered page image; NOT a human review
+T2D_127,MC,keep,MC,"answer checked; sub-row/row group repeats, value depends on the merged group or spanning cell",Claude (AI) from the rendered page image; NOT a human review
+T2D_128,MLH,reject,MLH,"ambiguous wording (""model value ... under Performance specifications"")",Claude (AI) from the rendered page image; NOT a human review
+T2D_129,FN,reject,FN,value is in the table; the footnote is not needed for the answer,Claude (AI) from the rendered page image; NOT a human review
+T2D_130,MC,keep,MC,"answer checked; sub-row/row group repeats, value depends on the merged group or spanning cell",Claude (AI) from the rendered page image; NOT a human review
+T2D_131,FN,reject,FN,value is in the table; the footnote is not needed for the answer,Claude (AI) from the rendered page image; NOT a human review
+T2D_132,MC,keep,MC,"answer checked; sub-row/row group repeats, value depends on the merged group or spanning cell",Claude (AI) from the rendered page image; NOT a human review
+T2D_133,MC,reject,MC,"answer wrong: NX-DA3203 is 1/8,000 resolution, 250 µs/channel, Free run",Claude (AI) from the rendered page image; NOT a human review
+T2D_134,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_135,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_136,FN,weak,FN,footnote-derived; page not checked by AI,Claude (AI) from the rendered page image; NOT a human review
+T2D_137,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_138,MC,reject,MC,answer wrong: 1.3 V is the typical value at 25 °C; the max column gives 0.6 V over temperature,Claude (AI) from the rendered page image; NOT a human review
+T2D_139,FN,reject,FN,"asks for the footnote/note text itself, not a table value that depends on it",Claude (AI) from the rendered page image; NOT a human review
+T2D_140,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_141,MLH,keep,MLH,answer checked on page image; needs parent+child header,Claude (AI) from the rendered page image; NOT a human review
+T2D_142,MC,reject,MC,"question wrong: 15 is the max input voltage, not the inductance; answer incomplete (470/25)",Claude (AI) from the rendered page image; NOT a human review
+T2D_143,MLH,keep,MC,"answer checked, but printed value is 470/25 (draft wrote 470 µF/V); merged 5 V / 3 A row groups",Claude (AI) from the rendered page image; NOT a human review
+T2F_001,FN,reject,FN,duplicate of T2D_010 (same cell and footnote),Claude (AI) from the rendered page image; NOT a human review
+T2F_002,FN,reject,FN,footnote mark * has no stated meaning on the page; answer not checkable,Claude (AI) from the rendered page image; NOT a human review
+T2F_003,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_004,FN,reject,FN,"asks what a CRC class means (footnote definition), not a footnote that changes or qualifies the value",Claude (AI) from the rendered page image; NOT a human review
+T2F_005,FN,reject,FN,"asks what a CRC class means (footnote definition), not a footnote that changes or qualifies the value",Claude (AI) from the rendered page image; NOT a human review
+T2F_006,FN,reject,FN,duplicate of T2D_012 (edited),Claude (AI) from the rendered page image; NOT a human review
+T2F_007,FN,reject,FN,footnote only defines the dimension (= E value); the value itself is read from the cell,Claude (AI) from the rendered page image; NOT a human review
+T2F_008,FN,reject,FN,footnote only defines the dimension (= E value); the value itself is read from the cell,Claude (AI) from the rendered page image; NOT a human review
+T2F_009,FN,reject,FN,"asks what a CRC class means (footnote definition), not a footnote that changes or qualifies the value",Claude (AI) from the rendered page image; NOT a human review
+T2F_010,FN,reject,FN,"ATEX footnote is on the column header, so it applies to every row; no cell-level linking needed",Claude (AI) from the rendered page image; NOT a human review
+T2F_011,FN,reject,FN,"asks what a CRC class means (footnote definition), not a footnote that changes or qualifies the value",Claude (AI) from the rendered page image; NOT a human review
+T2F_012,FN,reject,FN,"asks what a CRC class means (footnote definition), not a footnote that changes or qualifies the value",Claude (AI) from the rendered page image; NOT a human review
+T2F_013,FN,reject,FN,"ATEX footnote is on the column header, so it applies to every row; no cell-level linking needed",Claude (AI) from the rendered page image; NOT a human review
+T2F_014,FN,reject,FN,"asks what a CRC class means (footnote definition), not a footnote that changes or qualifies the value",Claude (AI) from the rendered page image; NOT a human review
+T2F_015,FN,reject,FN,"asks what a CRC class means (footnote definition), not a footnote that changes or qualifies the value",Claude (AI) from the rendered page image; NOT a human review
+T2F_016,FN,reject,FN,"asks what a CRC class means (footnote definition), not a footnote that changes or qualifies the value",Claude (AI) from the rendered page image; NOT a human review
+T2F_017,FN,reject,FN,"asks what a CRC class means (footnote definition), not a footnote that changes or qualifies the value",Claude (AI) from the rendered page image; NOT a human review
+T2F_018,FN,reject,FN,"ATEX footnote is on the column header, so it applies to every row; no cell-level linking needed",Claude (AI) from the rendered page image; NOT a human review
+T2F_019,FN,reject,FN,"asks what a CRC class means (footnote definition), not a footnote that changes or qualifies the value",Claude (AI) from the rendered page image; NOT a human review
+T2F_020,FN,reject,FN,"asks what a CRC class means (footnote definition), not a footnote that changes or qualifies the value",Claude (AI) from the rendered page image; NOT a human review
+T2F_021,FN,reject,FN,"ATEX footnote is on the column header, so it applies to every row; no cell-level linking needed",Claude (AI) from the rendered page image; NOT a human review
+T2F_022,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_023,FN,reject,FN,"near-duplicate of T2F_022 (same footnote, sibling row group)",Claude (AI) from the rendered page image; NOT a human review
+T2F_024,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_025,FN,reject,FN,"asks what a CRC class means (footnote definition), not a footnote that changes or qualifies the value",Claude (AI) from the rendered page image; NOT a human review
+T2F_026,FN,reject,FN,footnote only defines the dimension (= E value); the value itself is read from the cell,Claude (AI) from the rendered page image; NOT a human review
+T2F_027,FN,reject,FN,"asks what a CRC class means (footnote definition), not a footnote that changes or qualifies the value",Claude (AI) from the rendered page image; NOT a human review
+T2F_028,FN,reject,FN,"ATEX footnote is on the column header, so it applies to every row; no cell-level linking needed",Claude (AI) from the rendered page image; NOT a human review
+T2F_029,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_030,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_031,FN,reject,FN,wrong answer (printed 500mm [80mm]) and duplicate of T2D_121,Claude (AI) from the rendered page image; NOT a human review
+T2F_032,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_033,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_034,FN,reject,FN,two models in one question; footnote is a general caveat,Claude (AI) from the rendered page image; NOT a human review
+T2F_035,FN,reject,FN,footnote defines the rating; does not change it,Claude (AI) from the rendered page image; NOT a human review
+T2F_036,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_037,FN,reject,FN,"wrong footnote: *8 belongs to Serial communications, not the EtherCAT cycle; duplicate of T2D_047",Claude (AI) from the rendered page image; NOT a human review
+T2F_038,FN,reject,FN,duplicate of T2D_048,Claude (AI) from the rendered page image; NOT a human review
+T2F_039,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_040,FN,reject,FN,footnote is a definition; answer mixes two models,Claude (AI) from the rendered page image; NOT a human review
+T2F_041,FN,reject,FN,footnote is a definition,Claude (AI) from the rendered page image; NOT a human review
+T2F_042,FN,reject,FN,not a table value,Claude (AI) from the rendered page image; NOT a human review
+T2F_043,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_044,FN,weak,FN,"footnote only says the range depends on the EtherCAT master; a caveat, not a changed value",Claude (AI) from the rendered page image; NOT a human review
+T2F_045,FN,reject,FN,generic accessory note (terminal connector supplied); not a value qualifier,Claude (AI) from the rendered page image; NOT a human review
+T2F_046,FN,reject,FN,answer is a long list; not one value,Claude (AI) from the rendered page image; NOT a human review
+T2F_047,FN,reject,FN,generic accessory note (terminal connector supplied); not a value qualifier,Claude (AI) from the rendered page image; NOT a human review
+T2F_048,FN,reject,FN,confusing question; footnote is a general note,Claude (AI) from the rendered page image; NOT a human review
+T2F_049,FN,reject,FN,generic accessory note (terminal connector supplied); not a value qualifier,Claude (AI) from the rendered page image; NOT a human review
+T2F_050,FN,reject,FN,footnote text not verified to attach to that cell; general note,Claude (AI) from the rendered page image; NOT a human review
+T2F_051,FN,reject,FN,generic accessory note (terminal connector supplied); not a value qualifier,Claude (AI) from the rendered page image; NOT a human review
+T2F_052,FN,reject,FN,generic accessory note (terminal connector supplied); not a value qualifier,Claude (AI) from the rendered page image; NOT a human review
+T2F_053,FN,reject,FN,confusing question; general note,Claude (AI) from the rendered page image; NOT a human review
+T2F_054,FN,reject,FN,generic accessory note (terminal connector supplied); not a value qualifier,Claude (AI) from the rendered page image; NOT a human review
+T2F_055,FN,reject,FN,"multi-part, not one value",Claude (AI) from the rendered page image; NOT a human review
+T2F_056,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_057,FN,reject,FN,generic JEDEC note,Claude (AI) from the rendered page image; NOT a human review
+T2F_058,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_059,FN,reject,FN,generic JEDEC note,Claude (AI) from the rendered page image; NOT a human review
+T2F_060,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_061,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review
+T2F_062,FN,keep,FN,footnote changes or qualifies the cell value; checked on page image,Claude (AI) from the rendered page image; NOT a human review

@@ -1,0 +1,38 @@
+{
+ "block:26369:1:0->block:26359:1:0|<img>": {
+  "refers": false,
+  "reason": "The expression '<img>' in the source passage refers to an image within the same section about the Keel-Billed Toucan, and not to the target passage about Figure 1 Chameleon."
+ },
+ "block:26370:1:0->block:26359:1:0|<img>": {
+  "refers": false,
+  "reason": "The expression '<img>' in the source passage refers to an image of a puffin located within the source text itself, whereas the target passage discusses Figure 1 regarding the Chameleon model."
+ },
+ "block:26373:1:0->block:26359:1:0|<img>": {
+  "refers": false,
+  "reason": "The expression '<img>' in the source passage refers to an image of the Golden Pheasant mentioned in the text, whereas the Target passage is about the Chameleon model and Figure 1, making them completely unrelated."
+ },
+ "block:26403:1:0->block:26473:1:0|<img>": {
+  "refers": false,
+  "reason": "The expression '<img>' does not refer to the Target passage as another part of the same document, but rather serves as a placeholder or image marker without any directional reference."
+ },
+ "block:26497:1:0->block:26487:1:0|<img>": {
+  "refers": false,
+  "reason": "The image tag in the source passage refers to a visual element within the user's prompt, whereas the target passage is a section heading about Interleaved Text/Image Generation, so they are entirely unrelated."
+ },
+ "block:26501:1:0->block:26487:1:0|<img1>": {
+  "refers": false,
+  "reason": "The expression <img1> in the source is an image placeholder and does not refer to the target passage about interleaved text/image generation."
+ },
+ "block:26509:1:0->block:26487:1:0|<img2>": {
+  "refers": false,
+  "reason": "The expression <img2> in the source passage refers to an image within the user query, not to the target passage about Interleaved Text/Image Generation."
+ },
+ "block:26622:1:0->block:26487:1:0|<img>": {
+  "refers": false,
+  "reason": "The expression '<img>' in the source passage refers to an image of a mountain cur dog, whereas the target passage is a section heading '(e) Interleaved Text/Image Generation'."
+ },
+ "block:26631:1:0->block:26487:1:0|<img>": {
+  "refers": false,
+  "reason": "The expression '<img>' in the source passage refers to an inline image placeholder within the text of the same response, rather than pointing to the target passage about interleaved text/image generation."
+ }
+}

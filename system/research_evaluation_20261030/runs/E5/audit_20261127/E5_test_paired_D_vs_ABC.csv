@@ -1,0 +1,25 @@
+﻿evidence_mode,comparison,subgroup,n,D_wins,D_loses,tie_correct,tie_wrong,mcnemar_p
+gold,E5-D vs E5-A,all,40,1,1,33,5,1.0
+gold,E5-D vs E5-A,merged_cells,12,1,0,7,4,1.0
+gold,E5-D vs E5-A,footnotes,10,0,0,10,0,1.0
+gold,E5-D vs E5-A,multi_level_headers,8,1,0,3,4,1.0
+gold,E5-D vs E5-B,all,40,2,2,32,4,1.0
+gold,E5-D vs E5-B,merged_cells,12,0,2,8,2,0.5
+gold,E5-D vs E5-B,footnotes,10,0,0,10,0,1.0
+gold,E5-D vs E5-B,multi_level_headers,8,0,2,4,2,0.5
+gold,E5-D vs E5-C,all,40,0,0,34,6,1.0
+gold,E5-D vs E5-C,merged_cells,12,0,0,8,4,1.0
+gold,E5-D vs E5-C,footnotes,10,0,0,10,0,1.0
+gold,E5-D vs E5-C,multi_level_headers,8,0,0,4,4,1.0
+retrieved,E5-D vs E5-A,all,40,0,0,36,4,1.0
+retrieved,E5-D vs E5-A,merged_cells,12,0,0,10,2,1.0
+retrieved,E5-D vs E5-A,footnotes,10,0,0,10,0,1.0
+retrieved,E5-D vs E5-A,multi_level_headers,8,0,0,6,2,1.0
+retrieved,E5-D vs E5-B,all,40,2,0,34,4,0.5
+retrieved,E5-D vs E5-B,merged_cells,12,0,0,10,2,1.0
+retrieved,E5-D vs E5-B,footnotes,10,0,0,10,0,1.0
+retrieved,E5-D vs E5-B,multi_level_headers,8,0,0,6,2,1.0
+retrieved,E5-D vs E5-C,all,40,0,0,36,4,1.0
+retrieved,E5-D vs E5-C,merged_cells,12,0,0,10,2,1.0
+retrieved,E5-D vs E5-C,footnotes,10,0,0,10,0,1.0
+retrieved,E5-D vs E5-C,multi_level_headers,8,0,0,6,2,1.0

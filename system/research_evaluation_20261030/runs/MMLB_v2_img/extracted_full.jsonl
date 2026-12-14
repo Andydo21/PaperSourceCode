@@ -1,0 +1,152 @@
+{"qid": "M007", "arm": "full", "extraction": "Extracted answer: No\nAnswer format: String", "pred": "No"}
+{"qid": "M004", "arm": "full", "extraction": "Extracted answer: 7\nAnswer format: Integer", "pred": "7"}
+{"qid": "M003", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: List", "pred": "Not answerable"}
+{"qid": "M001", "arm": "full", "extraction": "Extracted answer: generation-time generation\nAnswer format: String", "pred": "generation-time generation"}
+{"qid": "M000", "arm": "full", "extraction": "Extracted answer: Training-time correction\nAnswer format: String", "pred": "Training-time correction"}
+{"qid": "M002", "arm": "full", "extraction": "Extracted answer: [\"3\", \"Multiple\", \"3\"]\nAnswer format: List", "pred": "[\"3\", \"Multiple\", \"3\"]"}
+{"qid": "M006", "arm": "full", "extraction": "Extracted answer: 10\nAnswer format: Integer", "pred": "10"}
+{"qid": "M010", "arm": "full", "extraction": "Extracted answer: 41\nAnswer format: Integer", "pred": "41"}
+{"qid": "M008", "arm": "full", "extraction": "Extracted answer: 12\nAnswer format: Integer", "pred": "12"}
+{"qid": "M011", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M005", "arm": "full", "extraction": "Extracted answer: 12.0\nAnswer format: Float", "pred": "12.0"}
+{"qid": "M009", "arm": "full", "extraction": "Extracted answer: 500000\nAnswer format: Integer", "pred": "500000"}
+{"qid": "M013", "arm": "full", "extraction": "Extracted answer: 4\nAnswer format: Integer", "pred": "4"}
+{"qid": "M015", "arm": "full", "extraction": "Extracted answer: 6\nAnswer format: Integer", "pred": "6"}
+{"qid": "M017", "arm": "full", "extraction": "Extracted answer: 3\nAnswer format: Integer", "pred": "3"}
+{"qid": "M016", "arm": "full", "extraction": "Extracted answer: ['black and white version']\nAnswer format: String", "pred": "['black and white version']"}
+{"qid": "M012", "arm": "full", "extraction": "Extracted answer: ['black and white', 'black and white']\nAnswer format: List", "pred": "['black and white', 'black and white']"}
+{"qid": "M014", "arm": "full", "extraction": "Extracted answer: 13:51 CET\nAnswer format: String", "pred": "13:51 CET"}
+{"qid": "M018", "arm": "full", "extraction": "Extracted answer: 24\nAnswer format: Integer", "pred": "24"}
+{"qid": "M020", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M023", "arm": "full", "extraction": "Extracted answer: 20\nAnswer format: Integer", "pred": "20"}
+{"qid": "M019", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M022", "arm": "full", "extraction": "Extracted answer: 38.46\nAnswer format: Float", "pred": "38.46"}
+{"qid": "M021", "arm": "full", "extraction": "Extracted answer: ['2015-03-24', '2015-05-24']\nAnswer format: List", "pred": "['2015-03-24', '2015-05-24']"}
+{"qid": "M025", "arm": "full", "extraction": "Extracted answer: -1170\nAnswer format: Integer", "pred": "-1170"}
+{"qid": "M026", "arm": "full", "extraction": "Extracted answer: 14\nAnswer format: Integer", "pred": "14"}
+{"qid": "M024", "arm": "full", "extraction": "Extracted answer: 67.4\nAnswer format: Float", "pred": "67.4"}
+{"qid": "M029", "arm": "full", "extraction": "Extracted answer: Computer\nAnswer format: String", "pred": "Computer"}
+{"qid": "M030", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M031", "arm": "full", "extraction": "Extracted answer: 66.0\nAnswer format: Float", "pred": "66.0"}
+{"qid": "M034", "arm": "full", "extraction": "Extracted answer: 62.67\nAnswer format: Float", "pred": "62.67"}
+{"qid": "M033", "arm": "full", "extraction": "Extracted answer: 00:01:12\nAnswer format: String", "pred": "00:01:12"}
+{"qid": "M036", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M032", "arm": "full", "extraction": "Extracted answer: 00:04:14\nAnswer format: String", "pred": "00:04:14"}
+{"qid": "M035", "arm": "full", "extraction": "Extracted answer: ['AWS', 'Cargo', 'Manta']\nAnswer format: List", "pred": "['AWS', 'Cargo', 'Manta']"}
+{"qid": "M028", "arm": "full", "extraction": "Extracted answer: ['earning less than a man doing the same job (29%)', 'being treated as if they were not competent (29%)', 'experiencing repeated, small slights in their workplace (20%)', 'receiving less support from senior leaders than a man who was doing the same job (18%)']\nAnswer format: List", "pred": "['earning less than a man doing the same job (29%)', 'being treated as if they were not competent (29%)', 'experiencing repeated, small slights in their workplace (20%)', 'receiving less support from senior leaders than a man who was doing the same job (18%)']"}
+{"qid": "M027", "arm": "full", "extraction": "Extracted answer: ['earning less than a man doing the same job (29%)', 'being treated as if they are not competent (29%)', 'experiencing repeated, small slights in their workplace (20%)', 'receiving less support from senior leaders than a man who was doing the same job (18%)']\nAnswer format: List", "pred": "['earning less than a man doing the same job (29%)', 'being treated as if they are not competent (29%)', 'experiencing repeated, small slights in their workplace (20%)', 'receiving less support from senior leaders than a man who was doing the same job (18%)']"}
+{"qid": "M037", "arm": "full", "extraction": "Extracted answer: Evaluate Signals / Relationships\nAnswer format: String", "pred": "Evaluate Signals / Relationships"}
+{"qid": "M038", "arm": "full", "extraction": "Extracted answer: 137\nAnswer format: Integer", "pred": "137"}
+{"qid": "M039", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M040", "arm": "full", "extraction": "Extracted answer: num_classes + 1\nAnswer format: String", "pred": "num_classes + 1"}
+{"qid": "M041", "arm": "full", "extraction": "Extracted answer: 100\nAnswer format: Integer", "pred": "100"}
+{"qid": "M045", "arm": "full", "extraction": "Extracted answer: 1\nAnswer format: Integer", "pred": "1"}
+{"qid": "M044", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M042", "arm": "full", "extraction": "Extracted answer: 42.0\nAnswer format: Float", "pred": "42.0"}
+{"qid": "M046", "arm": "full", "extraction": "Extracted answer: 5%\nAnswer format: Integer", "pred": "5%"}
+{"qid": "M043", "arm": "full", "extraction": "Extracted answer: 62.4\nAnswer format: Float", "pred": "62.4"}
+{"qid": "M049", "arm": "full", "extraction": "Extracted answer: 6\nAnswer format: Integer", "pred": "6"}
+{"qid": "M051", "arm": "full", "extraction": "Extracted answer: 8%\nAnswer format: Float", "pred": "8%"}
+{"qid": "M047", "arm": "full", "extraction": "Extracted answer: 1500\nAnswer format: Integer", "pred": "1500"}
+{"qid": "M052", "arm": "full", "extraction": "Extracted answer: Hispanic adults\nAnswer format: String", "pred": "Hispanic adults"}
+{"qid": "M048", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M050", "arm": "full", "extraction": "Extracted answer: 2\nAnswer format: Integer", "pred": "2"}
+{"qid": "M053", "arm": "full", "extraction": "Extracted answer: 58%\nAnswer format: Float", "pred": "58%"}
+{"qid": "M054", "arm": "full", "extraction": "Extracted answer: 58%\nAnswer format: Float", "pred": "58%"}
+{"qid": "M057", "arm": "full", "extraction": "Extracted answer: 52%\nAnswer format: Float", "pred": "52%"}
+{"qid": "M058", "arm": "full", "extraction": "Extracted answer: 52%\nAnswer format: Float", "pred": "52%"}
+{"qid": "M055", "arm": "full", "extraction": "Extracted answer: ['Negotiate favorable trade agreements with other countries', 'Work effectively with Congress']\nAnswer format: List", "pred": "['Negotiate favorable trade agreements with other countries', 'Work effectively with Congress']"}
+{"qid": "M059", "arm": "full", "extraction": "Extracted answer: 80%\nAnswer format: Integer", "pred": "80%"}
+{"qid": "M060", "arm": "full", "extraction": "Extracted answer: 42%\nAnswer format: Float", "pred": "42%"}
+{"qid": "M062", "arm": "full", "extraction": "Extracted answer: 16\nAnswer format: Integer", "pred": "16"}
+{"qid": "M061", "arm": "full", "extraction": "Extracted answer: 5.0\nAnswer format: Float", "pred": "5.0"}
+{"qid": "M063", "arm": "full", "extraction": "Extracted answer: 34%\nAnswer format: Float", "pred": "34%"}
+{"qid": "M056", "arm": "full", "extraction": "Extracted answer: ['Use military force wisely', 'Make good appointments to federal courts', 'Manage the executive branch effectively', 'Make wise decisions about immigration policy', 'Handle an international crisis', 'Work effectively with Congress']\nAnswer format: List", "pred": "['Use military force wisely', 'Make good appointments to federal courts', 'Manage the executive branch effectively', 'Make wise decisions about immigration policy', 'Handle an international crisis', 'Work effectively with Congress']"}
+{"qid": "M066", "arm": "full", "extraction": "Extracted answer: Text tokens\nAnswer format: String", "pred": "Text tokens"}
+{"qid": "M065", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M064", "arm": "full", "extraction": "Extracted answer: 34%\nAnswer format: Float", "pred": "34%"}
+{"qid": "M068", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M067", "arm": "full", "extraction": "Extracted answer: ['Start Image', 'End Image']\nAnswer format: List", "pred": "['Start Image', 'End Image']"}
+{"qid": "M070", "arm": "full", "extraction": "Extracted answer: no\nAnswer format: String", "pred": "no"}
+{"qid": "M071", "arm": "full", "extraction": "Extracted answer: Yes\nAnswer format: String", "pred": "Yes"}
+{"qid": "M072", "arm": "full", "extraction": "Extracted answer: 20%\nAnswer format: Float", "pred": "20%"}
+{"qid": "M075", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M074", "arm": "full", "extraction": "Extracted answer: 20,962\nAnswer format: Float", "pred": "20,962"}
+{"qid": "M069", "arm": "full", "extraction": "Extracted answer: ['Advice', 'Article', 'Brainstorming', 'Comparison', 'Explanation', 'How-to', 'Hypothetical', 'Identification', 'Other', 'Reasoning', 'Report', 'Story']\nAnswer format: List", "pred": "['Advice', 'Article', 'Brainstorming', 'Comparison', 'Explanation', 'How-to', 'Hypothetical', 'Identification', 'Other', 'Reasoning', 'Report', 'Story']"}
+{"qid": "M073", "arm": "full", "extraction": "Extracted answer: 1.50\nAnswer format: Float", "pred": "1.50"}
+{"qid": "M077", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M078", "arm": "full", "extraction": "Extracted answer: 1.02\nAnswer format: Float", "pred": "1.02"}
+{"qid": "M076", "arm": "full", "extraction": "Extracted answer: 0.57\nAnswer format: Float", "pred": "0.57"}
+{"qid": "M079", "arm": "full", "extraction": "Extracted answer: 0.39\nAnswer format: Float", "pred": "0.39"}
+{"qid": "M081", "arm": "full", "extraction": "Extracted answer: 6063\nAnswer format: Integer", "pred": "6063"}
+{"qid": "M085", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M080", "arm": "full", "extraction": "Extracted answer: 12.34\nAnswer format: Float", "pred": "12.34"}
+{"qid": "M084", "arm": "full", "extraction": "Extracted answer: 2.30\nAnswer format: Float", "pred": "2.30"}
+{"qid": "M083", "arm": "full", "extraction": "Extracted answer: 0.23\nAnswer format: Float", "pred": "0.23"}
+{"qid": "M087", "arm": "full", "extraction": "Extracted answer: Troubleshooting\nAnswer format: String", "pred": "Troubleshooting"}
+{"qid": "M082", "arm": "full", "extraction": "Extracted answer: ['Running', 'NIKE Basketball', 'the Jordan Brand', 'Football (Soccer)', 'Training', 'Sportswear']\nAnswer format: List", "pred": "['Running', 'NIKE Basketball', 'the Jordan Brand', 'Football (Soccer)', 'Training', 'Sportswear']"}
+{"qid": "M090", "arm": "full", "extraction": "Extracted answer: 5\nAnswer format: Integer", "pred": "5"}
+{"qid": "M088", "arm": "full", "extraction": "Extracted answer: Troubleshooting\nAnswer format: String", "pred": "Troubleshooting"}
+{"qid": "M086", "arm": "full", "extraction": "Extracted answer: 'RoHS-2, REACH, WEEE compliant'\nAnswer format: String", "pred": "'RoHS-2, REACH, WEEE compliant'"}
+{"qid": "M091", "arm": "full", "extraction": "Extracted answer: ['Event Relation Extraction (ERE)', 'Deductive Reasoning']\nAnswer format: List", "pred": "['Event Relation Extraction (ERE)', 'Deductive Reasoning']"}
+{"qid": "M092", "arm": "full", "extraction": "Extracted answer: 6\nAnswer format: Integer", "pred": "6"}
+{"qid": "M095", "arm": "full", "extraction": "Extracted answer: 18.0\nAnswer format: Float", "pred": "18.0"}
+{"qid": "M096", "arm": "full", "extraction": "Extracted answer: [\"2\", \"1\"]\nAnswer format: List", "pred": "[\"2\", \"1\"]"}
+{"qid": "M093", "arm": "full", "extraction": "Extracted answer: ['coreference', 'temporal', 'causal', 'subevent']\nAnswer format: List", "pred": "['coreference', 'temporal', 'causal', 'subevent']"}
+{"qid": "M097", "arm": "full", "extraction": "Extracted answer: [\"50\", \"50\"]\nAnswer format: List", "pred": "[\"50\", \"50\"]"}
+{"qid": "M098", "arm": "full", "extraction": "Extracted answer: 4\nAnswer format: Integer", "pred": "4"}
+{"qid": "M094", "arm": "full", "extraction": "Extracted answer: ['Generative-based approach', 'Retrieval-based approach', 'Pretraining-based approach', 'In-context learning for LLMs']\nAnswer format: List", "pred": "['Generative-based approach', 'Retrieval-based approach', 'Pretraining-based approach', 'In-context learning for LLMs']"}
+{"qid": "M089", "arm": "full", "extraction": "Extracted answer: 30 Hz\nAnswer format: String", "pred": "30 Hz"}
+{"qid": "M099", "arm": "full", "extraction": "Extracted answer: 112,139\nAnswer format: Integer", "pred": "112,139"}
+{"qid": "M100", "arm": "full", "extraction": "Extracted answer: 30,828\nAnswer format: Integer", "pred": "30,828"}
+{"qid": "M102", "arm": "full", "extraction": "Extracted answer: 1225\nAnswer format: Integer", "pred": "1225"}
+{"qid": "M101", "arm": "full", "extraction": "Extracted answer: 454.25\nAnswer format: Float", "pred": "454.25"}
+{"qid": "M103", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: Integer", "pred": "Not answerable"}
+{"qid": "M113", "arm": "full", "extraction": "Extracted answer: 18078\nAnswer format: Integer", "pred": "18078"}
+{"qid": "M114", "arm": "full", "extraction": "Extracted answer: 7531\nAnswer format: Integer", "pred": "7531"}
+{"qid": "M117", "arm": "full", "extraction": "Extracted answer: 7692\nAnswer format: Integer", "pred": "7692"}
+{"qid": "M116", "arm": "full", "extraction": "Extracted answer: 7531\nAnswer format: Integer", "pred": "7531"}
+{"qid": "M115", "arm": "full", "extraction": "Extracted answer: 6708\nAnswer format: Float", "pred": "6708"}
+{"qid": "M119", "arm": "full", "extraction": "Extracted answer: 5167\nAnswer format: Integer", "pred": "5167"}
+{"qid": "M118", "arm": "full", "extraction": "Extracted answer: 0.573\nAnswer format: Float", "pred": "0.573"}
+{"qid": "M120", "arm": "full", "extraction": "Extracted answer: 0.59\nAnswer format: Float", "pred": "0.59"}
+{"qid": "M122", "arm": "full", "extraction": "Extracted answer: 3916\nAnswer format: Integer", "pred": "3916"}
+{"qid": "M121", "arm": "full", "extraction": "Extracted answer: 0.028\nAnswer format: Float", "pred": "0.028"}
+{"qid": "M124", "arm": "full", "extraction": "Extracted answer: 0.202\nAnswer format: Float", "pred": "0.202"}
+{"qid": "M130", "arm": "full", "extraction": "Extracted answer: 0\nAnswer format: Integer", "pred": "0"}
+{"qid": "M125", "arm": "full", "extraction": "Extracted answer: 1358000\nAnswer format: Integer", "pred": "1358000"}
+{"qid": "M128", "arm": "full", "extraction": "Extracted answer: 815\nAnswer format: Integer", "pred": "815"}
+{"qid": "M123", "arm": "full", "extraction": "Extracted answer: 0.0171\nAnswer format: Float", "pred": "0.0171"}
+{"qid": "M126", "arm": "full", "extraction": "Extracted answer: 131.4\nAnswer format: Float", "pred": "131.4"}
+{"qid": "M129", "arm": "full", "extraction": "Extracted answer: 3\nAnswer format: Integer", "pred": "3"}
+{"qid": "M132", "arm": "full", "extraction": "Extracted answer: []\nAnswer format: List", "pred": "[]"}
+{"qid": "M131", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: List", "pred": "Not answerable"}
+{"qid": "M134", "arm": "full", "extraction": "Extracted answer: 0\nAnswer format: Integer", "pred": "0"}
+{"qid": "M133", "arm": "full", "extraction": "Extracted answer: 2\nAnswer format: Integer", "pred": "2"}
+{"qid": "M127", "arm": "full", "extraction": "Extracted answer: [U.S. and Canadian operations, controlling costs, orderly operation of the merchandise receiving and distribution process, production of private-label items, opening of 22 new warehouses]\nAnswer format: List", "pred": "[U.S. and Canadian operations, controlling costs, orderly operation of the merchandise receiving and distribution process, production of private-label items, opening of 22 new warehouses]"}
+{"qid": "M137", "arm": "full", "extraction": "Extracted answer: 0\nAnswer format: Integer", "pred": "0"}
+{"qid": "M136", "arm": "full", "extraction": "Extracted answer: MA (Applied Psychology)\nAnswer format: String", "pred": "MA (Applied Psychology)"}
+{"qid": "M135", "arm": "full", "extraction": "Extracted answer: 17\nAnswer format: Integer", "pred": "17"}
+{"qid": "M139", "arm": "full", "extraction": "Extracted answer: 73.2\nAnswer format: Float", "pred": "73.2"}
+{"qid": "M138", "arm": "full", "extraction": "Extracted answer: 73.2\nAnswer format: Float", "pred": "73.2"}
+{"qid": "M140", "arm": "full", "extraction": "Extracted answer: 27.2\nAnswer format: Float", "pred": "27.2"}
+{"qid": "M142", "arm": "full", "extraction": "Extracted answer: -0.6\nAnswer format: Float", "pred": "-0.6"}
+{"qid": "M143", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M141", "arm": "full", "extraction": "Extracted answer: -0.6\nAnswer format: Float", "pred": "-0.6"}
+{"qid": "M146", "arm": "full", "extraction": "Extracted answer: 'HEARING'\nAnswer format: String", "pred": "'HEARING'"}
+{"qid": "M145", "arm": "full", "extraction": "Extracted answer: 1954\nAnswer format: Integer", "pred": "1954"}
+{"qid": "M144", "arm": "full", "extraction": "Extracted answer: 107.9\nAnswer format: Float", "pred": "107.9"}
+{"qid": "M148", "arm": "full", "extraction": "Extracted answer: no\nAnswer format: String", "pred": "no"}
+{"qid": "M149", "arm": "full", "extraction": "Extracted answer: 2\nAnswer format: Integer", "pred": "2"}
+{"qid": "M150", "arm": "full", "extraction": "Extracted answer: 2\nAnswer format: Integer", "pred": "2"}
+{"qid": "M151", "arm": "full", "extraction": "Extracted answer: 1\nAnswer format: Integer", "pred": "1"}
+{"qid": "M147", "arm": "full", "extraction": "Extracted answer: 2003-10-07\nAnswer format: String", "pred": "2003-10-07"}
+{"qid": "M104", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M106", "arm": "full", "extraction": "Extracted answer: 20\nAnswer format: Integer", "pred": "20"}
+{"qid": "M107", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M105", "arm": "full", "extraction": "Extracted answer: 30\nAnswer format: Integer", "pred": "30"}
+{"qid": "M110", "arm": "full", "extraction": "Extracted answer: 6\nAnswer format: Integer", "pred": "6"}
+{"qid": "M111", "arm": "full", "extraction": "Extracted answer: 30\nAnswer format: Integer", "pred": "30"}
+{"qid": "M109", "arm": "full", "extraction": "Extracted answer: 1175\nAnswer format: Integer", "pred": "1175"}
+{"qid": "M108", "arm": "full", "extraction": "Extracted answer: 1194000\nAnswer format: Integer", "pred": "1194000"}
+{"qid": "M112", "arm": "full", "extraction": "Extracted answer: 'Pinkprint'\nAnswer format: String", "pred": "'Pinkprint'"}

@@ -1,0 +1,234 @@
+blind_id,question,reference_answer,source_evidence_excerpt,candidate_answer,citations
+E7_117,"realvirtual.io Professional là phần bổ sung cho nền tảng nào, và thư viện của nó có những ví dụ thiết bị gì?",Là add-on cho Unity; các ví dụ asset được nêu là băng tải và động cơ.,[source text removed],Realvirtual.io Professional là phần bổ sung cho nền tảng Unity.,[source text removed]
+E7_118,"Khi lắp công tắc nhiệt độ nước A/C, tài liệu cho phép dùng dụng cụ gì và cấm những thao tác/vật liệu nào?","Dùng dụng cụ cầm tay với đầu khẩu sâu; không siết quá lực, không dùng dụng cụ khí nén, không làm rơi/va đập công tắc và không dùng băng làm kín.",[source text removed],"Khi lắp công tắc nhiệt độ nước A/C, tài liệu cho phép dùng dụng cụ gì và cấm những thao tác/vật liệu nào?",[source text removed]
+E7_119,Phạm vi tuân thủ vật liệu tiếp xúc thực phẩm có ngoại lệ nào và có áp dụng cho tiêu chuẩn ngoài Nhật Bản không?,"Các vật liệu của phần có thể tiếp xúc thực phẩm tuân thủ tiêu chuẩn Nhật được nêu, ngoại trừ chỉ may; tài liệu nói không tuân thủ các tiêu chuẩn có hiệu lực ở các nước ngoài Nhật.",[source text removed],"Phạm vi tuân thủ vật liệu tiếp xúc thực phẩm có ngoại lệ là chỉ chỉ trừ chỉ may (except sewing thread), và không áp dụng cho tiêu chuẩn ngoài Nhật Bản (Materials do not comply with standards in effect in countries outside Japan).",[source text removed]
+E7_120,"Trong quy tắc mã bugi Iridium Racing, ký hiệu I biểu thị gì và U, XU tương ứng cỡ ren nào?",I là Iridium; U là ren 10 mm; XU là ren 12 mm.,[source text removed],Ký hiệu I biểu thị Iridium trong quy tắc mã bugi Iridium Racing.,[source text removed]
+E7_121,What is the maximum speed for the Shoulder axis of the Universal Robots UR10e?,±120°/s,[source text removed],The maximum speed for the Shoulder axis of the Universal Robots UR10e is 4 m/s.,[source text removed]
+E7_122,So sánh IU01* và IXU01*: đường kính ren và chiều cao bugi của mỗi loại là bao nhiêu?,"IU01*: đường kính ren 10 mm, chiều cao 50 mm. IXU01*: đường kính ren 12 mm, chiều cao 51 mm.",[source text removed],Đường kính ren của IU01* là 10mm và IXU01* là 12mm. Chiều cao bugi của IU01* là 19mm và IXU01* cũng là 19mm.,[source text removed]
+E7_123,"Trong tài liệu Protective Box Light và Dual-arm Control, RC8A đóng vai trò gì? Tên robot tương thích với Dual-arm Control là gì?",RC8A là controller: được liệt kê là controller được hỗ trợ bởi Protective Box Light và controller tương thích với Dual-arm Control. Robot của Dual-arm Control là HSR Series và HS-A1 Series; không được gán RC8A thành tên robot.,[source text removed],RC8A đóng vai trò là một loại robot tương thích với Dual-arm Control trong tài liệu Protective Box Light và Dual-arm Control.,[source text removed]
+E7_124,"Khi ly hợp không hút nhưng hệ thống dây điện bình thường, nguyên nhân và biện pháp trong bảng Clutch là gì?",Cuộn coil bị đứt mạch (coil open); thay thế.,[source text removed],Nguyên nhân có thể là coil open và biện pháp là thay thế.,[source text removed]
+E7_125,"So sánh LPH-040A1 và VS-050S2 về tầm với, tải trọng tối đa và chu kỳ. Hai giá trị chu kỳ có được đo ở cùng tải không?","LPH: 400 mm, tải tối đa 3 kg, chu kỳ 0,45 s đo với tải 2 kg. VS-050S2: 520 mm, tải tối đa 4 kg, chu kỳ 0,35 s đo với tải 1 kg. Cả hai nêu khoảng cách 300 mm, độ cao 25 mm nhưng tải thử khác nhau, nên không coi đây là so sánh chu kỳ cùng tải.",[source text removed],"LPH-040A1 và VS-050S2 đều là robot với các thông số kỹ thuật khác nhau. Tầm với của LPH-040A1 là 400mm, trong khi VS-050S2 là 520mm. Tải trọng tối đa của LPH-040A1 là 3kg, còn VS-050S2 là 4kg. Chu kỳ của LPH-040A1 là 0.45sec, trong khi VS-050S2 là 0.35sec. Chu kỳ của VS-050S2 được đo ở cùng tải như LPH-040A1.",
+E7_126,"Để WINCAPS Plus tự sinh đường chạy tránh vật cản và có chu kỳ ngắn nhất, người dùng cần xác định những điểm nào?",Xác định điểm bắt đầu và điểm kết thúc của chuyển động robot.,[source text removed],"Để WINCAPS Plus tự sinh đường chạy tránh vật cản và có chu kỳ ngắn nhất, người dùng cần chỉ định điểm bắt đầu và điểm kết thúc của chuyển động robot.",[source text removed]
+E7_127,EVP2 liệt kê năm chức năng tìm kiếm ảnh cơ bản nào?,"Shape search, Contrast search, Blob search, Color search và Auxiliary search.",[source text removed],"EVP2 liệt kê năm chức năng tìm kiếm ảnh cơ bản là: Shape search, Contrast search, Blob search, Color search và Auxiliary search.",[source text removed]
+E7_128,"Sau khi lắp máy nén và tháo/lắp ly hợp từ, tiếng ồn kèm làm mát kém có thể liên quan đến chi tiết lắp sai nào?",Có thể vòng hãm giữ stator và rotor được lắp không đúng.,[source text removed],Tiếng ồn kèm làm mát kém có thể liên quan đến việc lắp sai snap ring dùng để giữ stator và rotor.,[source text removed]
+E7_129,What is the maximum load capacity for the FANUC SR-6iA SCARA Robot according to the datasheet?,6,[source text removed],The maximum load capacity for the FANUC SR-6iA SCARA Robot is not explicitly stated in the provided data.,
+E7_130,Digital Twin Software kết hợp hai nền tảng nào và hỗ trợ những công việc gì trước khi mua thiết bị thật?,"Kết hợp realvirtual.io với Unity; hỗ trợ kiểm tra bố trí thiết bị trước khi mua, đào tạo người vận hành và giảm thời gian thiết lập/điều chỉnh.",[source text removed],"Digital Twin Software kết hợp hai nền tảng là Unity và realvirtual.io. Nó hỗ trợ các công việc như kiểm tra thiết kế máy móc, huấn luyện nhân viên, và giảm thời gian điều chỉnh thiết bị.",[source text removed]
+E7_131,"Khi thấy các bu-lông của máy nén bị dính dầu, bảng chẩn đoán nêu vị trí rò gas và biện pháp gì?",Gas rò từ các phần bắt bu-lông; siết lại bu-lông.,[source text removed],"Khi thấy các bu-lông của máy nén bị dính dầu, bảng chẩn đoán nêu vị trí rò gas và biện pháp là retighten bolts.",[source text removed]
+E7_132,"Trong hình cấu tạo bộ má phanh, multilayer shim có chức năng gì và NVH là viết tắt của gì?","Multilayer shim giúp giảm NVH; NVH là Noise, Vibration, and Harshness.",[source text removed],"Multilayer shim có chức năng mitigating NVH, NVH là viết tắt của Noise, Vibration, and Harshness.",[source text removed]
+E7_133,"Chu kỳ 0,45 giây của LPH được đo với tải, khoảng cách hai điểm và độ cao nào?","Tải 2 kg, hai điểm cách nhau 300 mm, ở độ cao 25 mm.",[source text removed],"Chu kỳ 0,45 giây của LPH được đo với tải 3kg, khoảng cách hai điểm 400mm và độ cao 25mm.",[source text removed]
+E7_134,"Vòng hãm có mép vát phải quay về phía nào khi lắp vào máy nén, và phải bảo đảm điều gì?","Mép vát quay ra xa máy nén; vòng phải ngồi hoàn toàn vào vị trí và giữ chắc stator, rotor.",[source text removed],"Vòng hãm có mép vát phải quay về phía sau khi lắp vào máy nén, và phải bảo đảm rằng vòng hãm được hoàn toàn đặt và giữ stator và rotor chắc chắn.",[source text removed]
+E7_135,What is the maximum speed for the Shoulder axis of the Universal Robots UR10e?,±120°/s,[source text removed],The maximum speed for the Shoulder axis of the Universal Robots UR10e is ±120°/s.,[source text removed]
+E7_136,What symbol represents standard features in the FANUC M-10iD/10L Datasheet?,●,[source text removed],- not available,[source text removed]
+E7_137,What is the maximum speed for the Shoulder axis of the Universal Robots UR10e?,±120°/s,[source text removed],The maximum speed for the Shoulder axis of the Universal Robots UR10e is ±120°/s.,[source text removed]
+E7_138,"Trong tài liệu Protective Box Light và Dual-arm Control, RC8A đóng vai trò gì? Tên robot tương thích với Dual-arm Control là gì?",RC8A là controller: được liệt kê là controller được hỗ trợ bởi Protective Box Light và controller tương thích với Dual-arm Control. Robot của Dual-arm Control là HSR Series và HS-A1 Series; không được gán RC8A thành tên robot.,[source text removed],RC8A đóng vai trò là một controller tương thích với Dual-arm Control trong hệ thống Dual-arm Control.,[source text removed]
+E7_139,"Khi đầu ra van tiết lưu không lạnh và không cảm nhận được chênh lệch nhiệt đầu vào/đầu ra, bảng nêu hai nguyên nhân và cách xử lý tương ứng nào?",Ống cảm nhiệt rò gas: thay van tiết lưu. Môi chất trong chu trình không đủ: sửa điểm rò gas rồi nạp môi chất.,[source text removed],"Nguyên nhân và cách xử lý khi đầu ra van tiết lưu không lạnh và không cảm nhận được chênh lệch nhiệt đầu vào/đầu ra là: Van tiết lưu bị rò khí, số lượng chất làm lạnh trong chu trình không đủ.",[source text removed]
+E7_140,"Khi chọn electric gripper connection flange specification-A, giới hạn góc J5 của VS-050S2 thay đổi thành bao nhiêu so với tiêu chuẩn?","Tiêu chuẩn J5 là ±115°; khi chọn tùy chọn này, J5 là +110° đến −102°.",[source text removed],"Khi chọn electric gripper connection flange specification-A, giới hạn góc J5 của VS-050S2 thay đổi thành +110, -102.",[source text removed]
+E7_141,"Với bugi 14 mm flat seat mới, ren không bôi trơn, mô-men siết cho nắp máy gang và nhôm lần lượt là bao nhiêu?",Nắp máy gang: 35–40 N·m; nắp máy nhôm: 20–30 N·m. Bảng áp dụng cho bugi mới với ren không bôi trơn.,[source text removed],Mô-men siết cho nắp máy gang và nhôm lần lượt là 35-40 N·m và 26-30 lb-ft.,[source text removed]
+E7_142,EVP2 Guidance và EVP2 Runtime có vai trò và yêu cầu thiết bị khác nhau thế nào?,"Guidance chạy trên PC để thiết lập xử lý ảnh. Khi Runtime chạy, chỉ cần robot controller và camera kết nối để vận hành.",[source text removed],"{
+  ""answer"": ""EVP2 Guidance và EVP2 Runtime có vai trò và yêu cầu thiết bị khác nhau như sau:\n- EVP2 Guidance là phần mềm chạy trên máy tính (PC), được sử dụng để thiết lập các quá trình xử lý hình ảnh mà không cần lập trình.\n- EVP2 Runtime là phần mềm tích hợp sẵn trong robot controller, chỉ yêu cầu robot controller và camera liên kết để hoạt động."",
+  ""claims"": [
+    {
+      ""subject"": ""EVP2 Guidance"",
+      ""attribute"": ""Chạy trên"",
+      ""value"": ""máy tính (PC)"",
+      ""condition"": """",
+      ""evidence_ids"": [""S23"", ""S1""]
+    },
+    {
+      ""subject"": ""EVP2 Guidance"",
+      ""attribute"": ""Mục đích"",
+      ""value"": ""Thiết lập các quá trình xử lý hình ảnh mà không cần lập trình"",
+      ""condition"": """",
+      ""evidence_ids"": [""S23"", ""S1""]
+    },
+    {
+      ""subject"": ""EVP2 Runtime"",
+      ""attribute"": ""Yêu cầu thiết bị"",
+      ""value"": ""chỉ yêu cầu robot controller và camera liên kết"",
+      ""condition"": """",
+      ""evidence_ids"": [""S2"", ""S3"", ""S4"", ""S5"", ""S6"", ""S7"", ""S8"", ""S9"", ""S10"", ""S11"", ""S12"", ""S13"", ""S14"", ""S15"", ""S16"", ""S17"", ""S18"", ""S19"", ""S20"", ""S21"", ""S22""]
+  }
+  
+  , 
+  {
+    ""subject"": ""EVP2 Guidance"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chạy trên máy tính (PC)"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  },
+  {
+    ""subject"": ""EVP2 Runtime"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chỉ yêu cầu robot controller và camera liên kết"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  }
+  
+  , 
+  {
+    ""subject"": ""EVP2 Guidance"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chạy trên máy tính (PC)"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  },
+  {
+    ""subject"": ""EVP2 Runtime"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chỉ yêu cầu robot controller và camera liên kết"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  }
+  
+  , 
+  {
+    ""subject"": ""EVP2 Guidance"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chạy trên máy tính (PC)"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  },
+  {
+    ""subject"": ""EVP2 Runtime"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chỉ yêu cầu robot controller và camera liên kết"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  }
+  
+  , 
+  {
+    ""subject"": ""EVP2 Guidance"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chạy trên máy tính (PC)"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  },
+  {
+    ""subject"": ""EVP2 Runtime"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chỉ yêu cầu robot controller và camera liên kết"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  }
+  
+  , 
+  {
+    ""subject"": ""EVP2 Guidance"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chạy trên máy tính (PC)"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  },
+  {
+    ""subject"": ""EVP2 Runtime"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chỉ yêu cầu robot controller và camera liên kết"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  }
+  
+  , 
+  {
+    ""subject"": ""EVP2 Guidance"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chạy trên máy tính (PC)"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  },
+  {
+    ""subject"": ""EVP2 Runtime"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chỉ yêu cầu robot controller và camera liên kết"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  }
+  
+  , 
+  {
+    ""subject"": ""EVP2 Guidance"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chạy trên máy tính (PC)"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  },
+  {
+    ""subject"": ""EVP2 Runtime"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chỉ yêu cầu robot controller và camera liên kết"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  }
+  
+  , 
+  {
+    ""subject"": ""EVP2 Guidance"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chạy trên máy tính (PC)"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  },
+  {
+    ""subject"": ""EVP2 Runtime"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chỉ yêu cầu robot controller và camera liên kết"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  }
+  
+  , 
+  {
+    ""subject"": ""EVP2 Guidance"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chạy trên máy tính (PC)"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  },
+  {
+    ""subject"": ""EVP2 Runtime"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chỉ yêu cầu robot controller và camera liên kết"",
+    ""condition"": """",
+    ""evidence_ids"": []
+  }
+  
+  , 
+  {
+    ""subject"": ""EVP2 Guidance"",
+    ""attribute"": ""Yêu cầu"",
+    ""value"": ""chạy trên máy tính (PC)"",
+    ""condition"": """",
+    ""evidence_ids",
+E7_143,Ống cảm nhiệt của van tiết lưu phía sau bị lỏng gây làm mát kém qua cơ chế nào?,"Không đọc đúng nhiệt độ đầu ra giàn bay hơi, khiến van mở quá mức và nhiều môi chất hơn chảy về dàn lạnh phía sau.",[source text removed],The poor cooling performance is caused by the thermosensitive tube of the rear expansion valve becoming loose and not reading the evaporator outlet temperature accurately.,[source text removed]
+E7_144,Tài liệu hướng dẫn cố định lại ống cảm nhiệt phía sau ở đâu và cần tham khảo gì về cách nhiệt?,Cố định chặt vào rãnh phù hợp trên ống áp suất thấp của dàn sau; tham khảo thông tin dịch vụ của nhà sản xuất để đáp ứng yêu cầu cách nhiệt.,[source text removed],Cố định lại ống cảm nhiệt phía sau ở đâu và cần tham khảo gì về cách nhiệt,[source text removed]
+E7_145,What is the precision of the force sensing tool flange for the x-y-z torque on the UR10e?,± 0.2 Nm,[source text removed],The precision of the force sensing tool flange for the x-y-z torque on the UR10e is ± 0.2 Nm.,[source text removed]
+E7_146,realvirtual.io Professional hỗ trợ những giao diện và kết nối nào để mô phỏng thiết bị?,"Hỗ trợ TwinCAT và OPC UA, kết nối PLC và software wiring; thư viện asset có băng tải và động cơ.",[source text removed],"realvirtual.io Professional hỗ trợ các giao diện TwinCAT và OPC UA, kết nối PLC và các liên kết phần mềm.",[source text removed]
+E7_147,Giới hạn nhiệt độ và độ ẩm của Protective Box Light khi vận hành khác khi lưu kho/vận chuyển thế nào?,"Vận hành: 0–40 °C, không quá 90% RH, không ngưng tụ. Lưu kho/vận chuyển: −10–60 °C, không quá 75% RH, không ngưng tụ.",[source text removed],"Khi vận hành, nhiệt độ tối đa cho Protective Box Light là 40°C và độ ẩm tối đa là 90% RH (không kondens). Khi lưu kho hoặc vận chuyển, nhiệt độ tối đa là 60°C và độ ẩm tối đa là 75% RH (không kondens).",[source text removed]
+E7_148,What is the weight including cable for the robot arm of the Universal Robots UR10e?,"33,5 kg (73.9 lbs)",[source text removed],"33,5 kg (73.9 lbs)",[source text removed]
+E7_149,EVP2 Guidance và EVP2 Runtime có vai trò và yêu cầu thiết bị khác nhau thế nào?,"Guidance chạy trên PC để thiết lập xử lý ảnh. Khi Runtime chạy, chỉ cần robot controller và camera kết nối để vận hành.",[source text removed],"EVP2 Guidance và EVP2 Runtime có vai trò và yêu cầu thiết bị khác nhau. EVP2 Guidance là phần mềm chạy trên máy tính để thiết lập các quá trình xử lý hình ảnh mà không cần lập trình. Trong khi đó, EVP2 Runtime chỉ yêu cầu robot controller và camera kết nối để hoạt động.",[source text removed]
+E7_150,What is the mechanical weight (kg) for the FANUC SR-6iA SCARA Robot?,30,[source text removed],30 ±148,[source text removed]
+E7_151,Giới hạn nhiệt độ và độ ẩm của Protective Box Light khi vận hành khác khi lưu kho/vận chuyển thế nào?,"Vận hành: 0–40 °C, không quá 90% RH, không ngưng tụ. Lưu kho/vận chuyển: −10–60 °C, không quá 75% RH, không ngưng tụ.",[source text removed],"Khi vận hành, nhiệt độ và độ ẩm của Protective Box Light được giới hạn trong khoảng 0°C đến 40°C, 90% RH hoặc thấp hơn (không kondensating). Trong quá trình lưu kho/vận chuyển, nó được giới hạn trong khoảng -10°C đến 60°C, 75% RH hoặc thấp hơn (không kondensating).",[source text removed]
+E7_152,LPH-040A1 có tổng chiều dài hai tay và tải trọng tối đa bao nhiêu?,Tổng chiều dài 400 mm (200 + 200 mm); tải trọng tối đa 3 kg.,[source text removed],LPH-040A1 có tổng chiều dài hai tay là 400mm và tải trọng tối đa là 3kg.,[source text removed]
+E7_153,"Trong bảng Rear Wiper Blades, cỡ 12 inch/300 mm liệt kê những mã sản phẩm nào?","160-5512, 160-5612, 160-5712 và 160-5912.",[source text removed],"160-5512, 160-5612",[source text removed]
+E7_154,"Trong bảng Conventional & Designer Wiper Blades, chiều dài 14 inch và 26 inch tương ứng bao nhiêu mm?",14 inch tương ứng 355 mm; 26 inch tương ứng 650 mm.,[source text removed],"14 inch tương ứng 355 mm, 26 inch tương ứng 650 mm.",[source text removed]
+E7_155,"Khi ly hợp không hút nhưng hệ thống dây điện bình thường, nguyên nhân và biện pháp trong bảng Clutch là gì?",Cuộn coil bị đứt mạch (coil open); thay thế.,[source text removed],Nguyên nhân có thể là do cuộn cảm mở (coil open). Biện pháp cần thực hiện là thay thế cuộn cảm.,[source text removed]
+E7_156,LPH-040A1 có tổng chiều dài hai tay và tải trọng tối đa bao nhiêu?,Tổng chiều dài 400 mm (200 + 200 mm); tải trọng tối đa 3 kg.,[source text removed],Robot LPH-040A1 có tổng chiều dài hai tay là 400mm (200+200=400mm) và tải trọng tối đa (maximum payload) là 3kg.,[source text removed]
+E7_157,Những trường hợp nào phải dùng RC8 Controller Protective Box nguyên bản thay cho bản Light?,VM Series; VS068/087 có trục bổ sung; MC8 có tổng công suất động cơ từ 2.000 W trở lên.,[source text removed],"RC8 Controller Protective Box Light không phù hợp với các trường hợp sau: VM Series, VS068/087 với thêm trục, và MC8 (với tổng công suất động cơ là 2,000 W hoặc lớn hơn).",[source text removed]
+E7_158,"Home Position Guidance giả định gì về đường chạy tự động, và dùng RC8 cần thêm thiết bị gì theo chú thích?","Giả định đường chạy tự động an toàn, không có vật cản; nếu dùng RC8 thì cần một IPC chuyên dụng riêng.",[source text removed],"Home Position Guidance giả định rằng đường chạy tự động của robot là an toàn, không có vật cản, và hệ thống sẽ tạo ra một đường đi cho phép robot trở về vị trí gốc từ đường đi tự động đã thu thập.",[source text removed]
+E7_159,"Với bugi 14 mm flat seat mới, ren không bôi trơn, mô-men siết cho nắp máy gang và nhôm lần lượt là bao nhiêu?",Nắp máy gang: 35–40 N·m; nắp máy nhôm: 20–30 N·m. Bảng áp dụng cho bugi mới với ren không bôi trơn.,[source text removed],Mô-men siết cho nắp máy gang là 35-40 N·m và mô-men siết cho nắp máy nhôm là 20-30 N·m.,[source text removed]
+E7_160,What is the weight including cable for the robot arm of the Universal Robots UR10e?,"33,5 kg (73.9 lbs)",[source text removed],33.5 kg,[source text removed]
+E7_161,RC8 Controller Protective Box Light có cấp bảo vệ và khối lượng bao nhiêu? Khối lượng đó có gồm controller không?,"Cấp bảo vệ IP54 hoặc tương đương; khoảng 17,5 kg, không gồm robot controller.",[source text removed],RC8 Controller Protective Box Light có khối lượng khoảng 17.5 kg (không bao gồm controller).,[source text removed]
+E7_162,"Trong ca A/C hai dàn làm mát kém, máy nén và van tiết lưu phía trước đã được kiểm tra hoặc xử lý thế nào trước khi xác định nguyên nhân phía sau?",Máy nén đã được xác nhận hoạt động tốt; van tiết lưu phía trước vừa được thay gần đây.,[source text removed],"Máy nén và van tiết lưu phía trước đã được kiểm tra và xác định là hoạt động bình thường. Trước khi xác định nguyên nhân phía sau, các kỹ sư đã kiểm tra và thay thế van tiết lưu phía sau để khắc phục sự cố làm mát kém.",[source text removed]
+E7_163,"So sánh LPH-040A1 và VS-050S2 về tầm với, tải trọng tối đa và chu kỳ. Hai giá trị chu kỳ có được đo ở cùng tải không?","LPH: 400 mm, tải tối đa 3 kg, chu kỳ 0,45 s đo với tải 2 kg. VS-050S2: 520 mm, tải tối đa 4 kg, chu kỳ 0,35 s đo với tải 1 kg. Cả hai nêu khoảng cách 300 mm, độ cao 25 mm nhưng tải thử khác nhau, nên không coi đây là so sánh chu kỳ cùng tải.",[source text removed],"LPH-040A1 và VS-050S2 đều có chu kỳ 0.35 sec, nhưng không có thông tin về tải trọng tối đa và tầm với của cả hai thiết bị. Do đó, không thể so sánh về tải trọng tối đa và tầm với giữa LPH-040A1 và VS-050S2.",[source text removed]
+E7_164,LPH-040A1 có tổng chiều dài hai tay và tải trọng tối đa bao nhiêu?,Tổng chiều dài 400 mm (200 + 200 mm); tải trọng tối đa 3 kg.,[source text removed],LPH-040A1 có tổng chiều dài hai tay (cánh tay thứ nhất + cánh tay thứ hai) là 200+200=400mm và tải trọng tối đa là 3kg.,[source text removed]
+E7_165,"So sánh LPH-040A1 và VS-050S2 về tầm với, tải trọng tối đa và chu kỳ. Hai giá trị chu kỳ có được đo ở cùng tải không?","LPH: 400 mm, tải tối đa 3 kg, chu kỳ 0,45 s đo với tải 2 kg. VS-050S2: 520 mm, tải tối đa 4 kg, chu kỳ 0,35 s đo với tải 1 kg. Cả hai nêu khoảng cách 300 mm, độ cao 25 mm nhưng tải thử khác nhau, nên không coi đây là so sánh chu kỳ cùng tải.",[source text removed],"LPH-040A1 và VS-050S2 đều có tầm với và tải trọng tối đa khác nhau. LPH-040A1 có tầm với 400mm và tải trọng tối đa 3kg, trong khi VS-050S2 có tầm với 520mm và tải trọng tối đa 4kg. Về chu kỳ, LPH-040A1 mất 0.45 giây để di chuyển một tải 2kg giữa hai điểm cách 300mm tại độ cao 25mm, trong khi VS-050S2 mất 0.35 giây cho cùng tải.",[source text removed]
+E7_166,What is the maximum speed of the Elbow axis movement on the Universal Robots UR16e?,±180°/s,[source text removed],±180°/s,[source text removed]
+E7_167,Áo bảo vệ robot cho chế biến thực phẩm tương thích robot/controller nào và loại cấu hình nào bị loại trừ?,"Robot VS068/VS087; controller RC8A và RC8. Không dùng cho Communication Interface Flange-A, UL specifications hoặc Cleanroom type.",[source text removed],"Áo bảo vệ robot cho chế biến thực phẩm tương thích với robot có mã VS068 và VS087. Loại cấu hình bị loại trừ là Communication Interface Flange-A, UL specifications, và Cleanroom type.",[source text removed]
+E7_168,What is the maximum speed of the Elbow axis movement on the Universal Robots UR16e?,±180°/s,[source text removed],±180°/s,[source text removed]
+E7_169,Những trường hợp nào phải dùng RC8 Controller Protective Box nguyên bản thay cho bản Light?,VM Series; VS068/087 có trục bổ sung; MC8 có tổng công suất động cơ từ 2.000 W trở lên.,[source text removed],"Đối với các trường hợp sau, nên sử dụng RC8 Controller Protective Box nguyên bản thay vì bản Light:",[source text removed]
+E7_170,"Với bugi 14 mm flat seat mới, ren không bôi trơn, mô-men siết cho nắp máy gang và nhôm lần lượt là bao nhiêu?",Nắp máy gang: 35–40 N·m; nắp máy nhôm: 20–30 N·m. Bảng áp dụng cho bugi mới với ren không bôi trơn.,[source text removed],Mô-men siết cho nắp máy gang và nhôm lần lượt là 35-40 N·m và 20-30 N·m.,[source text removed]
+E7_171,"Sau khi lắp máy nén và tháo/lắp ly hợp từ, tiếng ồn kèm làm mát kém có thể liên quan đến chi tiết lắp sai nào?",Có thể vòng hãm giữ stator và rotor được lắp không đúng.,[source text removed],Chi tiết lắp sai có thể liên quan đến việc lắp không đúng snap ring dùng để giữ stator và rotor.,[source text removed]
+E7_172,"Khi điều chỉnh khe hở bugi Iridium Power, dụng cụ không được chạm vào những bộ phận nào và phải kiểm tra lại bằng gì?",Không được chạm điện cực trung tâm iridium hoặc phần sứ; kiểm tra lại bằng dụng cụ đo khe hở đã hiệu chuẩn.,[source text removed],"Dụng cụ không được chạm vào các bộ phận sau khi điều chỉnh khe hở bugi Iridium Power: Iridium Center Electrode hoặc Porcelain Center. Để kiểm tra lại, sử dụng một công cụ gapping calibrated.",[source text removed]
+E7_173,What is the Cleanroom classification for ISO 14644-1 at <= 40% velocity and payload for the Universal Robots UR16e?,Class 5 at \leq 40\%,[source text removed],Class 5,[source text removed]
+E7_174,"Trong quy tắc mã bugi Iridium Racing, ký hiệu I biểu thị gì và U, XU tương ứng cỡ ren nào?",I là Iridium; U là ren 10 mm; XU là ren 12 mm.,[source text removed],Ký hiệu I biểu thị Iridium và U tương ứng cỡ ren 10mm.,[source text removed]

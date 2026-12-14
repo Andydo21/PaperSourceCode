@@ -1,0 +1,29 @@
+{
+  "frozen_at": "2026-11-28",
+  "n_questions": 75,
+  "strata": {
+    "MLH": 32,
+    "FN": 24,
+    "MC": 14,
+    "heading_scope": 5
+  },
+  "selection": "reviewer 1 (Do Dang An, author) labels; reviewer 2 labels used for agreement only",
+  "gold": "auto-mapped (e5t2_gold.py v3), confirmed in bulk by reviewer 1",
+  "human_labels_provenance": "user_supplied_csv (see FINDINGS_2026-11-28)",
+  "files": {
+    "E5_questions.csv": "441d523cd47f51e57f452e78b4a65505768fb9be528c2893111d3b09526f66fc",
+    "E5_gold_evidence.jsonl": "d464325fe5d1baafea658823ebd7b67c68a387511f3914010f844c32ae9feb83"
+  },
+  "code": {
+    "runners/e5_unseen_tables.py": "6e1a2baa30465bf4d5d0e712a83af304d3ec61fb4134328317b41393f1b81e3f",
+    "ablation_adapters.py": "dde7ad3be93ce3bd3768c35a9d81a5d79823ae84a1c0558efa4e11fda45076d6",
+    "runners/e5t2_gold.py": "520fd96eca13a5d7354e9034f615e87e6d2f3a96621fbc08764761e9099018e3"
+  },
+  "inputs": {
+    "E5T2_kept_R1.csv": "e283e8c8e4d426eeedbd2089ba29a579a53e6604b9bd2ae4f979005df3c92d82",
+    "E5T2_gold_mapping.csv": "e7c5587c07f9bafeeedaa896ef23e9e055935542eb90c5a9f9fe22ae7751242c"
+  },
+  "amendments": [
+    "E5T2_096: empty subject (draft had no table_title) set to \"(no printed table title)\" so the E5 validator passes; before any run"
+  ]
+}

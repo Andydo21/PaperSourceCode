@@ -1,0 +1,126 @@
+﻿Latest COMPLETED EVAL docs: 201 | pure block-OCR: 201
+Schemas: {'gliner2-identified-entities-linked-v6': 166, 'gliner2-identified-entities-linked-v7': 35}
+
+By kind:
+  table          : total= 81 | auto_right= 78 | auto_wrong= 0 | manual= 3
+  figure         : total=361 | auto_right=343 | auto_wrong= 0 | manual=18
+  equation       : total=  0 | auto_right=  0 | auto_wrong= 0 | manual= 0
+  footnote       : total= 11 | auto_right= 11 | auto_wrong= 0 | manual= 0
+  other_numbered : total=  0 | auto_right=  0 | auto_wrong= 0 | manual= 0
+  numberless     : total= 15 | auto_right=  0 | auto_wrong= 0 | manual=15
+  ALL            : total=468 | auto_right=432 | auto_wrong= 0 | manual=36
+
+Coverage (explicit numbered mentions with existing caption):
+  table   : 54/63 (85.7%)
+  figure  : 274/282 (97.2%)
+  TOTAL   : 328/345 (95.1%)
+
+Manual / Auto-wrong items (36):
+[MANUAL:numberless] EVAL-1000004 'Iridium Racing Plug Table' -> '\tW\tO\t1\t27\nClassification\tThread Size\tSerial Number\tElectrode Configuration\tHeating Ranges\nl: Iridium\tU: 10mm\t\t1: Diagona' (described_similarity)
+   SRC: 'Iridium Racing Plug Table'
+   TGT: [table] 'W O 1 27 Classification Thread Size Serial Number Electrode Configuration Heating Ranges l: Iridium '
+[MANUAL:numberless] EVAL-1000024 'pooled table' -> 'TABLE I' (described_similarity)
+   SRC: 'This estimator family extends the Bayesian shrinkage framework of pharmacovigilance signal detection'
+   TGT: [figure_caption] 'TABLE I HELD-OUT POISSON SCORE PER TEST EVENT ON THE MAUDE THROMBECTOMY FEDERATION (K=8, Z=5, 10 SEE'
+[MANUAL:numberless] EVAL-1000037 'figure' -> 'original' (described_similarity)
+   SRC: 'AI assistance was used for figure formatting and proofreading.'
+   TGT: [figure_caption] 'original'
+[MANUAL:numberless] EVAL-1000039 'digital portrait' -> 'Fig. 2' (described_similarity)
+   SRC: 'For each method, the digital portrait is used as the reference. Production sensitivity is measured a'
+   TGT: [figure_caption] 'Fig. 2 Example physical print-and-scan variants of the same source portrait: (a) digital source, (b)'
+[MANUAL:numberless] EVAL-1000048 'quantization index tables' -> 'Table 1' (described_similarity)
+   SRC: 'As illustrated in Figure 3, each compressed cluster C_k is decoded independently by looking up its t'
+   TGT: [figure_caption] 'Table 1: Performance: Encoding time and decoding FPS under different cluster settings (primitives 20'
+[MANUAL:figure] EVAL-1000052 'Figure 6' -> 'Figure 6' (identifier)
+   SRC: 'The extracted temperature sensitivities of both inks are about of 0.02\\text{--}0.05\\ ^{\\circ}\\text{C'
+   TGT: [figure_caption] '(a) (b) Figure 6. Image of the fabricated flexible foil (a) and the temperature sensor array (b)'
+[MANUAL:table] EVAL-1000059 'flat surface” tables (5 and 6' -> 'Table 5' (identifier)
+   SRC: 'Desirability or well-defined flat-surface experiments In overall terms, it is clear that what needs '
+   TGT: [figure_caption] 'Table 5: Ranges table for flat emitter surface.'
+[MANUAL:table] EVAL-1000059 'flat surface” tables (5 and 6' -> 'Table 6' (identifier)
+   SRC: 'Desirability or well-defined flat-surface experiments In overall terms, it is clear that what needs '
+   TGT: [figure_caption] 'Table 6: Decision table for flat emitter surface.'
+[MANUAL:numberless] EVAL-1000059 'decision table analysis' -> 'Table 2' (described_similarity)
+   SRC: 'Field electron emission; theory-experiment comparison; AHFP exponent \\kappa; decision table analysis'
+   TGT: [figure_caption] 'Table 2: Decision table, modified from ref. [3].'
+[MANUAL:numberless] EVAL-1000059 'decision table' -> 'Table 4' (described_similarity)
+   SRC: 'Outcomes are some slight changes in the ranges in the decision table, but no change in the conclusio'
+   TGT: [figure_caption] 'Table 4: Decision table, using revised type-D values.'
+[MANUAL:figure] EVAL-1000060 'Fig. 1' -> 'Fig.1' (identifier)
+   SRC: 'The fundamental structure of a monolithic bidirectional HEMT is composed of the typical AlGaN/GaN la'
+   TGT: [figure_caption] 'Fig.1. Structure of the proposed device with L_{gg} = 4 \\mu m.'
+[MANUAL:figure] EVAL-1000060 'Fig.1' -> 'Fig.1' (identifier)
+   SRC: 'The device shown in Fig.1 was simulated for two gate-to-gate lengths, 4\\mum and 6\\mum in Silvaco TCA'
+   TGT: [figure_caption] 'Fig.1. Structure of the proposed device with L_{gg} = 4 \\mu m.'
+[MANUAL:figure] EVAL-1000060 'Fig. 2' -> 'Fig.2' (identifier)
+   SRC: 'The device shown in Fig.1 was simulated for two gate-to-gate lengths, 4\\mum and 6\\mum in Silvaco TCA'
+   TGT: [figure_caption] 'Fig.2. Electric field profile along AlGaN cutline at the onset of breakdown, for V_{S2} > V_{S1} and'
+[MANUAL:figure] EVAL-1000060 'Fig. 3' -> 'Fig.3' (identifier)
+   SRC: 'For the gate-to-gate lengths of 4\\mum and 6\\mum the breakdown voltages of the MBDS were 675V and 915'
+   TGT: [figure_caption] 'Fig.3. Breakdown voltages for both MBDS and unidirectional switches.'
+[MANUAL:figure] EVAL-1000060 'Fig. 2' -> 'Fig.2' (identifier)
+   SRC: 'For the gate-to-gate lengths of 4\\mum and 6\\mum the breakdown voltages of the MBDS were 675V and 915'
+   TGT: [figure_caption] 'Fig.2. Electric field profile along AlGaN cutline at the onset of breakdown, for V_{S2} > V_{S1} and'
+[MANUAL:figure] EVAL-1000060 'Fig. 5' -> 'Fig.5' (identifier)
+   SRC: 'If both the gates of the MBDS are on or off simultaneously, the device operates in bidirectional mod'
+   TGT: [figure_caption] 'Fig.5. Unidirectional mode IV curves for L_{gg} = 4 \\mu\\text{m}, V_{g2s2} = 0 and V_{g2s1} < 6\\text{'
+[MANUAL:figure] EVAL-1000060 'Fig. 4' -> 'Fig.4' (identifier)
+   SRC: 'If both the gates of the MBDS are on or off simultaneously, the device operates in bidirectional mod'
+   TGT: [figure_caption] 'Fig.4. Bidirectional IV curves, for L_{\\sigma\\sigma} = 4 \\mu\\text{m}, V_{\\sigma 1 s 1} = V_{\\sigma 2'
+[MANUAL:figure] EVAL-1000060 'Fig. 6' -> 'Fig.6' (identifier)
+   SRC: 'The off-state capacitance of the output node (S2) is plotted against the applied terminal voltage in'
+   TGT: [figure_caption] 'Fig.6. Output Capacitance for both MBDS and unidirectional switches.'
+[MANUAL:figure] EVAL-1000068 'Figures 1' -> 'Figure 1' (identifier)
+   SRC: 'Figures 1 show that average yearly Lewis turbulent numbers computed with the the eddy-correlation me'
+   TGT: [figure_caption] 'Figure 1: The boxplots for the Lewis number L_{ts} = K_s/K_w in terms of the GMT hours. Top: the Mét'
+[MANUAL:figure] EVAL-1000071 'Figs.2 and 3' -> 'Figure 2' (identifier)
+   SRC: 'and r_* = r_r \\times \\exp(1) \\approx 10.4 \\text{ g kg}^{-1} (see Figs.2 and 3).'
+   TGT: [figure_caption] 'Figure 2: Same as Fig.1, but with r_v plotted against the quantity \\exp[(\\Lambda_r - \\Lambda_s)/\\gam'
+[MANUAL:figure] EVAL-1000071 'Figs.2 and 3' -> 'Figure 3' (identifier)
+   SRC: 'and r_* = r_r \\times \\exp(1) \\approx 10.4 \\text{ g kg}^{-1} (see Figs.2 and 3).'
+   TGT: [figure_caption] 'Figure 3: Same as Fig.1, but with r_v plotted against the quantity \\Lambda_s. The two thin black lin'
+[MANUAL:numberless] EVAL-1000079 'tabella di Word' -> '5.24' (described_similarity)
+   SRC: "Si punta il Sole e poi si blocca l'inseguimento motorizzato del telescopio, il moto in ascensione re"
+   TGT: [table] 'Intertempi [s] Transiti su righe parallele [s] 4.3 0.3 4.6 0.27 4.87 0.37 5.24 0.25 5.49 0.32 5.81 |'
+[MANUAL:numberless] EVAL-1000079 'tabella' -> '5.24' (described_similarity)
+   SRC: 'Dai dati di un drift-scan al telescopio Gregory-Coudé di Locarno (Svizzera) ripreso il 9 agosto 2008'
+   TGT: [table] 'Intertempi [s] Transiti su righe parallele [s] 4.3 0.3 4.6 0.27 4.87 0.37 5.24 0.25 5.49 0.32 5.81 |'
+[MANUAL:numberless] EVAL-1000079 'tabella precedente' -> '5.24' (described_similarity)
+   SRC: 'La massima risoluzione di questo metodo è quella del singolo fotogramma[0.0166 s]. Campionando nello'
+   TGT: [table] 'Intertempi [s] Transiti su righe parallele [s] 4.3 0.3 4.6 0.27 4.87 0.37 5.24 0.25 5.49 0.32 5.81 |'
+[MANUAL:figure] EVAL-1000099 'figs. 1(b,c)' -> 'Fig. 1' (identifier)
+   SRC: 'PSNR and SSIM performance for all the denoisers is listed in Table I. It is evident that all the den'
+   TGT: [figure_caption] 'Fig. 1. (a) CCT189 low contrast body phantom for measuring the low contrast detectability. (b,c) LG-'
+[MANUAL:table] EVAL-1000106 'Table N° 1' -> '1' (identifier)
+   SRC: "Daegu) concentrating just over a third of the country's total population; United States of America 4"
+   TGT: [figure_caption] 'Table № 1'
+[MANUAL:figure] EVAL-1000135 'Figs 1 & 2' -> 'Figure 1' (identifier)
+   SRC: "A pictorial overview of the successive stages in putty's implementation can be found at http://mural"
+   TGT: [figure_caption] 'Figure 1: Two very early stages in the implementation of the putty cartoon style. The white-circled '
+[MANUAL:figure] EVAL-1000135 'Figs 1 & 2' -> 'Figure 2' (identifier)
+   SRC: "A pictorial overview of the successive stages in putty's implementation can be found at http://mural"
+   TGT: [figure_caption] 'Figure 2: Two later stages (top, bottom) in the implementation of putty. The key ‘extrusion points’ '
+[MANUAL:figure] EVAL-1000142 'Figs. 1 and 2' -> 'Fig. 2' (identifier)
+   SRC: 'Main stylized facts coming from financial markets are already well reproduced by our model [10]. Fur'
+   TGT: [figure_caption] 'Figure1: Distribution function P_Q(r) vs. interoccurrence time r for daily price returns (see Ref. ['
+[MANUAL:figure] EVAL-1000147 'Figure 1' -> 'Fig.1' (identifier)
+   SRC: 'As established by the current legislation (Federal Law No. 172-FZ "On Strategic Planning in the Russ'
+   TGT: [figure_caption] 'Fig.1. Algorithm of strategic management'
+[MANUAL:numberless] EVAL-1000154 'table' -> 'TABLE I' (described_similarity)
+   SRC: 'The following table presents a numerical comparison of the total cost values obtained using three di'
+   TGT: [figure_caption] 'TABLE I COMPARISON OF COST FUNCTION TYPES ACROSS CONTROL METHODS'
+[MANUAL:numberless] EVAL-1000183 'context table' -> 'U1\t\t— 476 —\t\\Delta \\theta_1\t\t\\Delta \\theta_L\n1.000\n.\n1.001\t\t0.981\n:\n0.984\t0.031\n0.029\t\t0.019\n:\n:\n0.017' (described_similarity)
+   SRC: 'The proposed ICTP instead poses SE as a tabular prediction task using two pretrained TFMs, TabPFN [6'
+   TGT: [table] 'U1 — 476 — \\Delta \\theta_1 \\Delta \\theta_L 1.000 . 1.001 0.981 : 0.984 0.031 0.029 0.019 : : 0.017'
+[MANUAL:numberless] EVAL-1000183 'single context table' -> '| 1 | | |\t\n| 1. UU |\t• • • -U.ZU|' (described_similarity)
+   SRC: 'For the first front, each snapshot is one operating point. Real loads are drawn from a Gaussian with'
+   TGT: [table] '| 1 | | | | 1. UU | • • • -U.ZU|'
+[MANUAL:numberless] EVAL-1000185 'PostgreSQL metadata store' -> 'Table 1' (described_similarity)
+   SRC: 'Users or IR pipelines submit GPU inference tasks through the Minion Server, which validates task par'
+   TGT: [figure_caption] 'Table 1: Operational impact of Minions.'
+[MANUAL:numberless] EVAL-1000185 'PostgreSQL DB heartbeat table' -> 'Table 1' (described_similarity)
+   SRC: 'After execution completes, results are uploaded to the configured output location, and execution sta'
+   TGT: [figure_caption] 'Table 1: Operational impact of Minions.'
+[MANUAL:figure] EVAL-1000186 'Figs. 2–5' -> 'Fig. 2' (identifier)
+   SRC: 'The demonstration walks developers through the full DLAAS service loop on the WuW workload, with the'
+   TGT: [figure_caption] 'Fig. 2. (1) Compose — the server-side admin interface (Django admin). (a) the admin home, where proj'

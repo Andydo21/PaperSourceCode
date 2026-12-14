@@ -1,0 +1,32 @@
+﻿blind_id,question_id,label,leaked_claims,note,reviewer
+F01,E5T2_096,correct,0,"Đầy đủ thời gian phản hồi cố định 2.5 μs max và thời gian cấu hình bổ sung 0–32 ms (mặc định 1 ms).",reviewer2
+F02,E5T2_051,correct,0,"Đúng ±1210 N cho Force xy, Wall mounted, Endurance load.",reviewer2
+F03,E5T2_100,correct,0,"Đúng 150 kHz và điều kiện giảm tần số khi second-stage current limit được kích hoạt.",reviewer2
+F04,E5T2_086,correct,0,"Đúng mã linh kiện 67148790.",reviewer2
+F05,E5T2_096,partial,0,"Phần trả lời bị lỗi ký tự Unicode và bị cắt; chỉ nhận diện được 2.5, thiếu thời gian bổ sung 0–32 ms.",reviewer2
+F06,E5T2_095,correct,0,"Đầy đủ: không được cung cấp; cần thêm nguồn I/O khi lấy nguồn từ NX bus, tối đa 4 A.",reviewer2
+F07,E5T2_047,correct,0,"Đúng mã 50WQ05.",reviewer2
+F08,E5T2_056,correct,0,"Đúng tọa độ Z tại Pos1 là 1102 mm.",reviewer2
+F09,E5T2_001,correct,0,"Đúng ±1940 N.",reviewer2
+F10,E5T2_097,correct,0,"Đúng 16 output points, PNP transistor và load short-circuit protection.",reviewer2
+F11,E5T2_091,correct,0,"Đúng kiểu lắp và điều kiện chỉ sử dụng với DSBC-...-D3.",reviewer2
+F12,E5T2_016,correct,0,"Đúng XC = 235.8 mm cho SNCS Ø50 mm dưới DSBC-...-C.",reviewer2
+F13,E5T2_016,correct,0,"Đúng XC = 235.8 mm cho SNCS Ø50 mm dưới DSBC-...-C.",reviewer2
+F14,E5T2_069,wrong,1,"173.8 mm đúng cho DSBC-...; 240.8 mm thuộc biến thể DSBC-...-C, bị gán thêm ngoài đối tượng được hỏi.",reviewer2
+F15,E5T2_097,correct,0,"Đúng 16 points, PNP transistor và load short-circuit protection.",reviewer2
+F16,E5T2_068,correct,0,"Đúng SA = 187 mm cho DSBC-...-C, piston diameter 32 mm.",reviewer2
+F17,E5T2_051,correct,0,"Đúng ±1210 N cho Force xy, Wall mounted.",reviewer2
+F18,E5T2_011,correct,0,"Đúng vật liệu High-alloy stainless steel.",reviewer2
+F19,E5T2_010,wrong,1,"0.4 J và 0.1 J với DAMT đúng; giá trị bổ sung 0.41 J là sai.",reviewer2
+F20,E5T2_001,correct,0,"Đúng ±1940 N cho Wall mounted, Max. load (emergency stop).",reviewer2
+F21,E5T2_088,correct,0,"Đúng các hạn chế: không dùng E1; chỉ end cap với E2; chỉ bearing cap với E3.",reviewer2
+F22,E5T2_069,wrong,1,"173.8 mm đúng cho DSBC-...; 240.8 mm thuộc biến thể DSBC-...-C, bị gán thêm ngoài đối tượng được hỏi.",reviewer2
+F23,E5T2_095,partial,0,"Thiếu giới hạn dòng tối đa 4 A của additional I/O power supply unit.",reviewer2
+F24,E5T2_068,correct,0,"Đúng SA = 187 mm cho DSBC-...-C, piston diameter 32 mm.",reviewer2
+F25,E5T2_088,correct,0,"Đúng đầy đủ các hạn chế lắp đặt với E1, E2 và E3.",reviewer2
+F26,E5T2_092,correct,0,"Đúng 4 m khi dùng E39-R1S và 100 mm là khoảng cách tối thiểu giữa sensor và reflector.",reviewer2
+F27,E5T2_012,correct,0,"Đúng A1 max. = 70 mm cho đường kính 50 mm.",reviewer2
+F28,E5T2_010,correct,0,"Đúng 0.4 J và 0.1 J khi kết hợp trunnion mounting kit DAMT.",reviewer2
+F29,E5T2_100,correct,0,"Đúng 150 kHz và điều kiện giảm tần số khi second-stage current limit được kích hoạt do quá tải.",reviewer2
+F30,E5T2_047,wrong,2,"50WQ05 đúng; SB550 và 50SQ080 thuộc cột THROUGH-HOLE, không phải SURFACE-MOUNT.",reviewer2
+F31,E5T2_033,correct,0,"Đúng chu kỳ 4,000–8,000 μs với bước 250 μs.",reviewer2

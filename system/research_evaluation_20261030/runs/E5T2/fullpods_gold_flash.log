@@ -1,0 +1,26 @@
+gemini-3.5-flash: 75 calls (0 done)
+generated ok 75 / 75
+grading 75 unique answers (0 cached)
+  graded 20/75
+  graded 40/75
+  graded 60/75
+  graded 75/75
+{
+  "model": "gemini-3.5-flash",
+  "n": 75,
+  "missing": [],
+  "acc": {
+    "C": 0.8,
+    "D_old": 0.7733333333333333,
+    "D_full": 0.76
+  },
+  "mean_tokens": {
+    "C": 789.88,
+    "D_old": 856.6533333333333,
+    "D_full": 864.7466666666667
+  },
+  "D_full vs E5-C": "0/3 p=0.2500",
+  "D_full vs E5-D": "2/3 p=1.0000",
+  "D_full vs E5-B": "5/3 p=0.7266",
+  "D_full vs E5-A": "2/4 p=0.6875"
+}

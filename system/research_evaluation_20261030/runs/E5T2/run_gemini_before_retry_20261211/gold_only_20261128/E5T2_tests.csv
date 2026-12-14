@@ -1,0 +1,19 @@
+mode,subset,n,comparison,d_correct,base_correct,d_only,base_only,p,primary,p_holm
+gold,all,75,E5-D vs E5-C,56,59,0,3,0.25,True,0.25
+gold,all,75,E5-D vs E5-B,56,48,10,2,0.0386,True,0.0772
+gold,all,75,E5-D vs E5-A,56,51,6,1,0.125,False,
+gold,no_extraction_failed,65,E5-D vs E5-C,56,59,0,3,0.25,False,
+gold,no_extraction_failed,65,E5-D vs E5-B,56,48,10,2,0.0386,False,
+gold,no_extraction_failed,65,E5-D vs E5-A,56,51,6,1,0.125,False,
+gold,stratum=MLH,32,E5-D vs E5-C,23,23,0,0,1.0,False,
+gold,stratum=MLH,32,E5-D vs E5-B,23,19,4,0,0.125,False,
+gold,stratum=MLH,32,E5-D vs E5-A,23,20,3,0,0.25,False,
+gold,stratum=FN,24,E5-D vs E5-C,18,20,0,2,0.5,False,
+gold,stratum=FN,24,E5-D vs E5-B,18,16,4,2,0.6875,False,
+gold,stratum=FN,24,E5-D vs E5-A,18,17,2,1,1.0,False,
+gold,stratum=MC,14,E5-D vs E5-C,11,11,0,0,1.0,False,
+gold,stratum=MC,14,E5-D vs E5-B,11,9,2,0,0.5,False,
+gold,stratum=MC,14,E5-D vs E5-A,11,11,0,0,1.0,False,
+gold,stratum=heading_scope,5,E5-D vs E5-C,4,5,0,1,1.0,False,
+gold,stratum=heading_scope,5,E5-D vs E5-B,4,4,0,0,1.0,False,
+gold,stratum=heading_scope,5,E5-D vs E5-A,4,3,1,0,1.0,False,

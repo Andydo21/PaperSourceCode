@@ -1,0 +1,17 @@
+evidence_mode,subgroup,config_id,method,n,n_graded,strict_accuracy,acc_ci95_low,acc_ci95_high,alr_q_share,required_evidence_recall,citation_faithfulness,mean_prompt_tokens,mean_latency_ms
+gold,all,E5-A,Flat Text,75,75,0.3733,0.2667,0.48,0.0133,1.0,,661.5,10646.6
+gold,all,E5-B,Flat Header-path,75,75,0.3467,0.24,0.4533,0.0267,1.0,,845.2,11743.9
+gold,all,E5-C,Markdown Table + Breadcrumb,75,75,0.4267,0.32,0.5333,0.0267,1.0,,775.0,13297.8
+gold,all,E5-D,Full Hierarchical Evidence Pods,75,75,0.4667,0.36,0.5733,0.0133,1.0,,836.7,17297.6
+gold,merged_cells,E5-A,Flat Text,14,14,0.5,0.2143,0.7143,0.0,1.0,,764.5,9827.0
+gold,merged_cells,E5-B,Flat Header-path,14,14,0.5,0.2143,0.7143,0.0714,1.0,,1135.8,15328.5
+gold,merged_cells,E5-C,Markdown Table + Breadcrumb,14,14,0.7143,0.5,0.9286,0.1429,1.0,,878.0,11672.8
+gold,merged_cells,E5-D,Full Hierarchical Evidence Pods,14,14,0.7143,0.5,0.9286,0.0,1.0,,971.9,18830.5
+gold,multi_level_headers,E5-A,Flat Text,32,32,0.4375,0.25,0.5938,0.0,1.0,,687.0,13530.3
+gold,multi_level_headers,E5-B,Flat Header-path,32,32,0.3438,0.1875,0.5,0.0,1.0,,873.9,13215.2
+gold,multi_level_headers,E5-C,Markdown Table + Breadcrumb,32,32,0.4062,0.2188,0.5938,0.0,1.0,,800.3,17836.2
+gold,multi_level_headers,E5-D,Full Hierarchical Evidence Pods,32,32,0.5312,0.3438,0.7188,0.0,1.0,,852.2,24178.9
+gold,footnotes,E5-A,Flat Text,24,24,0.1667,0.0417,0.3333,0.0417,1.0,,653.2,8376.8
+gold,footnotes,E5-B,Flat Header-path,24,24,0.1667,0.0417,0.3333,0.0417,1.0,,752.5,9147.3
+gold,footnotes,E5-C,Markdown Table + Breadcrumb,24,24,0.2083,0.0417,0.375,0.0,1.0,,774.0,9903.3
+gold,footnotes,E5-D,Full Hierarchical Evidence Pods,24,24,0.1667,0.0417,0.3333,0.0417,1.0,,844.8,9849.1

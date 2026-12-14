@@ -1,0 +1,246 @@
+{
+ "lewis2020rag": {
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive {NLP} Tasks",
+  "venue": "Advances in Neural Information Processing Systems"
+ },
+ "mathew2021docvqa": {
+  "title": "{DocVQA}: A Dataset for {VQA} on Document Images",
+  "venue": "Proc. IEEE/CVF Winter Conference on Applications of Computer",
+  "crossref_doi": "10.1109/wacv48630.2021.00225",
+  "crossref_title": "DocVQA: A Dataset for VQA on Document Images"
+ },
+ "faysse2025colpali": {
+  "title": "{ColPali}: Efficient Document Retrieval with Vision Language Models",
+  "venue": "International Conference on Learning Representations (ICLR)"
+ },
+ "huang2022layoutlmv3": {
+  "title": "{LayoutLMv3}: Pre-training for Document {AI} with Unified Text and Image Masking",
+  "venue": "Proc. 30th ACM International Conference on Multimedia",
+  "crossref_doi": "10.1145/3503161.3548112",
+  "crossref_title": "LayoutLMv3: Pre-training for Document AI with Unified Text and Image Masking"
+ },
+ "paruchuri2026surya2": {
+  "title": "Surya 2: {OCR}, Layout Analysis and Reading Order",
+  "venue": ""
+ },
+ "smock2022pubtables": {
+  "title": "{PubTables-1M}: Towards Comprehensive Table Extraction from Unstructured Documents",
+  "venue": "Proc. IEEE/CVF Conference on Computer Vision and Pattern Rec",
+  "crossref_doi": "10.1109/cvpr52688.2022.00459",
+  "crossref_title": "PubTables-1M: Towards comprehensive table extraction from unstructured documents"
+ },
+ "zaratiana2024gliner": {
+  "title": "{GLiNER}: Generalist Model for Named Entity Recognition using Bidirectional Transformer",
+  "venue": "Proc. 2024 Conference of the North American Chapter of the A",
+  "crossref_doi": "10.18653/v1/2024.naacl-long.300",
+  "crossref_title": "GLiNER: Generalist Model for Named Entity Recognition using Bidirectional Transformer"
+ },
+ "knowledgator2025relex": {
+  "title": "{GLiNER-RelEx} multi v1.0 (\\texttt{knowledgator/gliner-relex-multi-v1.0})",
+  "venue": ""
+ },
+ "zaratiana2025gliner2": {
+  "title": "{GLiNER2}: An Efficient Multi-Task Information Extraction System with Schema-Driven Interface",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2507.18546",
+  "arxiv_resolves": true
+ },
+ "chen2024bgem3": {
+  "title": "{BGE M3-Embedding}: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2402.03216",
+  "arxiv_resolves": true
+ },
+ "cormack2009rrf": {
+  "title": "Reciprocal Rank Fusion Outperforms {Condorcet} and Individual Rank Learning Methods",
+  "venue": "Proc. 32nd International ACM SIGIR Conference on Research an",
+  "crossref_doi": "10.1145/1571941.1572114",
+  "crossref_title": "Reciprocal rank fusion outperforms condorcet and individual rank learning methods"
+ },
+ "robertson2009bm25": {
+  "title": "The Probabilistic Relevance Framework: {BM25} and Beyond",
+  "venue": "Foundations and Trends in Information Retrieval",
+  "crossref_doi": "10.1561/1500000019",
+  "crossref_title": "The Probabilistic Relevance Framework: BM25 and Beyond"
+ },
+ "bai2025qwen25vl": {
+  "title": "{Qwen2.5-VL} Technical Report",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2502.13923",
+  "arxiv_resolves": true
+ },
+ "kwon2023vllm": {
+  "title": "Efficient Memory Management for Large Language Model Serving with {PagedAttention}",
+  "venue": "Proc. 29th Symposium on Operating Systems Principles (SOSP)",
+  "crossref_doi": "10.1145/3600006.3613165",
+  "crossref_title": "Efficient Memory Management for Large Language Model Serving with PagedAttention"
+ },
+ "edge2024graphrag": {
+  "title": "From Local to Global: A Graph {RAG} Approach to Query-Focused Summarization",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2404.16130",
+  "arxiv_resolves": true
+ },
+ "liu2024lost": {
+  "title": "Lost in the Middle: How Language Models Use Long Contexts",
+  "venue": "Transactions of the Association for Computational Linguistic",
+  "crossref_doi": "10.1162/tacl_a_00638",
+  "crossref_title": "Lost in the Middle: How Language Models Use Long Contexts"
+ },
+ "sui2024table": {
+  "title": "Table Meets {LLM}: Can Large Language Models Understand Structured Table Data? {A} Benchmark and Empirical Study",
+  "venue": "Proc. 17th ACM International Conference on Web Search and Da",
+  "crossref_doi": "10.1145/3616855.3635752",
+  "crossref_title": "Table Meets LLM: Can Large Language Models Understand Structured Table Data? A Benchmark and Empirical Study"
+ },
+ "zhou2023leasttomost": {
+  "title": "Least-to-Most Prompting Enables Complex Reasoning in Large Language Models",
+  "venue": "International Conference on Learning Representations (ICLR)"
+ },
+ "sarthi2024raptor": {
+  "title": "{RAPTOR}: Recursive Abstractive Processing for Tree-Organized Retrieval",
+  "venue": "International Conference on Learning Representations (ICLR)"
+ },
+ "saadfalcon2023pdftriage": {
+  "title": "{PDFTriage}: Question Answering over Long, Structured Documents",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2309.08872",
+  "arxiv_resolves": true
+ },
+ "carbonell1998mmr": {
+  "title": "The Use of {MMR}, Diversity-Based Reranking for Reordering Documents and Producing Summaries",
+  "venue": "Proc. 21st Annual International ACM SIGIR Conference on Rese",
+  "crossref_doi": "10.1145/3130348.3130369",
+  "crossref_title": "The Use of MMR, Diversity-Based Reranking for Reordering Documents and Producing Summaries"
+ },
+ "ma2024mmlongbenchdoc": {
+  "title": "{MMLongBench-Doc}: Benchmarking Long-context Document Understanding with Visualizations",
+  "venue": "Advances in Neural Information Processing Systems (NeurIPS)"
+ },
+ "do2027iniscom": {
+  "title": "Hierarchical Evidence Pods: Structure-Preserving Hybrid Retrieval and Graph-Grounded Question Answering over Technical Documents",
+  "venue": "Industrial Networks and Intelligent Systems (INISCOM 2027)"
+ },
+ "xu2026scifigalign": {
+  "title": "{SciFigAlign}: Scoring Scientific Figures by Fine-tuned Alignment of Visuals with Manuscript Evidence",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2607.27066",
+  "arxiv_resolves": true
+ },
+ "basch2026reground": {
+  "title": "{ReGround}: Grounding Reviewer Comments in Multimodal Evidence",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2609.11460",
+  "arxiv_resolves": true
+ },
+ "wang2026tabletale": {
+  "title": "{TableTale}: Reviving the Narrative Interplay Between Data Tables and Text in Scientific Papers",
+  "venue": "Proc. CHI Conference on Human Factors in Computing Systems (",
+  "crossref_doi": "10.1145/3772318.3791534",
+  "crossref_title": "TableTale: Reviving the Narrative Interplay Between Data Tables and Text in Scientific Papers"
+ },
+ "li2022deixis": {
+  "title": "End-to-End Neural Discourse Deixis Resolution in Dialogue",
+  "venue": "Proc. 2022 Conference on Empirical Methods in Natural Langua",
+  "crossref_doi": "10.18653/v1/2022.emnlp-main.778",
+  "crossref_title": "End-to-End Neural Discourse Deixis Resolution in Dialogue"
+ },
+ "chen2024tablerag": {
+  "title": "{TableRAG}: Million-Token Table Understanding with Language Models",
+  "venue": "Advances in Neural Information Processing Systems (NeurIPS)"
+ },
+ "gutierrez2024hipporag": {
+  "title": "{HippoRAG}: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+  "venue": "Advances in Neural Information Processing Systems (NeurIPS)"
+ },
+ "guo2024lightrag": {
+  "title": "{LightRAG}: Simple and Fast Retrieval-Augmented Generation",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2410.05779",
+  "arxiv_resolves": true
+ },
+ "peng2024graphragsurvey": {
+  "title": "Graph Retrieval-Augmented Generation: A Survey",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2408.08921",
+  "arxiv_resolves": true
+ },
+ "cho2024m3docrag": {
+  "title": "{M3DocRAG}: Multi-modal Retrieval is What You Need for Multi-page Multi-document Understanding",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2411.04952",
+  "arxiv_resolves": true
+ },
+ "yu2025visrag": {
+  "title": "{VisRAG}: Vision-based Retrieval-augmented Generation on Multi-modality Documents",
+  "venue": "International Conference on Learning Representations (ICLR)"
+ },
+ "jimeno2024chunking": {
+  "title": "Financial Report Chunking for Effective Retrieval Augmented Generation",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2402.05131",
+  "arxiv_resolves": true
+ },
+ "wang2024chainoftable": {
+  "title": "Chain-of-Table: Evolving Tables in the Reasoning Chain for Table Understanding",
+  "venue": "International Conference on Learning Representations (ICLR)"
+ },
+ "zheng2023judge": {
+  "title": "Judging {LLM}-as-a-Judge with {MT-Bench} and {Chatbot Arena}",
+  "venue": "Advances in Neural Information Processing Systems (NeurIPS),"
+ },
+ "panickssery2024selfpref": {
+  "title": "{LLM} Evaluators Recognize and Favor Their Own Generations",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2404.13076",
+  "arxiv_resolves": true
+ },
+ "auer2024docling": {
+  "title": "Docling Technical Report",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2408.09869",
+  "arxiv_resolves": true
+ },
+ "es2024ragas": {
+  "title": "{RAGAs}: Automated Evaluation of Retrieval Augmented Generation",
+  "venue": "Proceedings of the 18th Conference of the European Chapter o",
+  "crossref_doi": "10.18653/v1/2024.eacl-demo.16",
+  "crossref_title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation"
+ },
+ "zhang2025mixrag": {
+  "title": "Mixture-of-{RAG}: Integrating Text and Tables with Large Language Models",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2504.09554",
+  "arxiv_resolves": true
+ },
+ "si2025tabrag": {
+  "title": "{TabRAG}: Improving Tabular Document Question Answering for Retrieval Augmented Generation via Structured Representations",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2511.06582",
+  "arxiv_resolves": true
+ },
+ "zou2025trag": {
+  "title": "{RAG} over Tables: Hierarchical Memory Index, Multi-Stage Retrieval, and Benchmarking",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2504.01346",
+  "arxiv_resolves": true
+ },
+ "gao2025mmragsurvey": {
+  "title": "Scaling Beyond Context: A Survey of Multimodal Retrieval-Augmented Generation for Document Understanding",
+  "venue": "",
+  "arxiv_doi": "10.48550/arXiv.2510.15253",
+  "arxiv_resolves": true
+ },
+ "xu2023recomp": {
+  "title": "{RECOMP}: Improving Retrieval-Augmented {LMs} with Compression and Selective Augmentation",
+  "venue": "arXiv preprint arXiv:2310.04408",
+  "arxiv_doi": "10.48550/arXiv.2310.04408",
+  "arxiv_resolves": true
+ },
+ "jiang2024longllmlingua": {
+  "title": "{LongLLMLingua}: Accelerating and Enhancing {LLMs} in Long Context Scenarios via Prompt Compression",
+  "venue": "Proceedings of the 62nd Annual Meeting of the Association fo",
+  "crossref_doi": "10.18653/v1/2024.acl-long.91",
+  "crossref_title": "LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression"
+ }
+}

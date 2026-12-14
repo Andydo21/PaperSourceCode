@@ -1,0 +1,55 @@
+{
+  "gemini-3.5-flash-lite / flash_lite_grader": {
+    "D": 0.6667,
+    "C": 0.5467,
+    "D_only": 10,
+    "C_only": 1,
+    "p": 0.0117
+  },
+  "gemini-3.5-flash-lite / claude": {
+    "D": 0.6933,
+    "C": 0.5733,
+    "D_only": 10,
+    "C_only": 1,
+    "p": 0.0117
+  },
+  "gemini-3.5-flash-lite / claude_with_human_override": {
+    "D": 0.68,
+    "C": 0.5733,
+    "D_only": 9,
+    "C_only": 1,
+    "p": 0.0215
+  },
+  "gemini-3.5-flash / flash_lite_grader": {
+    "D": 0.64,
+    "C": 0.6,
+    "D_only": 5,
+    "C_only": 2,
+    "p": 0.4531
+  },
+  "gemini-3.5-flash / claude": {
+    "D": 0.7067,
+    "C": 0.6133,
+    "D_only": 7,
+    "C_only": 0,
+    "p": 0.0156
+  },
+  "gemini-3.5-flash / claude_with_human_override": {
+    "D": 0.6933,
+    "C": 0.6,
+    "D_only": 7,
+    "C_only": 0,
+    "p": 0.0156
+  },
+  "agreement_flashlite_vs_claude": {
+    "exact": 0.937,
+    "correct_vs_not": 0.947,
+    "n": 300,
+    "claude_labels": {
+      "correct": 194,
+      "no_answer": 56,
+      "partial": 36,
+      "wrong": 14
+    }
+  }
+}

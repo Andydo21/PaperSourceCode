@@ -1,0 +1,86 @@
+{
+ "gold:E5_022:E5-C": {
+  "cause": "generator",
+  "reason": "The text table is intact (Precision row: +-5.0 N / +-0.2 Nm, matching the image) but the model read the Force column instead of the Torque column."
+ },
+ "gold:E5_031:E5-C": {
+  "cause": "generator",
+  "reason": "The legend text '● standard' is correct and matches the image; the model returned the word 'standard' instead of the symbol."
+ },
+ "retrieved:E5_022:E5-C": {
+  "cause": "generator",
+  "reason": "Evidence was fully retrieved (recall 1.0) with a clean table, but the model picked the Force precision instead of Torque."
+ },
+ "gold:E5_042:E5-C": {
+  "cause": "table_structure",
+  "reason": "The OCR row of the SR-6iA table is misaligned with garbled Arabic-like headers, so 650 vs the J3 '210 mm' cell cannot be tied to the Reach header (image shows Reach=650)."
+ },
+ "gold:E5_043:E5-C": {
+  "cause": "table_structure",
+  "reason": "OCR merged mechanical weight and J1 range into '30 ±148' and the header is garbled, so the model could not separate 30 kg from the J1 value (image shows 30 and ±148 as separate columns)."
+ },
+ "gold:E5_022:E5-D": {
+  "cause": "generator",
+  "reason": "The text table is intact (Precision row: +-5.0 N / +-0.2 Nm, matching the image) but the model read the Force column instead of the Torque column."
+ },
+ "gold:E5_031:E5-D": {
+  "cause": "generator",
+  "reason": "The legend text '● standard' is correct and matches the image; the model returned the word 'standard' instead of the symbol."
+ },
+ "retrieved:E5_022:E5-D": {
+  "cause": "generator",
+  "reason": "Evidence was fully retrieved (recall 1.0) with a clean table, but the model picked the Force precision instead of Torque."
+ },
+ "gold:E5_042:E5-D": {
+  "cause": "table_structure",
+  "reason": "The OCR row of the SR-6iA table is misaligned with garbled Arabic-like headers, so 650 vs the J3 '210 mm' cell cannot be tied to the Reach header (image shows Reach=650)."
+ },
+ "gold:E5_043:E5-D": {
+  "cause": "table_structure",
+  "reason": "OCR merged mechanical weight and J1 range into '30 ±148' and the header is garbled, so the model could not separate 30 kg from the J1 value (image shows 30 and ±148 as separate columns)."
+ },
+ "retrieved:E5_031:E5-C": {
+  "cause": "generator",
+  "reason": "Evidence with the '● standard' legend was given (recall 1.0) but the model answered with a legend word/footnote instead of the symbol."
+ },
+ "retrieved:E5_043:E5-C": {
+  "cause": "retrieval",
+  "reason": "Required evidence recall was 0.0 so the weight cell was not given to the model, which correctly said it was not stated."
+ },
+ "retrieved:E5_044:E5-C": {
+  "cause": "retrieval",
+  "reason": "Required evidence recall was 0.0 so the J1 motion-range cell was not given to the model."
+ },
+ "retrieved:E5_031:E5-D": {
+  "cause": "generator",
+  "reason": "Evidence with the '● standard' legend was given (recall 1.0) but the model answered with a legend word/footnote instead of the symbol."
+ },
+ "retrieved:E5_043:E5-D": {
+  "cause": "retrieval",
+  "reason": "Required evidence recall was 0.0 so the weight cell was not given to the model, which correctly said it was not stated."
+ },
+ "retrieved:E5_044:E5-D": {
+  "cause": "retrieval",
+  "reason": "Required evidence recall was 0.0 so the J1 motion-range cell was not given to the model."
+ },
+ "gold:E5_041:E5-C": {
+  "cause": "table_structure",
+  "reason": "Merged, garbled SR-6iA header/rows lose the column alignment so the Max load header (6) is not tied to its value; the model produced 5 kg (image shows 6)."
+ },
+ "gold:E5_041:E5-D": {
+  "cause": "table_structure",
+  "reason": "Garbled multi-level header lets the model take 650 (Reach) as Max load capacity; the image shows load 6 in the column after Type."
+ },
+ "gold:E5_044:E5-C": {
+  "cause": "table_structure",
+  "reason": "OCR merged '30 ±148' in one cell, so the model reported '30 ±148' for J1 motion range instead of the ±148 shown in the image."
+ },
+ "gold:E5_044:E5-D": {
+  "cause": "table_structure",
+  "reason": "OCR misaligned the J1-J6 columns (±7¢ from the J4 ±720 cell), so the model tied ±7 to J1 instead of ±148."
+ },
+ "gold:E5_057:E5-C": {
+  "cause": "generator",
+  "reason": "Text correctly gives 'Class 5 at ≤ 40%*' as on the image, but the model answered only 'Class 5', dropping the condition."
+ }
+}

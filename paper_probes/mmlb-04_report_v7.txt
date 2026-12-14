@@ -1,0 +1,22 @@
+== MMLB-04 run 251: 41 pages, 460 chunks (11.2/page)
+   layout types: {'page_footer': 152, 'paragraph': 112, 'figure_caption': 60, 'title': 59, 'figure': 47, 'list_group': 13, 'table': 11, 'page_header': 6}
+   tables: 11 {'cell_aware': 9, 'unresolved': 2}
+     p12 cell_aware rows=5 cols=7 merged=2 | Scures / Western How to send res Elevenes Pales Arg Soulon Duration 024124 56.7.2.0 3,5,3,
+     p14 cell_aware rows=7 cols=7 merged=6 | Deviled Category? Acquisition Sceliodis Hero Users Boyling Rats Artiglotti Durellon 10.14.
+     p16 cell_aware rows=9 cols=3 merged=0 | Direct 62.67% Organic Search 40.129% Referral 18.49% Pald Search 5.34.96 Social Network 0.
+     p18 unresolved rows=0 cols=0 merged=0 | 
+     p19 cell_aware rows=6 cols=4 merged=0 | Top Level Page A A series of three starting from the first point of the page is a series o
+     p20 cell_aware rows=1 cols=2 merged=0 | /2014/11/24/blogpost288
+     p21 cell_aware rows=5 cols=4 merged=0 | URLs monitored Crawl Indexed JS Let Googlebot decide 38,500 FUTV Let Googlebot decide 37,0
+     p23 cell_aware rows=8 cols=5 merged=8 | Eilemente Description Silvermedpatril [image] LALIS mote When we tested a sample of the UR
+     p24 cell_aware rows=22 cols=6 merged=0 | Sample Main P Participation in the Project Objects HTNL 47,025 61,754 진조 3, 3, 7, 3 Serial
+     p25 cell_aware rows=7 cols=5 merged=0 | DataType Source Letters Items with Errors Markup: schema.org 135,747 72,441 133,213 Articl
+     p26 unresolved rows=0 cols=0 merged=0 | 
+   heading nodes: 433 | e.g. ['Mastering Strategic SEO Audits', 'figure', 'Sesions', '5,000', '2.5.0', 'digitalsummit PHOENIX']
+   failed OCR regions: 0
+
+== reference links: 0 (status complete) by method {}
+   auto-checked right 0, wrong 0; to read 0
+
+== coverage of numbered Table/Fig mentions whose caption exists: 0/0
+   captions found: []

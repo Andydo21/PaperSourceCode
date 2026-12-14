@@ -1,0 +1,355 @@
+{
+ "definition": "Question strata for the E1 format ablation, fixed from the gold evidence before any run.\n\nG3 hierarchical table: a gold table with a body cell spanning rows or columns, or two or more header rows.\nG2 simple table: a gold table without that. G1 text: no gold table. Flags come from the question categories.",
+ "frozen_sha256": {
+  "gold_questions.jsonl": "ee1e31017824cc70f2623ea1bf7593567b30aa54f130111a130f1c8243b4f36e",
+  "evidence.jsonl": "8e24c8948f877540ab4a5728257427dc6d5170fedc63083a5283fb82eb3d0122"
+ },
+ "questions": {
+  "P001": {
+   "stratum": "G1",
+   "flags": [],
+   "reason": "no gold table"
+  },
+  "P002": {
+   "stratum": "G1",
+   "flags": [],
+   "reason": "no gold table"
+  },
+  "P003": {
+   "stratum": "G1",
+   "flags": [],
+   "reason": "no gold table"
+  },
+  "P004": {
+   "stratum": "G3",
+   "flags": [
+    "condition"
+   ],
+   "reason": "a3:v1000001:r1000024:block:1001558:1:0: row 1 col 1 rowspan=1 colspan=2"
+  },
+  "P005": {
+   "stratum": "G1",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "no gold table"
+  },
+  "P006": {
+   "stratum": "G3",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "a3:v1000001:r1000024:block:1001558:1:0: row 1 col 1 rowspan=1 colspan=2"
+  },
+  "P007": {
+   "stratum": "G1",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "no gold table"
+  },
+  "P008": {
+   "stratum": "G3",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "a3:v1000002:r1000035:block:1002158:1:0: 2 header rows"
+  },
+  "P009": {
+   "stratum": "G1",
+   "flags": [
+    "condition"
+   ],
+   "reason": "no gold table"
+  },
+  "P010": {
+   "stratum": "G1",
+   "flags": [
+    "multi_source"
+   ],
+   "reason": "no gold table"
+  },
+  "P011": {
+   "stratum": "G1",
+   "flags": [
+    "condition"
+   ],
+   "reason": "no gold table"
+  },
+  "P012": {
+   "stratum": "G3",
+   "flags": [],
+   "reason": "a3:v1000004:r1000037:block:1002404:1:0: 2 header rows"
+  },
+  "P013": {
+   "stratum": "G2",
+   "flags": [
+    "multi_source"
+   ],
+   "reason": "table without spans"
+  },
+  "P014": {
+   "stratum": "G3",
+   "flags": [
+    "condition"
+   ],
+   "reason": "a3:v1000005:r1000038:block:1002512:1:0: row 2 col 1 rowspan=3 colspan=1"
+  },
+  "P015": {
+   "stratum": "G3",
+   "flags": [
+    "condition"
+   ],
+   "reason": "a3:v1000005:r1000038:block:1002516:1:0: row 2 col 1 rowspan=2 colspan=1"
+  },
+  "P016": {
+   "stratum": "G3",
+   "flags": [
+    "condition"
+   ],
+   "reason": "a3:v1000006:r1000032:block:1002023:1:0: 2 header rows"
+  },
+  "P017": {
+   "stratum": "G3",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "a3:v1000006:r1000032:block:1002024:1:0: row 4 col 1 rowspan=2 colspan=1"
+  },
+  "P018": {
+   "stratum": "G1",
+   "flags": [
+    "condition"
+   ],
+   "reason": "no gold table"
+  },
+  "P019": {
+   "stratum": "G1",
+   "flags": [
+    "condition"
+   ],
+   "reason": "no gold table"
+  },
+  "P020": {
+   "stratum": "G1",
+   "flags": [
+    "condition"
+   ],
+   "reason": "no gold table"
+  },
+  "P021": {
+   "stratum": "G1",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "no gold table"
+  },
+  "P022": {
+   "stratum": "G1",
+   "flags": [],
+   "reason": "no gold table"
+  },
+  "P023": {
+   "stratum": "G1",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "no gold table"
+  },
+  "P024": {
+   "stratum": "G1",
+   "flags": [
+    "condition"
+   ],
+   "reason": "no gold table"
+  },
+  "P025": {
+   "stratum": "G1",
+   "flags": [
+    "condition"
+   ],
+   "reason": "no gold table"
+  },
+  "P026": {
+   "stratum": "G1",
+   "flags": [
+    "condition"
+   ],
+   "reason": "no gold table"
+  },
+  "P027": {
+   "stratum": "G1",
+   "flags": [
+    "condition"
+   ],
+   "reason": "no gold table"
+  },
+  "P028": {
+   "stratum": "G1",
+   "flags": [],
+   "reason": "no gold table"
+  },
+  "P029": {
+   "stratum": "G1",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "no gold table"
+  },
+  "P030": {
+   "stratum": "G1",
+   "flags": [
+    "multi_source"
+   ],
+   "reason": "no gold table"
+  },
+  "P031": {
+   "stratum": "G1",
+   "flags": [],
+   "reason": "no gold table"
+  },
+  "P032": {
+   "stratum": "G1",
+   "flags": [
+    "condition"
+   ],
+   "reason": "no gold table"
+  },
+  "P033": {
+   "stratum": "G1",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "no gold table"
+  },
+  "P034": {
+   "stratum": "G2",
+   "flags": [
+    "multi_source"
+   ],
+   "reason": "table without spans"
+  },
+  "P035": {
+   "stratum": "G1",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "no gold table"
+  },
+  "P036": {
+   "stratum": "G3",
+   "flags": [],
+   "reason": "a3:v1000015:r1000028:block:1001808:1:0: row 2 col 1 rowspan=1 colspan=2"
+  },
+  "P037": {
+   "stratum": "G3",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "a3:v1000015:r1000028:block:1001808:1:0: row 2 col 1 rowspan=1 colspan=2"
+  },
+  "P038": {
+   "stratum": "G1",
+   "flags": [
+    "condition"
+   ],
+   "reason": "no gold table"
+  },
+  "P039": {
+   "stratum": "G2",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "table without spans"
+  },
+  "P040": {
+   "stratum": "G3",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "a3:v1000016:r1000029:block:1001851:1:0: 2 header rows"
+  },
+  "P041": {
+   "stratum": "G1",
+   "flags": [
+    "condition"
+   ],
+   "reason": "no gold table"
+  },
+  "P042": {
+   "stratum": "G2",
+   "flags": [],
+   "reason": "table without spans"
+  },
+  "P043": {
+   "stratum": "G1",
+   "flags": [
+    "multi_source"
+   ],
+   "reason": "no gold table"
+  },
+  "P044": {
+   "stratum": "G3",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "a3:v1000017:r1000081:block:1003483:1:0: row 2 col 1 rowspan=1 colspan=2"
+  },
+  "P045": {
+   "stratum": "G1",
+   "flags": [],
+   "reason": "no gold table"
+  },
+  "P046": {
+   "stratum": "G1",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "no gold table"
+  },
+  "P047": {
+   "stratum": "G2",
+   "flags": [
+    "multi_source"
+   ],
+   "reason": "table without spans"
+  },
+  "P048": {
+   "stratum": "G2",
+   "flags": [
+    "multi_source"
+   ],
+   "reason": "table without spans"
+  },
+  "P049": {
+   "stratum": "G3",
+   "flags": [
+    "condition",
+    "multi_source"
+   ],
+   "reason": "a3:v1000015:r1000028:block:1001808:1:0: row 2 col 1 rowspan=1 colspan=2; a3:v1000017:r1000081:block:1003483:1:0: row 2 col 1 rowspan=1 colspan=2"
+  },
+  "P050": {
+   "stratum": "G2",
+   "flags": [
+    "multi_source"
+   ],
+   "reason": "table without spans"
+  }
+ }
+}

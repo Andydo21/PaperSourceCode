@@ -1,0 +1,136 @@
+SÓT EVAL-1000052 Figure 1: '(a) (b) Figure 1 I avout (a) and image (b) of the RI C filter'
+SÓT EVAL-1000059 Table 6: 'With Table 6 the experimental result \\kappa_m=1.65 (which is for a carbon-nanotube (CNT) large area '
+SÓT EVAL-1000123 Figure 2: 'After adjusting for age, intercranial volume, sex, education level, APOE4 allele status, and diagnos'
+SÓT EVAL-1000021 Table I: 'A room instance draws from a task pool of five skill categories crossed with three difficulty levels'
+SÓT EVAL-1000026 Table I: 'The submitted configuration is causal and single-pass (an additional tested configuration, reported '
+SÓT EVAL-1000047 Table I: 'Each view is upscaled 4 \\times by Real-HAT-GAN-SRx4 [1], a Hybrid Attention Transformer with six RHA'
+SÓT EVAL-1000047 Table I: 'Predictions of the modal string length (preferring 7, the French SIV format) are retained. For each '
+SÓT EVAL-1000050 Table II: 'Joint training on YT-ASL+H2S consistently outperforms both single-dataset settings. Increasing the f'
+SÓT EVAL-1000063 Fig. 2: 'SPIN-TORQUE vortex-based oscillators (STVOs) are nanoscale devices with high potential for applicati'
+SÓT EVAL-1000063 Fig. 2: 'with \\overline{\\Delta V} the rectified voltage, \\Delta R_{STVO} the device resistance variation, I_{'
+SÓT EVAL-1000068 Figure 2: 'The turbulent Lewis number is close to 1.0 close to the surface on Figure 2, and then increases with'
+SÓT EVAL-1000088 Table 1: '2. Human Exploration and Lunar Radio Telescope Sites: Table 1 lists candidate non-polar lunar farsid'
+SÓT EVAL-1000127 Figure 1: 'Sample-sample similarity networks are an emerging paradigm in modelling omics data [7]–[9]. Here, an'
+SÓT EVAL-1000185 Figure 1: 'PostgreSQL metadata store. Minions uses a PostgreSQL metadata store [3] to maintain all task- and ex'
+SÓT EVAL-1000186 Fig. 5: '(4) Detect. After the rounds complete, the trained global model is served to a consumer-side Android'
+SÓT EVAL-1000191 Table I: 'Comparison. Table I compares the number of MACs used per MCU and the memory required per MCU for the'
+SÓT EVAL-1000197 Fig. 1C: 'The general experimental outline involved simultaneously observing the skin with OCT while brushing '
+cạnh: 475 | chấm tự động đúng 436, sai 1 | cần đọc tay 38
+độ phủ Table/Fig: nối 334/351
+[CẦN ĐỌC] EVAL-1000052 'Figure 1' -> 'Figure 1 I avout (a)' (identifier)
+      NGUỒN: 'Figure 1 shows respectively the layout and a top view picture of the realized RLC filters. Different silver pa'
+      ĐÍCH : [figure_caption] '(a) (b) Figure 1 I avout (a) and image (b) of the RI C filter'
+[CẦN ĐỌC] EVAL-1000052 'Figure 5' -> 'Figure 5' (identifier)
+      NGUỒN: 'Many studies on temperature sensors have been reported in literature in the field of silicon electronics appli'
+      ĐÍCH : [figure_caption] '(a) (b) Figure 5. Sheet resistance variation versus temperature for PTC (a) and NTC (b) resistive inks'
+[CẦN ĐỌC] EVAL-1000048 'quantization index tables' -> 'Table 1' (described_similarity)
+      NGUỒN: 'As illustrated in Figure 3, each compressed cluster C_k is decoded independently by looking up its three dedic'
+      ĐÍCH : [figure_caption] 'Table 1: Performance: Encoding time and decoding FPS under different cluster settings (primitives 20K)'
+[CẦN ĐỌC] EVAL-1000059 'flat surface” tables (5 and 6' -> 'Table 5' (identifier)
+      NGUỒN: 'Desirability or well-defined flat-surface experiments In overall terms, it is clear that what needs to be done'
+      ĐÍCH : [figure_caption] 'Table 5: Ranges table for flat emitter surface.'
+[CẦN ĐỌC] EVAL-1000059 'flat surface” tables (5 and 6' -> 'Table 6' (identifier)
+      NGUỒN: 'Desirability or well-defined flat-surface experiments In overall terms, it is clear that what needs to be done'
+      ĐÍCH : [figure_caption] 'Table 6: Decision table for flat emitter surface.'
+[CẦN ĐỌC] EVAL-1000059 'decision table' -> 'Table 4' (described_similarity)
+      NGUỒN: 'Outcomes are some slight changes in the ranges in the decision table, but no change in the conclusion that the'
+      ĐÍCH : [figure_caption] 'Table 4: Decision table, using revised type-D values.'
+[CẦN ĐỌC] EVAL-1000059 'Decision table' -> 'Table 2' (described_similarity)
+      NGUỒN: 'Table 4: Decision table, using revised type-D values.'
+      ĐÍCH : [figure_caption] 'Table 2: Decision table, modified from ref. [3].'
+[CẦN ĐỌC] EVAL-1000123 'WMH volumes and Cognition' -> 'Table 2' (described_similarity)
+      NGUỒN: 'Table 3: WMH volumes and Cognition ADNI-WMH StackGen-Net-WMH ADNI-EF P=.01 P=.004 ADNI-MEM P=.016 P=.01 ADNI-L'
+      ĐÍCH : [table] 'Table 2: ADNI3 cohort demographics Head of the Council CN MCI N 193 73 Age (years) 72 (56-86) 72 (57-88) 72 (5'
+[CẦN ĐỌC] EVAL-1000024 'pooled table' -> 'TABLE I' (described_similarity)
+      NGUỒN: 'This estimator family extends the Bayesian shrinkage framework of pharmacovigilance signal detection [8], [9] '
+      ĐÍCH : [figure_caption] 'TABLE I HELD-OUT POISSON SCORE PER TEST EVENT ON THE MAUDE THROMBECTOMY FEDERATION (K=8, Z=5, 10 SEEDS, 95% BO'
+[CẦN ĐỌC] EVAL-1000037 'figure' -> 'Figure 2' (described_similarity)
+      NGUỒN: 'AI assistance was used for figure formatting and proofreading.'
+      ĐÍCH : [figure_caption] 'Figure 2: Example of defurnishing and virtually staging a room.'
+[CẦN ĐỌC] EVAL-1000039 'digital portrait' -> 'Fig. 2' (described_similarity)
+      NGUỒN: 'For each method, the digital portrait is used as the reference. Production sensitivity is measured as the chan'
+      ĐÍCH : [figure_caption] 'Fig. 2 Example physical print-and-scan variants of the same source portrait: (a) digital source, (b) toner, an'
+[CẦN ĐỌC] EVAL-1000057 'Tab. 1' -> 'Table 1' (identifier)
+      NGUỒN: 'the input 32 \\times 100 GHz signals into 4 groups of 8 \\times 400 GHz signals. Each group is de-multiplexed by'
+      ĐÍCH : [figure_caption] 'Table 1. Performance comparison of silicon ring based WDM filters.'
+[CẦN ĐỌC] EVAL-1000060 'Fig. 1' -> 'Fig.1' (identifier)
+      NGUỒN: 'The fundamental structure of a monolithic bidirectional HEMT is composed of the typical AlGaN/GaN layers of a '
+      ĐÍCH : [figure_caption] 'Fig.1. Structure of the proposed device with L_{gg} = 4 \\mu m.'
+[CẦN ĐỌC] EVAL-1000060 'Fig.1' -> 'Fig.1' (identifier)
+      NGUỒN: 'The device shown in Fig.1 was simulated for two gate-to-gate lengths, 4\\mum and 6\\mum in Silvaco TCAD. A 25nm '
+      ĐÍCH : [figure_caption] 'Fig.1. Structure of the proposed device with L_{gg} = 4 \\mu m.'
+[CẦN ĐỌC] EVAL-1000060 'Fig. 2' -> 'Fig.2' (identifier)
+      NGUỒN: 'The device shown in Fig.1 was simulated for two gate-to-gate lengths, 4\\mum and 6\\mum in Silvaco TCAD. A 25nm '
+      ĐÍCH : [figure_caption] 'Fig.2. Electric field profile along AlGaN cutline at the onset of breakdown, for V_{S2} > V_{S1} and L_{gg} = '
+[CẦN ĐỌC] EVAL-1000060 'Fig. 3' -> 'Fig.3' (identifier)
+      NGUỒN: 'For the gate-to-gate lengths of 4\\mum and 6\\mum the breakdown voltages of the MBDS were 675V and 915V respecti'
+      ĐÍCH : [figure_caption] 'Fig.3. Breakdown voltages for both MBDS and unidirectional switches.'
+[CẦN ĐỌC] EVAL-1000060 'Fig. 2' -> 'Fig.2' (identifier)
+      NGUỒN: 'For the gate-to-gate lengths of 4\\mum and 6\\mum the breakdown voltages of the MBDS were 675V and 915V respecti'
+      ĐÍCH : [figure_caption] 'Fig.2. Electric field profile along AlGaN cutline at the onset of breakdown, for V_{S2} > V_{S1} and L_{gg} = '
+[CẦN ĐỌC] EVAL-1000060 'Fig. 5' -> 'Fig.5' (identifier)
+      NGUỒN: 'If both the gates of the MBDS are on or off simultaneously, the device operates in bidirectional mode (Fig. 4)'
+      ĐÍCH : [figure_caption] 'Fig.5. Unidirectional mode IV curves for L_{gg} = 4 \\mu\\text{m}, V_{g2s2} = 0 and V_{g2s1} < 6\\text{V}'
+[CẦN ĐỌC] EVAL-1000060 'Fig. 4' -> 'Fig.4' (identifier)
+      NGUỒN: 'If both the gates of the MBDS are on or off simultaneously, the device operates in bidirectional mode (Fig. 4)'
+      ĐÍCH : [figure_caption] 'Fig.4. Bidirectional IV curves, for L_{\\sigma\\sigma} = 4 \\mu\\text{m}, V_{\\sigma 1 s 1} = V_{\\sigma 2 s 2}.'
+[CẦN ĐỌC] EVAL-1000060 'Fig. 6' -> 'Fig.6' (identifier)
+      NGUỒN: 'The off-state capacitance of the output node (S2) is plotted against the applied terminal voltage in Fig. 6. C'
+      ĐÍCH : [figure_caption] 'Fig.6. Output Capacitance for both MBDS and unidirectional switches.'
+[CẦN ĐỌC] EVAL-1000066 'Tab I' -> 'TABLE I' (identifier)
+      NGUỒN: 'The quantitative results are presented in Tab I. As shown, our method outperforms the deterministic baseline S'
+      ĐÍCH : [figure_caption] 'TABLE I EVALUATION OF DOWNSCALING METHODS ON PRISM DATASET'
+[CẦN ĐỌC] EVAL-1000068 'Figures 1' -> 'Figure 1' (identifier)
+      NGUỒN: 'Figures 1 show that average yearly Lewis turbulent numbers computed with the the eddy-correlation method are s'
+      ĐÍCH : [figure_caption] 'Figure 1: The boxplots for the Lewis number L_{ts} = K_s/K_w in terms of the GMT hours. Top: the Météopole-Flu'
+[CẦN ĐỌC] EVAL-1000071 'Figs.2 and 3' -> 'Figure 2' (identifier)
+      NGUỒN: 'and r_* = r_r \\times \\exp(1) \\approx 10.4 \\text{ g kg}^{-1} (see Figs.2 and 3).'
+      ĐÍCH : [figure_caption] 'Figure 2: Same as Fig.1, but with r_v plotted against the quantity \\exp[(\\Lambda_r - \\Lambda_s)/\\gamma]. Two l'
+[CẦN ĐỌC] EVAL-1000071 'Figs.2 and 3' -> 'Figure 3' (identifier)
+      NGUỒN: 'and r_* = r_r \\times \\exp(1) \\approx 10.4 \\text{ g kg}^{-1} (see Figs.2 and 3).'
+      ĐÍCH : [figure_caption] 'Figure 3: Same as Fig.1, but with r_v plotted against the quantity \\Lambda_s. The two thin black lines corresp'
+[CẦN ĐỌC] EVAL-1000079 'tabella di Word' -> '5.24' (described_similarity)
+      NGUỒN: "Si punta il Sole e poi si blocca l'inseguimento motorizzato del telescopio, il moto in ascensione retta ovvero"
+      ĐÍCH : [table] 'Intertempi [s] Transiti su righe parallele [s] 4.3 0.3 4.6 0.27 4.87 0.37 5.24 0.25 5.49 0.32 5.81 | 0.31 | 6.'
+[CẦN ĐỌC] EVAL-1000079 'tabella precedente' -> '5.24' (described_similarity)
+      NGUỒN: 'La massima risoluzione di questo metodo è quella del singolo fotogramma[0.0166 s]. Campionando nello stesso vi'
+      ĐÍCH : [table] 'Intertempi [s] Transiti su righe parallele [s] 4.3 0.3 4.6 0.27 4.87 0.37 5.24 0.25 5.49 0.32 5.81 | 0.31 | 6.'
+[TỰ ĐỘNG: SAI] EVAL-1000097 'Figure 1 parts 2 & 3' -> 'Fig. 3' (identifier)
+      NGUỒN: 'Considering Figure 1 parts 2 & 3, we can see that the registered pseudo-PET images have gained anatomical info'
+      ĐÍCH : [figure_caption] 'Fig. 3: One transverse brain slice reconstructed with different variants of our methodology, with baseline ima'
+[CẦN ĐỌC] EVAL-1000099 'figs. 1(b,c)' -> 'Fig. 1' (identifier)
+      NGUỒN: 'PSNR and SSIM performance for all the denoisers is listed in Table I. It is evident that all the denoisers (ex'
+      ĐÍCH : [figure_caption] 'Fig. 1. (a) CCT189 low contrast body phantom for measuring the low contrast detectability. (b,c) LG-CHO-based '
+[CẦN ĐỌC] EVAL-1000106 'Table N° 1' -> '1' (identifier)
+      NGUỒN: "Daegu) concentrating just over a third of the country's total population; United States of America 4,5 is a fe"
+      ĐÍCH : [figure_caption] 'Table № 1'
+[CẦN ĐỌC] EVAL-1000135 'Figs 1 & 2' -> 'Figure 1' (identifier)
+      NGUỒN: "A pictorial overview of the successive stages in putty's implementation can be found at http://muralab.org/~cm"
+      ĐÍCH : [figure_caption] 'Figure 1: Two very early stages in the implementation of the putty cartoon style. The white-circled region in '
+[CẦN ĐỌC] EVAL-1000135 'Figs 1 & 2' -> 'Figure 2' (identifier)
+      NGUỒN: "A pictorial overview of the successive stages in putty's implementation can be found at http://muralab.org/~cm"
+      ĐÍCH : [figure_caption] 'Figure 2: Two later stages (top, bottom) in the implementation of putty. The key ‘extrusion points’ (see Fig 1'
+[CẦN ĐỌC] EVAL-1000142 'Figs. 1 and 2' -> 'Fig. 2' (identifier)
+      NGUỒN: 'Main stylized facts coming from financial markets are already well reproduced by our model [10]. Furthermore, '
+      ĐÍCH : [figure_caption] 'Figure1: Distribution function P_Q(r) vs. interoccurrence time r for daily price returns (see Ref. [3] for det'
+[CẦN ĐỌC] EVAL-1000142 '[3]' -> '[3]' (identifier)
+      NGUỒN: 'where parameter q increases logarithmically with mean interoccurrence time R_Q as follows q(R_Q) = 1 + q_0 \\ln'
+      ĐÍCH : [figure_caption] 'Figure2: Full plot of distribution function P_Q(r) vs. interoccurrence time r for the daily price returns of 1'
+[CẦN ĐỌC] EVAL-1000142 'Figure2' -> 'Fig. 2' (described_similarity)
+      NGUỒN: 'Figure2: Full plot of distribution function P_Q(r) vs. interoccurrence time r for the daily price returns of 1'
+      ĐÍCH : [figure_caption] 'Figure1: Distribution function P_Q(r) vs. interoccurrence time r for daily price returns (see Ref. [3] for det'
+[CẦN ĐỌC] EVAL-1000147 'Figure 1' -> 'Fig.1' (identifier)
+      NGUỒN: 'As established by the current legislation (Federal Law No. 172-FZ "On Strategic Planning in the Russian Federa'
+      ĐÍCH : [figure_caption] 'Fig.1. Algorithm of strategic management'
+[CẦN ĐỌC] EVAL-1000154 'table' -> 'TABLE I' (described_similarity)
+      NGUỒN: 'The following table presents a numerical comparison of the total cost values obtained using three different co'
+      ĐÍCH : [figure_caption] 'TABLE I COMPARISON OF COST FUNCTION TYPES ACROSS CONTROL METHODS'
+[CẦN ĐỌC] EVAL-1000185 'PostgreSQL metadata store' -> 'Table 1' (described_similarity)
+      NGUỒN: 'Users or IR pipelines submit GPU inference tasks through the Minion Server, which validates task parameters an'
+      ĐÍCH : [figure_caption] 'Table 1: Operational impact of Minions.'
+[CẦN ĐỌC] EVAL-1000185 'PostgreSQL DB heartbeat table' -> 'Table 1' (described_similarity)
+      NGUỒN: 'After execution completes, results are uploaded to the configured output location, and execution status is rep'
+      ĐÍCH : [figure_caption] 'Table 1: Operational impact of Minions.'
+[CẦN ĐỌC] EVAL-1000186 'Figs. 2–5' -> 'Fig. 2' (identifier)
+      NGUỒN: 'The demonstration walks developers through the full DLAAS service loop on the WuW workload, with the live scre'
+      ĐÍCH : [figure_caption] 'Fig. 2. (1) Compose — the server-side admin interface (Django admin). (a) the admin home, where projects are c'

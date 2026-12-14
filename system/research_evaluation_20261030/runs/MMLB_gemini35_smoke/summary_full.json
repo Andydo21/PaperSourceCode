@@ -1,0 +1,26 @@
+{
+ "all": {
+  "n": 2,
+  "accuracy": 0.5,
+  "f1": 0.0,
+  "evidence_page_recall": 1.0
+ },
+ "source: (none)": {
+  "n": 1,
+  "accuracy": 1.0,
+  "f1": 0.0,
+  "evidence_page_recall": null
+ },
+ "source: Table": {
+  "n": 1,
+  "accuracy": 0.0,
+  "f1": 0.0,
+  "evidence_page_recall": 1.0
+ },
+ "type: Academic paper": {
+  "n": 2,
+  "accuracy": 0.5,
+  "f1": 0.0,
+  "evidence_page_recall": 1.0
+ }
+}

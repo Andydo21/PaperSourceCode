@@ -1,0 +1,84 @@
+Traceback (most recent call last):
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\backends\base\base.py", line 275, in ensure_connection
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\backends\base\base.py", line 256, in connect
+    self.connection = self.get_new_connection(conn_params)
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\backends\postgresql\base.py", line 277, in get_new_connection
+    connection = self.Database.connect(**conn_params)
+  File "D:\Python313\Lib\site-packages\psycopg\connection.py", line 125, in connect
+    raise type(last_ex)("\n".join(lines)).with_traceback(None)
+psycopg.errors.ConnectionTimeout: connection timeout expired
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '15433', hostaddr: '::1': connection timeout expired
+- host: 'localhost', port: '15433', hostaddr: '127.0.0.1': connection timeout expired
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\Django_project\Contract_DL\MultiModelAndExtract\evaluation\runners\e5t3_ingest.py", line 105, in <module>
+    main()
+    ~~~~^^
+  File "D:\Django_project\Contract_DL\MultiModelAndExtract\evaluation\runners\e5t3_ingest.py", line 74, in main
+    company, _ = Company.objects.get_or_create(company_name='E5 Unseen Tables (local)', defaults=dict(tax_code='E5-UNSEEN'))
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\models\query.py", line 948, in get_or_create
+    return self.get(**kwargs), False
+           ~~~~~~~~^^^^^^^^^^
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\models\query.py", line 645, in get
+    num = len(clone)
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\models\query.py", line 382, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\models\query.py", line 1928, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1560, in execute_sql
+    cursor = self.connection.cursor()
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\backends\base\base.py", line 316, in cursor
+    return self._cursor()
+           ~~~~~~~~~~~~^^
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\backends\base\base.py", line 292, in _cursor
+    self.ensure_connection()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\backends\base\base.py", line 274, in ensure_connection
+    with self.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\backends\base\base.py", line 275, in ensure_connection
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\backends\base\base.py", line 256, in connect
+    self.connection = self.get_new_connection(conn_params)
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\django\db\backends\postgresql\base.py", line 277, in get_new_connection
+    connection = self.Database.connect(**conn_params)
+  File "D:\Python313\Lib\site-packages\psycopg\connection.py", line 125, in connect
+    raise type(last_ex)("\n".join(lines)).with_traceback(None)
+django.db.utils.OperationalError: connection timeout expired
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '15433', hostaddr: '::1': connection timeout expired
+- host: 'localhost', port: '15433', hostaddr: '127.0.0.1': connection timeout expired

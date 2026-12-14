@@ -1,0 +1,10 @@
+﻿arm,n,n_graded,strict_acc,ci95_low,ci95_high,alr,required_evidence_recall,required_evidence_recall_median,sources,sources_median,evidence_tokens,evidence_tokens_median,prompt_tokens,prompt_tokens_median,expansion_ms,expansion_ms_median,generation_ms,generation_ms_median
+F,50,50,0.44,0.3,0.58,0.06,0.955,1.0,29.66,28.0,6971.17,5912.0,7043.17,5984.0,670.636,396.37,108050.279,111002.523
+B,50,50,0.4,0.28,0.54,0.1,0.915,1.0,26.76,24.0,7087.96,6266.5,7159.96,6338.5,,,86897.822,84784.953
+G,50,50,0.44,0.3,0.58,0.12,0.963,1.0,25.32,22.0,5913.58,4672.5,6004.58,4763.5,4445.378,2953.6,89356.032,77165.209
+G vs F,50,50,4/4,,,p=1.0000,,,,,,,,,,,,
+G vs F recall,50,,2/1,,,,,,,,,,,,,,,
+G vs B,50,50,10/8,,,p=0.8145,,,,,,,,,,,,
+G vs B recall,50,,3/1,,,,,,,,,,,,,,,
+F vs B,50,50,10/8,,,p=0.8145,,,,,,,,,,,,
+F vs B recall,50,,3/1,,,,,,,,,,,,,,,

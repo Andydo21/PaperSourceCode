@@ -1,0 +1,202 @@
+{
+  "L001": {
+    "question_id": "P001",
+    "stratum": "G1"
+  },
+  "L002": {
+    "question_id": "P002",
+    "stratum": "G1"
+  },
+  "L003": {
+    "question_id": "P003",
+    "stratum": "G1"
+  },
+  "L004": {
+    "question_id": "P004",
+    "stratum": "G3"
+  },
+  "L005": {
+    "question_id": "P005",
+    "stratum": "G1"
+  },
+  "L006": {
+    "question_id": "P006",
+    "stratum": "G3"
+  },
+  "L007": {
+    "question_id": "P007",
+    "stratum": "G1"
+  },
+  "L008": {
+    "question_id": "P008",
+    "stratum": "G3"
+  },
+  "L009": {
+    "question_id": "P009",
+    "stratum": "G1"
+  },
+  "L010": {
+    "question_id": "P010",
+    "stratum": "G1"
+  },
+  "L011": {
+    "question_id": "P011",
+    "stratum": "G1"
+  },
+  "L012": {
+    "question_id": "P012",
+    "stratum": "G3"
+  },
+  "L013": {
+    "question_id": "P013",
+    "stratum": "G2"
+  },
+  "L014": {
+    "question_id": "P014",
+    "stratum": "G3"
+  },
+  "L015": {
+    "question_id": "P015",
+    "stratum": "G3"
+  },
+  "L016": {
+    "question_id": "P016",
+    "stratum": "G3"
+  },
+  "L017": {
+    "question_id": "P017",
+    "stratum": "G3"
+  },
+  "L018": {
+    "question_id": "P018",
+    "stratum": "G1"
+  },
+  "L019": {
+    "question_id": "P019",
+    "stratum": "G1"
+  },
+  "L020": {
+    "question_id": "P020",
+    "stratum": "G1"
+  },
+  "L021": {
+    "question_id": "P021",
+    "stratum": "G1"
+  },
+  "L022": {
+    "question_id": "P022",
+    "stratum": "G1"
+  },
+  "L023": {
+    "question_id": "P023",
+    "stratum": "G1"
+  },
+  "L024": {
+    "question_id": "P024",
+    "stratum": "G1"
+  },
+  "L025": {
+    "question_id": "P025",
+    "stratum": "G1"
+  },
+  "L026": {
+    "question_id": "P026",
+    "stratum": "G1"
+  },
+  "L027": {
+    "question_id": "P027",
+    "stratum": "G1"
+  },
+  "L028": {
+    "question_id": "P028",
+    "stratum": "G1"
+  },
+  "L029": {
+    "question_id": "P029",
+    "stratum": "G1"
+  },
+  "L030": {
+    "question_id": "P030",
+    "stratum": "G1"
+  },
+  "L031": {
+    "question_id": "P031",
+    "stratum": "G1"
+  },
+  "L032": {
+    "question_id": "P032",
+    "stratum": "G1"
+  },
+  "L033": {
+    "question_id": "P033",
+    "stratum": "G1"
+  },
+  "L034": {
+    "question_id": "P034",
+    "stratum": "G2"
+  },
+  "L035": {
+    "question_id": "P035",
+    "stratum": "G1"
+  },
+  "L036": {
+    "question_id": "P036",
+    "stratum": "G3"
+  },
+  "L037": {
+    "question_id": "P037",
+    "stratum": "G3"
+  },
+  "L038": {
+    "question_id": "P038",
+    "stratum": "G1"
+  },
+  "L039": {
+    "question_id": "P039",
+    "stratum": "G2"
+  },
+  "L040": {
+    "question_id": "P040",
+    "stratum": "G3"
+  },
+  "L041": {
+    "question_id": "P041",
+    "stratum": "G1"
+  },
+  "L042": {
+    "question_id": "P042",
+    "stratum": "G2"
+  },
+  "L043": {
+    "question_id": "P043",
+    "stratum": "G1"
+  },
+  "L044": {
+    "question_id": "P044",
+    "stratum": "G3"
+  },
+  "L045": {
+    "question_id": "P045",
+    "stratum": "G1"
+  },
+  "L046": {
+    "question_id": "P046",
+    "stratum": "G1"
+  },
+  "L047": {
+    "question_id": "P047",
+    "stratum": "G2"
+  },
+  "L048": {
+    "question_id": "P048",
+    "stratum": "G2"
+  },
+  "L049": {
+    "question_id": "P049",
+    "stratum": "G3"
+  },
+  "L050": {
+    "question_id": "P050",
+    "stratum": "G2"
+  }
+}

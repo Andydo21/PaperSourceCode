@@ -1,0 +1,6 @@
+{"qid": "M001", "answer": "Not answerable", "pred": "generation-time generation", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M002", "answer": "['3', '2', '3']", "pred": "['3']", "score": 0.0, "sources": ["Figure"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M003", "answer": "Not answerable", "pred": "['3', '2', '3']", "score": 0.0, "sources": [], "doc_type": "Academic paper", "evidence_page_recall": null}
+{"qid": "M009", "answer": "Not answerable", "pred": "Not answerable", "score": 1.0, "sources": [], "doc_type": "Research report / Introduction", "evidence_page_recall": null}
+{"qid": "M096", "answer": "['3', '1']", "pred": "[]", "score": 0.0, "sources": ["Figure", "Pure-text (Plain-text)"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M151", "answer": "1", "pred": "Not answerable", "score": 0.0, "sources": ["Pure-text (Plain-text)", "Table"], "doc_type": "Administration/Industry file", "evidence_page_recall": 1.0}

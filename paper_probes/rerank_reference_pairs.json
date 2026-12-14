@@ -1,0 +1,162 @@
+[
+ {
+  "code": "EVAL-1000185",
+  "method": "described_similarity",
+  "mention": "PostgreSQL metadata store",
+  "right": false,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000185",
+  "method": "described_similarity",
+  "mention": "PostgreSQL DB heartbeat table",
+  "right": false,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000079",
+  "method": "described_similarity",
+  "mention": "tabella di Word",
+  "right": false,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000079",
+  "method": "described_similarity",
+  "mention": "tabella precedente",
+  "right": true,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000117",
+  "method": "section_name",
+  "mention": "see Introduction",
+  "right": true,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000117",
+  "method": "section_name",
+  "mention": "see Introduction",
+  "right": true,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000117",
+  "method": "section_name",
+  "mention": "see Introduction",
+  "right": true,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000127",
+  "method": "section_name",
+  "mention": "described in Appendix",
+  "right": true,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000037",
+  "method": "described_similarity",
+  "mention": "figure",
+  "right": false,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000142",
+  "method": "described_similarity",
+  "mention": "Figure2",
+  "right": false,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000154",
+  "method": "described_similarity",
+  "mention": "table",
+  "right": true,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000024",
+  "method": "described_similarity",
+  "mention": "pooled table",
+  "right": false,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000048",
+  "method": "described_similarity",
+  "mention": "quantization index tables",
+  "right": false,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000123",
+  "method": "described_similarity",
+  "mention": "WMH volumes and Cognition",
+  "right": false,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000039",
+  "method": "described_similarity",
+  "mention": "digital portrait",
+  "right": false,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000059",
+  "method": "described_similarity",
+  "mention": "decision table",
+  "right": null,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "EVAL-1000059",
+  "method": "described_similarity",
+  "mention": "Decision table",
+  "right": null,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "MMLB-03",
+  "method": "section_name",
+  "mention": "See Methodology",
+  "right": true,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "MMLB-03",
+  "method": "page_number",
+  "mention": "See the sidebar on page 33",
+  "right": true,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ },
+ {
+  "code": "MMLB-03",
+  "method": "page_number",
+  "mention": "See the sidebar on page 99",
+  "right": true,
+  "sentence": "[source text removed]",
+  "passage": "[source text removed]"
+ }
+]

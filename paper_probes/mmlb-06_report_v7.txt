@@ -1,0 +1,13 @@
+== MMLB-06 run 253: 23 pages, 433 chunks (18.8/page)
+   layout types: {'paragraph': 307, 'page_header': 45, 'title': 35, 'page_footer': 23, 'figure': 12, 'footnote': 4, 'list_group': 3, 'table': 2, 'tableofcontents': 1, 'figure_caption': 1}
+   tables: 2 {'cell_aware': 1, 'unresolved': 1}
+     p19 cell_aware rows=3 cols=3 merged=0 | Total Latinos 1,500 +/- 3.3% points U.S. born (incl. PR) 705 +/- 4.8% points Foreign born 
+     p20 unresolved rows=0 cols=0 merged=0 | 
+   heading nodes: 310 | e.g. ['PewResearchCenter', 'NUMBERS, FACTS AND TRENDS SHAPING THE WO', 'Latinos Increasingly Confident in Person', 'Yet many economic indicators show few ga', 'BY Mark Hugo Lopez, Rich Morin and Jens ', 'FOR MEDIA OR OTHER INOUIRIES:']
+   failed OCR regions: 0
+
+== reference links: 0 (status complete) by method {}
+   auto-checked right 0, wrong 0; to read 0
+
+== coverage of numbered Table/Fig mentions whose caption exists: 0/0
+   captions found: []

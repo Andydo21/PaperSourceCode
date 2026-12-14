@@ -1,0 +1,13 @@
+{
+  "seed": 20261128,
+  "items": 97,
+  "questions": 40,
+  "key": "question_id||final_answer.strip() (same as E5_test_blind_grades.json)",
+  "gold_file": "E5_questions.csv",
+  "gold_sha256": "028945033e003ef43ea8a37b49026664f1726a4bbbbbf825d1efc8b7cadfdf63",
+  "hidden": [
+    "config_id",
+    "evidence_mode",
+    "AI grade"
+  ]
+}

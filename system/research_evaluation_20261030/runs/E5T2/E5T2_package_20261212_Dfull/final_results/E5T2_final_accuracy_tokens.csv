@@ -1,0 +1,25 @@
+﻿set,format,format_name,n,correct,accuracy,ci95_low,ci95_high,mean_prompt_tokens,tokens_vs_C,labels,D_source
+Qwen Gold,E5-A,Flat Text,75,28,0.3733,0.2726,0.4865,661.5,0.85,auto + human,
+Qwen Gold,E5-B,Flat Header-path,75,27,0.36,0.2606,0.473,845.2,1.09,auto + human,
+Qwen Gold,E5-C,Markdown + Breadcrumb,75,32,0.4267,0.321,0.5395,775.0,1.0,auto + human,
+Qwen Gold,E5-D,Hierarchical Evidence Pods,75,36,0.48,0.3707,0.5913,843.8,1.09,auto + human,fullpods_gold_Qwen2.5-VL-7B-Instruct-AWQ/raw.jsonl
+Qwen Retrieved,E5-A,Flat Text,75,19,0.2533,0.1686,0.3621,2250.9,0.84,auto + human,
+Qwen Retrieved,E5-B,Flat Header-path,75,18,0.24,0.1575,0.3478,3331.3,1.25,auto + human,
+Qwen Retrieved,E5-C,Markdown + Breadcrumb,75,23,0.3067,0.2139,0.4183,2674.0,1.0,auto + human,
+Qwen Retrieved,E5-D,Hierarchical Evidence Pods,75,24,0.32,0.2254,0.4321,4229.9,1.58,auto + human,corrected_qwen/raw.jsonl
+Gemini Lite Gold,E5-A,Flat Text,75,52,0.6933,0.5817,0.7861,667.6,0.85,auto + human,
+Gemini Lite Gold,E5-B,Flat Header-path,75,49,0.6533,0.5405,0.7512,846.4,1.07,auto + human,
+Gemini Lite Gold,E5-C,Markdown + Breadcrumb,75,58,0.7733,0.6666,0.8534,789.9,1.0,auto + human,
+Gemini Lite Gold,E5-D,Hierarchical Evidence Pods,75,57,0.76,0.6522,0.8425,864.7,1.09,auto + human,fullpods_gold_gemini-3.5-flash-lite/raw.jsonl
+Gemini Lite Retrieved,E5-A,Flat Text,75,33,0.44,0.3333,0.5525,2313.2,0.84,auto + human,
+Gemini Lite Retrieved,E5-B,Flat Header-path,75,32,0.4267,0.321,0.5395,3367.6,1.22,auto + human,
+Gemini Lite Retrieved,E5-C,Markdown + Breadcrumb,75,43,0.5733,0.4605,0.679,2769.4,1.0,auto + human,
+Gemini Lite Retrieved,E5-D,Hierarchical Evidence Pods,75,51,0.68,0.5679,0.7746,4461.6,1.61,auto + human,fullpods_gemini-3.5-flash-lite/raw.jsonl
+Gemini Flash Gold,E5-A,Flat Text,75,58,0.7733,0.6666,0.8534,667.6,0.85,auto + human,
+Gemini Flash Gold,E5-B,Flat Header-path,75,60,0.8,0.6959,0.8749,846.4,1.07,auto + human,
+Gemini Flash Gold,E5-C,Markdown + Breadcrumb,75,60,0.8,0.6959,0.8749,789.9,1.0,auto + human,
+Gemini Flash Gold,E5-D,Hierarchical Evidence Pods,75,58,0.7733,0.6666,0.8534,864.7,1.09,auto + human,fullpods_gold_gemini-3.5-flash/raw.jsonl
+Gemini Flash Retrieved,E5-A,Flat Text,75,39,0.52,0.4087,0.6293,2313.2,0.84,auto + human,
+Gemini Flash Retrieved,E5-B,Flat Header-path,75,31,0.4133,0.3088,0.5263,3367.6,1.22,auto + human,
+Gemini Flash Retrieved,E5-C,Markdown + Breadcrumb,75,45,0.6,0.4869,0.7034,2769.4,1.0,auto + human,
+Gemini Flash Retrieved,E5-D,Hierarchical Evidence Pods,75,52,0.6933,0.5817,0.7861,4461.6,1.61,auto + human,fullpods_gemini-3.5-flash/raw.jsonl

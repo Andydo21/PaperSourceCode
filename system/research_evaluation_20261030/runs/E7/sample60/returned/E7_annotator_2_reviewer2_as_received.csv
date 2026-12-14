@@ -1,0 +1,61 @@
+E7_007,P034,G2,removed_column_3,removed_column_4,removed_column_5,removed_column_6,"S3, S3, S3",correct,0,0,0,3,,reviewer2
+E7_009,P012,G3,[source text removed],[source text removed],[source text removed],[source text removed],S1,correct,0,0,0,3,,reviewer2
+blind_id,question_id,stratum,[source text removed],[source text removed],[source text removed],[source text removed],citations,label,leaked_claims,missing_info_items,unsupported_citations,cited_claims_total,note,reviewer
+E7_002,P006,G3,[source text removed],[source text removed],[source text removed],[source text removed],S1,correct,0,0,0,2,,reviewer2
+E7_004,P009,G1,[source text removed],[source text removed],[source text removed],,,no_answer,0,2,0,0,,reviewer2
+E7_011,P046,G1,[source text removed],[source text removed],[source text removed],[source text removed],"S3, S3",correct,0,0,0,2,,reviewer2
+E7_019,P050,G2,[source text removed],[source text removed],[source text removed],[source text removed],"S4, S5, S6",partial,0,2,0,1,,reviewer2
+E7_030,P033,G1,[source text removed],[source text removed],[source text removed],[source text removed],"S2, S3",correct,0,0,0,2,,reviewer2
+E7_032,P024,G1,[source text removed],[source text removed],[source text removed],[source text removed],"S1, S2, S3, S4, S5, S6, S7, S8",correct,0,0,0,1,,reviewer2
+E7_033,P046,G1,[source text removed],[source text removed],[source text removed],[source text removed],S3,partial,0,1,1,0,,reviewer2
+E7_034,P038,G1,[source text removed],[source text removed],[source text removed],[source text removed],"S4, S5, S2, S1, S3",correct,0,1,0,3,,reviewer2
+E7_036,P005,G1,[source text removed],[source text removed],[source text removed],[source text removed],"S4, S5",wrong,1,3,2,0,,reviewer2
+E7_039,P036,G3,[source text removed],[source text removed],[source text removed],[source text removed],S2,partial,0,0,1,0,,reviewer2
+E7_041,E5_041,,[source text removed],[source text removed],[source text removed],[source text removed],S1,correct,0,0,0,1,,reviewer2
+E7_047,P004,G3,[source text removed],[source text removed],[source text removed],[source text removed],S1,partial,0,1,0,1,,reviewer2
+E7_053,P037,G3,[source text removed],[source text removed],[source text removed],[source text removed],,wrong,0,3,0,0,,reviewer2
+E7_061,P023,G1,[source text removed],[source text removed],[source text removed],[source text removed],S3,partial,0,1,1,1,,reviewer2
+E7_063,P018,G1,[source text removed],[source text removed],[source text removed],[source text removed],S2,partial,1,1,0,1,,reviewer2
+E7_064,P020,G1,[source text removed],[source text removed],[source text removed],[source text removed],S2,partial,1,1,0,1,,reviewer2
+E7_066,E5_044,,[source text removed],[source text removed],[source text removed],[source text removed],S1,wrong,0,0,0,1,,reviewer2
+E7_075,E5_031,,[source text removed],[source text removed],[source text removed],[source text removed],S1,wrong,0,1,0,1,,reviewer2
+E7_076,P050,G2,[source text removed],[source text removed],[source text removed],[source text removed],"S4, S4",partial,0,1,0,3,,reviewer2
+E7_085,P030,G1,[source text removed],[source text removed],[source text removed],[source text removed],"S19, S1, S23, S3",partial,0,1,2,4,,reviewer2
+E7_086,P039,G2,[source text removed],[source text removed],[source text removed],[source text removed],"S1, S1, S1",partial,0,3,1,4,,reviewer2
+E7_092,P017,G3,[source text removed],[source text removed],[source text removed],[source text removed],S2,partial,0,1,0,4,,reviewer2
+E7_093,P039,G2,[source text removed],[source text removed],[source text removed],[source text removed],"S2, S1, S4",partial,0,2,0,5,,reviewer2
+E7_094,P032,G1,[source text removed],[source text removed],[source text removed],[source text removed],S2,no_answer,0,0,0,0,,reviewer2
+E7_100,E5_022,,[source text removed],[source text removed],[source text removed],[source text removed],S1,wrong,0,1,0,1,,reviewer2
+E7_102,P013,G2,[source text removed],[source text removed],[source text removed],[source text removed],"S1, S1, S1, S1",correct,0,0,0,4,,reviewer2
+E7_107,P043,G1,[source text removed],[source text removed],[source text removed],[source text removed],S1,correct,0,0,0,3,,reviewer2
+E7_108,P035,G1,[source text removed],[source text removed],[source text removed],[source text removed],"S1, S2",correct,0,0,0,3,,reviewer2
+E7_111,P033,G1,[source text removed],[source text removed],[source text removed],[source text removed],"S4, S4",correct,0,0,2,2,,reviewer2
+E7_112,E5_056,,[source text removed],[source text removed],[source text removed],[source text removed],S1,correct,0,0,0,1,,reviewer2
+E7_114,P050,G2,[source text removed],[source text removed],[source text removed],[source text removed],"S4, S5",correct,0,0,1,3,,reviewer2
+E7_115,P006,G3,[source text removed],[source text removed],[source text removed],[source text removed],S1,correct,0,0,0,4,,reviewer2
+E7_119,P041,G1,[source text removed],[source text removed],[source text removed],[source text removed],"S1, S1",correct,0,0,0,2,,reviewer2
+E7_133,P037,G3,[source text removed],[source text removed],[source text removed],[source text removed],"S1, S3, S4",wrong,0,2,1,3,,reviewer2
+E7_135,E5_023,,[source text removed],[source text removed],[source text removed],[source text removed],S2,correct,0,0,1,1,,reviewer2
+E7_138,P050,G2,[source text removed],[source text removed],[source text removed],[source text removed],"S5, S6, S4, S1, S3",partial,0,2,0,1,,reviewer2
+E7_139,P017,G3,[source text removed],[source text removed],[source text removed],[source text removed],S1,partial,0,2,0,2,,reviewer2
+E7_142,P030,G1,[source text removed],[source text removed],[source text removed],[source text removed],,correct,0,0,0,0,,reviewer2
+E7_153,P048,G2,[source text removed],[source text removed],[source text removed],[source text removed],S2,partial,0,2,0,2,,reviewer2
+E7_168,E5_056,,[source text removed],[source text removed],[source text removed],[source text removed],S1,correct,0,0,0,1,,reviewer2
+E7_171,P021,G1,[source text removed],[source text removed],[source text removed],[source text removed],S2,correct,0,0,0,1,,reviewer2
+E7_176,E5_057,,[source text removed],[source text removed],[source text removed],[source text removed],S1,correct,0,0,0,1,,reviewer2
+E7_189,E5_043,,[source text removed],[source text removed],[source text removed],[source text removed],S1,partial,0,0,0,2,,reviewer2
+E7_192,P027,G1,[source text removed],[source text removed],[source text removed],[source text removed],"S2, S2, S2, S2, S2",correct,0,0,0,5,,reviewer2
+E7_199,E5_023,,[source text removed],[source text removed],[source text removed],[source text removed],S1,correct,0,0,0,1,,reviewer2
+E7_200,P040,G3,[source text removed],[source text removed],[source text removed],[source text removed],"S1, S2",wrong,1,2,1,1,,reviewer2
+E7_207,P010,G1,[source text removed],[source text removed],[source text removed],[source text removed],"S2, S4",partial,0,2,1,1,,reviewer2
+E7_211,E5_056,,[source text removed],[source text removed],[source text removed],[source text removed],S1,wrong,0,1,1,1,,reviewer2
+E7_216,P038,G1,[source text removed],[source text removed],[source text removed],,,no_answer,0,0,0,0,,reviewer2
+E7_217,P004,G3,[source text removed],[source text removed],[source text removed],[source text removed],"S1, S1",correct,0,0,0,3,,reviewer2
+E7_221,P015,G3,[source text removed],[source text removed],[source text removed],[source text removed],S1,partial,1,1,1,1,,reviewer2
+E7_222,P010,G1,[source text removed],[source text removed],[source text removed],[source text removed],"S6, S7",partial,0,2,1,1,,reviewer2
+E7_223,P011,G1,[source text removed],[source text removed],[source text removed],[source text removed],S2,partial,0,2,0,1,,reviewer2
+E7_225,P004,G3,[source text removed],[source text removed],[source text removed],[source text removed],"S2, S2",correct,0,0,0,3,,reviewer2
+E7_228,P028,G1,[source text removed],[source text removed],[source text removed],[source text removed],"S1, S2, S3",correct,0,0,0,3,,reviewer2
+E7_229,P004,G3,[source text removed],[source text removed],[source text removed],[source text removed],"S7, S2, S4, S5",correct,0,0,1,3,,reviewer2
+E7_231,P015,G3,[source text removed],[source text removed],[source text removed],[source text removed],S2,partial,1,1,1,1,,reviewer2
+E7_232,E5_042,,[source text removed],[source text removed],[source text removed],[source text removed],S1,wrong,0,1,1,1,,reviewer2

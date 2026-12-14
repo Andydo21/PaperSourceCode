@@ -1,0 +1,602 @@
+[
+  {
+    "blind_id": "BLIND_001",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states all three VS-050S2 values: 520 mm reach, 4 kg max payload, and 0.35 s cycle time."
+  },
+  {
+    "blind_id": "BLIND_002",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states that COBOTTA's electric vacuum option does not require an external air compressor."
+  },
+  {
+    "blind_id": "BLIND_003",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states multilayer shim mitigates NVH and expands NVH as Noise, Vibration, and Harshness."
+  },
+  {
+    "blind_id": "BLIND_004",
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly compares reach, payload, cycle time, and VS-050S2's 1 kg test load, but omits LPH-040A1's 2 kg cycle test load and claims it is not in the evidence."
+  },
+  {
+    "blind_id": "BLIND_005",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states IP54 or equivalent, approx. 17.5 kg, and excludes the robot controller."
+  },
+  {
+    "blind_id": "BLIND_006",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states IP54 or equivalent, approx. 17.5 kg, and excludes the robot controller."
+  },
+  {
+    "blind_id": "BLIND_007",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately lists all five basic EVP2 search functions: Shape, Contrast, Blob, Color, and Auxiliary search."
+  },
+  {
+    "blind_id": "BLIND_008",
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "note": "Claims the provided evidence lacks information on lubricated spark plug threads and torque adjustment despite the valid reference answer."
+  },
+  {
+    "blind_id": "BLIND_009",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately identifies an improperly installed snap ring securing the stator and rotor as the possible cause."
+  },
+  {
+    "blind_id": "BLIND_010",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states LPH-040A1 total arm length 400 mm (200+200) and maximum payload 3 kg."
+  },
+  {
+    "blind_id": "BLIND_011",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately identifies A as 100% platinum ground electrode (0.8 mm) and G as iridium center electrode (0.4 mm)."
+  },
+  {
+    "blind_id": "BLIND_012",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states HSR Series and HS-A1 Series, RC8A controller, and 2 robot arms per controller."
+  },
+  {
+    "blind_id": "BLIND_013",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states the compressor was confirmed OK and the front expansion valve was recently replaced."
+  },
+  {
+    "blind_id": "BLIND_014",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states 35-40 N-m for cast iron heads and 20-30 N-m for aluminum heads under the new unlubricated 14 mm flat seat condition."
+  },
+  {
+    "blind_id": "BLIND_015",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states the safe, obstacle-free automatic operation path assumption and the separate dedicated IPC requirement for RC8."
+  },
+  {
+    "blind_id": "BLIND_016",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states beveled edge faces away from compressor and snap ring must be fully seated and securely retaining stator and rotor."
+  },
+  {
+    "blind_id": "BLIND_017",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states HSR Series and HS-A1 Series, RC8A controller, and 2 robot arms per controller."
+  },
+  {
+    "blind_id": "BLIND_018",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states 2003-2004 for both Toyota Matrix and Toyota Sienna and the condition of similar system configurations."
+  },
+  {
+    "blind_id": "BLIND_019",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately lists all four 12 inch/300 mm rear wiper blade codes: 160-5512, 160-5612, 160-5712, and 160-5912."
+  },
+  {
+    "blind_id": "BLIND_020",
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Accurately states the flange specification-A J5 range (+110, -102) but omits the standard J5 range (±115°) needed to answer how it changes compared to standard."
+  },
+  {
+    "blind_id": "BLIND_021",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately lists all three Camera Built-in Set components: AF Camera (N10-W02), End-effector EtherNet Cable, and Camera Stay."
+  },
+  {
+    "blind_id": "BLIND_022",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately answers all three requested parts: via Function Block (FB), 130 robot command types, and no robot-side programming required."
+  },
+  {
+    "blind_id": "BLIND_023",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states maximum payload for both VS068 and VS087 drops from 7 kg (standard) to 6 kg with the protective jacket."
+  },
+  {
+    "blind_id": "BLIND_024",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately lists all four requested interfaces/connections: TwinCAT, OPC UA, PLC connections, and software wiring."
+  },
+  {
+    "blind_id": "BLIND_025",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states 35-40 N-m for cast iron heads and 20-30 N-m for aluminum heads under the new unlubricated 14 mm flat seat condition."
+  },
+  {
+    "blind_id": "BLIND_026",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately maps I to Iridium, U to 10 mm thread, and XU to 12 mm thread."
+  },
+  {
+    "blind_id": "BLIND_027",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately identifies start point and end point of robot motion."
+  },
+  {
+    "blind_id": "BLIND_028",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately maps I to Iridium, U to 10 mm thread, and XU to 12 mm thread."
+  },
+  {
+    "blind_id": "BLIND_029",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states ISO Class 5 cleanliness, IP67 wrist protection, and IP65 unit protection."
+  },
+  {
+    "blind_id": "BLIND_030",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states IU01* (10 mm thread, 50 mm height) and IXU01* (12 mm thread, 51 mm height)."
+  },
+  {
+    "blind_id": "BLIND_031",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states it prevents pre-race starting problems caused by carbon deposits and bridged plugs."
+  },
+  {
+    "blind_id": "BLIND_032",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately answers all three requested parts: via Function Block (FB), 130 robot command types, and no robot-side program needed."
+  },
+  {
+    "blind_id": "BLIND_033",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states 14 inch corresponds to 355 mm and 26 inch corresponds to 650 mm."
+  },
+  {
+    "blind_id": "BLIND_034",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states not to touch the iridium center electrode or porcelain and to recheck with a calibrated gapping tool."
+  },
+  {
+    "blind_id": "BLIND_035",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states the compressor was confirmed OK and the front expansion valve was recently replaced."
+  },
+  {
+    "blind_id": "BLIND_036",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately lists all four requested interfaces/connections: TwinCAT, OPC UA, PLC connections, and software wiring."
+  },
+  {
+    "blind_id": "BLIND_037",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately lists all three Camera Built-in Set components: AF Camera (N10-W02), End-effector EtherNet Cable, and Camera Stay."
+  },
+  {
+    "blind_id": "BLIND_038",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states all three VS-050S2 values: 520 mm reach, 4 kg max payload, and 0.35 s cycle time."
+  },
+  {
+    "blind_id": "BLIND_039",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states realvirtual.io and Unity, layout verification before purchasing hardware, worker training, and reduced setup/adjustment time."
+  },
+  {
+    "blind_id": "BLIND_040",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states the safe, obstacle-free path assumption and the separate dedicated IPC requirement for RC8."
+  },
+  {
+    "blind_id": "BLIND_041",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states beveled edge faces away from compressor and snap ring must be fully seated and securely retaining stator and rotor."
+  },
+  {
+    "blind_id": "BLIND_042",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states add-on for Unity and gives conveyors and motors as library asset examples."
+  },
+  {
+    "blind_id": "BLIND_043",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states air entered refrigerating cycle as cause and discharge, evacuate sufficiently, then recharge as remedy."
+  },
+  {
+    "blind_id": "BLIND_044",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states multilayer shim mitigates NVH and expands NVH as Noise, Vibration, and Harshness."
+  },
+  {
+    "blind_id": "BLIND_045",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately describes the mechanism: fails to read evaporator outlet temperature properly, opening the valve more than needed and sending more refrigerant to the rear cooling unit."
+  },
+  {
+    "blind_id": "BLIND_046",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states securing it to the appropriate groove on the rear cooling unit low-pressure tube and consulting manufacturer service information for insulation requirements."
+  },
+  {
+    "blind_id": "BLIND_047",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states IU01* (10 mm thread, 50 mm height) and IXU01* (12 mm thread, 51 mm height)."
+  },
+  {
+    "blind_id": "BLIND_048",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately lists all four 12 inch/300 mm rear wiper blade codes (minor missing Vietnamese diacritics only)."
+  },
+  {
+    "blind_id": "BLIND_049",
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "note": "Claims the provided documents contain no details on LPH's 0.45 s cycle test load, distance, or height despite the valid reference answer."
+  },
+  {
+    "blind_id": "BLIND_050",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately distinguishes EVP2 Guidance (PC setup for image processing) and EVP2 Runtime (runs with only the robot controller and connected camera)."
+  },
+  {
+    "blind_id": "BLIND_051",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states 2003-2004 for Toyota Matrix and Toyota Sienna and the condition of similar system configurations."
+  },
+  {
+    "blind_id": "BLIND_052",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states 100% ceramic, 100% copper-free, and hardware kits included."
+  },
+  {
+    "blind_id": "BLIND_053",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately distinguishes EVP2 Guidance (PC setup for image processing) and EVP2 Runtime (only requires robot controller and connected camera to operate)."
+  },
+  {
+    "blind_id": "BLIND_054",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states securing it to the appropriate groove on the rear cooling unit low-pressure tube and consulting manufacturer service information for insulation requirements."
+  },
+  {
+    "blind_id": "BLIND_055",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states LPH-040A1 total arm length 400 mm (200+200) and maximum payload 3 kg."
+  },
+  {
+    "blind_id": "BLIND_056",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states RC8A is a compatible controller in both Protective Box Light and Dual-arm Control, and identifies HSR Series and HS-A1 Series as the Dual-arm Control robots."
+  },
+  {
+    "blind_id": "BLIND_057",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately lists all three exclusions requiring the original box: VM Series, VS068/087 with additional axis, and MC8 with total motor capacity >= 2,000 W."
+  },
+  {
+    "blind_id": "BLIND_058",
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly states RC8A's controller role and compatible robots (HSR Series, HS-A1 Series) for Dual-arm Control, but omits RC8A's role in the Protective Box Light document."
+  },
+  {
+    "blind_id": "BLIND_059",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states it prevents pre-race starting troubles caused by carbon deposits and bridged plugs."
+  },
+  {
+    "blind_id": "BLIND_060",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states gas leaking from bolted parts and retightening the bolts as the remedy."
+  },
+  {
+    "blind_id": "BLIND_061",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states both operation (0-40°C, <=90% RH, non-condensing) and storage/transport (-10-60°C, <=75% RH, non-condensing) limits."
+  },
+  {
+    "blind_id": "BLIND_062",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states realvirtual.io and Unity, layout verification before purchasing hardware, worker training, and reduced setup/adjustment time."
+  },
+  {
+    "blind_id": "BLIND_063",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately identifies A as 100% platinum ground electrode (0.8 mm) and G as iridium center electrode (0.4 mm)."
+  },
+  {
+    "blind_id": "BLIND_064",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states hand tools with deep socket and all four prohibitions: no over-torque, no air tools, no dropping/striking, and no sealing tape."
+  },
+  {
+    "blind_id": "BLIND_065",
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Accurately compares reach, payload, and cycle time for both robots, but omits both cycle test loads (2 kg and 1 kg) and fails to answer whether they were measured at the same load."
+  },
+  {
+    "blind_id": "BLIND_066",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states both causes and corresponding remedies: heat sensing tube gas leak (replace expansion valve) and insufficient refrigerant (repair leak and charge refrigerant)."
+  },
+  {
+    "blind_id": "BLIND_067",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states replacement with Toyota P/N 90987-02028."
+  },
+  {
+    "blind_id": "BLIND_068",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states both causes and corresponding remedies: heat sensing tube gas leak (replace expansion valve) and insufficient refrigerant (repair leak and charge refrigerant)."
+  },
+  {
+    "blind_id": "BLIND_069",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states compatible robots (VS068/VS087), controllers (RC8A, RC8), and all three excluded configurations (Communication Interface Flange-A, UL, Cleanroom)."
+  },
+  {
+    "blind_id": "BLIND_070",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately identifies the magnetic clutch relay disengaging as the cause of both symptoms."
+  },
+  {
+    "blind_id": "BLIND_071",
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Accurately states the flange specification-A J5 range (+110°, -102°) but omits the standard J5 range (±115°) requested for comparison."
+  },
+  {
+    "blind_id": "BLIND_072",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states coil open as the cause and replace as the remedy."
+  },
+  {
+    "blind_id": "BLIND_073",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately lists all three exclusions requiring the original box: VM, VS068/087 with additional axis, and MC8 with total motor capacity >= 2,000 W."
+  },
+  {
+    "blind_id": "BLIND_074",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately identifies start point and end point of robot motion."
+  },
+  {
+    "blind_id": "BLIND_075",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states air entered refrigerating cycle as cause and discharge, evacuate sufficiently, then recharge as remedy."
+  },
+  {
+    "blind_id": "BLIND_076",
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly lists compatible robots (VS068/VS087) and controllers (RC8A, RC8), but omits all three excluded configurations and claims the document lacks that information."
+  },
+  {
+    "blind_id": "BLIND_077",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states replacement with Toyota P/N 90987-02028."
+  },
+  {
+    "blind_id": "BLIND_078",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states checking continuity between housing and water temperature switch terminal at room temperature, and that open circuit means the switch failed and must be replaced."
+  },
+  {
+    "blind_id": "BLIND_079",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states checking continuity between housing and water temperature switch terminal at room temperature, and that open circuit means the switch failed and must be replaced."
+  },
+  {
+    "blind_id": "BLIND_080",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states all three LPH cycle test conditions: 2 kg load, 300 mm distance, and 25 mm height."
+  },
+  {
+    "blind_id": "BLIND_081",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately maps exclusive control and virtual fence to collision avoidance and coordinated control to long or heavy objects."
+  },
+  {
+    "blind_id": "BLIND_082",
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "note": "Claims the provided documents lack information on lubricated spark plug threads and torque adjustment despite the valid reference answer."
+  },
+  {
+    "blind_id": "BLIND_083",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately maps exclusive control and virtual fence to collision avoidance and coordinated control to long or heavy objects."
+  },
+  {
+    "blind_id": "BLIND_084",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states coil open as the cause and replace as the remedy."
+  },
+  {
+    "blind_id": "BLIND_085",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately identifies the magnetic clutch relay disengaging as the cause of both symptoms."
+  },
+  {
+    "blind_id": "BLIND_086",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states hand tools with deep socket and all four prohibitions: no over-torque, no air tools, no dropping/striking, and no sealing tape."
+  },
+  {
+    "blind_id": "BLIND_087",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states not to touch the iridium center electrode or porcelain and to recheck with a calibrated gapping tool."
+  },
+  {
+    "blind_id": "BLIND_088",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states 14 inch corresponds to 355 mm and 26 inch corresponds to 650 mm."
+  },
+  {
+    "blind_id": "BLIND_089",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states 100% ceramic, 100% copper-free, and hardware kits included."
+  },
+  {
+    "blind_id": "BLIND_090",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states sewing thread as the exception and that materials do not comply with standards outside Japan."
+  },
+  {
+    "blind_id": "BLIND_091",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states gas leaking from bolted parts and retightening the bolts as the remedy."
+  },
+  {
+    "blind_id": "BLIND_092",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states sewing thread as the exception and that it does not apply to standards outside Japan."
+  },
+  {
+    "blind_id": "BLIND_093",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately identifies an improperly installed snap ring securing the stator and rotor as the possible cause."
+  },
+  {
+    "blind_id": "BLIND_094",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately describes the mechanism: fails to read evaporator outlet temperature properly, opening the valve more than needed and sending more refrigerant to the rear cooling unit."
+  },
+  {
+    "blind_id": "BLIND_095",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states both operation (0-40°C, <=90% RH, non-condensing) and storage/transport (-10-60°C, <=75% RH, non-condensing) limits."
+  },
+  {
+    "blind_id": "BLIND_096",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states ISO Class 5 cleanliness, IP67 wrist protection, and IP65 unit protection."
+  },
+  {
+    "blind_id": "BLIND_097",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states maximum payload for VS068 and VS087 drops from 7 kg (standard) to 6 kg with the protective jacket."
+  },
+  {
+    "blind_id": "BLIND_098",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states Unity add-on and gives conveyors and motors as library asset examples."
+  },
+  {
+    "blind_id": "BLIND_099",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states COBOTTA's vacuum option (Electric Vacuum Generator) does not require an external air compressor."
+  },
+  {
+    "blind_id": "BLIND_100",
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately lists all five basic EVP2 search functions: Shape, Contrast, Blob, Color, and Auxiliary search."
+  }
+]

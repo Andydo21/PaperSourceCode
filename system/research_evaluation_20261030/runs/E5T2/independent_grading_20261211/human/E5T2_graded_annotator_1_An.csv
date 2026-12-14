@@ -1,0 +1,66 @@
+blind_id,question_id,label,leaked_claims,note,reviewer
+H01,E5T2_033,correct,0,"[Sửa 2026-12-11: annotator báo bấm nhầm, partial -> correct; lỗi font Δs/μs chấm như H60] Câu trả lời bắt đúng khung giá trị 4,000 ... to 8,000 ... in 250-... increments và gán đúng cho NX1P2-9B24DT (dòng Communications cycle / synchronization jitter thuộc phần Built-in EtherCAT port), nhưng bị sai ký hiệu đơn vị Δs thay vì μs so với đáp án tham chiếu 4,000 μs to 8,000 μs in 250-μs increments.",Đỗ Đăng An
+H02,E5T2_097,correct,0,"Câu trả lời nêu đầy đủ và chính xác thông số đầu ra (16 points, PNP transistor) cho model NX1P2-1140DT1 cùng điều kiện đi kèm từ chú thích *1 (with load short-circuit protection), khớp hoàn toàn với bảng gốc và đáp án tham chiếu.",Đỗ Đăng An
+H03,E5T2_069,correct,0,,Đỗ Đăng An
+H04,E5T2_027,correct,0,,Đỗ Đăng An
+H05,E5T2_071,no_answer,0,"Câu trả lời từ chối/nhận định thiếu thông tin (The provided evidence is insufficient...), trong khi đáp án tham chiếu có giá trị 141.1 mm cho kích thước XC của swivel flange SNCL với đường kính piston 32 dưới cột DSBC-....",Đỗ Đăng An
+H06,E5T2_090,partial,0,"Câu trả lời nêu đúng dải nhiệt độ môi trường -10 ... +80 °C và nhận diện được chú thích 2), nhưng chỉ dừng ở việc dẫn chiếu số chú thích mà không nêu nội dung điều kiện thực tế (Note operating range of proximity sensors and cylinder) như đáp án tham chiếu.",Đỗ Đăng An
+H07,E5T2_071,correct,0,,Đỗ Đăng An
+H08,E5T2_015,wrong,1,"Câu trả lời đưa ra 341 g, trong khi giá trị đúng ở hàng piston 50 dưới cột High corrosion protection -> Weight trong bảng gốc và đáp án tham chiếu là 526 (g).",Đỗ Đăng An
+H09,E5T2_092,partial,1,"Câu trả lời nêu đúng khoảng cách 4 m với reflector E39-R1S và ý nghĩa của giá trị trong ngoặc (100 mm là khoảng cách tối thiểu giữa cảm biến và gương phản xạ), nhưng thêm chi tiết 3 m (100 mm)* when using the E39-R1 reflector không có trong gold evidence và chưa nêu rõ điều kiện áp dụng khoảng cách chỉ định gắn với reflector E39-R1S theo chú thích *4.",Đỗ Đăng An
+H10,E5T2_101,partial,0,"Câu trả lời nêu đúng giá trị điển hình 500 mA cho I(SKIP) của TPS54302, nhưng diễn giải sai phần ""qualification"" (lặp lại mô tả thông số pulse skip mode peak inductor current threshold từ cột TEST CONDITIONS thay vì nêu điều kiện/chú thích (1) là Not production tested).",Đỗ Đăng An
+H11,E5T2_070,no_answer,0,"Câu trả lời chính thức từ chối/kết luận thiếu dữ liệu cho swivel flange SNCL (The provided evidence is insufficient...), trong khi đáp án tham chiếu là 186.1 mm cho swivel flange SNCL với piston diameter 32 dưới cột DSBC-...-C. Đồng thời, mô hình lại nhắc đến giá trị 186.1 mm nhưng gán nhầm cho SNCS.",Đỗ Đăng An
+H12,E5T2_015,wrong,1,"Câu trả lời đưa ra 341 g, trong khi giá trị đúng ở hàng piston 50 dưới cột High corrosion protection -> Weight trong bảng gốc và đáp án tham chiếu là 526 (g).",Đỗ Đăng An
+H13,E5T2_097,partial,1,"Câu trả lời nêu đúng số lượng ngõ ra 16 points cho model NX1P2-1140DT1, nhưng gán nhầm PNP transistor*1 làm điều kiện (condition) và thiếu nội dung điều kiện thực tế của chú thích *1 (with load short-circuit protection).",Đỗ Đăng An
+H14,E5T2_026,correct,0,,Đỗ Đăng An
+H15,E5T2_040,partial,0,"Câu trả lời xác định đúng ký hiệu chú thích '*1' gắn với các model ngõ ra PNP transistor như NX1P2-1140DT1, nhưng chưa trích xuất nội dung điều kiện thực tế của chú thích *1 (With the load short-circuit protection.) như đáp án tham chiếu.",Đỗ Đăng An
+H16,E5T2_097,correct,0,,Đỗ Đăng An
+H17,E5T2_027,partial,1,"Câu trả lời nêu đúng model E3Z-B61 và nhận diện đúng điều kiện dùng E39-R1S, nhưng gộp thêm E3Z-B66 (của Connector type) không khớp chính xác với Pre-wired models (2 m) trong câu hỏi và đáp án tham chiếu (E3Z-B61).",Đỗ Đăng An
+H18,E5T2_069,correct,0,,Đỗ Đăng An
+H19,E5T2_089,correct,0,,Đỗ Đăng An
+H20,E5T2_090,partial,0,": Câu trả lời nêu đúng khoảng nhiệt độ môi trường -10 to +80 °C cho DADB-V6 và nhận diện đúng chú thích 2), nhưng nhận định sai rằng ngữ cảnh không cung cấp nội dung chú thích 2), trong khi đoạn gold evidence có ghi rõ 2) Note operating range of proximity sensors and cylinder (trùng với điều kiện trong đáp án tham chiếu).",Đỗ Đăng An
+H21,E5T2_015,wrong,1,"Câu trả lời đưa ra — 341 — g, trong khi giá trị đúng ở hàng piston 50 dưới cột High corrosion protection -> Weight trong bảng gốc và đáp án tham chiếu là 526 (g).",Đỗ Đăng An
+H22,E5T2_053,correct,0,,Đỗ Đăng An
+H23,E5T2_071,no_answer,0,,Đỗ Đăng An
+H24,E5T2_069,correct,0,,Đỗ Đăng An
+H25,E5T2_026,partial,1,"mô hình trả lời thiếu/từ chối sai dù có dữ liệu"" thì nhãn No Answer vẫn khớp; còn nếu bạn chỉ chấm mức độ đúng/sai của nội dung claims (mô hình có nêu ra E3Z-R66 trong cụm E3Z-R61/R66 nhưng lại không phân biệt được và nhận định thiếu thông tin) thì có thể cân nhắc Partial hoặc giữ No Answer tùy theo quy tắc gán nhãn bộ test của bạn.",Đỗ Đăng An
+H26,E5T2_040,partial,0,"Câu trả lời đã nêu được ý load short-circuit protection cho các model ngõ ra PNP transistor (như NX1P2-1140DT1), nhưng lại nhận định sai rằng nội dung đầy đủ của chú thích *1 không có trong gold evidence (trong khi đoạn gốc có ghi rõ *1. With the load short-circuit protection.) và mô tả lồng thêm thông tin về output terminal block / PNP (sourcing) type outputs không nằm trong đáp án tham chiếu",Đỗ Đăng An
+H27,E5T2_033,correct,0,,Đỗ Đăng An
+H28,E5T2_089,partial,0,"Câu trả lời nêu đúng Part No. là 31761 cho Clevis foot LBG-32, nhưng lại kết luận thiếu thông tin về tiêu chuẩn tuân thủ (evidence is insufficient regarding its compliance), trong khi đoạn gốc có chú thích 1) ATEX-compliant gắn với Clevis foot LBG1).",Đỗ Đăng An
+H29,E5T2_090,correct,0,"Câu trả lời nêu đầy đủ và chính xác dải nhiệt độ môi trường -10 ... +80 °C (đơn vị °C ở hàng Ambient temperature2) [°C]) cho protective bellows kit DADB-V6 cùng điều kiện từ chú thích 2) (Note operating range of proximity sensors and cylinder), trùng khớp với bảng gốc và đáp án tham chiếu.",Đỗ Đăng An
+H30,E5T2_069,correct,0,,Đỗ Đăng An
+H31,E5T2_070,no_answer,0,,Đỗ Đăng An
+H32,E5T2_098,partial,0,"Câu trả lời nêu đúng khoảng chu kỳ truyền thông 125 to 10,000 (dù đơn vị bị nhiễu ký tự thành %u s từ \mus), nhưng lại kết luận thiếu thông tin về yếu tố phụ thuộc, trong khi đoạn gốc có chú thích *1. This depends on the specifications of the EtherCAT master and the unit configuration. (trùng với đáp án tham chiếu).",Đỗ Đăng An
+H33,E5T2_098,correct,0,,Đỗ Đăng An
+H34,E5T2_101,partial,0,"Câu trả lời nêu đúng giá trị điển hình 500 mA cho I(SKIP) của TPS54302, nhưng bỏ sót điều kiện/chú thích (1) Not production tested và thay vào đó gán điều kiện T_J = -40°C to +125°C and V_IN = 4.5V to 28V.",Đỗ Đăng An
+H35,E5T2_027,partial,0,Câu trả lời bắt đầu nêu đúng E3Z-B61 cho Transparent PET bottle type Retro-reflective model (without M.S.R. function) với khoảng cách phát hiện 500 mm (câu trả lời bị cắt cụt giữa chừng và gộp chung dạng E3Z-B61/... thay vì chỉ ra riêng E3Z-B61 cho Pre-wired models (2 m) như đáp án tham chiếu).,Đỗ Đăng An
+H36,E5T2_098,correct,0,"Câu trả lời nêu đầy đủ và chính xác chu kỳ truyền thông ở chế độ DC (125 to 10,000 \mus) cho bộ ghép nối truyền thông NX-ECC203 cùng điều kiện phụ thuộc (depends on the specifications of the EtherCAT master and the unit configuration) theo chú thích *1 và đáp án tham chiếu.",Đỗ Đăng An
+H37,E5T2_095,correct,0,"Câu trả lời nêu đúng trạng thái Not provided cho I/O power supply to NX units và đầy đủ yêu cầu theo chú thích *3 (cần thêm bộ cấp nguồn I/O bổ sung với dòng cấp tối đa 4 A khi nguồn cấp I/O cho NX unit lấy từ NX bus), khớp với bảng gốc và đáp án tham chiếu.",Đỗ Đăng An
+H38,E5T2_033,correct,0,,Đỗ Đăng An
+H39,E5T2_097,partial,0,"Câu trả lời nêu đúng thông số 16 points, PNP transistor cho NX1P2-1140DT1 và có trỏ đến ký hiệu chú thích *1, nhưng mới dừng ở mã chú thích *1 mà chưa nêu rõ nội dung điều kiện With the load short-circuit protection. theo gold evidence và đáp án tham chiếu.",Đỗ Đăng An
+H40,E5T2_091,correct,0,,Đỗ Đăng An
+H41,E5T2_091,partial,0,"Câu trả lời nêu đúng kiểu lắp đặt insertable in slot length-wise cho SMAT-8E-S50-IU-M8 và có tham chiếu tới chú thích 1, nhưng chỉ nêu số hiệu chú thích mà chưa nêu nội dung điều kiện hạn chế Can only be used in combination with DSBC-...-D3. theo gold evidence và đáp án tham chiếu.",Đỗ Đăng An
+H42,E5T2_015,wrong,0,"Câu trả lời đưa ra 341 g, trong khi giá trị đúng ở hàng piston 50 dưới cột High corrosion protection -> Weight trong bảng gốc và đáp án tham chiếu là 526 (g).",Đỗ Đăng An
+H43,E5T2_040,correct,0,,Đỗ Đăng An
+H44,E5T2_095,correct,0,"Câu trả lời nêu đúng trạng thái Not provided cho I/O power supply to NX units trên NX1P2-[] CPU Unit và đầy đủ yêu cầu theo chú thích *3 (cần bộ cấp nguồn I/O bổ sung với dòng cấp tối đa 4 A khi nguồn cấp I/O cho NX unit lấy từ NX bus), khớp với gold evidence và đáp án tham chiếu.",Đỗ Đăng An
+H45,E5T2_101,partial,1,"Câu trả lời nêu đúng giá trị điển hình 500 mA cho I(SKIP) của TPS54302, nhưng bỏ sót chú thích/điều kiện cụ thể (1) Not production tested gắn với I(SKIP) trong gold evidence và đáp án tham chiếu.",Đỗ Đăng An
+H46,E5T2_053,correct,0,,Đỗ Đăng An
+H47,E5T2_026,partial,0,"Câu trả lời có nhắc đến E3Z-R66, nhưng lại gộp chung E3Z-R61/R66 và kết luận thiếu thông tin để phân biệt Connector type, trong khi bảng gốc hiển thị rõ E3Z-R66 ở dòng Connector type (còn E3Z-R61 ở dòng Pre-wired (2 m)).",Đỗ Đăng An
+H48,E5T2_091,partial,0,"Câu trả lời nêu đúng kiểu lắp đặt insertable in slot lengthwise cho SMAT-8E-S50-IU-M8 và nhận diện được chú thích hạn chế (1), nhưng lại cho rằng nội dung/chi tiết chú thích 1 không có trong bằng chứng được cấp, trong khi gold evidence có đủ chú thích 1) Can only be used in combination with DSBC-...-D3. trùng với đáp án tham chiếu.",Đỗ Đăng An
+H49,E5T2_091,correct,0,,Đỗ Đăng An
+H50,E5T2_095,partial,0,"Câu trả lời nêu được yêu cầu cần thêm bộ cấp nguồn I/O bổ sung (an additional I/O power supply unit is required) khi nguồn cấp I/O cho NX unit lấy từ NX bus theo chú thích *3, nhưng bỏ sót phần trả lời đầu tiên về I/O power supply to NX units (Not provided) và thiếu thông tin dòng cấp tối đa 4 A của bộ cấp nguồn I/O bổ sung.",Đỗ Đăng An
+H51,E5T2_053,correct,0,,Đỗ Đăng An
+H52,E5T2_071,no_answer,0,,Đỗ Đăng An
+H53,E5T2_027,partial,1,"Câu trả lời nêu đúng E3Z-B61 cho Transparent PET bottle type Retro-reflective model (without M.S.R. function) với khoảng cách phát hiện 500 mm [800 mm], nhưng gộp thêm E3Z-B66 thay vì tách riêng E3Z-B61 cho Pre-wired models (2 m) theo đáp án tham chiếu.",Đỗ Đăng An
+H54,E5T2_092,partial,1,"Câu trả lời nêu đúng khoảng cách phát hiện 4 m (100 mm khoảng cách tối thiểu giữa cảm biến và gương phản xạ) khi dùng E39-R1S cùng ý nghĩa chú thích *4, nhưng bịa/gán thêm thông tin 3 m ... when using the E39-R1 không có trong gold evidence và đáp án tham chiếu.",Đỗ Đăng An
+H55,E5T2_053,correct,0,,Đỗ Đăng An
+H56,E5T2_092,partial,1,"Câu trả lời nêu đúng khoảng cách phát hiện 4 m (100 mm) khi dùng gương phản xạ E39-R1S, nhưng thêm thông tin không có trong đoạn gốc (3 m với E39-R1) và diễn giải sai nội dung chú thích *4.",Đỗ Đăng An
+H57,E5T2_092,partial,1,"Câu trả lời nêu đúng khoảng cách phát hiện 4 m (100 mm) khi dùng E39-R1S và giải thích đúng ý nghĩa giá trị trong ngoặc của chú thích *4, nhưng thêm thông tin ngoài bằng chứng (3 m với E39-R1) và chưa nêu rõ điều kiện áp dụng E39-R1S cho khoảng cách 4 m.",Đỗ Đăng An
+H58,E5T2_098,partial,1,"Câu trả lời nêu đúng khoảng communications cycle in DC mode (125 to 10,000 \mus) cho NX-ECC203, nhưng kết luận sai rằng bằng chứng không nêu điều phụ thuộc, trong khi chú thích *1 ghi rõ: This depends on the specifications of the EtherCAT master and the unit configuration.",Đỗ Đăng An
+H59,E5T2_070,no_answer,0,,Đỗ Đăng An
+H60,E5T2_033,correct,0,,Đỗ Đăng An
+H61,E5T2_095,partial,0,"Câu trả lời nêu đúng yêu cầu cần bộ cấp nguồn I/O bổ sung và dòng cấp tối đa 4 A khi cấp nguồn I/O cho NX unit từ NX bus theo chú thích *3, nhưng bỏ sót phần trả lời đầu tiên về I/O power supply to NX units (Not provided).",Đỗ Đăng An
+H62,E5T2_090,correct,0,,Đỗ Đăng An
+H63,E5T2_101,partial,1,"Câu trả lời nêu đúng giá trị điển hình 500 mA cho I(SKIP) của TPS54302 và nhận diện ký hiệu chú thích (1), nhưng kết luận sai rằng nội dung giải thích chú thích (1) không có trong bằng chứng, trong khi gold evidence có dòng (1) Not production tested.",Đỗ Đăng An
+H64,E5T2_070,no_answer,0,,Đỗ Đăng An
+H65,E5T2_040,correct,0,,Đỗ Đăng An

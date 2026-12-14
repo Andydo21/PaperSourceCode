@@ -1,0 +1,107 @@
+{
+ "gold:E5_022:E5-C": {
+  "cause": "generator",
+  "reason": "Evidence text matches the page (Precision row: +-5.0 N force, +-0.2 Nm torque) but the model picked the Force column instead of Torque.",
+  "image_observation": "UR10e Performance table: row Precision, column Torque x-y-z = +-0.2 Nm (Force column = +-5.0 N)."
+ },
+ "gold:E5_022:E5-D": {
+  "cause": "generator",
+  "reason": "Evidence text matches the page (Precision row: +-5.0 N force, +-0.2 Nm torque) but the model picked the Force column instead of Torque.",
+  "image_observation": "UR10e Performance table: row Precision, column Torque x-y-z = +-0.2 Nm (Force column = +-5.0 N)."
+ },
+ "retrieved:E5_022:E5-C": {
+  "cause": "generator",
+  "reason": "Evidence text matches the page (Precision row: +-5.0 N force, +-0.2 Nm torque) but the model picked the Force column instead of Torque. Retrieval gave full recall.",
+  "image_observation": "UR10e Performance table: row Precision, column Torque x-y-z = +-0.2 Nm (Force column = +-5.0 N)."
+ },
+ "retrieved:E5_022:E5-D": {
+  "cause": "generator",
+  "reason": "Evidence text matches the page (Precision row: +-5.0 N force, +-0.2 Nm torque) but the model picked the Force column instead of Torque. Retrieval gave full recall.",
+  "image_observation": "UR10e Performance table: row Precision, column Torque x-y-z = +-0.2 Nm (Force column = +-5.0 N)."
+ },
+ "gold:E5_031:E5-C": {
+  "cause": "generator",
+  "reason": "The legend text correctly contains the filled-circle symbol before 'standard', but the model returned the label word instead of the symbol.",
+  "image_observation": "Red-boxed legend under the table reads: filled circle = standard, open circle = on request, - = not available."
+ },
+ "gold:E5_031:E5-D": {
+  "cause": "generator",
+  "reason": "The legend text correctly contains the filled-circle symbol before 'standard', but the model returned the label word instead of the symbol.",
+  "image_observation": "Red-boxed legend under the table reads: filled circle = standard, open circle = on request, - = not available."
+ },
+ "retrieved:E5_031:E5-C": {
+  "cause": "generator",
+  "reason": "The legend text correctly contains the filled-circle symbol before 'standard', but the model returned the label word instead of the symbol. Retrieval gave full recall.",
+  "image_observation": "Red-boxed legend under the table reads: filled circle = standard, open circle = on request, - = not available."
+ },
+ "retrieved:E5_031:E5-D": {
+  "cause": "generator",
+  "reason": "The legend text correctly contains the filled-circle symbol before 'standard', but the model returned the label word instead of the symbol. Retrieval gave full recall.",
+  "image_observation": "Red-boxed legend under the table reads: filled circle = standard, open circle = on request, - = not available."
+ },
+ "gold:E5_041:E5-C": {
+  "cause": "table_structure",
+  "reason": "Evidence text is a garbled multi-line header/row split (Arabic noise, Type column missing, '[image]' placeholder), so values cannot be tied to the right header and the model took a wrong cell.",
+  "image_observation": "SR-6iA table: Max load capacity at wrist (kg) column holds 6 (Reach column = 650, Mechanical weight = 30)."
+ },
+ "gold:E5_041:E5-D": {
+  "cause": "table_structure",
+  "reason": "Evidence text is a garbled multi-line header/row split (Arabic noise, Type column missing, '[image]' placeholder), so values cannot be tied to the right header and the model took a wrong cell.",
+  "image_observation": "SR-6iA table: Max load capacity at wrist (kg) column holds 6 (Reach column = 650, Mechanical weight = 30)."
+ },
+ "gold:E5_042:E5-C": {
+  "cause": "table_structure",
+  "reason": "Evidence text is a garbled multi-line header/row split (Arabic noise, Type column missing, '[image]' placeholder), so values cannot be tied to the right header and the model took a wrong cell.",
+  "image_observation": "SR-6iA table: Reach (mm) column holds 650 (210 mm is the J3 motion range cell)."
+ },
+ "gold:E5_042:E5-D": {
+  "cause": "table_structure",
+  "reason": "Evidence text is a garbled multi-line header/row split (Arabic noise, Type column missing, '[image]' placeholder), so values cannot be tied to the right header and the model took a wrong cell.",
+  "image_observation": "SR-6iA table: Reach (mm) column holds 650 (210 mm is the J3 motion range cell)."
+ },
+ "gold:E5_043:E5-C": {
+  "cause": "table_structure",
+  "reason": "Row text runs mechanical weight and J1 together as '30 +-148' with no column separation, so the model returned the merged cell instead of 30.",
+  "image_observation": "SR-6iA table: Mechanical weight (kg) column holds 30, separate from the J1 motion range cell +-148."
+ },
+ "gold:E5_043:E5-D": {
+  "cause": "table_structure",
+  "reason": "Row text runs mechanical weight and J1 together as '30 +-148' with no column separation, so the model returned the merged cell instead of 30.",
+  "image_observation": "SR-6iA table: Mechanical weight (kg) column holds 30, separate from the J1 motion range cell +-148."
+ },
+ "gold:E5_044:E5-C": {
+  "cause": "table_structure",
+  "reason": "Row text runs weight and J1 together ('30 +-148') and later cells are shifted (+-7), so the J1 value is misaligned with its header.",
+  "image_observation": "SR-6iA table: Motion range J1 column holds +-148 (weight 30 sits in the previous column)."
+ },
+ "gold:E5_044:E5-D": {
+  "cause": "table_structure",
+  "reason": "Row text runs weight and J1 together ('30 +-148') and later cells are shifted (+-7), so the J1 value is misaligned with its header.",
+  "image_observation": "SR-6iA table: Motion range J1 column holds +-148 (weight 30 sits in the previous column)."
+ },
+ "retrieved:E5_043:E5-C": {
+  "cause": "retrieval",
+  "reason": "Required evidence recall is 0, so the needed table block was not given to the model and it answered not stated.",
+  "image_observation": "SR-6iA table: Mechanical weight (kg) column holds 30."
+ },
+ "retrieved:E5_043:E5-D": {
+  "cause": "retrieval",
+  "reason": "Required evidence recall is 0, so the needed table block was not given to the model and it answered not stated.",
+  "image_observation": "SR-6iA table: Mechanical weight (kg) column holds 30."
+ },
+ "retrieved:E5_044:E5-C": {
+  "cause": "retrieval",
+  "reason": "Required evidence recall is 0, so the needed table block was not given to the model and it answered not stated.",
+  "image_observation": "SR-6iA table: Motion range J1 column holds +-148."
+ },
+ "retrieved:E5_044:E5-D": {
+  "cause": "retrieval",
+  "reason": "Required evidence recall is 0, so the needed table block was not given to the model and it answered not stated.",
+  "image_observation": "SR-6iA table: Motion range J1 column holds +-148."
+ },
+ "gold:E5_057:E5-C": {
+  "cause": "gold_issue",
+  "reason": "Text and page both show 'Class 5 at <= 40%*'; the question already states the 40% condition, so 'Class 5' is correct and gold (LaTeX string with the condition) is stricter than needed.",
+  "image_observation": "UR16e Features: Cleanroom classification ISO 14644-1 row shows Class 5 at <= 40%* and Class 8 at 80%*."
+ }
+}

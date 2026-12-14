@@ -1,0 +1,104 @@
+﻿question_id,arm,categories,gold,required_evidence_recall,budget_tokens,answer,claims,citation_precision,citation_recall,key_value_recall,prompt_tokens,output_tokens,generation_s
+P001,F,text,1,1.0,7199,"Digital Twin Software kết hợp hai nền tảng là Unity và realvirtual.io-Professional. Nó hỗ trợ các công việc như: kiểm tra và tối ưu hóa quy trình, lập trình và huấn luyện nhân viên, giảm thời gian điều chỉnh thiết bị, và kiểm tra thiết kế máy móc mà không cần mua bất kỳ thiết bị thực tế nào.",2,0.1111111111111111,1.0,,7290,521,167.2
+P001,B,text,1,1.0,7199,"Digital Twin Software kết hợp hai nền tảng là Unity và realvirtual.io. Nó hỗ trợ các công việc như kiểm tra thiết kế máy móc, huấn luyện nhân viên, và giảm thời gian điều chỉnh thiết bị.",2,1.0,1.0,,7170,223,130.9
+P002,F,text,1,1.0,6645,"realvirtual.io Professional hỗ trợ các giao diện TwinCAT và OPC UA, kết nối PLC và các liên kết phần mềm.",2,0.0,0.0,,6736,271,167.0
+P002,B,text,1,1.0,6645,"Realvirtual.io Professional hỗ trợ các giao diện và kết nối sau để mô phỏng thiết bị: TwinCAT, OPC UA, PLC, và software wiring.",1,1.0,1.0,,6628,132,90.2
+P003,F,text,1,1.0,9257,realvirtual.io Professional là phần bổ sung cho nền tảng Unity Industry.,1,0.3333333333333333,1.0,,9348,171,120.3
+P003,B,text,1,1.0,9257,Realvirtual.io Professional là phần bổ sung cho nền tảng Unity.,1,0.5,1.0,,9134,106,96.9
+P004,F,table|condition,1,1.0,6989,RC8 Controller Protective Box Light có khối lượng khoảng 17.5 kg (không bao gồm controller).,1,0.0,0.0,0.5,7080,125,98.8
+P004,B,table|condition,1,1.0,6989,RC8 Controller Protective Box Light có khối lượng khoảng 17.5 kg (không bao gồm controller).,1,0.0,0.0,0.5,7010,107,65.9
+P005,F,condition|footnote,3,1.0,5801,"Đối với các trường hợp sau, nên sử dụng RC8 Controller Protective Box nguyên bản thay vì bản Light:",3,1.0,0.3333333333333333,0.6666666666666666,5892,302,111.0
+P005,B,condition|footnote,3,1.0,5801,"Đối với các trường hợp sử dụng RC8 Controller Protective Box Light, không cần sử dụng RC8 Controller Protective Box nguyên bản thay cho bản Light nếu đáp ứng các điều kiện sau:",1,1.0,1.0,0.6666666666666666,5797,155,62.3
+P006,F,table|comparison|condition,1,1.0,6644,"Khi vận hành, nhiệt độ và độ ẩm của Protective Box Light được giới hạn trong khoảng 0°C đến 40°C, 90% RH hoặc thấp hơn (không kondensating). Trong quá trình lưu kho/vận chuyển, nó được giới hạn trong khoảng -10°C đến 60°C, 75% RH hoặc thấp hơn (không kondensating).",2,1.0,1.0,1.0,6735,298,117.7
+P006,B,table|comparison|condition,1,1.0,6644,"Khi vận hành, nhiệt độ của Protective Box Light là 0°C đến 40°C, độ ẩm là 90% RH hoặc thấp hơn (không kondensing). Khi lưu kho/vận chuyển, nhiệt độ là -10°C đến 60°C, độ ẩm là 75% RH hoặc thấp hơn (không kondensing).",2,0.5,1.0,1.0,6615,239,81.0
+P007,F,procedure|condition,2,1.0,7572,Dụng cụ không được chạm vào các bộ phận sau khi điều chỉnh khe hở bugi Iridium Power: Iridium Center Electrode hoặc Porcelain.,1,0.0,0.0,,7663,282,93.3
+P007,B,procedure|condition,2,1.0,7572,"Dụng cụ không được chạm vào các bộ phận sau khi điều chỉnh khe hở bugi Iridium Power: Iridium Center Electrode hoặc Porcelain Center. Để kiểm tra lại, sử dụng một công cụ gapping calibrated.",2,0.5,1.0,,7489,232,160.1
+P008,F,table|comparison|footnote|condition,2,0.5,5520,Mô-men siết cho nắp máy gang và nhôm lần lượt là 35-40 N·m và 26-30 N·m.,2,0.0,0.0,0.75,5611,218,136.6
+P008,B,table|comparison|footnote|condition,2,0.5,5520,Mô-men siết cho nắp máy gang và nhôm lần lượt là 14 mm FLAT SEAT 35-40 Nm và 14 mm FLAT SEAT 20-27 Nm.,2,1.0,0.5,0.75,5530,206,45.9
+P009,F,footnote|condition,1,0.0,16195,,,,,,,,
+P009,B,footnote|condition,1,0.0,16195,"Nếu ren bugi được bôi trơn, tài liệu yêu cầu điều chỉnh mô-men siết như sau: 1. Mô-men siết cần giảm để phù hợp với ren bugi đã được bôi trơn. 2. Điều chỉnh mô-men siết cần được thực hiện bởi một người có kinh nghiệm và tuân thủ các quy định an toàn.",3,0.0,0.0,0.0,13414,319,154.3
+P010,F,figure_text|comparison,2,1.0,5132,A. 100% PLATINUM 0.8 MM GROUND ELECTRODE và G. ULTRA-FINE 0.4-MM DIAMETER IRIDIUM CENTER ELECTRODE,4,0.2,0.5,1.0,5223,624,81.7
+P010,B,figure_text|comparison,2,1.0,5132,14mm,2,0.0,0.0,0.6666666666666666,5051,127,46.0
+P011,F,condition|text,1,1.0,3309,Lớp silicone oil trên phần cách điện của bugi Iridium Racing được dùng để ngăn vấn đề碳沉积和桥接插头导致的起动问题。,1,0.5,1.0,,3400,170,35.7
+P011,B,condition|text,1,1.0,3309,Lớp silicone oil trên phần cách điện của bugi Iridium Racing được dùng để ngăn vấn đề bắt đầu xe bị hỏng do chất bám và các đầu nối bị nối lại trước cuộc đua.,1,1.0,1.0,,3269,126,29.8
+P012,F,table|identifier,1,1.0,5678,"I biểu thị Iridium, U tương ứng với ren 10mm, XU tương ứng với ren 12mm.",3,1.0,1.0,1.0,5769,259,162.1
+P012,B,table|identifier,1,1.0,5678,Ký hiệu I biểu thị Iridium trong quy tắc mã bugi Iridium Racing.,1,1.0,1.0,0.5,5594,91,40.7
+P013,F,table|comparison,1,1.0,6930,Đường kính ren của IU01* là 10 mm và IXU01* là 12 mm. Chiều cao bugi của IU01* là 50 mm và IXU01* là 51 mm.,4,1.0,1.0,1.0,7021,383,38.5
+P013,B,table|comparison,1,1.0,6930,Đường kính ren của IU01* là 10mm và IXU01* là 12mm. Chiều cao bugi của IU01* là 19mm và IXU01* cũng là 19mm.,4,1.0,1.0,0.5,6947,356,123.1
+P014,F,table|condition|procedure,1,1.0,14290,Nguyên nhân và xử lý cho áp suất phía cao bất thường và ngay sau khi dừng máy nén giảm nhanh về khoảng 28 psi là do có khí vào trong chu trình làm lạnh.,2,0.0,0.0,,14381,287,113.6
+P014,B,table|condition|procedure,1,1.0,14290,"Nguyên nhân và xử lý cho áp suất phía cao bất thường và ngay sau khi dừng máy nén giảm nhanh về khoảng 28 psi là do có khí vào trong chu trình làm lạnh. Để xử lý, cần thải khí khỏi chu trình làm lạnh và sau khi đã đủ hút chân không, mới bổ sung khí.",2,0.0,0.0,,13566,220,80.4
+P015,F,table|condition,1,1.0,6173,"Khi thấy các bu-lông của máy nén bị dính dầu, bảng chẩn đoán nêu vị trí rò gas và biện pháp là retighten bolts.",2,0.0,0.0,,6264,202,64.4
+P015,B,table|condition,1,1.0,6173,"Khi thấy các bu-lông của máy nén bị dính dầu, bảng chẩn đoán nêu vị trí rò gas và biện pháp là retighten bolts.",2,1.0,1.0,,6062,162,101.5
+P016,F,table|condition,1,1.0,5643,Nguyên nhân có thể là coil open và biện pháp là thay thế.,1,0.5,1.0,,5734,139,61.5
+P016,B,table|condition,1,1.0,5643,Nguyên nhân có thể là do cuộn cảm mở (coil open). Biện pháp cần thực hiện là thay thế cuộn cảm.,2,1.0,1.0,,5695,169,98.4
+P017,F,table|condition|comparison,1,1.0,8681,"Nguyên nhân và cách xử lý khi đầu ra van tiết lưu không lạnh và không cảm nhận được chênh lệch nhiệt đầu vào/đầu ra là: Van tiết lưu bị rò khí, số lượng chất làm lạnh trong chu trình không đủ.",4,1.0,1.0,,8772,394,176.0
+P017,B,table|condition|comparison,1,1.0,8681,Nguyên nhân và cách xử lý tương ứng là: Nguyên nhân 1: Heat sensitizing tube gas leakage. Cách xử lý: Repair gas leakage point and charge refrigerant. Nguyên nhân 2: Amount of refrigerant in cycle insufficient. Cách xử lý: Charge to proper amount.,4,1.0,1.0,,8670,310,109.7
+P018,F,condition|text,1,1.0,5062,"Máy nén và van tiết lưu phía trước đã được kiểm tra và không có vấn đề gì. Trước khi xác định nguyên nhân phía sau, van tiết lưu phía trước đã được thay mới gần đây.",2,0.0,0.0,,5153,226,60.4
+P018,B,condition|text,1,1.0,5062,"Trước khi xác định nguyên nhân phía sau, van tiết lưu phía trước đã được kiểm tra và thay thế nếu cần thiết.",1,1.0,1.0,,4965,108,33.2
+P019,F,causal_relation|condition,1,1.0,5511,The poor cooling performance is caused by the thermosensitive tube of the rear expansion valve becoming loose and not reading the evaporator outlet temperature accurately.,1,0.3333333333333333,1.0,,5602,202,161.0
+P019,B,causal_relation|condition,1,1.0,5511,Thermosensitive tube gas leakage,1,1.0,1.0,,5475,116,59.9
+P020,F,procedure|condition,1,1.0,9862,"Để cố định lại ống cảm nhiệt phía sau, bạn cần thực hiện các bước sau: 1. Truy cập vào ống cảm nhiệt của van mở rộng phía sau; 2. Bắt chặt nó chặt chẽ vào lỗ phù hợp trên ống áp suất thấp của đơn vị làm lạnh phía sau.",1,1.0,1.0,,9953,196,133.7
+P020,B,procedure|condition,1,1.0,9862,Cố định lại ống cảm nhiệt phía sau ở vị trí sau của van mở rộng trên hệ thống làm lạnh sau. Cần tham khảo thông tin từ nhà sản xuất để đáp ứng các yêu cầu về cách nhiệt.,2,1.0,1.0,,9840,194,90.8
+P021,F,condition|causal_relation,2,1.0,10742,Chi tiết lắp sai có thể liên quan đến việc lắp không đúng snap ring dùng để giữ stator và rotor.,1,1.0,0.5,,10833,130,134.1
+P021,B,condition|causal_relation,2,1.0,10742,Tiếng ồn kèm làm mát kém có thể liên quan đến việc lắp sai snap ring dùng để giữ stator và rotor.,1,1.0,1.0,,10666,116,116.6
+P022,F,procedure|spatial_text,1,1.0,13491,Snap rings with a beveled edge must be installed with the beveled edge facing away from the compressor.,1,0.0,0.0,,13582,147,85.3
+P022,B,procedure|spatial_text,1,1.0,13491,Vòng hãm có mép vát phải quay về phía ngoài khi lắp vào máy nén.,1,0.0,0.0,,13569,99,175.1
+P023,F,condition|causal_relation,2,1.0,4365,Magnetic Clutch Relay,2,0.3333333333333333,0.5,,4456,279,38.8
+P023,B,condition|causal_relation,2,1.0,4365,Bộ phận bị ngắt là Relay Clutch Magnétique.,2,1.0,1.0,,4439,190,65.0
+P024,F,identifier|condition,1,1.0,5893,Thay thế bằng mã 90987-02028.,1,0.125,1.0,1.0,5984,377,103.3
+P024,B,identifier|condition,1,1.0,5893,Thay bằng mã 90987-02028.,1,1.0,1.0,1.0,5886,127,91.1
+P025,F,footnote|condition|identifier,1,1.0,13640,Toyota Matrix và Toyota Sienna,2,0.0,0.0,1.0,13731,245,103.4
+P025,B,footnote|condition|identifier,1,1.0,13640,Toyota Matrix và Toyota Sienna được mở rộng phạm vi cho các đời xe sau: 2003-2004.,2,0.0,0.0,1.0,12950,164,145.1
+P026,F,procedure|condition,1,1.0,8740,Có,2,0.5,1.0,,8831,180,176.2
+P026,B,procedure|condition,1,1.0,8740,Tài liệu Water Temperature Switch hướng dẫn kiểm tra thông mạch ở nhiệt độ phòng giữa hai điểm sau: 1 và 2. Kết quả hở mạch có ý nghĩa là thiết bị đã bị hỏng và cần được thay thế.,2,0.5,1.0,,8725,204,151.0
+P027,F,procedure|condition,1,1.0,6896,,,,,,,,
+P027,B,procedure|condition,1,1.0,6896,"Khi lắp công tắc nhiệt độ nước A/C, tài liệu cho phép dùng dụng cụ gì và cấm những thao tác/vật liệu nào?",3,1.0,1.0,,6877,230,106.5
+P028,F,figure_text|identifier,1,1.0,5224,"Bộ Camera Built-in Set của COBOTTA liệt kê các thành phần sau: AF Camera (N10-W02), End-effector EtherNet Cable, Camera Stay.",1,0.3333333333333333,1.0,1.0,5315,213,40.0
+P028,B,figure_text|identifier,1,1.0,5224,Camera Built-in Set,1,0.0,0.0,1.0,5289,93,32.6
+P029,F,condition|text,2,1.0,3717,Tùy chọn hút chân không của COBOTTA không cần máy nén khí bên ngoài.,1,1.0,0.5,,3808,117,48.4
+P029,B,condition|text,2,1.0,3717,COBOTTA Option Products Electric Vacuum Generator VGA Relay Cable Mini I/O Cable,1,1.0,1.0,,3622,106,44.9
+P030,F,comparison|multi_evidence,3,1.0,7632,"EVP2 Guidance và EVP2 Runtime có vai trò và yêu cầu thiết bị khác nhau như sau:
+- EVP2 Guidance là phần mềm chạy trên máy tính (PC software), được sử dụng để thiết lập các hoạt động xử lý hình ảnh mà không cần lập trình.
+- EVP2 Runtime là phần mềm được tích hợp sẵn trong robot controller, cung cấp khả năng xử lý hình ảnh cho robot.
+- EVP2 Guidance yêu cầu một máy tính để chạy, trong khi EVP2 Runtime chỉ yêu cầu robot controller và camera liên kết.",2,0.75,1.0,,7723,350,157.8
+P030,B,comparison|multi_evidence,3,1.0,7632,"EVP2 Guidance và EVP2 Runtime có vai trò và yêu cầu thiết bị khác nhau như sau: EVP2 Guidance là phần mềm chạy trên máy tính PC, được sử dụng để thiết lập các hoạt động xử lý hình ảnh mà không cần lập trình. EVP2 Runtime là phần mềm tích hợp sẵn trong robot vision, được sử dụng để điều khiển robot và xử lý hình ảnh. EVP2 Guidance yêu cầu một máy tính PC để chạy, trong khi EVP2 Runtime chỉ yêu cầu robot controller và camera liên kết.",2,0.5,1.0,,7679,242,65.6
+P031,F,text,1,1.0,3918,"EVP2 liệt kê năm chức năng tìm kiếm ảnh cơ bản là: Shape search, Contrast search, Blob search, Color search và Auxiliary search.",1,1.0,1.0,,4009,136,50.3
+P031,B,text,1,1.0,3918,"EVP2 liệt kê năm chức năng tìm kiếm ảnh cơ bản là: Shape search, Contrast search, Blob search, Color search, Auxiliary search.",1,1.0,1.0,,3759,116,23.0
+P032,F,procedure|condition,1,1.0,3207,"Để WINCAPS Plus tự sinh đường chạy tránh vật cản và có chu kỳ ngắn nhất, người dùng cần xác định những điểm start và end của robot.",1,1.0,1.0,,3298,144,51.3
+P032,B,procedure|condition,1,1.0,3207,"Để WINCAPS Plus tự sinh đường chạy tránh vật cản và có chu kỳ ngắn nhất, người dùng cần xác định những điểm sau:",2,1.0,1.0,,3236,218,91.2
+P033,F,footnote|condition|multi_evidence,3,1.0,8768,"Home Position Guidance giả định rằng đường chạy tự động của robot là an toàn, không có vật cản, và hệ thống sẽ tạo ra một đường đi cho phép robot trở về vị trí gốc từ đường đi tự động đã thu thập.",2,1.0,0.3333333333333333,,8859,241,121.0
+P033,B,footnote|condition|multi_evidence,3,1.0,8768,"Home Position Guidance giả định rằng đường chạy tự động của robot là an toàn, không có vật cản, và hệ thống sẽ tạo ra một đường chạy cho phép robot trở về vị trí ban đầu từ đường chạy được tự động thu thập.",1,1.0,1.0,,8858,130,60.0
+P034,F,comparison|multi_evidence,2,1.0,4571,"Dual-arm Control hỗ trợ các dòng robot HSR Series và HS-A1 Series, cũng như controller RC8A.",2,1.0,0.5,0.6666666666666666,4662,192,56.2
+P034,B,comparison|multi_evidence,2,1.0,4571,"Dual-arm Control hỗ trợ các dòng robot HSR Series và HS-A1 Series, và sử dụng controller RC8A. Một controller điều khiển được 2 tay robot.",3,1.0,1.0,1.0,4622,220,80.0
+P035,F,condition|comparison,1,1.0,7412,Chức năng giúp hai tay robot tránh va chạm trong không gian hẹp là Exclusive control and virtual fence functions. Chức năng phục vụ vật dài hoặc nặng là Coordinated control function.,2,0.5,1.0,,7503,212,78.7
+P035,B,condition|comparison,1,1.0,7412,"Chức năng独家控制 (exclusive control) và独家控制 (exclusive control) giúp hai tay robot tránh va chạm trong không gian hẹp, và chức năng独家控制 (exclusive control) phục vụ vật dài hoặc nặng.",2,0.0,0.0,,7409,187,61.0
+P036,F,table,1,1.0,4501,LPH-040A1 có tổng chiều dài hai tay là 400mm và tải trọng tối đa là 3kg.,2,0.3333333333333333,1.0,1.0,4592,279,72.7
+P036,B,table,1,1.0,4501,LPH-040A1 có tổng chiều dài hai tay là 400mm và tải trọng tối đa là 3kg.,2,1.0,1.0,1.0,4433,173,34.2
+P037,F,table|footnote|condition,2,1.0,3746,"Chu kỳ 0,45 giây của LPH được đo với tải 3kg, khoảng cách hai điểm 400mm và độ cao 25mm.",4,0.3333333333333333,0.5,0.75,3837,411,143.4
+P037,B,table|footnote|condition,2,0.0,3746,"Chu kỳ 0,45 giây của LPH được đo với tải 3kg, khoảng cách hai điểm 300 mm và độ cao 150 mm.",3,0.0,0.0,0.5,3827,221,98.0
+P038,F,condition|text,1,1.0,17552,,,,,,,,
+P038,B,condition|text,1,1.0,17552,"Tính năng command-slave của LPH cho phép PLC điều khiển robot qua Function Block (FB) feature, hỗ trợ 130 loại lệnh và không cần lập trình phía robot.",2,1.0,1.0,1.0,13414,173,100.6
+P039,F,footnote|condition,2,0.5,4942,"Áo bảo vệ robot cho chế biến thực phẩm tương thích với robot VS068 và VS087, cũng như các controller RC8A và RC8.",2,1.0,0.5,1.0,5033,201,110.2
+P039,B,footnote|condition,2,1.0,4942,"Áo bảo vệ robot cho chế biến thực phẩm tương thích robot/controller RC8A, RC8 và loại cấu hình robot HSR Series/HS-A1 Series.",4,0.3333333333333333,1.0,1.0,4974,305,151.3
+P040,F,table|comparison|condition,1,1.0,3993,Tải trọng tối đa của VS068 và VS087 không thay đổi khi lắp áo bảo vệ.,2,0.5,1.0,1.0,4084,260,137.0
+P040,B,table|comparison|condition,1,0.0,3993,Tải trọng tối đa của VS068 và VS087 không thay đổi khi lắp áo bảo vệ.,2,0.5,1.0,1.0,3905,180,71.4
+P041,F,footnote|condition,1,1.0,11802,"Có ngoại lệ trong phạm vi tuân thủ vật liệu tiếp xúc thực phẩm, ngoại trừ sewing thread. Không áp dụng cho tiêu chuẩn ngoài Nhật Bản.",2,0.5,1.0,,11893,326,149.6
+P041,B,footnote|condition,1,1.0,11802,"Có ngoại lệ trong phạm vi tuân thủ vật liệu tiếp xúc thực phẩm, cụ thể là việc sử dụng chỉ dệt không tuân thủ theo tiêu chuẩn của Bộ Y tế và Dinh dưỡng, nhưng không áp dụng cho tiêu chuẩn ngoài Nhật Bản.",2,0.0,0.0,,11883,191,88.5
+P042,F,table,1,1.0,4625,"VS-050S2 có tầm với 520mm, tải trọng tối đa 4kg và chu kỳ 0.35 секунды.",3,0.5,1.0,1.0,4716,391,139.4
+P042,B,table,1,1.0,4625,"VS-050S2 có tầm với 520mm, tải trọng tối đa 4kg và chu kỳ 0.35 sec.",3,0.25,1.0,1.0,4705,345,66.7
+P043,F,table|comparison,1,1.0,4957,"VS-050S2 có cấp sạch ISO Class 5 và cấp bảo vệ Wrist IP67, Unit IP65.",2,1.0,1.0,1.0,5048,211,55.0
+P043,B,table|comparison,1,1.0,4957,VS-050S2 có cấp sạch và cấp bảo vệ ở cổ tay và thân máy.,2,0.5,1.0,0.3333333333333333,4972,183,33.7
+P044,F,table|footnote|condition,2,1.0,4579,"Khi chọn electric gripper connection flange specification-A, giới hạn góc J5 của VS-050S2 thay đổi thành ±115°.",1,0.5,0.5,0.0,4670,177,133.2
+P044,B,table|footnote|condition,2,1.0,4579,"Khi chọn electric gripper connection flange specification-A, giới hạn góc J5 của VS-050S2 thay đổi thành +110, -102.",1,1.0,1.0,0.0,4445,130,129.8
+P045,F,text,1,1.0,11565,"DENSO First Time Fit premium brake pads are 100% ceramic and tested to perform within the same tolerances established in OE-level manufacturing processes. They are proven to perform better than competitors in the categories of noise, vibration, durability, and low rotor wear.",2,0.3333333333333333,1.0,1.0,11656,279,179.2
+P045,B,text,1,1.0,11565,"DENSO First Time Fit brake pad kits are 100% ceramic and copper-free, meeting OE-level manufacturing standards. They are designed to perform within the same tolerances as OE-level products, ensuring superior stopping performance compared to competitors. These kits include hardware and grease packets.",3,0.0,0.0,1.0,11648,284,66.9
+P046,F,figure_text|footnote,2,1.0,12396,"Multilayer shim có chức năng mitigating NVH, NVH là viết tắt của Noise, Vibration, and Harshness.",2,0.6666666666666666,1.0,,12487,222,150.9
+P046,B,figure_text|footnote,2,1.0,12396,"NVH là viết tắt của Noise, Vibration, and Harshness.",1,0.0,0.0,,12269,92,147.7
+P047,F,table|comparison,1,1.0,4328,14 inch tương ứng với 355 mm và 26 inch tương ứng với 650 mm.,2,0.5,1.0,1.0,4419,229,136.9
+P047,B,table|comparison,1,1.0,4328,"14 inch tương ứng 355 mm, 26 inch tương ứng 650 mm.",2,0.5,1.0,1.0,4171,182,49.2
+P048,F,table|identifier,2,1.0,4086,"160-5512, 160-5612",1,1.0,0.5,0.5,4177,141,73.6
+P048,B,table|identifier,2,1.0,4086,"160-5512, 160-5612, 160-5712, 160-5912",1,0.0,0.0,1.0,3924,192,123.8
+P049,F,multi_document|table|comparison|footnote|condition,4,0.75,9069,"LPH-040A1 và VS-050S2 đều có chu kỳ 0.35 sec, nhưng không có thông tin về tải trọng tối đa và tầm với của cả hai thiết bị. Do đó, không thể so sánh về tải trọng tối đa và tầm với giữa LPH-040A1 và VS-050S2.",3,0.5,0.25,0.625,9160,352,153.5
+P049,B,multi_document|table|comparison|footnote|condition,4,0.25,9069,"LPH-040A1 và VS-050S2 đều là robot với các thông số kỹ thuật khác nhau. Tầm với của LPH-040A1 là 400mm, trong khi VS-050S2 là 520mm. Tải trọng tối đa của LPH-040A1 là 3kg, còn VS-050S2 là 4kg. Chu kỳ của LPH-040A1 là 0.45sec, trong khi VS-050S2 là 0.35sec. Chu kỳ của VS-050S2 được đo ở cùng tải như LPH-040A1.",7,0.0,0.0,1.0,8970,511,126.3
+P050,F,multi_document|comparison|attribute_leakage,3,1.0,8945,RC8A đóng vai trò là một loại robot tương thích với Dual-arm Control trong tài liệu Protective Box Light và Dual-arm Control.,2,0.0,0.0,1.0,9036,267,98.8
+P050,B,multi_document|comparison|attribute_leakage,3,1.0,8945,RC8A đóng vai trò như một controller cho robot trong Protective Box Light và Dual-arm Control. Tên robot tương thích với Dual-arm Control là HSR Series/HS-A1 Series.,2,0.5,0.6666666666666666,1.0,8951,192,47.5

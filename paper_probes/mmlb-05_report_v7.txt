@@ -1,0 +1,16 @@
+== MMLB-05 run 252: 26 pages, 232 chunks (8.9/page)
+   layout types: {'paragraph': 110, 'page_header': 40, 'title': 23, 'figure_caption': 23, 'figure': 13, 'formula': 11, 'table': 5, 'footnote': 4, 'list_group': 3}
+   tables: 5 {'cell_aware': 5}
+     p9 cell_aware rows=11 cols=9 merged=0 | Model Faster RCNN-DC5 320/16 166M 39.0 60.5 42.3 21.4 43.5 52.5 Faster RCN-FPN 180/26 42M 
+     p10 cell_aware rows=5 cols=8 merged=0 | #layers GFLOPS/FPS #params AP AP50 APs APM APL [image] 76/28 33.4M 36.7 57.4 16.8 39.6 54.
+     p13 cell_aware rows=6 cols=7 merged=0 | encoder spatial pos. enc. decoder output pos. enc. decoder AP AP50 none none learned at in
+     p13 cell_aware rows=4 cols=10 merged=0 | class \ell_1 GIoU | AP |AP50| APs APM APL | 35.8 -4.8 | — 57 — -4.4 13.7 39.8 — 57.9 — | 3
+     p16 cell_aware rows=8 cols=12 merged=0 | Model Backbone | |PQ SQ RQ |PQth sqth RQth | PQst ; SQst RQst | AP PanopticFPN+ R50 42.4 7
+   heading nodes: 100 | e.g. ['arXiv:2005.12872v3 [cs.CV] 28 May 2020', 'End-to-End Object Detection with Transfo', 'Facebook AI', '1 Introduction', '* Equal contribution', '2']
+   failed OCR regions: 0
+
+== reference links: 20 (status complete) by method {'identifier': 20}
+   auto-checked right 20, wrong 0; to read 0
+
+== coverage of numbered Table/Fig mentions whose caption exists: 19/19
+   captions found: ['figure 1', 'figure 10', 'figure 11', 'figure 12', 'figure 2', 'figure 3', 'figure 4', 'figure 5', 'figure 6', 'figure 7', 'figure 8', 'figure 9', 'table 1', 'table 2', 'table 3', 'table 4', 'table 5']

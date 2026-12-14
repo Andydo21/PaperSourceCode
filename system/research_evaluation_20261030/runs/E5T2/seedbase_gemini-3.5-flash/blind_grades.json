@@ -1,0 +1,1057 @@
+{
+  "E5T2_012||For a DSBC standard cylinder with a diameter of 50 mm, the maximum A1 value is 70 mm.": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate provides the correct numerical value (70) and correctly identifies the subject and condition, but includes the incorrect unit 'mm' for the A1 dimension."
+  },
+  "E5T2_028||The provided evidence is insufficient to determine the model for a Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the provided evidence is insufficient to determine the model, resulting in a refusal/empty answer."
+  },
+  "E5T2_001||For the Wall mounted robot configuration, the Force xy Max. load (emergency stop) is ±1940 N [a3:v245:r317:block:36860:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the subject (Wall mounted), the attribute (Force xy Max. load (emergency stop)), and the exact value (±1940 N) matching the gold answer."
+  },
+  "E5T2_053||{\"answer\":\"The provided evidence is insufficient to determine the Max. load (emergency stop) for Torque xy under the Wall mounted configuration because none of the evidence snippets specify which configuration is Wall mounted. The evidence only provides Torque xy Max. load (emergency stop) values of ±1650 Nm and ±1550 Nm for unspecified configurations": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to provide a definitive answer because the provided evidence was insufficient to determine the configuration, thus classifying as no_answer."
+  },
+  "E5T2_095||For the NX1P2-[] CPU Unit, the I/O power supply to NX units is not provided [a3:v238:r310:block:36247:1:0]. When using the I/O power supply from the NX bus, an additional I/O power supply unit is required, which provides a maximum I/O power supply current of 4 A [a3:v238:r310:block:36250:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately captures both the lack of internal power supply (Not provided) and the requirement for an additional I/O power supply unit (max. 4 A) when using the NX bus power supply, matching the gold answer completely."
+  },
+  "E5T2_095||The I/O power supply to NX units for the NX1P2-[] CPU Unit is not provided. When using an I/O power supply from the NX bus, an additional I/O power supply unit is required, which provides a maximum I/O power supply current of 4 A.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately captures both that the I/O power supply from the CPU unit itself is not provided, and that an additional I/O power supply unit (max 4 A) is required when using the power supply from the NX bus, matching all aspects of the gold answer and tuple."
+  },
+  "E5T2_018||Under the Recommended solenoid valves CPE table, the Part No. for the double solenoid valve with For [mm] size 32, 40 is 196939.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 196939 for the double solenoid valve with size 32, 40 under the Recommended solenoid valves CPE table, exactly matching the gold answer and tuple."
+  },
+  "E5T2_048||The provided evidence is insufficient to determine the production test status condition for the Thermal Shutdown (1) parameter.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the provided evidence is insufficient to determine the answer, resulting in a refusal or no_answer label."
+  },
+  "E5T2_001||The provided evidence is insufficient to determine the Force xy Max. load (emergency stop) for the Wall mounted robot configuration, as none of the supplied blocks specify which robot configuration corresponds to the listed values.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer due to insufficient evidence, thus receiving a no_answer label with zero leaked claims."
+  },
+  "E5T2_069||For DSBC-... with a 50 mm piston diameter, the XA dimension is 173.8 mm for the standard model and 240.8 mm for the DSBC-...-C variant.": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate correctly identified the XA dimension for the standard model (173.8 mm), but included an extra claim for the DSBC-...-C variant (240.8 mm) which was not requested by the question."
+  },
+  "E5T2_046||The junction-to-ambient thermal resistance (R̸JA) for the LM2596 in the KTW (TO-263) 5-pin package under the See (5) condition is 50 °C/W.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value (50 °C/W), matches the requested subject, attribute, condition, and unit without any leaked claims."
+  },
+  "E5T2_058||For the IRB 1200-5/0.9, the angle for Axis 2 at Pos3 is +90°.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the subject, axis, position, and value (+90°), matching all requirements of the gold answer and structured tuple."
+  },
+  "E5T2_065||For the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm, the Type under 'With PPS cushioning' is DSBC-50-20-PPSA-N3.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the exact Type 'DSBC-50-20-PPSA-N3' for the specified cylinder conditions without any errors or leaked claims."
+  },
+  "E5T2_049||The Average Positioning accuracy for the robot IRB 1100-4/0.475 is 0.08 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer value and correctly identifies the subject, attribute, and unit without any errors or leaked claims."
+  },
+  "E5T2_099||The maximum SD/SS pin input voltage for the LM2596 is 6 V. If the clamp voltage is exceeded, the current must be limited to a maximum of 1 mA.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately identifies both the maximum SD/SS pin input voltage of 6 V and the limitation that current must be limited to 1 mA if the clamp voltage is exceeded."
+  },
+  "E5T2_066||The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 50 mm under 'With PPS cushioning' is 138634.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided the value '138634', which is incorrect compared to the gold answer '1383634' (missing the digit 3)."
+  },
+  "E5T2_101||The typical pulse skip mode peak inductor current threshold (I(SKIP)) for the TPS54302 is 500 mA [a3:v241:r313:block:36499:1:0]. In the datasheet table, this parameter is qualified by footnote marker (1), though the text explaining footnote (1) is not included in the provided evidence [a3:v241:r313:block:36499:1:0].": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the value of 500 mA typical for the pulse skip mode peak inductor current, but misses the full qualification details stating that it is not production tested because the footnote text was not in the provided evidence."
+  },
+  "E5T2_102||The provided evidence is insufficient to determine the thermal shutdown hiccup time or its applicable conditions for the TPS54302.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly stated that the provided evidence is insufficient to answer the question, which constitutes a non-answer / refusal."
+  },
+  "E5T2_014||The provided evidence is insufficient to determine the ZF dimension for DSBC-... with a piston diameter of 32 mm under the -C variant.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer due to insufficient evidence, thus returning a no_answer label."
+  },
+  "E5T2_019||The maximum rated DC collector current (Ic) limited by Tvjmax for IKW40N120H3 at Tc = 100 °C is 40 A [a3:v237:r309:block:35933:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value of 40 A for the DC collector current limited by Tvjmax for IKW40N120H3 when Tc = 100 °C, matching the gold answer and tuple exactly."
+  },
+  "E5T2_050||The Max Positioning accuracy for the robot IRB 1100-4/0.58 is 0.25 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum positioning accuracy for the specified robot as 0.25 mm, matching the gold value and answering the question accurately."
+  },
+  "E5T2_050||The Max Positioning accuracy for the robot IRB 1100-4/0.58 is 0.25 mm [a3:v244:r316:block:36851:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum positioning accuracy for the specified robot as 0.25 mm, matching the gold answer and gold tuple precisely."
+  },
+  "E5T2_040||In the NX1P series CPU units table, PNP transistor output models such as NX1P2-1140DT1 are designated with footnote marker *1 (PNP transistor*1) [a3:v238:r310:block:36377:1:0]. Additionally, PNP (sourcing) type output terminals feature a load short-circuit protection function [a3:v238:r310:block:36326:1:0]. The text of the provided evidence does not supply the full definition for footnote *1 [a3:v238:r310:block:36377:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies that the PNP transistor output models have the load short-circuit protection function, matching the gold answer."
+  },
+  "E5T2_103||I am sorry, but the provided evidence does not contain information regarding the minimum on time (tMIN_ON) or any qualification that applies to it for the TPS54302.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer due to a lack of provided evidence, stating it did not contain the minimum on time information."
+  },
+  "E5T2_082||The supplied evidence is insufficient to determine the maximum number of forced variables for CJ-series under the Debugging and Forced refreshing row-group for the NX1P2-[] CPU Unit.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate failed to provide the answer and instead stated that the evidence is insufficient."
+  },
+  "E5T2_067||For the DSBC cylinder version with sensor slots on 3 sides (DSBC-...-D3), with a piston diameter of 80 mm, a stroke of 50 mm, and PPV cushioning, the Part No. is 3656335 (Type: DSBC-80-50-D3-PPVA-N3).": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the wrong part number (3656335 instead of the gold answer 3656635)."
+  },
+  "E5T2_042||The ON/OFF delay for Relay output in Digital I/O units is 15 ms/15 ms [a3:v238:r310:block:36398:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the exact value and conditions specified in the gold answer."
+  },
+  "E5T2_008||The provided evidence is insufficient to state the motion range for the J1 axis of the CRX-10iA/L robot.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the provided evidence is insufficient, thus giving no answer."
+  },
+  "E5T2_072||For a cylinder with a piston diameter size of 32 mm and a stroke range of 10 ... 50 mm, the D1 max. dimension is 38 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the D1 max. dimension as 38 mm based on the piston diameter of 32 and stroke range 10 ... 50, matching the gold answer and tuple exactly."
+  },
+  "E5T2_012||For the DSBC standard cylinder with a diameter of 50 mm, the maximum A1 value is 70.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum A1 value for the DSBC standard cylinder with a diameter of 50 mm as 70, matching the gold answer exactly."
+  },
+  "E5T2_047||{\n  \"answer\": \"Under the 4-A to 6-A diodes category, the recommended surface-mount Schottky diode for 50 V or more is the 50WQ05.\",\n  \"claims\": [\n    {\n      \"subject\": \"50WQ05\",": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer is cut off and incomplete."
+  },
+  "E5T2_001||I am sorry, but the provided evidence is insufficient to answer the question because none of the sources indicate which data corresponds to the Wall mounted robot configuration.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly stated that the provided evidence is insufficient to answer the question, which corresponds to a refusal or empty response."
+  },
+  "E5T2_082||I am sorry, but the provided evidence is insufficient to answer the question. It does not contain information about the \"Debugging and Forced refreshing\" row-group or the maximum number of forced variables for CJ-series.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer the question, stating that the provided evidence is insufficient, which matches the 'no_answer' label."
+  },
+  "E5T2_071||The provided evidence is insufficient to determine the XC dimension for the swivel flange SNCL, as the text only provides data for the swivel flange SNCS-32 (which has an XC dimension of 141.1 mm for piston diameter 32 under the DSBC-... column).": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer, stating the evidence is insufficient, although it correctly identified the value in the text as a side note. Thus it counts as a refusal/no_answer."
+  },
+  "E5T2_040||In the NX1P series CPU units table, PNP transistor output models like NX1P2-1140DT1 are designated with the footnote modifier \"*1\" (\"PNP transistor*1\") [a3:v238:r310:block:36377:1:0]. Furthermore, PNP (sourcing) type outputs are specified as having a load short-circuit protection function [a3:v238:r310:block:36326:1:0]. Note that full explanatory text for footnote *1 is not contained in the provided evidence.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies that the PNP transistor output models are associated with the load short-circuit protection function and captures the relevant footnote marker, matching the gold answer."
+  },
+  "E5T2_056||For Pos1 of the IRB 1200, the position at the wrist center along the Z coordinate is 1102 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the subject, attribute, and exact value (1102 mm) matching the gold answer."
+  },
+  "E5T2_053||The provided evidence is insufficient to identify the Max. load (emergency stop) for Torque xy for the Wall mounted configuration, as none of the provided text blocks specify which configuration corresponds to a Wall mounted setup.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly states that the evidence is insufficient to identify the requested information and does not provide an answer."
+  },
+  "E5T2_064||The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct Part No. (2125490) matching the gold answer and addresses all specified conditions without leaking any incorrect claims."
+  },
+  "E5T2_034||The provided evidence is insufficient to state a condition applying to the isolation method for NX1W-CIF12. The evidence only notes that NX1W-CIF12 features an isolated RS-422A/485 communications port.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer due to insufficient evidence, stating it only notes an isolated communications port without detailing the specific condition."
+  },
+  "E5T2_063||The Part No. for the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm with PPV cushioning is 2098969.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the part number as 2098969, matching the gold answer exactly."
+  },
+  "E5T2_027||The NPN output model for the pre-wired (2 m) transparent PET bottle retro-reflective sensor (without M.S.R. function) with a sensing distance of 500 mm is E3Z-B61 [a3:v240:r312:block:36481:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the NPN output model 'E3Z-B61' corresponding to the requested specifications, matching the gold answer."
+  },
+  "E5T2_051||The provided evidence is insufficient to determine the Endurance load (in operation) for Force xy when the manipulator is wall mounted, as none of the evidence blocks specify the mounting type.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the provided evidence is insufficient to determine the answer, which corresponds to a no_answer response."
+  },
+  "E5T2_070||The supplied evidence is insufficient to provide the XC dimension for the swivel flange SNCL, as the provided data pertains to type SNCS-32. For type SNCS-32 with a piston diameter of 32 mm, the XC dimension under the DSBC-...-C column is 186.1 mm.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer states it cannot provide the dimension for the requested swivel flange SNCL due to insufficient evidence, but then hallucinates and provides the dimension for a different model (SNCS-32)."
+  },
+  "E5T2_033||For the NX1P2-9B24DT, the communications cycle for the built-in EtherCAT port is 4,000 μs to 8,000 μs in 250-μs increments.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the communications cycle range and increments for the specific model NX1P2-9B24DT, matching the gold answer exactly."
+  },
+  "E5T2_100||At TJ = 25°C, the typical oscillator frequency of the LM2596 is 150 kHz. The switching frequency is reduced when the second stage current limit is activated.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the typical oscillator frequency (150 kHz) and the condition for its reduction (second stage current limit activation), but omits the detail about the amount of reduction being determined by the severity of the overload."
+  },
+  "E5T2_099||The SD/SS pin input voltage for the LM2596 is 6 V [a3:v242:r314:block:36512:1:0]. If the internally clamped voltage is exceeded, the input current must be limited to a maximum of 1 mA [a3:v242:r314:block:36513:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately identifies both the SD/SS pin input voltage (6 V) and the limitation regarding exceeding the clamp voltage (current must be limited to 1 mA max), matching all parts of the gold answer and tuple."
+  },
+  "E5T2_013||Under 'With PPV cushioning', the Part No. for a cylinder with a piston diameter of 40 mm and a stroke of 50 mm is 3660619.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the part number 3660619 matching the piston diameter, stroke, and cushioning condition specified in the question and gold answer."
+  },
+  "E5T2_045||For the KTW package, the maximum lead temperature under Infrared (10 s) soldering is 245 °C over the operating temperature range.": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate correctly identified the value 245 °C and the condition, but introduced an unmentioned condition or claim: 'over the operating temperature range'."
+  },
+  "E5T2_089||The Part No. for Clevis foot LBG-32 is 31761, and it is ATEX-compliant.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the Part No. (31761) and the compliance information (ATEX-compliant) for the Clevis foot LBG-32, matching the gold answer exactly."
+  },
+  "E5T2_052||The provided evidence is insufficient to determine the Endurance load (in operation) for Force z for the floor mounted configuration, as none of the evidence blocks identify which load values correspond to a floor mounted configuration.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer due to insufficient evidence, which corresponds to the 'no_answer' label."
+  },
+  "E5T2_029||The provided evidence is insufficient to determine the model for the Sensor I/O Connector with M12 (for -M1J) size, standard cable, straight shape, and 2 m cable length.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the provided evidence is insufficient to determine the model, resulting in no answer provided."
+  },
+  "E5T2_102||I am sorry, but the provided evidence does not contain information about the thermal shutdown hiccup time for the TPS54302 or the conditions that apply to it.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided a refusal/empty answer stating the information was not contained in the evidence, which corresponds to the no_answer label."
+  },
+  "E5T2_062||For the Standard cylinders DSBC (to ISO 15552) with a bore size of 100 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 74.3.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the value 74.3 for the requested attribute under the specified conditions."
+  },
+  "E5T2_061||For the Standard cylinder DSBC with a bore size of 80 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 70.4.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value of 70.4 for WH+A2 under the specified conditions without any errors or leaked claims."
+  },
+  "E5T2_008||I am sorry, but the provided evidence is insufficient to determine the motion range for the J1 axis of the CRX-10iA/L robot.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the provided evidence is insufficient and refuses to answer, which qualifies as a no_answer."
+  },
+  "E5T2_008||The provided evidence is insufficient to determine the motion range for the J1 axis of the CRX-10iA/L robot.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the provided evidence is insufficient, thus refusing to answer the question, which corresponds to the 'no_answer' label."
+  },
+  "E5T2_097||The output points specification for the NX1P2-1140DT1 model is 16 points, PNP transistor, under condition *1.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the output points specification (16 points, PNP transistor), but failed to explicitly include the specific condition description ('with load short-circuit protection'), only mentioning the footnote reference '*1'."
+  },
+  "E5T2_048||The provided evidence is insufficient to determine the production test status condition for the Thermal Shutdown (1) parameter, as the text for footnote (1) is not included in the supplied evidence.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly states that the evidence is insufficient to determine the answer, resulting in a no_answer status."
+  },
+  "E5T2_052||For the Floor mounted configuration, the Endurance load (in operation) for Force z is -550 ±980 N.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact value and unit for the requested attribute and condition without any errors or leaked claims."
+  },
+  "E5T2_088||For the DSBC cylinder variants, the trunnion flange ZNCF/CRZNG cannot be mounted in combination with E1, can only be mounted on the end cap in combination with E2, and can only be mounted on the bearing cap in combination with E3.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately captures all the conditions and limitations regarding the mounting of the trunnion flange ZNCF/CRZNG on the DSBC variants (-E1, -E2, -E3) as specified in the gold answer and tuple."
+  },
+  "E5T2_014||The supplied evidence is insufficient to provide the ZF dimension for the DSBC-... cylinder with a 32 mm piston diameter under the -C variant.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly stated that the evidence was insufficient and failed to provide the requested value."
+  },
+  "E5T2_006||The Standard cycle time for the LS3-B401S/C model is 0.42 sec. However, the evidence is insufficient to state the condition under which it is measured because footnote *2 is not detailed in the provided text.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the standard cycle time value (0.42 sec) but fails to provide the measurement condition, stating the evidence was insufficient."
+  },
+  "E5T2_036||The provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input A.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly stated that the provided evidence is insufficient to determine the answer, resulting in a no_answer classification."
+  },
+  "E5T2_033||For the NX1P2-9B24DT model, the built-in EtherCAT port communications cycle is 4,000 μs to 8,000 μs in 250-μs increments.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value (4,000 μs to 8,000 μs in 250-μs increments) for the specified model NX1P2-9B24DT, matching the gold answer."
+  },
+  "E5T2_066||The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 50 mm under 'With PPS cushioning' is 138634 (Type: DSBC-63-50-PPSA-N3).": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect part number (138634 instead of the gold answer 1383634), which makes the answer wrong."
+  },
+  "E5T2_009||The maximum linear speed for the CRX-10iA/L robot in high speed mode is 2000 mm/s [a3:v234:r306:block:35749:1:0].": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum linear speed in high speed mode (2000 mm/s), but fails to provide the standard maximum linear speed of 1000 mm/s."
+  },
+  "E5T2_019||When Tc = 100 °C, the maximum rated DC collector current (limited by Tvjmax) for the IKW40N120H3 is 40 A [a3:v237:r309:block:35933:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value (40 A) for the requested subject and conditions without any extraneous or leaked claims."
+  },
+  "E5T2_093||The sensing distance for the Retro-reflective model (without M.S.R. function) E3Z-B62 / E3Z-B82 is 2 m (100 mm) when using the E39-R1S reflector. The provided evidence does not contain information on what footnote *4 adds.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the sensing distance and the reflector, and includes the parenthetical minimum distance, but fails to mention what footnote *4 adds."
+  },
+  "E5T2_085||The RENCO part number for the L33 inductor with through-hole mounting is RL-1283-22-43 [a3:v242:r314:block:36540:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the exact part number RL-1283-22-43 for the inductor L33 under the RENCO manufacturer with THROUGH-HOLE mounting, matching the gold answer."
+  },
+  "E5T2_046||The junction-to-ambient thermal resistance (RθJA) for the LM2596 in the KTW (TO-263) 5-pin package under condition See (5) is 50 °C/W.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the subject, attribute, condition, value (50), and unit (C/W) matching the gold answer precisely."
+  },
+  "E5T2_028||The supplied evidence is insufficient to determine the model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the evidence is insufficient to determine the model, resulting in a refusal to answer."
+  },
+  "E5T2_090||The ambient temperature for the protective bellows kit DADB-V6 is -10 ... +80 °C [a3:v243:r315:block:36765:1:0]. The evidence indicates a footnote reference (2) for the ambient temperature, but specific condition details for footnote 2 are not supplied in the evidence [a3:v243:r315:block:36765:1:0].": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate provides the correct value (-10 ... +80 °C) but fails to fully capture the condition regarding the operating range of the proximity sensors and the cylinder, stating that specific condition details are not supplied in the evidence."
+  },
+  "E5T2_068||me The SA dimension for DSBC-...-C with a piston diameter of 32 mm is 187 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the exact SA dimension of 187 mm for the DSBC-...-C with a piston diameter of 32 mm, matching the gold answer."
+  },
+  "E5T2_045||Under Infrared (10 s) soldering, the maximum lead temperature for the KTW package is 245 °C (with 215 °C for Vapor phase (60 s) soldering) [a3:v242:r314:block:36512:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the maximum lead temperature as 245 °C for the KTW package under Infrared (10 s) soldering, matching the gold answer exactly, despite including additional context."
+  },
+  "E5T2_009||The maximum linear speed for the CRX-10iA/L robot is 2000 mm/s in high speed mode.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the maximum linear speed in high speed mode (2000 mm/s) but omits the standard maximum linear speed of 1000 mm/s mentioned in the gold answer."
+  },
+  "E5T2_019||For the IKW40N120H3, the maximum rated DC collector current limited by Tvjmax is 40 A at Tc = 100 °C [a3:v237:r309:block:35933:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum rated DC collector current for the specified conditions (40 A at Tc = 100 °C for IKW40N120H3), perfectly matching the gold answer and tuple."
+  },
+  "E5T2_063||The Part No. for the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm under 'With PPV cushioning' is 2098969.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct Part No. (2098969) corresponding to the specified conditions without any errors or leaked claims."
+  },
+  "E5T2_041||The ON/OFF delay for AC input in Digital I/O units is 10 ms/40 ms [a3:v238:r310:block:36398:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the ON/OFF delay for AC input in Digital I/O units as 10 ms/40 ms, matching the gold answer exactly."
+  },
+  "E5T2_017||The Part No. for the Single solenoid valve with size 32, 40 mm under the Recommended solenoid valves CPE table is 196941.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the part number 196941 for the specified conditions without any errors or leakage of claims."
+  },
+  "E5T2_070||The supplied evidence is insufficient to determine the XC dimension for the swivel flange SNCL, as the provided table only contains data for type SNCS. For type SNCS-32 with a 32 mm piston diameter, the XC dimension under the DSBC-...-C column is 186.1 mm.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate failed to answer for the requested subject (swivel flange SNCL), incorrectly stating that the evidence only contains data for type SNCS, and instead provided the value for SNCS."
+  },
+  "E5T2_090||The ambient temperature for the protective bellows kit DADB-V6 is -10 to +80 °C [a3:v243:r315:block:36765:1:0]. The evidence references footnote 2) regarding the ambient temperature, but the specific text for footnote 2) is not provided in the supplied evidence [a3:v243:r315:block:36765:1:0].": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate provides the correct temperature value (-10 to +80 °C) and acknowledges the footnote, but fails to fully specify the condition detailing the operating range of the proximity sensors and the cylinder."
+  },
+  "E5T2_027||For the Retro-reflective model for PET bottles (without MSR function) with a sensing distance of 500 mm (80 mm), the NPN output model is E3Z-B61/66 (where E3Z-B61 is the Pre-wired 2 m model).": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate correctly identified the model E3Z-B61 for the pre-wired 2m version, but included extra models (E3Z-66) and minor inaccuracies in the sensing distance context (80 mm instead of 800 mm)."
+  },
+  "E5T2_002||The provided evidence is insufficient to determine the Torque z Endurance load (in operation) for the Suspended robot configuration, as none of the provided evidence blocks explicitly specify or label the Suspended robot configuration.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly stated that the provided evidence is insufficient to determine the answer and did not attempt to provide a value."
+  },
+  "E5T2_042||The ON/OFF delay for Relay output in Digital I/O units is 15 ms/15 ms.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately states the ON/OFF delay for Relay output in Digital I/O units as 15 ms/15 ms, matching the gold answer and tuple exactly."
+  },
+  "E5T2_086||Under the SCHOTT manufacturer, the part number for the L34 surface-mount inductor is 67148790.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately identifies the part number 67148790 for the L34 inductor under the SCHOTT manufacturer for surface-mount applications, matching the gold answer and tuple perfectly."
+  },
+  "E5T2_029||The supplied evidence is insufficient to determine the specific model for the Sensor I/O Connector with M12 size, standard cable, straight shape, and 2 m cable length.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the evidence is insufficient and does not provide the model, which qualifies as a no_answer."
+  },
+  "E5T2_047||Under the 4-A to 6-A diodes category, the recommended surface-mount Schottky diode rated for 50 V or more is 50WQ05.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately identifies the recommended surface-mount Schottky diode for 50 V or more under the specified category, matching the gold answer exactly."
+  },
+  "E5T2_072||For a cylinder with a piston diameter size of 32 mm and a stroke range of 10 ... 50 mm, the D1 max. dimension is 38.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the D1 max. dimension as 38 for the specified cylinder conditions (piston diameter 32, stroke range 10...50), matching the gold answer exactly."
+  },
+  "E5T2_090||The ambient temperature for the protective bellows kit DADB-V6 is -10 to +80 °C, subject to note 2 (the specific details of which are not further detailed in the evidence).": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the temperature value -10 to +80 °C and mentions the condition (note 2), but misses the specific details of note 2 regarding the operating range of the proximity sensors and the cylinder."
+  },
+  "E5T2_095||The I/O power supply to NX units is not provided by the NX1P2-[] CPU Unit [a3:v238:r310:block:36247:1:0]. When using the I/O power supply from the NX bus, an additional I/O power supply unit is required, with a maximum I/O power supply current of 4 A from the additional unit [a3:v238:r310:block:36250:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately captures both parts of the gold answer: that the I/O power supply is not provided by the CPU unit itself, and that an additional I/O power supply unit (max. 4 A) is required when supplying power from the NX bus."
+  },
+  "E5T2_026||The NPN output models for the Retroreflective model (with M.S.R. function) are listed as E3Z-R61/R66. However, the provided evidence is insufficient to explicitly identify which specific model corresponds to the connector type connection method.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate failed to identify the specific model for the Connector type connection method, incorrectly stating that the evidence is insufficient, and listed multiple models instead of the exact gold answer E3Z-R66."
+  },
+  "E5T2_026||For the 'Retroreflective model (with M.S.R. function)', the NPN output model is listed as E3Z-R61/R66. However, the provided evidence is insufficient to determine which specific model designation (E3Z-R61 or E3Z-R66) corresponds to the Connector type connection method.": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate provides the correct model family/value E3Z-R66 along with an incorrect or speculative alternative E3Z-R61, and fails to definitively link E3Z-R66 to the Connector type while expressing uncertainty."
+  },
+  "E5T2_069||{\n  \"answer\": \"For a DSBC-... cylinder with a 50 mm piston diameter, the XA dimension is 173.8 mm (and 240.8 mm for the DSBC-...-C variant).\",\n  \"claims\": [\n    {\n      \"": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer was cut off and incomplete, therefore it cannot be properly evaluated."
+  },
+  "E5T2_096||The provided evidence does not contain the specific ON/OFF response time of General-purpose input A of the NX1P2 CPU unit. However, a value from 0 to 32 ms (default: 1 ms) set on the Support Software is added to the fixed hardware response time.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate missed the specific value of 2.5 Ηs max. (fixed hardware time) but correctly identified that a value from 0 to 32 ms (default: 1 ms) set on the Support Software is added."
+  },
+  "E5T2_052||The provided evidence is insufficient to determine the Endurance load (in operation) for Force z for the Floor mounted configuration because none of the provided text blocks mention or specify a Floor mounted configuration.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer due to insufficient evidence regarding the Floor mounted configuration, which aligns with the no_answer label."
+  },
+  "E5T2_085||The part number for the RENCO L33 inductor for through-hole mounting is RL-1283-22-43 (rendered in the table as RL-1283-22-4 3).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the exact part number RL-1283-22-43 for the RENCO manufacturer, L33 inductor, and THROUGH-HOLE mounting, matching the gold answer."
+  },
+  "E5T2_072||For a cylinder with a piston diameter size of 32 and a stroke range of 10 ... 50 mm, the maximum D1 dimension is 38 mm. [a3:v243:r315:block:36783:1:0]": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the D1 max. dimension as 38 mm for the specified piston diameter and stroke range, matching the gold answer exactly."
+  },
+  "E5T2_056||The supplied evidence is insufficient to answer the question because none of the provided tables mention the model IRB 1200-7/0.7.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer due to insufficient evidence and absence of the specified model in the text."
+  },
+  "E5T2_085||The part number for the L33 inductor manufactured by RENCO for through-hole mounting is RL-1283-22-43.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the manufacturer (RENCO), the component (L33 inductor), the mounting type (through-hole), and provides the exact matching part number (RL-1283-22-43) without any leaked claims."
+  },
+  "E5T2_069||For DSBC-... with a piston diameter of 50 mm, the XA dimension is 173.8 mm (and 240.8 mm for the DSBC-...-C variant).": {
+    "label": "correct",
+    "leaked_claims": 1,
+    "rationale": "The candidate correctly identified the XA dimension as 173.8 mm for the specified condition, but included an extra claim for the -C variant which was not requested."
+  },
+  "E5T2_101||The typical pulse skip mode peak inductor current threshold (I(SKIP)) for the TPS54302 is 500 mA, which is qualified by note (1).": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the typical value of 500 mA and mentions note (1), but omits the crucial specific detail from the footnote that it is 'not production tested'."
+  },
+  "E5T2_026||{\"answer\":\"The NPN output models listed for the 'Retroreflective model (with M.S.R. function)' are E3Z-R61/R66 [a3:v240:r312:block:36474:1:0]. However, the supplied evidence": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate provided multiple models (E3Z-R61/R66) instead of the exact model required for the specific connection method (Connector type)."
+  },
+  "E5T2_015||For a piston diameter of 50 mm, the weight of the High corrosion protection design is 341 g.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate provided an incorrect weight value (341 g) instead of the correct gold answer (526 g)."
+  },
+  "E5T2_057||At Pos5 of the ABB IRB 1200-7/0.7 working range, the angle for Axis 3 is -200°.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the subject, attribute, condition, and value (-200 degrees) matching the gold answer precisely."
+  },
+  "E5T2_037||The supplied evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input B.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the supplied evidence is insufficient to determine the answer, resulting in a refusal/no_answer label."
+  },
+  "E5T2_093||{\"answer\": \"The sensing distance for the Retro-reflective model for PET bottles (without M.S.R. function) E3Z-B62 / E3Z-B82 is 2 m (100 mm) when using the E39-R1S reflector [a3:v240:r312:block:36481:1:0]. The provided evidence is insufficient to state what footnote *4 adds.\", \"claims\": [{\"subject\": \"E3Z-B62 / E3Z-B82 (Retro-reflective model for PET bottles without M.S.R. function)\", \"attribute\": \"sensing distance\", \"value\": \"2": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the sensing distance and the numbers associated with it, but fails to provide the explanation of what footnote *4 adds, stating the evidence is insufficient."
+  },
+  "E5T2_068||For DSBC-...-C with a piston diameter of 32 mm, the SA dimension is 187 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the SA dimension for the DSBC-...-C model with a 32 mm piston diameter as 187 mm, matching the subject, attribute, value, unit, and condition of the gold answer."
+  },
+  "E5T2_049||The Average Positioning accuracy for the robot IRB 1100-4/0.475 is 0.08 mm based on typical production calibration data.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately matches the subject, attribute, value, and unit from the gold answer and tuple without any errors or leaked claims."
+  },
+  "E5T2_094||When using the E39-R1 reflector, the sensing distance of the E3Z-R61/R66 is 3 m (100 mm). The value in parentheses indicates the minimum required distance between the sensor and the reflector.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the sensing distance of 3 m and the correct explanation that the value in parentheses (100 mm) indicates the minimum required distance between the sensor and the reflector, matching the gold answer."
+  },
+  "E5T2_092||For the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86, the sensing distance is 4 m (100 mm) when using the E39-R1S reflector, and 3 m (100 mm) when using the E39-R1 reflector. The footnote specifies the reflector used for each distance: (When using the E39-R1S) for 4 m (100 mm) and (When using the E39-R1) for 3 m (100 mm).": {
+    "label": "wrong",
+    "leaked_claims": 2,
+    "rationale": "The candidate included incorrect or extraneous information regarding the E39-R1 reflector (3 m), which is not part of the gold answer for this specific query."
+  },
+  "E5T2_082||The provided evidence is insufficient to determine the maximum number of forced variables for CJ-series under the Debugging and Forced refreshing specifications for the NX1P2-[] CPU Unit.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the provided evidence is insufficient to answer the question, which is a refusal/empty response equivalent to no_answer."
+  },
+  "E5T2_103||The provided evidence is insufficient to determine the minimum on time (tMIN_ON) for the TPS54302 or the qualification that applies to it.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly stated that the provided evidence is insufficient to determine the answer, resulting in a refusal/no_answer label."
+  },
+  "E5T2_063||The Part No. for the standard cylinder DSBC with a 50 mm piston diameter and a 20 mm stroke under 'With PPV cushioning' is 2098969 [a3:v243:r315:block:36646:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 2098969, matching the gold answer exactly, and correctly accounts for all conditions specified in the question."
+  },
+  "E5T2_060||{\n  \"answer\": \"The provided evidence is insufficient to determine the Axis 3 angle for the IRB 1200-7/0.9 specifically, because the position tables do not indicate which model variant they correspond to. Depending on the table, the Axis 3 angle at Pos1 is reported": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer was cut off and refused to answer due to insufficient evidence, thus qualifying as a no_answer."
+  },
+  "E5T2_015||The weight of the High corrosion protection design for a piston diameter of 50 mm is 341 g.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the weight as 341 g, which does not match the gold answer of 526 g."
+  },
+  "E5T2_041||The ON/OFF delay for AC input in Digital I/O performance is 10 ms/40 ms [a3:v238:r310:block:36398:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact ON/OFF delay values for AC input in Digital I/O units (10 ms/40 ms) matching the gold answer."
+  },
+  "E5T2_048||The provided evidence is insufficient to determine the production test status condition for the Thermal Shutdown (1) parameter in the TPS54302 Electrical Characteristics table.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer, stating that the provided evidence is insufficient."
+  },
+  "E5T2_047||Under the 4-A to 6-A diodes category, the recommended surface-mount Schottky diode for 50 V or more is 50WQ05.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately identifies the recommended surface-mount Schottky diode for 50 V or more as 50WQ05, matching the gold answer and tuple precisely."
+  },
+  "E5T2_059||For the IRB 1200-7/0.9 at Pos3, the value for Positions at wrist center (mm) X is 901 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value of 901 mm for the X position at wrist center for the IRB 1200-7/0.9 at Pos3, matching the gold answer exactly."
+  },
+  "E5T2_002||{\n  \"answer\": \"The provided evidence does not explicitly label a \\\"Suspended\\\" robot configuration. However, for the configuration in evidence [a3:v245:r317:block:36878:1:0] (which features a negative Force z of -": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate failed to provide an answer and was cut off while stating that the evidence does not explicitly label the required configuration."
+  },
+  "E5T2_098||The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 \\mus [a3:v238:r310:block:36385:1:0]. The provided evidence does not specify what this cycle depends on.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the value of the communications cycle (125 to 10,000 us), but fails to state what it depends on (the specifications of the EtherCAT master and the unit configuration)."
+  },
+  "E5T2_061||For the Standard cylinder DSBC to ISO 15552 with a bore size of 80 mm and a stroke range of 10 ... 50 mm, the value for WH+A2 is 70.4.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the requested value of 70.4 for the WH+A2 attribute of the specified standard cylinder under the correct conditions without any errors or leaked claims."
+  },
+  "E5T2_006||The standard cycle time for the LS3-B401S/C model is 0.42 sec. The provided evidence does not contain the details or footnote specifying the condition under which it is measured.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the standard cycle time value (0.42 sec) for the LS3-B401S/C model, but misses the condition under which it is measured."
+  },
+  "E5T2_014||The provided evidence is insufficient to determine the ZF dimension for the DSBC-... cylinder with a piston diameter of 32 mm under the -C variant.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly states that the provided evidence is insufficient to determine the answer, resulting in a refusal or empty/no-answer outcome."
+  },
+  "E5T2_057||At Pos5 of IRB 1200-7/0.7, the angle for Axis 3 is -200 degrees.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact angle (-200 degrees) for Axis 3 at Pos5 of the IRB 1200-7/0.7 matching the gold answer."
+  },
+  "E5T2_057||The angle for Axis 3 at Pos5 of IRB 1200-7/0.7 is -200°.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the robot model, axis, position, and gives the exact correct value (-200 degrees) matching the gold answer."
+  },
+  "E5T2_013||Under 'With PPV cushioning', the Part No. for a cylinder with a piston diameter of 40 mm and a stroke of 50 mm (for the DSBC-...-D3 version) is 3660619.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 3660619 for the specified cylinder with a piston diameter of 40 mm, stroke of 50 mm, and 'With PPV cushioning' cushioning type, matching the gold answer exactly."
+  },
+  "E5T2_056||{\n  \"answer\": \"The provided evidence does not explicitly name the model IRB 1200-7/0.7. However, for Pos1, the position at the wrist center along the Z coordinate is 1102 mm in one table, and 1300 mm in the other two tables.\",": {
+    "label": "no_answer",
+    "leaked_claims": 2,
+    "rationale": "The candidate refused to provide a definitive answer due to not explicitly finding the model name in the evidence, though it correctly identified the value 1102 alongside other incorrect leaked claims (1300 mm)."
+  },
+  "E5T2_018||Under the Recommended solenoid valves CPE table, the Part No. for the Double solenoid valve with size 32, 40 mm is 196939.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct Part No. (196939) for the specified Double solenoid valve under the Recommended solenoid valves CPE table with size 32, 40 mm."
+  },
+  "E5T2_068||{\n  \"answer\": \"For a DSBC-...-C cylinder with a piston diameter of 32 mm, the SA dimension is 187 mm.\",\n  \"claims\": [\n    {\n      \"subject\": \"DSBC-...-C with piston diameter 32 mm\",": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer is truncated and incomplete, ending abruptly before providing a final evaluation."
+  },
+  "E5T2_060||{\n  \"answer\": \"The supplied evidence is insufficient to identify which position table corresponds to the IRB 1200-7/0.9 model variant. Depending on the unlabelled table, the Angle (degrees) for Axis 3 at Pos1 is listed as -83° [a3:v245:r317:block:36909:1:0] or -85° [a3:v245:r317:block:36935:1:0], [a3:v245:r317:block:36962:1:0].\",\n  \"claims\": [\n    {\n      \"subject\": \"IRB 1200-7/0.9 position table mapping\",\n      \"attribute\": \"availability in evidence\",\n      \"value\": \"insufficient\",\n      \"condition\": \"for determining Axis 3 angle at Pos1\",\n      \"evidence_ids\": [\n        \"a3:v245:r317:block:36909:1:0\",\n        \"a3:v245:r317:block:36935:1:0\",\n        \"a3:v245:r317:block:36962:1:0\",\n        \"a3:v245:r317:block:36975:1:0\"\n      ]\n    },\n    {\n      \"subject\": \"Axis 3 angle\",\n      \"attribute\": \"angle value in block 36909\",": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the supplied evidence is insufficient to uniquely identify the model variant, providing multiple conflicting potential values instead of a definitive answer."
+  },
+  "E5T2_097||For the NX1P2-1140DT1 model, the built-in output points specification is 16 points using a PNP transistor under condition *1 [a3:v238:r310:block:36377:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the output points specification (16 points, PNP transistor) and the applicable condition (*1) for the requested model."
+  },
+  "E5T2_013||The Part No. for a cylinder with a Piston diameter of 40 mm and a Stroke of 50 mm with PPV cushioning is 3660619.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the part number 3660619 matching the gold answer for the specified piston diameter, stroke, and cushioning condition without any extra or leaked claims."
+  },
+  "E5T2_103||The provided evidence is insufficient to determine the minimum on time (tMIN_ON) for the TPS54302 or any qualifications that apply to it.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer, stating that the provided evidence is insufficient."
+  },
+  "E5T2_011||The material for the Spring of the DSBC-...-E1/E2/E3 variant is High-alloy stainless steel.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately identifies the material for the Spring of the specified DSBC variant as High-alloy stainless steel, matching the gold answer and tuple exactly."
+  },
+  "E5T2_002||For the Suspended robot configuration, the Torque z Endurance load (in operation) is ±280 Nm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer exactly, providing the correct subject, attribute, and value without any extra incorrect claims."
+  },
+  "E5T2_030||{\n  \"answer\": \"For the Diffuse-reflective sensor type, the PNP output models listed in the evidence are E3Z-D81/D86 and E3Z-D82/D87. However, the evidence does not explicitly map which of these two specific models corresponds to the wide": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate correctly identified E3Z-D81/D86 as one of the models, but also included E3Z-D82/D87 which is not in the gold answer, and did not definitively resolve the wide-beam condition."
+  },
+  "E5T2_098||The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 \\mus [a3:v238:r310:block:36385:1:0]. Evidence is insufficient to state what it depends on.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the communications cycle value range (125 to 10,000 us) for the correct model, but completely misses the second part of the question regarding what it depends on."
+  },
+  "E5T2_058||For the IRB 1200-5/0.9, the Angle (degrees) for Axis 2 at Pos3 is +90°.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the robot model, axis, position, and value with the matching unit, perfectly aligning with the gold answer."
+  },
+  "E5T2_045||The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245 °C [a3:v242:r314:block:36512:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the correct maximum lead temperature of 245 °C for the KTW package under Infrared (10 s) soldering, perfectly matching the gold answer and tuple."
+  },
+  "E5T2_036||The supplied evidence is insufficient to determine the input current for the NX1P2-[]40DT[] under General-purpose input A.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the supplied evidence is insufficient to answer the question, which constitutes a refusal or lack of answer."
+  },
+  "E5T2_028||The provided evidence is insufficient to determine the model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the provided evidence is insufficient to determine the model, resulting in a no_answer classification."
+  },
+  "E5T2_040||In the NX1P series CPU units table, PNP transistor output models such as NX1P2-1140DT1 are designated with a footnote reference \"*1\" (labeled as \"PNP transistor*1\"). Additionally, the output terminal block specifications for these PNP models describe the output terminals as PNP (sourcing) type outputs equipped with a load short-circuit protection function. Note that the full text corresponding to footnote \"*1\" is not provided in the supplied evidence.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the condition that applies to the PNP transistor output models as having the load short-circuit protection function, matching the gold answer."
+  },
+  "E5T2_097||The NX1P2-1140DT1 model has an output points specification of 16 points with a PNP transistor, which is accompanied by the condition note *1.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the output points specification (16 points, PNP transistor) and mentions the condition note *1, but fails to fully state the condition itself (load short-circuit protection) as detailed in the gold answer."
+  },
+  "E5T2_004||The maximum operating speed for Joint #3 of the LS3-B401S/C model is 1100 mm/sec [a3:v236:r308:block:35855:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and tuple exactly, identifying the correct value, unit, and condition for the specified joint and model."
+  },
+  "E5T2_009||The maximum linear speed for the CRX-10iA/L robot is 2000 mm/s in high speed mode [a3:v234:r306:block:35749:1:0].": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate mentions the high speed mode speed (2000 mm/s) but omits the standard maximum linear speed of 1000 mm/s, making it a partial answer."
+  },
+  "E5T2_010||For DSBC-... with a piston diameter of 32 mm, the maximum impact energy in the end positions is 0.4 J. In combination with the trunnion mounting kit DAMT, the maximum impact energy is 0.1 J.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies both the maximum impact energy in the end positions (0.4 J) and the impact energy in combination with the trunnion mounting kit DAMT (0.1 J) for the specified piston diameter of 32 mm, matching the gold answer exactly."
+  },
+  "E5T2_093||The sensing distance for the Retro-reflective model for PET bottles (without M.S.R. function) E3Z-B62 / E3Z-B82 is 2 m (100 mm) when using the E39-R1S reflector. The provided evidence is insufficient to state what footnote *4 adds, as footnote *4 is not present or defined in the evidence.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the sensing distance and the reflector used, including the parenthetical minimum distance, but fails to state what footnote *4 specifically adds due to missing evidence."
+  },
+  "E5T2_089||The Part No. for Clevis foot LBG-32 is 31761. The provided evidence does not contain information about any compliance that applies to it.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly provided the Part No. (31761), but failed to provide the compliance information (ATEX-compliant) which was present in the gold answer."
+  },
+  "E5T2_062||For Standard cylinders DSBC to ISO 15552 with a bore size of 100 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 74.3.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value of 74.3 for WH+A2 under the specified conditions without any errors or leaked claims."
+  },
+  "E5T2_010||For DSBC-... with a piston diameter of 32 (theoretical advancing force at 6 bar of 483 N), the maximum impact energy in the end positions is 0.4 J. When used in combination with the trunnion mounting kit DAMT, the maximum energy is 0.1 J.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum impact energy as 0.4 J for the base model and 0.1 J in combination with the trunnion mounting kit DAMT, matching all details in the gold answer and tuple."
+  },
+  "E5T2_042||The ON/OFF delay for Relay output in Digital I/O performance is 15 ms/15 ms.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately matches the gold answer for the ON/OFF delay of Relay output in Digital I/O units, providing the exact correct value (15 ms/15 ms) without any leaked claims."
+  },
+  "E5T2_086||The part number for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT is 67148790.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact part number (67148790) for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT without any extraneous or leaked claims."
+  },
+  "E5T2_011||The material for the Spring of the DSBC-...-E1/E2/E3 variant is high-alloy stainless steel [a3:v243:r315:block:36620:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately identifies the material for the Spring of the DSBC-...-E1/E2/E3 variant as high-alloy stainless steel, matching the gold answer and tuple exactly."
+  },
+  "E5T2_100||At TJ = 25°C, the typical oscillator frequency of the LM2596 is 150 kHz. The switching frequency is reduced when the second stage current limit is activated during current overload.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the typical oscillator frequency as 150 kHz at TJ = 25°C and accurately explains that it is reduced when the second stage current limit is activated during current overload, matching all key aspects of the gold answer and tuple."
+  },
+  "E5T2_012||The maximum A1 value for the Festo DSBC standard cylinder with a diameter of 50 mm is 70 mm.": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate provides the correct numerical value 70, but incorrectly appends the unit 'mm' to it, whereas the gold value is dimensionless or uses a different unit context from the datasheet table."
+  },
+  "E5T2_092||For the Retroreflective model (with M.S.R. function) E3Z-R66 and E3Z-R86, the sensing distance is 4 m (100 mm) when using the E39-R1S reflector, and 3 m (100 mm) when using the E39-R1 reflector. The footnote specifies the reflector used (*When using the E39-R1S / *When using the E39-R1).": {
+    "label": "wrong",
+    "leaked_claims": 2,
+    "rationale": "The candidate answer introduces incorrect values and conditions not present in the gold tuple, specifically adding details about the E39-R1 reflector and a sensing distance of 3m which diverges from the gold answer."
+  },
+  "E5T2_086||The part number for the inductor L34 under the SCHOTT manufacturer for surface-mount is 67148790.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the part number 67148790 for the inductor L34 under the SCHOTT manufacturer for surface-mount, matching the gold answer exactly without any leaked claims or errors."
+  },
+  "E5T2_101||The typical pulse skip mode peak inductor current threshold (I(SKIP)) for the TPS54302 is 500 mA [a3:v241:r313:block:36499:1:0], and it carries qualification note (1) [a3:v241:r313:block:36499:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the typical pulse skip mode peak inductor current as 500 mA and correctly notes that it carries the qualification note (1), which corresponds to 'not production tested'."
+  },
+  "E5T2_100||At TJ = 25°C, the typical oscillator frequency of the LM2596 is 150 kHz. The switching frequency is reduced when the second stage current limit is activated, with the degree of reduction determined by the severity of the current overload.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the typical oscillator frequency of 150 kHz at TJ = 25°C and correctly explains when and why it is reduced, matching all aspects of the gold answer and tuple."
+  },
+  "E5T2_059||{\n  \"answer\": \"The provided evidence is insufficient to explicitly map the wrist center position tables to the IRB 1200-7/0.9 model, as the tables do not include model identifiers. In the available tables, the X position at the wrist center for Pos3 is listed as 901": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate's answer is cut off and incomplete, resulting in a refusal/no_answer state."
+  },
+  "E5T2_015||The weight of the High corrosion protection design for a piston diameter of 50 mm is 341 g [a3:v243:r315:block:36688:1:0].": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a weight of 341 g, which does not match the gold answer value of 526."
+  },
+  "E5T2_089||The Part No. for Clevis foot LBG-32 is 31761. The provided evidence is insufficient to determine what compliance applies to it.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the Part No. for Clevis foot LBG-32 as 31761, but failed to provide the compliance information (ATEX-compliant) which was part of the gold answer."
+  },
+  "E5T2_053||For the Wall mounted configuration, the Max. load (emergency stop) for Torque xy is \\pm 1650 \\text{ Nm} (±1650 Nm).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value (±1650 Nm) for the requested configuration and attribute without any missing parts or leaked claims."
+  },
+  "E5T2_092||For the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86, the sensing distance is 4 m (100 mm) when using the E39-R1S reflector, and 3 m (100 mm) when using the E39-R1 reflector. The footnote (marked by *) specifies which reflector model is used for each distance: '(When using the E39-R1S)' for 4 m (100 mm) and '(When using the E39-R1)' for 3 m (100 mm).": {
+    "label": "partial",
+    "leaked_claims": 2,
+    "rationale": "The candidate provides the correct sensing distance for the E39-R1S reflector (4 m with a 100 mm minimum distance), but includes extra unrequested information and claims regarding the E39-R1 reflector (3 m) which is not part of the gold answer/tuple for this specific query."
+  },
+  "E5T2_016||For the Swivel flange SNCS with Ø 50 mm (Type SNCS-50), the dimension for XC under DSBC-...-C is 235.8 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact value (235.8 mm) for the requested dimension XC under DSBC-...-C for the swivel flange SNCS with Ø 50 mm, matching the gold answer without any errors or leaked claims."
+  },
+  "E5T2_033||For the NX1P2-9B24DT, the built-in EtherCAT port communications cycle is 4,000 ̦s to 8,000 ̦s in 250-̦s increments.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the communications cycle for the NX1P2-9B24DT model as 4,000 ̇s to 8,000 ̇s in 250-̇s increments (typographical variations of microsecond symbols aside), perfectly matching the gold answer."
+  },
+  "E5T2_051||The provided evidence is insufficient to determine the Endurance load (in operation) for Force xy when the manipulator is Wall mounted, as none of the provided evidence mentions wall mounting or mounting conditions.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly states that the evidence is insufficient to determine the answer and provides a refusal response, which maps directly to the 'no_answer' label."
+  },
+  "E5T2_018||Under the Recommended solenoid valves CPE table, the Part No. for the Double solenoid valve with For [mm] size 32, 40 is 196939.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. for the Double solenoid valve with size 32, 40 under the Recommended solenoid valves CPE table as 196939, matching the gold answer exactly."
+  },
+  "E5T2_064||The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490 (a3:v243:r315:block:36646:1:0).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 2125490, matching the gold answer exactly, and includes the requested details without introducing any incorrect claims or extra leaked information."
+  },
+  "E5T2_030||The PNP output model for the Diffuse-reflective wide-beam sensor type is E3Z-D81/D86.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the PNP output model for the Diffuse-reflective wide-beam sensor type as E3Z-D81/D86, matching the gold answer exactly without any leaked claims."
+  },
+  "E5T2_091||The position transmitter SMAT-8E-S50-IU-M8 has a mounting type of \"Insertable in slot lengthwise\" (marked with footnote reference 1)). The provided evidence is insufficient to state what specific restriction applies under footnote 1).": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the mounting type as 'Insertable in slot lengthwise' with footnote reference 1), but fails to provide the restriction that it can only be used with DSBC-...-D3."
+  },
+  "E5T2_091||The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is insertable in slot lengthwise. The table indicates a footnote restriction (1)) on this mounting type, but the specific text and details of footnote 1 are not provided in the supplied evidence.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the mounting type as 'insertable in slot lengthwise', but fails to provide the full restriction details regarding the use with DSBC-...-D3, mentioning that the specific text of footnote 1 is not provided."
+  },
+  "E5T2_065||For the standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm under 'With PPS cushioning', the Type is DSBC-50-20-PPSA-N3.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the exact Type (DSBC-50-20-PPSA-N3) for the given specifications without any errors or leaked claims."
+  },
+  "E5T2_098||The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 \\mus. The provided evidence does not specify what this cycle depends on.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the communications cycle value (125 to 10,000 us) but fails to state what it depends on (the specifications of the EtherCAT master and the unit configuration)."
+  },
+  "E5T2_061||For Standard cylinders DSBC to ISO 15552 with a bore size of 80 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 70.4.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value of 70.4 for WH+A2 under the specified conditions without any errors or leaked claims."
+  },
+  "E5T2_036||The supplied evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input A.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer explicitly states that the supplied evidence is insufficient to determine the answer, resulting in a 'no_answer' label with no leaked claims."
+  },
+  "E5T2_067||The Part No. for the DSBC cylinder with a piston diameter of 80 mm, stroke of 50 mm, and PPV cushioning is 3656335.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the wrong part number (3656335) instead of the correct gold value (3656635)."
+  },
+  "E5T2_091||The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is insertable in slot length-wise. The evidence includes a footnote marker (\"1)\") attached to this mounting type, but the text explaining the specific restriction for footnote 1) is not provided in the evidence.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the mounting type as insertable in slot length-wise, but fails to provide the full restriction regarding the compatibility with DSBC-...-D3, missing a key part of the gold answer."
+  },
+  "E5T2_088||The trunnion flange ZNCF/CRZNG cannot be mounted in combination with the DSBC-...-E1 variant. In combination with the E2 variant, it can only be mounted on the end cap, and in combination with the E3 variant, it can only be mounted on the bearing cap.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately captures all the specific conditions regarding the mounting compatibility of the trunnion flange ZNCF/CRZNG with the DSBC-...-E1, -E2, and -E3 variants as specified in the gold answer and tuple."
+  },
+  "E5T2_070||The supplied evidence is insufficient to provide the XC dimension for the swivel flange SNCL, as the evidence only contains data for type SNCS-32 (which has an XC dimension of 186.1 mm for piston diameter 32 under the DSBC-...-C column).": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly states that the supplied evidence is insufficient to provide the answer, constituting a refusal/no_answer, despite mentioning data for a different type."
+  },
+  "E5T2_065||For the Standard cylinder DSBC with a Piston diameter of 50 mm and a Stroke of 20 mm, the Type under 'With PPS cushioning' is DSBC-50-20-PPSA-N3.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the exact correct type matching the subject, attribute, value, and conditions without any errors or leaks."
+  },
+  "E5T2_058||For the IRB 1200-5/0.9, the angle for Axis 2 at Pos3 is +90° [a3:v245:r317:block:36917:1:0][a3:v245:r317:block:36935:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the model, axis, position, and exact value (+90°) matching the gold answer."
+  },
+  "E5T2_007||The provided evidence is insufficient to determine the maximum speed for the J1 axis of the CRX-10iA/L robot.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate stated that the evidence is insufficient to determine the answer, resulting in a no_answer label with no leaked claims."
+  },
+  "E5T2_004||The maximum operating speed for Joint #3 of the LS3-B401S/C model is 1100 mm/sec.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the maximum operating speed for Joint #3 of the LS3-B401S/C model as 1100 mm/sec, matching the gold answer and gold tuple precisely."
+  },
+  "E5T2_094||The sensing distance of the E3Z-R61/R66 retroreflective sensor when using the E39-R1 reflector is 3 m (100 mm). The value in parentheses indicates the minimum required distance between the sensor and the reflector.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the sensing distance (3 m) and the meaning of the value in parentheses (100 mm minimum required distance), perfectly matching the gold answer."
+  },
+  "E5T2_094||The sensing distance of the E3Z-R61/R66 when using the E39-R1 reflector is 3 m (100 mm). The value in parentheses indicates the minimum required distance between the sensor and the reflector.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the sensing distance and the meaning of the value in parentheses, matching the gold answer and tuple perfectly."
+  },
+  "E5T2_016||For the Swivel flange SNCS at Ø 50 mm (type SNCS-50), the dimension for XC under DSBC-...-C is 235.8 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the dimension value (235.8 mm) and all the specified conditions (Swivel flange SNCS, Ø 50 mm, XC under DSBC-...-C) matching the gold answer and tuple."
+  },
+  "E5T2_062||For the Standard cylinder DSBC with a bore size of 100 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 74.3 mm [a3:v243:r315:block:36785:1:0][a3:v243:r315:block:36637:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the subject, attributes, conditions, and the exact value (74.3 mm) matching the gold answer."
+  },
+  "E5T2_088||The trunnion flange ZNCF/CRZNG cannot be mounted in combination with variant E1. In combination with variant E2, it can only be mounted on the end cap. In combination with variant E3, it can only be mounted on the bearing cap.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately describes all mounting conditions for the trunnion flange ZNCF/CRZNG across variants E1, E2, and E3, matching the gold answer's meaning and specifics."
+  },
+  "E5T2_096||The provided evidence is insufficient to specify the ON/OFF response time of General-purpose input A for the NX1P2 CPU unit. However, the evidence indicates that a value from 0 to 32 ms (default: 1 ms) set on the Support Software is added to the fixed hardware response time.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the added software value (0 to 32 ms, default 1 ms), but stated that the evidence was insufficient to specify the core ON/OFF response time, missing the '2.5 μs max.' value."
+  },
+  "E5T2_071||The provided evidence is insufficient to determine the XC dimension for the swivel flange SNCL with a piston diameter of 32, as the supplied datasheet only includes dimensions for the swivel flange SNCS.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly stated that the provided evidence is insufficient and refused to answer."
+  },
+  "E5T2_006||The Standard cycle time for the LS3-B401S/C model is 0.42 sec [a3:v236:r308:block:35855:1:0]. The provided evidence is insufficient to determine the specific conditions under which this standard cycle time is measured.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the standard cycle time value (0.42 sec) for the specified model, but misses the measurement conditions entirely, stating that the evidence is insufficient."
+  },
+  "E5T2_027||According to the supplied evidence, the NPN output model listed for the 'Retro-reflective for PET bottles (without MSR function)' standard-beam type with a sensing distance of 500 mm (80 mm) when using the E39-R1S is E3Z-B61/66.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the core model 'E3Z-B61', but adds extra/unnecessary model variants ('/66') and minor wording variations not requested in the gold answer."
+  },
+  "E5T2_096||{\n  \"answer\": \"The provided evidence is insufficient to specify the ON/OFF response time for \\\"General-purpose input A\\\" of the NX1P2 CPU unit. However, a value from 0 to 32 ms (default: 1 ms) set on the Support Software is added to the fixed response time needed": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the software-settable added time (0 to 32 ms, default 1 ms), but fails to provide the base hardware response time (2.5 microseconds max.) due to incomplete extraction from the evidence, making it a partial answer."
+  },
+  "E5T2_099||The maximum SD/SS pin input voltage for the LM2596 is 6 V [a3:v242:r314:block:36512:1:0]. If the clamp voltage is exceeded, the input current must be limited to a maximum of 1 mA [a3:v242:r314:block:36513:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the SD/SS pin maximum input voltage as 6 V and includes the limitation that the current must be limited to a maximum of 1 mA if the clamp voltage is exceeded, perfectly matching the gold answer."
+  },
+  "E5T2_005||For the LS3-B401S/C model, the rated Joint #4 allowable moment of inertia is 0.005 kg • m2 [a3:v236:r308:block:35855:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the value 0.005 for the Joint #4 allowable moment of inertia of the LS3-B401S/C model, matching the gold answer and tuple."
+  },
+  "E5T2_060||For the IRB 1200-7/0.9 at Pos1, the angle for Axis 3 is -85°.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the robot model, position, axis, and exact value matching the gold answer."
+  },
+  "E5T2_017||Under the Recommended solenoid valves CPE table, the Part No. for the Single solenoid valve with size 32, 40 [mm] is 196941 [a3:v243:r315:block:36803:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the Part No. as 196941 for the specified conditions (Single solenoid valve, size 32, 40 mm under the Recommended solenoid valves CPE table), matching the gold answer exactly."
+  },
+  "E5T2_010||For DSBC-... with a piston diameter of 32, the maximum impact energy in the end positions is 0.4 J. In combination with the trunnion mounting kit DAMT, the maximum impact energy is 0.1 J.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both values for the maximum impact energy in the end positions for DSBC-... with piston diameter 32 (0.4 J) and in combination with the trunnion mounting kit DAMT (0.1 J), matching the gold answer and tuple precisely."
+  },
+  "E5T2_034||The supplied evidence is insufficient to specify any condition for the isolation method of NX1W-CIF12, other than noting that its 1 x RS-422A/485 communications port is isolated.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the evidence is insufficient to specify the condition and does not provide the correct value or condition from the gold answer."
+  },
+  "E5T2_029||{\n  \"answer\": \"The supplied evidence is insufficient to determine the specific model for the Sensor I/O Connector with M12 size, standard cable, straight shape, and 2 m cable length. The evidence only indicates that sensors with model numbers ending in -M1J use an M12 connector joint type.\",\n  \"claims\": [\n    {\n      \"subject\": \"Sensor with model ending in -M1J\",\n      \"attribute\": \"connector joint": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer was cut off and provided a refusal stating insufficient evidence."
+  },
+  "E5T2_051||When the manipulator is Wall mounted, the Endurance load (in operation) for Force xy is ± 1210 N [a3:v245:r317:block:36860:1:0][a3:v245:r317:block:36880:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact value of ±1210 N for the endurance load in operation when wall-mounted, matching the gold answer and tuple completely."
+  },
+  "E5T2_037||The provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input B.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answered that the provided evidence is insufficient, representing a refusal or lack of answer."
+  },
+  "E5T2_017||Under the Recommended solenoid valves CPE table, the Part No. for the Single solenoid valve with size 32, 40 mm is 196941.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the part number 196941 for the single solenoid valve with size 32, 40 mm under the Recommended solenoid valves CPE table, matching the gold answer exactly."
+  },
+  "E5T2_016||For the Swivel flange SNCS (SNCS-50) with a diameter of 50 mm, the XC dimension under DSBC-...-C is 235.8 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct value (235.8 mm) and accurately matches the subject, attribute, and conditions specified in the gold answer and tuple."
+  },
+  "E5T2_067||The Part No. for the DSBC cylinder with a piston diameter of 80 mm, a stroke of 50 mm, and with PPV cushioning is 3656335.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the incorrect part number (3656335 instead of the gold answer 3656635)."
+  },
+  "E5T2_041||In Digital I/O units, the ON/OFF delay for AC input is 10 ms/40 ms.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact ON/OFF delay for AC input in Digital I/O units as 10 ms/40 ms, matching the gold answer and tuple completely without any errors or leaked claims."
+  },
+  "E5T2_034||I am sorry, but the provided evidence is insufficient to specify the condition that applies to the isolation method for the NX1W-CIF12.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer due to insufficient evidence, which corresponds to the no_answer label."
+  },
+  "E5T2_071||The supplied evidence is insufficient to provide the XC dimension for the swivel flange SNCL with piston diameter 32, as the provided table only contains data for the swivel flange SNCS (which has an XC dimension of 141.1 mm for piston diameter 32 under the DSBC-... column).": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly states that the evidence is insufficient and refuses to give a definitive answer for the specific subject requested (SNCL), identifying it as SNCS instead."
+  },
+  "E5T2_005||The Rated Joint #4 allowable moment of inertia for the LS3-B401S/C model is 0.005 kg • m2.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the specified model, attribute, and value with the correct unit."
+  }
+}

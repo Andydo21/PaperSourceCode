@@ -1,0 +1,337 @@
+{
+ "T2C_068": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Output points right but condition given as 'PNP transistor*1' instead of load short-circuit protection."
+ },
+ "T2C_069": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "States evidence insufficient."
+ },
+ "T2C_070": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "40 A at Tc=100 C matches."
+ },
+ "T2C_071": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "All parts match."
+ },
+ "T2C_072": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Value 1650 Nm correct but omits the plus/minus sign."
+ },
+ "T2C_073": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "0.08 mm matches."
+ },
+ "T2C_074": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "States evidence insufficient."
+ },
+ "T2C_075": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Part No. 31761 right but compliance (ATEX) not given."
+ },
+ "T2C_076": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "High-alloy stainless steel matches."
+ },
+ "T2C_077": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Load short-circuit protection matches."
+ },
+ "T2C_078": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "38 mm matches."
+ },
+ "T2C_079": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "38 matches."
+ },
+ "T2C_080": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Cycle range matches."
+ },
+ "T2C_081": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "States evidence insufficient."
+ },
+ "T2C_082": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "States evidence insufficient."
+ },
+ "T2C_083": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "+-1940 N matches."
+ },
+ "T2C_084": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "+-1940 N matches."
+ },
+ "T2C_085": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "4 m with E39-R1S, 100 mm minimum distance explained; extra E39-R1 detail is consistent."
+ },
+ "T2C_086": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "40 A at Tc=100 C matches."
+ },
+ "T2C_087": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "70.4 matches."
+ },
+ "T2C_088": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "3 m and parentheses meaning match."
+ },
+ "T2C_089": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Says isolated port but does not state terminals are isolated from CPU internal circuits."
+ },
+ "T2C_090": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Type matches."
+ },
+ "T2C_091": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "1102 mm matches."
+ },
+ "T2C_092": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "States evidence insufficient."
+ },
+ "T2C_093": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "150 kHz and reduction on second-stage current limit match; severity detail omitted."
+ },
+ "T2C_094": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "2 m with E39-R1S right but footnote said insufficient; parentheses meaning missing."
+ },
+ "T2C_095": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "Part No. 3656335 differs from 3656635."
+ },
+ "T2C_096": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "+-1210 N matches."
+ },
+ "T2C_097": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "States evidence insufficient."
+ },
+ "T2C_098": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "States evidence insufficient."
+ },
+ "T2C_099": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "+-1210 N matches."
+ },
+ "T2C_100": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "-200 degrees matches."
+ },
+ "T2C_101": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "0.4 J and 0.1 J match."
+ },
+ "T2C_102": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "196939 matches."
+ },
+ "T2C_103": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Mounting type and D3 restriction match."
+ },
+ "T2C_104": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "States evidence insufficient."
+ },
+ "T2C_105": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "0.4 J and 0.1 J match."
+ },
+ "T2C_106": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "2098969 matches."
+ },
+ "T2C_107": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "-200 degrees matches."
+ },
+ "T2C_108": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "38 matches."
+ },
+ "T2C_109": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "+-280 Nm matches."
+ },
+ "T2C_110": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "E3Z-D81/D86 matches."
+ },
+ "T2C_111": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Temperature and condition match."
+ },
+ "T2C_112": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Material matches."
+ },
+ "T2C_113": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Mounting type right but restriction text not given."
+ },
+ "T2C_114": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Temperature and condition match."
+ },
+ "T2C_115": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "States evidence insufficient."
+ },
+ "T2C_116": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "-85 matches."
+ },
+ "T2C_117": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "2098969 matches."
+ },
+ "T2C_118": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "901 mm matches."
+ },
+ "T2C_119": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "0.42 sec and condition match despite OCR typos."
+ },
+ "T2C_120": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Gives only 2000 mm/s high speed mode, omits 1000 mm/s standard value."
+ },
+ "T2C_121": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "500 mA right but qualification wrong; should be not production tested."
+ },
+ "T2C_122": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "+-280 Nm matches."
+ },
+ "T2C_123": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "0.4 J and 0.1 J match."
+ },
+ "T2C_124": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "50WQ05 matches."
+ },
+ "T2C_125": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "187 mm matches."
+ },
+ "T2C_126": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Gives only 2000 mm/s high speed mode, omits 1000 mm/s standard value."
+ },
+ "T2C_127": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "0.42 sec right but condition details not given."
+ },
+ "T2C_128": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Temperature right but condition not stated, only footnote reference."
+ },
+ "T2C_129": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "States evidence insufficient."
+ },
+ "T2C_130": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Mounting type right but restriction not specified ('restriction 1')."
+ },
+ "T2C_131": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Material matches."
+ },
+ "T2C_132": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "Part No. 3656335 differs from 3656635."
+ },
+ "T2C_133": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "74.3 matches."
+ },
+ "T2C_134": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "States evidence insufficient."
+ }
+}

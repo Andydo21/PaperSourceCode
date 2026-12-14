@@ -1,0 +1,15 @@
+gemini: 47 calls (253 cached)
+D:\Django_project\Contract_DL\MultiModelAndExtract\evaluation\exp_protocol.py:103: UserWarning: tokenizers not installed: using char/4 token estimate, results are not comparable
+  total += 4 + count_text_tokens(text)
+  20/47 ok=True
+  40/47 ok=True
+  47/47 ok=True
+grading 36 unique answers (159 cached)
+  graded 20/36
+  graded 36/36
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-C', 'd_correct': 54, 'base_correct': 58, 'd_only': 1, 'base_only': 5, 'p': 0.2188, 'primary': True, 'p_holm': 0.3592}
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-B', 'd_correct': 54, 'base_correct': 48, 'd_only': 10, 'base_only': 4, 'p': 0.1796, 'primary': True, 'p_holm': 0.3592}
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-A', 'd_correct': 54, 'base_correct': 49, 'd_only': 8, 'base_only': 3, 'p': 0.2266, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-C', 'd_correct': 54, 'base_correct': 58, 'd_only': 1, 'base_only': 5, 'p': 0.2188, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-B', 'd_correct': 54, 'base_correct': 48, 'd_only': 10, 'base_only': 4, 'p': 0.1796, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-A', 'd_correct': 54, 'base_correct': 49, 'd_only': 8, 'base_only': 3, 'p': 0.2266, 'primary': False}

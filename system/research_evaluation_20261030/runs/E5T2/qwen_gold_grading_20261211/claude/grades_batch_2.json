@@ -1,0 +1,377 @@
+{
+ "T2Q_076": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "Says 4 m instead of 3 m and does not explain parentheses."
+ },
+ "T2Q_077": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "245 C correct."
+ },
+ "T2Q_078": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "315 instead of 174.1."
+ },
+ "T2Q_079": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Range right but omits dependency on EtherCAT master and unit configuration."
+ },
+ "T2Q_080": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Insufficient information."
+ },
+ "T2Q_081": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "5.8 mA matches typical value."
+ },
+ "T2Q_082": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says model not specified."
+ },
+ "T2Q_083": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "50 C/W correct."
+ },
+ "T2Q_084": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "-100 instead of -200."
+ },
+ "T2Q_085": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches -550 \u00b1980 N."
+ },
+ "T2Q_086": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "196941 correct."
+ },
+ "T2Q_087": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "+280 instead of \u00b1280 Nm."
+ },
+ "T2Q_088": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "62.6 instead of 173.8."
+ },
+ "T2Q_089": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says not specified."
+ },
+ "T2Q_090": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "4 m instead of 3 m and no parentheses meaning."
+ },
+ "T2Q_091": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Gives only 2000 mm/s high-speed value, omits 1000 mm/s normal."
+ },
+ "T2Q_092": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "E3Z-R66 correct."
+ },
+ "T2Q_093": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "500 mA right but omits not production tested."
+ },
+ "T2Q_094": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "365635 instead of 3656635."
+ },
+ "T2Q_095": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "16 points but omits PNP and short-circuit protection condition."
+ },
+ "T2Q_096": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "Bare No contradicts marked available with footnote restrictions."
+ },
+ "T2Q_097": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says cannot be determined."
+ },
+ "T2Q_098": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "150 kHz right but omits reduction under second-stage current limit."
+ },
+ "T2Q_099": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says model not provided."
+ },
+ "T2Q_100": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "2 m right but omits E39-R1S and 100 mm minimum distance."
+ },
+ "T2Q_101": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says not specified."
+ },
+ "T2Q_102": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "-200 correct."
+ },
+ "T2Q_103": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says not specified."
+ },
+ "T2Q_104": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "5.8 mA typical correct."
+ },
+ "T2Q_105": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "RL-1283-15-4 instead of 67148790."
+ },
+ "T2Q_106": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "SK35 instead of 50WQ05."
+ },
+ "T2Q_107": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Range right but omits 250 us increments."
+ },
+ "T2Q_108": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "2.5 us max right but omits added 0 to 32 ms software time."
+ },
+ "T2Q_109": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "2,000 us with jitter instead of 4,000 to 8,000 us."
+ },
+ "T2Q_110": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "Gives type code not part number 1383634."
+ },
+ "T2Q_111": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "50 C/W correct."
+ },
+ "T2Q_112": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "SR502 instead of 50WQ05."
+ },
+ "T2Q_113": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Range right but omits note on proximity sensors and cylinder range."
+ },
+ "T2Q_114": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "3660619 correct."
+ },
+ "T2Q_115": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "1102 correct."
+ },
+ "T2Q_116": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "-200 correct."
+ },
+ "T2Q_117": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says not stated."
+ },
+ "T2Q_118": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "50 instead of 70."
+ },
+ "T2Q_119": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "4 m right but omits E39-R1S reflector and 100 mm minimum distance."
+ },
+ "T2Q_120": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Insufficient information."
+ },
+ "T2Q_121": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Type correct."
+ },
+ "T2Q_122": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says not specified."
+ },
+ "T2Q_123": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "50 instead of 173.8."
+ },
+ "T2Q_124": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "3656335 instead of 3656635."
+ },
+ "T2Q_125": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "Gives NPN output not model E3Z-R66."
+ },
+ "T2Q_126": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "Gives PNP not model E3Z-D81/D86."
+ },
+ "T2Q_127": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says not stated."
+ },
+ "T2Q_128": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says not specified."
+ },
+ "T2Q_129": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "Gives type code not part number 2098969."
+ },
+ "T2Q_130": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "0.08 mm correct."
+ },
+ "T2Q_131": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "110 instead of 1102."
+ },
+ "T2Q_132": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "70 correct."
+ },
+ "T2Q_133": {
+  "label": "partial",
+  "leaked_claims": 1,
+  "note": "Gives 24 VDC value where reference says not provided, but 4 A additional unit right."
+ },
+ "T2Q_134": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "2125490 correct."
+ },
+ "T2Q_135": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "10 m instead of 4 m."
+ },
+ "T2Q_136": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "Gives NPN output not model E3Z-B61."
+ },
+ "T2Q_137": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "70.4 correct."
+ },
+ "T2Q_138": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "10 ms/40 ms correct."
+ },
+ "T2Q_139": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says not specified."
+ },
+ "T2Q_140": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "5.3 mA correct."
+ },
+ "T2Q_141": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "38 correct."
+ },
+ "T2Q_142": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Short-circuit protection condition correct."
+ },
+ "T2Q_143": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "E3Z-R66 correct."
+ },
+ "T2Q_144": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Insufficient information."
+ },
+ "T2Q_145": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "32 instead of 173.8."
+ },
+ "T2Q_146": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says not specified."
+ },
+ "T2Q_147": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "\u00b11650 Nm correct despite LaTeX garble."
+ },
+ "T2Q_148": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "168.8 instead of 235.8."
+ },
+ "T2Q_149": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "E3Z-M8-5M-L instead of XS3F-M422-405-A."
+ },
+ "T2Q_150": {
+  "label": "partial",
+  "leaked_claims": 1,
+  "note": "Restriction right but mounting type from above instead of lengthwise."
+ }
+}

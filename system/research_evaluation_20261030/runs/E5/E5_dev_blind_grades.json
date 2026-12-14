@@ -1,0 +1,467 @@
+{
+  "E5_007||The reach of the FANUC LR Mate 200iD standard arm model is 717 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the reach of the FANUC LR Mate 200iD as 717 mm, matching the gold answer and tuple. Adding 'standard arm' does not contradict the value or introduce an error."
+  },
+  "E5_009||The installation condition note reference specified for the FANUC LR Mate 200iD series indicates that angle mounting requires J1 and J2 axis motion range restriction according to the payload, except for the LR Mate 200iD/4S model (Note 2).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the installation condition note reference as Note 2, which matches the gold answer, and includes relevant supporting details without introducing incorrect claims."
+  },
+  "E5_015||The typical peak reverse recovery current (IRM) for the diode of the Infineon FF600R12ME4 at Tvj = 125 °C is 420 A, with test conditions VCC = 600 V, IF = 600 A, VGE = -15 V, and -diF/dt = 5100 A/µs.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the peak reverse recovery current (IRM) value of 420 A for the specified diode at Tvj = 125 °C, matching the gold answer and gold tuple."
+  },
+  "E5_002||{\n  \"answer\": \"The force precision range for the x-y-z axes of the Universal Robots UR5e tool flange/torque sensor is \\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u0010\\u": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer fails to provide the correct value due to unreadable characters and corruption in the output."
+  },
+  "E5_015||The typical peak reverse recovery current (/RM) value at Tvj = 125 °C for the diode of the Infineon FF600R12ME4 is 420 A.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the typical peak reverse recovery current value as 420 A, matching the gold answer and gold tuple subject, attribute, value, and condition."
+  },
+  "E5_014||The typical value of the turn-on energy loss per pulse (Eon) at Tvj = 125 °C for the Infineon FF600R12ME4 is 83 mJ.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer and gold tuple, providing the correct value, unit, and conditions with no leaked claims."
+  },
+  "E5_001||The maximum power consumption for the Universal Robots UR5e under moderate operating settings is 200 W.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact maximum power consumption (200 W) for the Universal Robots UR5e under moderate operating settings, matching the gold answer and tuple completely."
+  },
+  "E5_006||The controlled axes count for the FANUC LR Mate 200iD/7H model is 5 axes.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact subject, attribute, and value corresponding to the gold answer without any missing information or leaked claims."
+  },
+  "E5_012||The typical module stray inductance (LsCE) for the Infineon FF600R12ME4 is 20 nH.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the typical module stray inductance (LsCE) for the specified Infineon module with the correct value and unit matching the gold answer and tuple."
+  },
+  "E5_014||The typical turn-on energy loss per pulse (Eon) at Tvj = 125 °C for the Infineon FF600R12ME4 is 83 mJ, measured under the test conditions of |I_C = 600 A, V_CC = 600 V, L_σ = 35 nH, V_GE = ±15 V, R_Gon = 1.5 Ω, and di/dt = 5100 A/μs.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the exact turn-on energy loss value (83 mJ) for the specified device and condition, along with valid additional test conditions from the datasheet without altering the core fact."
+  },
+  "E5_017||The maximum payload of the Yaskawa MOTOMAN HC10 model is 10 kg [a3:v223:r295:block:35296:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum payload of the Yaskawa MOTOMAN HC10 model as 10 kg, matching the gold answer and gold tuple without any errors or leaked claims."
+  },
+  "E5_016||The typical NTC nominal resistance (R25) at TNTC = 25 °C for the Infineon FF600R12ME4 is 5 kΓ.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the correct numeric value (5) and correctly identifies the subject and condition, but misspells the unit as 'kΓ' instead of 'kΩ'."
+  },
+  "E5_014||The typical turn-on energy loss per pulse (Eon) at Tvj = 125 °C for the Infineon FF600R12ME4 is 83 mJ.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact value, unit, and conditions matching the gold answer."
+  },
+  "E5_015||The typical peak reverse recovery current (/RM) for the diode of the Infineon FF600R12ME4 at Tvj = 125 °C is 420 A, given V_cc = 600 V, I_F = 600 A, V_GE = -15 V, and -di_F/dt = 5100 A/μs (Tvj = 150 °C).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value (420 A), subject, attribute, and all associated conditions matching the gold answer and tuple."
+  },
+  "E5_011||The nominal creepage distance (dCreep nom) between contact and baseplate for the Infineon FF600R12ME4 is greater than 15 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the nominal creepage distance between contact and baseplate for the specified module, matching the gold answer and tuple precisely."
+  },
+  "E5_018||The repeatability of the Yaskawa MOTOMAN HC10 model is \u0000\u0000\u0000± 0.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately states the repeatability of the Yaskawa MOTOMAN HC10 model as \u0017\u0001 0.1 mm, matching the gold answer and gold tuple precisely without any leaked claims."
+  },
+  "E5_010||The RMS insulation test voltage (VISOL) for the Infineon FF600R12ME4 at f = 50 Hz and t = 1 min is 2.5 kV.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the exact RMS insulation test voltage of 2.5 kV matching the gold answer and all specified conditions."
+  },
+  "E5_015||The typical peak reverse recovery current (/RM) at Tvj = 125 pc for the diode of the Infineon FF600R12ME4 is 420 A.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the typical peak reverse recovery current as 420 A for the specified diode and temperature condition, matching the gold answer value."
+  },
+  "E5_002||The force precision range for the x-y-z axes of the Universal Robots UR5e tool flange/torque sensor is \\pm 3.5 \\text{ N}.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact force precision range (\u0017\u0017\u0017\u0017\u0017 3.5 N) for the specified subject (Universal Robots UR5e tool flange/torque sensor) and condition (x-y-z axes) matching the gold answer."
+  },
+  "E5_004||The cleanroom classification of the Universal Robots UR5e at a velocity and payload condition of 20% is Class 4.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the cleanroom classification as Class 4 for the Universal Robots UR5e at the 20% condition, matching the gold answer exactly."
+  },
+  "E5_016||The typical value of the NTC nominal resistance (R25) at TNTC = 25 °C for the Infineon FF600R12ME4 is 5 kΓ [a3:v221:r293:block:34999:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the R25 typical value as 5 k, ignoring the slight typographical artifact 'kΓ' in the extracted text as a unit representation equivalent to kΩ in context."
+  },
+  "E5_012||The module stray inductance (LsCE) typical value for the Infineon FF600R12ME4 is 20 nH.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact value, subject, attribute, unit, and condition matching the gold answer and tuple."
+  },
+  "E5_003||The maximum speed of the Shoulder axis on the Universal Robots UR5e is ±180°/s.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and gold tuple exactly, providing the correct subject, attribute, value, and unit."
+  },
+  "E5_013||The collector-emitter saturation voltage (VCE sat) maximum value at Tvj = 25 °C for IC = 600 A and VGE = 15 V is 2.10 V.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the collector-emitter saturation voltage maximum value as 2.10 V for the specified conditions."
+  },
+  "E5_013||The maximum collector-emitter saturation voltage (VCE sat) at Tvj = 25 °C for IC = 600 A and VGE = 15 V is 2.10 V.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact correct value and matches all specified conditions and units."
+  },
+  "E5_018||The repeatability of the Yaskawa MOTOMAN HC10 model is \u0017\u00000.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the repeatability value of the Yaskawa MOTOMAN HC10 model as 0.1 mm, matching the gold answer."
+  },
+  "E5_018||The repeatability of the Yaskawa MOTOMAN HC10 model is \\pm 0.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and gold tuple precisely, including the value, unit, and subject."
+  },
+  "E5_009||The installation condition note reference specified for the FANUC LR Mate 200iD series is Note 2, which states that angle mounting requires J1 and J2 axis motion range restriction in accordance with the payload, except for the LR Mate 200iD/4S.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the installation condition note reference as Note 2 for the FANUC LR Mate 200iD series, matching the gold answer exactly while providing additional relevant context without introducing any leaked claims or errors."
+  },
+  "E5_016||The typical value of the NTC nominal resistance (R25) at TNTC = 25 °C for the Infineon FF600R12ME4 is 5 kΩ.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value, unit, subject, and condition matching the gold answer and structured tuple exactly."
+  },
+  "E5_016||The typical NTC nominal resistance (R25) value at TNTC = 25 °C for the Infineon FF600R12ME4 is 5 kΩ.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately states the NTC nominal resistance value of 5 kΩ at 25 °C for the specified model, perfectly matching the gold answer and tuple."
+  },
+  "E5_012||The typical value for the module stray inductance (LsCE) is 20 nH.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the typical module stray inductance (LsCE) value of 20 nH, matching the gold answer and tuple exactly."
+  },
+  "E5_002||The force precision range for the x-y-z axes of the Universal Robots UR5e tool flange/torque sensor is ± 3.5 N.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact force precision range of ± 3.5 N for the x-y-z axes of the specified robot model, matching all components of the gold answer and tuple without any leakage."
+  },
+  "E5_001||The moderate operating settings power consumption for the Universal Robots UR5e is 200 W.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum power consumption for the Universal Robots UR5e under moderate operating settings as 200 W, matching both the subject and the value in the gold answer."
+  },
+  "E5_018||The repeatability of the Yaskawa MOTOMAN HC10 model is q 0.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the repeatability value and unit for the Yaskawa MOTOMAN HC10 model, with 'q' being an OCR or rendering artifact for '±'."
+  },
+  "E5_019||The maximum reach of the Yaskawa MOTOMAN HC10 model is 1,200 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum reach of the Yaskawa MOTOMAN HC10 model as 1,200 mm, matching the subject, attribute, value, and unit of the gold answer."
+  },
+  "E5_015||The typical peak reverse recovery current (IRM) value at Tvj = 125 °C for the diode of the Infineon FF600R12ME4 is 420 A.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the typical peak reverse recovery current (IRM) value of 420 A at Tvj = 125 °C for the specified diode and model, matching the gold answer."
+  },
+  "E5_007||The reach of the FANUC LR Mate 200iD model is 717 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and gold tuple exactly for subject, attribute, value, unit, and condition without any leaked claims."
+  },
+  "E5_016||The NTC nominal resistance (R25) typical value at TNTC = 25 °C for the Infineon FF600R12ME4 is 5 kΓ [a3:v221:r293:block:34999:1:0].": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the correct numerical value (5) and condition, but has a typo in the unit ('kΓ' instead of 'kΩ'). Therefore, it is partially correct."
+  },
+  "E5_020||The power rating of the Yaskawa MOTOMAN HC10 model is 1.0 kVA.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the power rating of the Yaskawa MOTOMAN HC10 model as 1.0 kVA, matching the subject, attribute, value, and unit of the gold answer."
+  },
+  "E5_012||The typical value of the module stray inductance (LsCE) for the Infineon FF600R12ME4 is 20 nH.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the typical module stray inductance (LsCE) for the Infineon FF600R12ME4 as 20 nH, matching the gold answer and tuple exactly."
+  },
+  "E5_017||The maximum payload of the Yaskawa MOTOMAN HC10 model is 10 kg.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the maximum payload of 10 kg for the Yaskawa MOTOMAN HC10 model without any errors or leaked claims."
+  },
+  "E5_002||The force precision for the x-y-z axes of the Universal Robots UR5e tool flange/torque sensor is ± 3.5 N.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately states the exact force precision value (± 3.5 N) for the x-y-z axes of the specified model without any missing parts, conditions, or leaked claims."
+  },
+  "E5_008||The reach of the FANUC LR Mate 200iD/4S model is 550 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately matches the subject, attribute, value, and unit of the gold answer without any missing parts or leaked claims."
+  },
+  "E5_007||The reach of the FANUC LR Mate 200iD standard arm is 717 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the reach of the FANUC LR Mate 200iD as 717 mm, matching the gold answer and gold tuple precisely."
+  },
+  "E5_011||The nominal creepage distance (dCreep nom) between contact and baseplate for the Infineon FF600R12ME4 is > 15 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately states the nominal creepage distance between the contact and baseplate for the specified Infineon module, matching all parameters of the gold answer and tuple."
+  },
+  "E5_009||The installation condition note reference specified for the FANUC LR Mate 200iD series is Note 2.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the installation condition note reference as Note 2, matching the gold answer and tuple exactly without any leaked claims."
+  },
+  "E5_005||The total weight including cable for the Universal Robots UR5e robot arm is 20,6 kg (45.4 lbs).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact value, units, and conditions specified in the gold answer and gold tuple without any errors or leaked claims."
+  },
+  "E5_004||The cleanroom classification of the Universal Robots UR5e at a velocity and payload condition of 20% is ISO 14644-1 Class 4 [a3:v219:r291:block:34853:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the cleanroom classification as ISO 14644-1 Class 4 for the Universal Robots UR5e at the 20% condition, matching the gold answer and tuple exactly."
+  },
+  "E5_014||At Tvj = 125 °C, the typical turn-on energy loss per pulse (Eon) for the Infineon FF600R12ME4 is 83 mJ.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value (83 mJ), subject, attribute (Eon), and condition (Tvj = 125 °C) matching the gold answer and structured tuple perfectly."
+  },
+  "E5_009||The installation condition note reference specified for the FANUC LR Mate 200iD/7L and LR Mate 200iD/7LC models is Note 2, which states they can be installed on the Floor, Upside-down, or Angle mount.": {
+    "label": "partial",
+    "leaked_claims": 2,
+    "rationale": "The candidate correctly identifies the value 'Note 2', but incorrectly specifies the subject models as 'LR Mate 200iD/7L and LR Mate 200iD/7LC' instead of the broader 'FANUC LR Mate 200iD series', and leaks extra mounting conditions ('Floor, Upside-down, or Angle mount') not present in the gold tuple."
+  },
+  "E5_018||The repeatability of the Yaskawa MOTOMAN HC10 model is \u0017± 0.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the repeatability value for the Yaskawa MOTOMAN HC10 model matching the gold answer and tuple."
+  },
+  "E5_007||The FANUC LR Mate 200iD standard arm has a reach of 717 mm, the short arm has a reach of 550 mm, the long arm has a reach of 911 mm, and the 14L model has a reach of 911 mm (load capacity < 12 kg) or 820 mm (load capacity ≥ 12 kg).": {
+    "label": "partial",
+    "leaked_claims": 4,
+    "rationale": "The candidate provided the correct reach for the standard arm (717 mm), but included multiple alternative arms and models with different reaches, which constitutes leaked claims."
+  },
+  "E5_015||The typical peak reverse recovery current (/RM) for the diode of the Infineon FF600R12ME4 at Tvj = 125 °C is 420 A.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the typical peak reverse recovery current value of 420 A for the specified diode and condition, matching the gold answer."
+  },
+  "E5_001||The power consumption for the Universal Robots UR5e under moderate operating settings is 200 W.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the maximum power consumption for the Universal Robots UR5e under moderate operating settings as 200 W, which matches the gold answer and tuple exactly."
+  },
+  "E5_009||The installation condition note reference specified for the FANUC LR Mate 200iD series is Note 2, which states that angle mounting requires J1 and J2 axis motion range restriction according to the payload, except for the LR Mate 200iD/4S model.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the installation condition note reference as Note 2, matching the gold answer and tuple, while providing additional truthful context without leaking any false claims or mixing up subjects/conditions."
+  },
+  "E5_006||The FANUC LR Mate 200iD/7H model has 5 controlled axes.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the controlled axes count for the specified FANUC LR Mate 200iD/7H model, matching the subject, attribute, value, and unit of the gold answer without any leaks."
+  },
+  "E5_013||The maximum value of the collector-emitter saturation voltage (VCE sat) at Tvj = 25 °C for IC = 600 A and VGE = 15 V is 2.10 V.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value (2.10 V) matching the gold answer and all specified conditions without any leaked claims."
+  },
+  "E5_018||The repeatability of the Yaskawa MOTOMAN HC10 model is \u00170.1 mm.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the correct numerical value and unit for the repeatability of the Yaskawa MOTOMAN HC10 model, but misses the plus-minus sign (\u00170.1) specified in the gold answer."
+  },
+  "E5_015||420": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the exact numerical value 420, which matches the gold answer for the peak reverse recovery current."
+  },
+  "E5_002||±3.5 N": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct value and unit matching the gold answer for the force precision range."
+  },
+  "E5_018||±0.1 mm": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the repeatability value of the Yaskawa MOTOMAN HC10 model as ±0.1 mm, matching the gold answer's value and unit."
+  },
+  "E5_013||2.10": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct numerical value for the collector-emitter saturation voltage matching the gold answer."
+  },
+  "E5_006||5 axes": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the controlled axes count for the specified FANUC LR Mate 200iD/7H model as 5 axes, matching the gold answer and tuple exactly without any leaked claims."
+  },
+  "E5_014||83": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer for the turn-on energy loss."
+  },
+  "E5_013||The collector-emitter saturation voltage (VCE sat) maximum value at Tvj = 25 °C for IC = 600 A and VGE = 15 V is not explicitly provided in the given data.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate stated that the value is not explicitly provided, thus offering no answer."
+  },
+  "E5_006||5": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the value of 5 for the controlled axes of the FANUC LR Mate 200iD/7H model, matching the gold answer."
+  },
+  "E5_019||1,200": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the exact numerical value matching the gold answer for the maximum reach of the Yaskawa MOTOMAN HC10 model."
+  },
+  "E5_017||10": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum payload of the Yaskawa MOTOMAN HC10 as 10, matching the gold answer."
+  },
+  "E5_006||6 axes": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states 6 axes, whereas the gold answer is 5 axes."
+  },
+  "E5_017||10 kg": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the exact correct value and unit for the maximum payload of the Yaskawa MOTOMAN HC10 model matching the gold answer."
+  },
+  "E5_016||5 kΩ": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the R25 typical value of 5 kΩ, matching the gold answer's value and implied unit, satisfying the subject, attribute, and condition context."
+  },
+  "E5_016||The NTC nominal resistance (R25) typical value at TNTC = 25 °C for the Infineon FF600R12ME4 is 5 kΩ.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the NTC nominal resistance value of 5 kΩ, matching the subject, attribute, value, unit, and condition specified in the gold answer and tuple."
+  },
+  "E5_010||2.5 kV": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the value of 2.5 kV which matches the gold answer and tuple for the specified condition."
+  },
+  "E5_001||200 W": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer of 200 W for the maximum power consumption of the Universal Robots UR5e under moderate operating settings."
+  },
+  "E5_003||The maximum speed of the Shoulder axis on the Universal Robots UR5e is 4 m/s.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a wrong value (4 m/s instead of ±180°/s) and wrong unit for the maximum speed of the specified axis."
+  },
+  "E5_009||Floor, Upside-down, Angle mount": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides mounting orientations instead of the requested installation condition note reference (Note 2)."
+  },
+  "E5_014||The turn-on energy loss per pulse (Eon) typical value at Tvj = 125 °C for the Infineon FF600R12ME4 is 83 mJ.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and gold tuple precisely, providing the correct value, unit, and conditions for the specified subject."
+  },
+  "E5_004||Class 4 at 20%": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer and gold tuple for the Universal Robots UR5e cleanroom classification at the specified condition."
+  },
+  "E5_015||The peak reverse recovery current (/RM) typical value at Tvj = 125 °C for the diode of the Infineon FF600R12ME4 is 420 A.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the peak reverse recovery current typical value as 420 A, matching the gold answer and gold tuple without any leaked claims."
+  },
+  "E5_002||The force precision range for the x-y-z axes of the Universal Robots UR5e tool flange/torque sensor is ±3.5 N.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately states the exact precision range and matches the subject, attribute, value, unit, and conditions specified in the gold answer and tuple."
+  },
+  "E5_007||The reach of the FANUC LR Mate 200iD model varies depending on the specific variant. For example, the standard arm has a reach of 717 mm, while the short arm has a reach of 91 mm (with load capacity < 12 kg).": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate correctly identifies the reach of the standard arm as 717 mm, but introduces a leaked claim by stating the short arm reach is 91 mm (which is incorrect and conflates other specifications like mechanical unit dimensions or payload)."
+  },
+  "E5_018||±0.1": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly provides the repeatability value matching the gold answer."
+  },
+  "E5_019||1,200 mm": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum reach of the Yaskawa MOTOMAN HC10 model as 1,200 mm, matching the gold answer's value and unit."
+  },
+  "E5_005||20.6 kg": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact weight value (20.6 kg) matching the gold answer, omitting only the alternative unit which is not strictly necessary for a correct match."
+  },
+  "E5_005||The total weight including cable for the Universal Robots UR5e robot arm is 20.6 kg (45.4 lbs).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact weight value, units, subject, and condition as specified in the gold answer and tuple without any errors or leaked claims."
+  },
+  "E5_006||The controlled axes count for the FANUC LR Mate 200iD/7H model is 6 axes.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states the controlled axes count is 6 axes, whereas the gold answer is 5 axes."
+  },
+  "E5_018||The repeatability of the Yaskawa MOTOMAN HC10 model is ± 0.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately states the repeatability of the Yaskawa MOTOMAN HC10 model as \u0010 0.1 mm, matching the subject, attribute, value, and unit of the gold answer without any leaks or omissions."
+  },
+  "E5_004||Class 4": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the correct value (Class 4), but omits the condition (at 20%) specified in the gold answer and gold tuple."
+  },
+  "E5_005||20,6 kg (45.4 lbs)": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and gold tuple exactly in subject, attribute, value, unit, and condition."
+  },
+  "E5_012||The typical value for the module stray inductance (LsCE) for the Infineon FF600R12ME4 is 20 nH.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the module stray inductance (LsCE) typical value as 20 nH for the specified Infineon FF600R12ME4 module, matching all aspects of the gold answer and tuple."
+  },
+  "E5_009||Installation (Note 2)": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the installation condition note reference as Note 2 for the FANUC LR Mate 200iD series, matching the gold answer."
+  },
+  "E5_002||±3.5 \text{ N}": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct value and unit (±3.5 N) matching the gold answer, ignoring formatting differences like LaTeX tags."
+  },
+  "E5_011||> 15": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the nominal creepage distance of > 15, matching the gold answer and accurately reflecting the value for the specified condition without any leaked claims."
+  }
+}

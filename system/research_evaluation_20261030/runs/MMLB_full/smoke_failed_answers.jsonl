@@ -1,0 +1,2 @@
+{"status": "failed", "error": "AttributeError: '_thread._local' object has no attribute 'responses'", "qid": "M000", "arm": "full", "doc_id": "tacl_a_00660.pdf", "planned_scope": "whole_document", "seconds": 80.0}
+{"status": "failed", "error": "AttributeError: '_thread._local' object has no attribute 'responses'", "qid": "M001", "arm": "full", "doc_id": "tacl_a_00660.pdf", "planned_scope": "whole_document", "seconds": 36.5}

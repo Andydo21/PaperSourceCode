@@ -1,0 +1,487 @@
+{
+  "E5_053||The protection rating (IEC 60529) for the KUKA KR 10 R1100-2 is IP65 / IP67.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact protection rating (IP65 / IP67) for the KUKA KR 10 R1100-2 without any errors or leaked claims."
+  },
+  "E5_050||1101 mm": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer and gold tuple for the maximum reach of the KUKA KR 10 R1100-2."
+  },
+  "E5_031||- not available": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answered with 'not available', which constitutes a refusal or empty/missing answer, matching the 'no_answer' label."
+  },
+  "E5_049||The power rating in kVA for the Yaskawa MOTOMAN GP12 robot is 1.5.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact power rating value of 1.5 corresponding to the gold tuple, omitting only the unit (which is explicitly stated in the question) and condition, but is completely accurate and matches the core gold answer."
+  },
+  "E5_039||IP65 / IP67": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct protection rating for the robot wrist matching the gold answer."
+  },
+  "E5_026||±0.01 mm": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the exact repeatability value of ±0.01 mm matching the gold answer."
+  },
+  "E5_030||±60 deg.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the correct operating range value (±60 deg.), but omits the maximum constraint (max) mentioned in the gold answer."
+  },
+  "E5_041||The maximum load capacity for the FANUC SR-6iA SCARA Robot is 650 kg.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of 650 kg, which completely contradicts the gold answer of 6 kg."
+  },
+  "E5_032||ISO9283": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the standard as ISO9283, matching the gold answer and gold tuple without any leaked claims."
+  },
+  "E5_046||12": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct numerical value for the maximum payload of the Yaskawa MOTOMAN GP12 robot."
+  },
+  "E5_040||KR C5 micro; KR C4 compact": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer for the compatible controllers of the KUKA KR 6 R700-2 without any extraneous or incorrect claims."
+  },
+  "E5_030||±60": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the correct numerical value but omits the unit (degrees) and the qualifier (max)."
+  },
+  "E5_056||±180°/s": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer and accurately reflects the subject, attribute, value, unit, and condition requested."
+  },
+  "E5_055||The force accuracy specification for the x-y-z axes on the Universal Robots UR16e tool flange/torque sensor is ± 5.5 N.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately states the force accuracy specification for the x-y-z axes on the Universal Robots UR16e tool flange/torque sensor matching the gold answer exactly."
+  },
+  "E5_026||The repeatability of the Yaskawa MOTOMAN GP8 robot is ±0.01 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately matches the gold answer and tuple for the repeatability of the Yaskawa MOTOMAN GP8 robot, including the correct value and unit."
+  },
+  "E5_038||The approximate weight of the KUKA KR 6 R700-2 is 53 kg.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately matches the gold answer and provides the correct subject, attribute, value, and unit without any leaked claims."
+  },
+  "E5_045||The controlled axes count for the Yaskawa MOTOMAN GP12 robot is 6.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the number of controlled axes for the Yaskawa MOTOMAN GP12 robot as 6, matching the gold answer and gold tuple without any extra or incorrect claims."
+  },
+  "E5_041||The maximum load capacity for the FANUC SR-6iA SCARA Robot is 6 kg.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the subject, attribute, value, and unit corresponding to the gold answer and tuple with no errors or missing information."
+  },
+  "E5_060||6 kg": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer for the payload capacity of the Epson Synthis T6 All-in-One SCARA Robot."
+  },
+  "E5_032||Based on ISO9283": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the standard (ISO9283) specified in the gold answer and tuple, with no leaked claims."
+  },
+  "E5_043||The mechanical weight (kg) for the FANUC SR-6iA SCARA Robot is not explicitly stated in the provided evidence.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the mechanical weight is not provided in the evidence, thus refusing to give an answer."
+  },
+  "E5_021||The maximum power consumption specification for the Universal Robots UR10e is 615 W.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum power consumption specification for the Universal Robots UR10e as 615 W, matching the gold answer and tuple exactly."
+  },
+  "E5_046||The maximum payload for the Yaskawa MOTOMAN GP12 robot is 12 kg.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value (12 kg) for the maximum payload of the Yaskawa MOTOMAN GP12 robot, matching the gold answer and tuple without any errors or leaked claims."
+  },
+  "E5_043||30 ±148": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer includes an incorrect variance or offset (±148), which makes the value imprecise and incorrect compared to the exact gold answer of 30."
+  },
+  "E5_052||approx. 56.5 kg": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer and accurately captures the weight of the KUKA KR 10 R1100-2 without any leaked claims."
+  },
+  "E5_027||The maximum working range R of the Yaskawa MOTOMAN GP8 robot is 727 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact max working range value of 727 mm for the Yaskawa MOTOMAN GP8 robot, matching the gold answer and tuple completely."
+  },
+  "E5_057||Class 5": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the class value ('Class 5'), but it is missing the required condition ('<= 40% velocity and payload'). Therefore, it is a partial match."
+  },
+  "E5_056||The maximum speed of the Elbow axis movement on the Universal Robots UR16e is ±180°/s.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately states the maximum speed of the Elbow axis movement on the Universal Robots UR16e as ±180°/s, matching the gold answer and gold tuple completely without any errors or leaked claims."
+  },
+  "E5_024||The weight including cable for the robot arm of the Universal Robots UR10e is 33.5 kg (73.9 lbs).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact weight including cable for the Universal Robots UR10e robot arm matching the gold answer and all parts of the gold tuple."
+  },
+  "E5_042||650": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer of 650 mm for the reach of the FANUC SR-6iA SCARA Robot."
+  },
+  "E5_022||±5.0 N": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer provides a force precision value (±5.0 N) instead of the torque precision for x-y-z (± 0.2 Nm) and uses the wrong unit."
+  },
+  "E5_022||The precision of the force sensing tool flange for the x-y-z torque on the UR10e is ± 0.2 Nm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately matches the subject, attribute, value, and condition specified in the gold answer and tuple."
+  },
+  "E5_050||The maximum reach of the KUKA KR 10 R1100-2 is 1101 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the subject, attribute, and value matching the gold answer exactly."
+  },
+  "E5_058||460 mm x 449 mm x 254 mm": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct dimensions (460 mm x 449 mm x 254 mm) matching the primary values in the gold answer."
+  },
+  "E5_025||The Control Box Size (W x H x D) of the Universal Robots UR10e is 460 mm x 449 mm x 254 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct dimensions for the control box size of the Universal Robots UR10e as requested in the gold answer."
+  },
+  "E5_035||3 kg": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the exact value and unit (3 kg) matching the gold answer for the specified robot model and condition."
+  },
+  "E5_054||The maximum power consumption specification for the Universal Robots UR16e is 585 W.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum power consumption specification for the Universal Robots UR16e as 585 W, matching the gold answer and tuple exactly with no leaked claims."
+  },
+  "E5_055||The force accuracy specification for x-y-z axes on the Universal Robots UR16e tool flange/torque sensor is ± 5.5 N.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer and gold tuple for subject, attribute, value, unit, and conditions without any extra or incorrect claims."
+  },
+  "E5_044||Motion range (º) for J1 of the FANUC SR-6iA SCARA Robot is not explicitly provided in the given evidence.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the information is not explicitly provided, effectively giving no answer."
+  },
+  "E5_041||The maximum load capacity for the FANUC SR-6iA SCARA Robot is not explicitly stated in the provided data.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate failed to provide an answer, stating the information is not explicitly stated, which corresponds to the no_answer label."
+  },
+  "E5_040||The KUKA KR 6 R700-2 is compatible with the following controllers: KR C5 micro, KR C4 compact.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies all compatible controllers (KR C5 micro, KR C4 compact) for the KUKA KR 6 R700-2 without any errors or leaked claims."
+  },
+  "E5_053||IP65 / IP67": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer exactly, providing the correct protection rating for the specified robot model."
+  },
+  "E5_059||The reach of the Epson Synthis T6 All-in-One SCARA Robot arm design is 600 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact reach value and matches all parts of the gold tuple and gold answer without any errors or omissions."
+  },
+  "E5_043||The mechanical weight (kg) for the FANUC SR-6iA SCARA Robot is not explicitly stated.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the mechanical weight is not explicitly stated, resulting in a refusal/no_answer label."
+  },
+  "E5_058||The control box size for the Universal Robots UR16e is 460 mm x 449 mm x 254 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the control box size for the Universal Robots UR16e matching the gold answer values and units."
+  },
+  "E5_027||727 mm": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the exact value matching the gold answer."
+  },
+  "E5_039||The protection rating for the robot wrist (IEC 60529) of the KUKA KR 6 R700-2 is IP65 / IP67.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and accurately provides the protection rating for the robot wrist (IEC 60529) of the KUKA KR 6 R700-2 without any errors or leaked claims."
+  },
+  "E5_033||T3-B401SS": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer exactly matches the gold answer for the model number of the Epson T3-B SCARA Robot."
+  },
+  "E5_024||33,5 kg (73.9 lbs)": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and gold tuple exactly in subject, attribute, value, unit, and condition."
+  },
+  "E5_035||The Max Payload for the T3-B401SS robot is 3 kg.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately states the max payload of 3 kg for the T3-B401SS robot, matching all elements of the gold answer and tuple."
+  },
+  "E5_054||585 W": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct value and matches the gold tuple completely without any errors or missing information."
+  },
+  "E5_041||The maximum load capacity for the FANUC SR-6iA SCARA Robot is 5 kg.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states a maximum load capacity of 5 kg, whereas the gold answer is 6 kg."
+  },
+  "E5_028||35 kg": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the weight value and unit matching the gold answer and tuple."
+  },
+  "E5_024||33.5 kg": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate provides the correct numerical weight value (33.5 kg) but omits the imperial unit equivalent (73.9 lbs) found in the gold answer."
+  },
+  "E5_044||The motion range for J1 (º) of the FANUC SR-6iA SCARA Robot is ±7°.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a motion range of ±7° for J1, which contradicts the gold answer of ±148°."
+  },
+  "E5_043||The mechanical weight for the FANUC SR-6iA SCARA Robot is not provided in the given evidence.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answered that the information is not provided in the given evidence, which corresponds to the 'no_answer' label."
+  },
+  "E5_027||727": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct numerical value for the max working range of the Yaskawa MOTOMAN GP8 robot as requested by the gold answer."
+  },
+  "E5_046||12 kg": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the maximum payload of 12 kg for the Yaskawa MOTOMAN GP12 robot, matching the gold answer exactly."
+  },
+  "E5_056||1 m/s": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a linear speed of 1 m/s instead of the angular speed of ±180°/s for the Elbow axis of the Universal Robots UR16e."
+  },
+  "E5_049||1.5": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the numerical value 1.5, matching the gold answer."
+  },
+  "E5_048||The horizontal reach for the Yaskawa MOTOMAN GP12 robot is 1,440 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the horizontal reach for the Yaskawa MOTOMAN GP12 robot as 1,440 mm, which matches the gold answer and gold tuple precisely."
+  },
+  "E5_048||1,440": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct numerical value for the horizontal reach of the Yaskawa MOTOMAN GP12 robot."
+  },
+  "E5_055||±5.5 \text{ N}": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the correct numerical value and unit (±5.5 N) corresponding to the requested force accuracy specification on the x-y-z axes for the UR16e tool flange/torque sensor, matching the gold answer."
+  },
+  "E5_044||The motion range for J1 (º) of the FANUC SR-6iA SCARA Robot is not specified.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the motion range is not specified, which constitutes a refusal/no answer."
+  },
+  "E5_037||The maximum reach of the KUKA KR 6 R700-2 is 726 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the maximum reach of the KUKA KR 6 R700-2 as 726 mm, which is an exact match to the gold answer and tuple."
+  },
+  "E5_058||The control box size for the Universal Robots UR16e is 460 mm x 449 mm x 254 mm (18.2 in x 17.6 in x 10 in).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact control box dimensions (W x H x D) for the Universal Robots UR16e matching the gold answer."
+  },
+  "E5_047||±0.08": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the repeatability value matching the gold answer."
+  },
+  "E5_044||The motion range for J1 (º) of the FANUC SR-6iA SCARA Robot is 30 ±148.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer incorrectly includes an extraneous number '30' before the value, which distorts the correct motion range and introduces a leaked claim."
+  },
+  "E5_023||±120°/s": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer and gold tuple for the maximum speed of the Shoulder axis of the Universal Robots UR10e."
+  },
+  "E5_022||±5.0 \text{ N}": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a force value in Newtons (±5.0 N) which does not match the gold answer of ± 0.2 Nm for torque precision."
+  },
+  "E5_028||35": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the exact numerical weight of 35, matching the gold answer."
+  },
+  "E5_045||6": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the controlled axes count as 6, matching the gold answer and tuple exactly."
+  },
+  "E5_051||10.9 kg": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and gold tuple exactly for the maximum payload of the specified model."
+  },
+  "E5_023||The maximum speed for the Shoulder axis of the Universal Robots UR10e is 4 m/s.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a linear speed of 4 m/s, whereas the gold answer specifies an angular speed of ±120°/s."
+  },
+  "E5_031||Based on ISO9283": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer does not provide the requested symbol and instead mentions an ISO standard, failing to answer the question."
+  },
+  "E5_055||± 5.5 N": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct value for the specified force accuracy on the tool flange/torque sensor of the Universal Robots UR16e matching the gold answer."
+  },
+  "E5_060||The maximum payload capacity of the Epson Synthis T6 All-in-One SCARA Robot is 6 kg.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the maximum payload capacity of 6 kg for the specified robot without any errors or omissions."
+  },
+  "E5_044||The motion range for J1 (º) of the FANUC SR-6iA SCARA Robot is not available.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the motion range is not available, which constitutes a refusal/empty answer matching the 'no_answer' label."
+  },
+  "E5_036||± 0.020 mm": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate provides the correct value with the correct unit, but lacks the specific condition (Joint #3) that was part of the gold tuple context."
+  },
+  "E5_034||400 mm": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and gold tuple in value and unit, perfectly capturing the requested arm length for the specified robot."
+  },
+  "E5_043||The mechanical weight (kg) for the FANUC SR-6iA SCARA Robot is not explicitly provided in the given evidence.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate failed to provide an answer and stated that the information is not explicitly provided in the evidence."
+  },
+  "E5_037||726 mm": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer exactly, providing both the correct value and unit for the specified robot model."
+  },
+  "E5_029||The operating temperature range for the Yaskawa MOTOMAN GP8 robot is 0 to +45 °C.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact operating temperature range (0 to +45 °C) for the Yaskawa MOTOMAN GP8 robot, matching the gold answer and gold tuple without any errors or leaked claims."
+  },
+  "E5_028||The weight of the Yaskawa MOTOMAN GP8 robot is 35 kg.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct weight value and unit matching the gold answer and tuple."
+  },
+  "E5_048||1,440 mm": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct value and unit matching the gold answer for the requested horizontal reach."
+  },
+  "E5_038||approx. 53 kg": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately matches the gold answer and gold tuple for the KUKA KR 6 R700-2 weight."
+  },
+  "E5_036||+ 0.020 mm": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate provides the correct value and unit for repeatability (+ 0.020 mm, matching the gold value ± 0.020), but omits the specific condition (Joint #3) and subject (T3-B401SS) referenced in the question and gold answer."
+  },
+  "E5_052||The approximate weight of the KUKA KR 10 R1100-2 is 56.5 kg.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the weight of the KUKA KR 10 R1100-2 as 56.5 kg, matching the gold answer and tuple without any errors or leaked claims."
+  },
+  "E5_023||The maximum speed for the Shoulder axis of the Universal Robots UR10e is ±120°/s.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and accurately captures the subject, attribute, value, and unit without any leaked claims."
+  },
+  "E5_043||440": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer 440 is incorrect. The gold answer for the mechanical weight of the FANUC SR-6iA SCARA Robot is 30 kg."
+  },
+  "E5_042||210 mm": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a reach of 210 mm, whereas the gold answer is 650 mm. The value is incorrect."
+  },
+  "E5_055||±5.5 N": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct value (±5.5 N) corresponding to the force accuracy specification for the specified axes, matching the gold answer."
+  },
+  "E5_044||±150": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided a value of ±150, whereas the gold answer is ±148 for the motion range of J1."
+  },
+  "E5_031||standard": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer 'standard' does not provide the correct symbol (●) requested by the question and gold answer."
+  },
+  "E5_057||Class 5 at ≤ 40%": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the ISO 14644-1 cleanroom classification as Class 5 at the specified condition of <= 40% velocity and payload, matching the gold answer exactly."
+  },
+  "E5_029||The operating temperature range for the Yaskawa MOTOMAN GP8 robot is 0 to +45°C.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact operating temperature range (0 to +45°C) for the Yaskawa MOTOMAN GP8 robot, matching the gold answer and gold tuple without any errors or leaked claims."
+  },
+  "E5_025||The Control Box Size (W x H x D) of the Universal Robots UR10e is 460 mm x 449 mm x 254 mm (18.2 in x 17.6 in x 10 in).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer and accurately captures all dimensions, units, and conditions for the specified subject."
+  }
+}

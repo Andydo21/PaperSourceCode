@@ -1,0 +1,41 @@
+experiment_id: "E6"
+frozen_dir: "research_evaluation_20261030\\frozen_20261030"
+corpus_snapshot: "8e24c8948f87"
+graph_snapshot: "2a94b992a902"
+git_commit: "4c59c36"
+reranker_mode: "live_bge_reranker_v2_m3"
+budget_tokens: 6000
+seed_count: 3
+configs:
+  - id: "G0"
+    name: "Seeds Only"
+    e2_mode: "A"
+    description: "Top-k retrieved seeds with no graph expansion."
+  - id: "G1"
+    name: "Adjacent Expansion"
+    e2_mode: "B"
+    description: "1-hop NEXT/PREVIOUS reading-order blocks."
+  - id: "G2"
+    name: "Structural One-hop"
+    e2_mode: "C"
+    description: "G1 + CONTAINS parent/siblings + figure links."
+  - id: "G3"
+    name: "Strict Scope-aware"
+    e2_mode: "D"
+    description: "G2 restricted strictly to seed heading scope."
+  - id: "G4"
+    name: "Adaptive Scope-aware"
+    e2_mode: "G4"
+    description: "Tiered in-scope expansion (parent/table/footnote/figure/adjacent/numbered REFERENCES) + cross-sibling admission gated by valid numbered REFERENCES or BGE cross-encoder relevance; seeds locked first; no root/cross-snapshot traversal."
+    params:
+      hops: 1
+      budget_tokens: 6000
+      seed_count: 3
+      cross_sibling_min_logit: 0.0
+      cross_sibling_pool_rank_cap: 10
+      cross_sibling_relative_margin: 4.0
+      max_cross_siblings_per_seed: 3
+      allow_root_traversal: false
+      allow_cross_snapshot: false
+      require_confirm_for_uncertain_ref: true
+      preserve_seed_priority: true

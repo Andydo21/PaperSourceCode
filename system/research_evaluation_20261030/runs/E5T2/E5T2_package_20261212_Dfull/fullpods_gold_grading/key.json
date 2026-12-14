@@ -1,0 +1,222 @@
+{
+ "seed": 20261212,
+ "human": {
+  "F01": {
+   "question_id": "E5T2_096",
+   "answer": "The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 2.5 μs max. Added to this hardware response time is a value from 0 to 32 ms (default: 1 ms) that is set on the Support Software.",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F02": {
+   "question_id": "E5T2_051",
+   "answer": "When the manipulator is wall mounted, the endurance load (in operation) for Force xy is \\pm 1210 \\text{ N}.",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F03": {
+   "question_id": "E5T2_100",
+   "answer": "The typical oscillator frequency of the LM2596 at T_J = 25°C is 150 kHz. The switching frequency is reduced when the second stage current limit is activated, with the amount of reduction determined by the severity of current overload.",
+   "uses": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "F04": {
+   "question_id": "E5T2_086",
+   "answer": "The part number for the inductor L34 under the SCHOTT manufacturer for surface-mount is 67148790.",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F05": {
+   "question_id": "E5T2_096",
+   "answer": "{\n  \"answer\": \"The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 2.5 \\u0307\\u0308\\u0020\\u0338\\u0384\\u0384\\u0338\\u0300\\u0000\\u0000\\u0000\\u0308\\u0338\\u0300\\u0384\\u0300\\u0384\\u0338\\u0300\\u0300\\u0384\\u0300\\u0300\\u0384\\u0338\\u0000\\u0338\\u0300\\u0000\\u0000\\u0338\\u0384\\u0000\\u0338\\u0338\\u0300\\u0384\\u0338\\u0300\\u0300\\u0338\\u0384\\u0300\\u0384\\u0338\\u0300\\u0000\\u0338\\u0384\\u0300\\u0000\\u0300\\u0300\\u0384\\u0338\\u0384\\u0300\\u0384\\u0300\\u0384\\u0338\\u0384\\u0300\\u0384\\u0384\\u0338\\u0300\\u0384\\u0300\\u0338\\u0338\\u0300\\u0384\\u0384\\u0000\\u0338\\u0300\\u0384\\u0384\\u0384\\u0300\\u0384\\u0384\\u0300\\u0300\\u0384\\u0338\\u0300\\u0384\\u0338\\u0338\\u0384\\u0000\\u0384\\u0338\\u0338\\u0338\\u0300\\u0300\\u0338\\u0384\\u0338\\u0338\\u0000\\u0300\\u0384\\u0338\\u0338\\u0300\\u0384\\u0338\\u0300\\u0384\\u0384\\u0300\\u0384\\u0300\\u0384\\u0338\\u0384\\u0300\\u0384\\u0384\\u0384\\u0384\\u0300\\u0338\\u0300\\u0384\\u0384\\u0338\\u0384\\u0300\\u0384\\u0384\\u0300\\u0384\\u0384\\u0338\\u0300\\u0300\\u0338\\u0384\\u0338\\u0300\\u0384\\u0300\\u0384\\u0384\\u0384\\u0338\\u0384\\u0384\\u0384\\u0300\\u0338\\u0384\\u0300\\u0300\\u0300\\u0384\\u0384\\u0338\\u0300\\u0384\\u0300\\u0384\\u0384\\u0338\\u0384\\u0384\\u0338\\u0300\\u0300\\u0338\\u0384\\u0300\\u0300\\u0300\\u0300\\u0384\\u0300\\u0384\\u0300\\u0384\\u0384\\u0300\\u0300\\u0338\\u0338\\u0300\\u0300\\u0384\\u0300\\u0300\\u0300\\u0384\\u0338\\u0384\\u0300\\u0338\\u0384\\u0338\\u0300\\u0338\\u0384\\u0300\\u0384\\u0300\\u0338\\u0384\\u0300\\u0384\\u0384\\u0300\\u0338\\u0384\\u0300\\u0338\\u0338\\u0300\\u0384\\u0338\\u0300\\u0384\\u0384\\u0338\\u0384\\u0384\\u0300\\u0384\\u0384\\u0338\\u0384\\u0300\\u0300\\u0384\\u0384\\u0338\\u0300\\u0384\\u0300\\u0384\\u0300\\u0384\\u0338\\u0384\\u0338\\u0384\\u0300\\u0300\\u0338\\u0300\\u0338\\u0384\\u0384\\u0300\\u0384\\u0338\\u0300\\u0338\\u0300\\u0338\\u0300\\u0338\\u0338\\u0384\\u0384\\u0338\\u0338\\u0384\\u0300\\u0300\\u0338\\u0338\\u0300\\u0384\\u0338\\u0300\\u0338\\u0338\\u0300\\u0338\\u0384\\u0384\\u0300\\u0384\\u0338\\u0300\\u0384\\u0338\\u0300\\u0384\\u0384\\u0300\\u0384\\u0300\\u0338\\u0338\\u0384\\u0338\\u0300\\u0338\\u0300\\u0384\\u0300\\u0384\\u0300\\u0384\\u0384\\u0338\\u0384\\u0338\\u0338\\u0300\\u0300\\u0384\\u0384\\u0300\\u0300\\u0300\\u0384\\u0300\\u0384\\u0338\\u0300\\u0300\\u0338\\u0384\\u0300\\u0384\\u0338\\u0338\\u",
+   "uses": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "F06": {
+   "question_id": "E5T2_095",
+   "answer": "For the NX1P2-[] CPU Unit, the I/O power supply to NX units is not provided [a3:v238:r310:block:36247:1:0]. When using the I/O power supply from the NX bus for NX units, an additional I/O power supply unit is required, with a maximum I/O power supply current of 4 A [a3:v238:r310:block:36250:1:0].",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F07": {
+   "question_id": "E5T2_047",
+   "answer": "Under the 4-A to 6-A diodes category, the recommended surface-mount Schottky diode for 50 V or more is 50WQ05.",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F08": {
+   "question_id": "E5T2_056",
+   "answer": "According to the ABB IRB 1200 Product Specification, the position at the wrist center along the Z coordinate for Pos1 is 1102 mm [a3:v245:r317:block:36909:1:0].",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F09": {
+   "question_id": "E5T2_001",
+   "answer": "The Force xy Max. load (emergency stop) for the Wall mounted robot configuration is \u0017± 1940 N.",
+   "uses": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "F10": {
+   "question_id": "E5T2_097",
+   "answer": "The NX1P2-1140DT1 model has 16 output points of PNP transistor, with the condition of load short-circuit protection.",
+   "uses": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "F11": {
+   "question_id": "E5T2_091",
+   "answer": "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is insertable in slot lengthwise. The restriction applying to this mounting type is that it can only be used in combination with DSBC-...-D3.",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F12": {
+   "question_id": "E5T2_016",
+   "answer": "For the Swivel flange SNCS with For Ø 50 mm (type SNCS-50), the dimension XC under DSBC-...-C is 235.8 mm.",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F13": {
+   "question_id": "E5T2_016",
+   "answer": "The dimension for XC under DSBC-...-C for the Swivel flange SNCS with Ø 50 mm is 235.8 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "F14": {
+   "question_id": "E5T2_069",
+   "answer": "For DSBC-... with piston diameter 50 mm, the XA dimension is 173.8 mm, and for DSBC-...-C, it is 240.8 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "F15": {
+   "question_id": "E5T2_097",
+   "answer": "The NX1P2-1140DT1 model features an output points specification of 16 points PNP transistor with load short-circuit protection.",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F16": {
+   "question_id": "E5T2_068",
+   "answer": "For DSBC-...-C with a piston diameter of 32 mm, the SA dimension is 187 mm.",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F17": {
+   "question_id": "E5T2_051",
+   "answer": "The Endurance load (in operation) for Force xy when the manipulator is wall mounted is ± 1210 N.",
+   "uses": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "F18": {
+   "question_id": "E5T2_011",
+   "answer": "The material for the spring of the DSBC-...-E1/E2/E3 variant is high-alloy stainless steel.",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F19": {
+   "question_id": "E5T2_010",
+   "answer": "For DSBC-... with piston diameter 32, the maximum impact energy in the end positions is 0.4 J (or 0.41 J). In combination with the trunnion mounting kit DAMT, the maximum energy is 0.1 J.",
+   "uses": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "F20": {
+   "question_id": "E5T2_001",
+   "answer": "For the Wall mounted robot configuration, the Force xy Max. load during an emergency stop is \\pm 1940 \\text{ N} [a3:v245:r317:block:36860:1:0].",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F21": {
+   "question_id": "E5T2_088",
+   "answer": "The trunnion flange ZNCF/CRZNG cannot be mounted in combination with E1. It can only be mounted on the end cap in combination with E2, and it can only be mounted on the bearing cap in combination with E3.",
+   "uses": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "F22": {
+   "question_id": "E5T2_069",
+   "answer": "For a piston diameter of 50 mm, the XA dimension for DSBC-... is 173.8 mm, while for DSBC-...-C it is 240.8 mm.",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F23": {
+   "question_id": "E5T2_095",
+   "answer": "The I/O power supply to NX units is not provided for the NX1P2-[] CPU Unit. When using the I/O power supply from the NX bus, an additional I/O power supply unit is required.",
+   "uses": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "F24": {
+   "question_id": "E5T2_068",
+   "answer": "The SA dimension for DSBC-...-C with piston diameter 32 mm is 187 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "F25": {
+   "question_id": "E5T2_088",
+   "answer": "The trunnion flange ZNCF/CRZNG cannot be mounted in combination with the DSBC-...-E1 variant. In combination with the E2 variant, it can only be mounted on the end cap, and in combination with the E3 variant, it can only be mounted on the bearing cap.",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F26": {
+   "question_id": "E5T2_092",
+   "answer": "For the Retroreflective model (with M.S.R. function) E3Z-R66 and E3Z-R86, the sensing distance is 4 m [100 mm] [a3:v240:r312:block:36455:1:0]. Footnote *4 specifies that the sensing distance specified is possible when the E39-R1S is used, and the figure in parentheses indicates the minimum required distance between the Sensor and Reflector [a3:v240:r312:block:36459:1:0].",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F27": {
+   "question_id": "E5T2_012",
+   "answer": "For the DSBC standard cylinder with a diameter of 50 mm, the maximum A1 value is 70 mm [a3:v243:r315:block:36628:1:0].",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F28": {
+   "question_id": "E5T2_010",
+   "answer": "For DSBC-..., the maximum impact energy in the end positions for piston diameter 32 is 0.4 J. In combination with the trunnion mounting kit DAMT, the maximum energy is 0.1 J.",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F29": {
+   "question_id": "E5T2_100",
+   "answer": "At TJ = 25°C, the typical oscillator frequency of the LM2596 is 150 kHz [a3:v242:r314:block:36531:1:0]. The switching frequency is reduced when the second stage current limit is activated due to a current overload [a3:v242:r314:block:36532:1:0].",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  },
+  "F30": {
+   "question_id": "E5T2_047",
+   "answer": "The recommended surface-mount Schottky diodes under the 4-A to 6-A diodes category for 50 V or more are SB550, 50SQ080, and optionally 50WQ05.",
+   "uses": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "F31": {
+   "question_id": "E5T2_033",
+   "answer": "The communications cycle for the NX1P2-9B24DT built-in EtherCAT port is 4,000 μs to 8,000 μs in 250-μs increments.",
+   "uses": [
+    "gemini-3.5-flash"
+   ]
+  }
+ }
+}

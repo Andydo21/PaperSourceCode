@@ -1,0 +1,28 @@
+{
+  "model": "gemini-3.5-flash",
+  "n": 75,
+  "D_full_acc": 0.64,
+  "D_full_tokens": 4461.6,
+  "questions_with_no_seed": 0,
+  "E5-A_seed": {
+    "acc": 0.52,
+    "tokens": 2313.2,
+    "D_full_only": 13,
+    "base_only": 4,
+    "p": 0.049
+  },
+  "E5-B_seed": {
+    "acc": 0.4133,
+    "tokens": 3367.6,
+    "D_full_only": 18,
+    "base_only": 1,
+    "p": 0.0001
+  },
+  "E5-C_seed": {
+    "acc": 0.6,
+    "tokens": 2769.4,
+    "D_full_only": 5,
+    "base_only": 2,
+    "p": 0.4531
+  }
+}

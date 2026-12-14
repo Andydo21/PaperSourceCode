@@ -1,0 +1,6 @@
+config_id,n,strict_acc,ci95_low,ci95_high,partial_plus_correct,alr,g4_only_wins,cfg_only_wins,mcnemar_p_vs_g4,mean_recall,mean_sources,mean_tokens,grade_source
+G0,50,0.4,0.26,0.54,0.78,0.12,8,3,0.2266,0.8667,3.0,1145.2,blind_gemini_neon_verified_by_2_human_reviewers
+G1,50,0.48,0.34,0.62,0.76,0.16,5,4,1.0,0.9183,6.38,1843.7,blind_gemini_neon_verified_by_2_human_reviewers
+G2,50,0.44,0.32,0.58,0.82,0.08,7,4,0.5488,0.9517,18.46,4270.7,blind_gemini_neon_verified_by_2_human_reviewers
+G3,50,0.46,0.32,0.6,0.84,0.14,3,1,0.625,0.9183,10.18,2544.7,blind_gemini_neon_verified_by_2_human_reviewers
+G4,50,0.5,0.36,0.64,0.88,0.08,0,0,1.0,0.95,11.7,2891.1,blind_gemini_neon_verified_by_2_human_reviewers

@@ -1,0 +1,877 @@
+{
+  "E5T2_001||The Force xy Max. load (emergency stop) for the Wall mounted robot configuration is ±1620 N.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the value ±1620 N, whereas the gold answer is ±1940 N. Therefore, the value is incorrect."
+  },
+  "E5T2_053||The Max. load (emergency stop) for Torque xy in the Wall mounted configuration is ±1650 Nm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact value (±1650 Nm) for the requested attribute (Max. load (emergency stop)) and condition (Wall mounted configuration) without any extra or incorrect claims."
+  },
+  "E5T2_072||The D1 max. dimension for a cylinder with a piston diameter of 32 mm and a stroke range of 10 to 50 mm is 93 mm.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of 93 mm for the D1 max. dimension, whereas the gold answer is 38 mm."
+  },
+  "E5T2_094||The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 4 meters.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states the sensing distance is 4 meters, which contradicts the gold answer of 3 m, and completely misses the explanation of the value in parentheses."
+  },
+  "E5T2_041||The ON/OFF delay for AC input in Digital I/O units is 10 ms/40 ms.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer and correctly identifies the subject, attribute, and values for the AC input ON/OFF delay without any missing parts or leaked claims."
+  },
+  "E5T2_029||E3Z-T61": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided (E3Z-T61) is completely incorrect and does not match the gold answer (XS2F-D421-DC0-A)."
+  },
+  "E5T2_017||174398": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides 174398, whereas the correct part number from the gold answer is 196941."
+  },
+  "E5T2_063||The Part No. for the Standard cylinder DSBC with a Piston diameter of 50 mm and a Stroke of 20 mm under 'With PPV cushioning' is 2098969.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 2098969, matching the gold answer exactly."
+  },
+  "E5T2_066||The Part No. for the Standard cylinder DSBC with a Piston diameter of 63 mm and a Stroke of 50 mm under 'With PPS cushioning' is 138580.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect Part No. (138580 instead of the gold answer 1383634)."
+  },
+  "E5T2_069||The XA dimension for DSBC-... with a piston diameter of 50 mm is 143.1 mm.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of 143.1 mm, which does not match the gold answer value of 173.8 mm."
+  },
+  "E5T2_050||The Max Positioning accuracy (mm) for the robot IRB 1100-4/0.58 is 0.25 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Max Positioning accuracy for the specified robot as 0.25 mm, which matches the gold answer and gold tuple exactly."
+  },
+  "E5T2_037||The input current for NX1P2-40DT under General-purpose input B is 0.1 A.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of 0.1 A, whereas the gold answer is 5.3 mA typical."
+  },
+  "E5T2_094||The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 4 m (100 mm).": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer incorrectly states the sensing distance is 4 m instead of 3 m as specified in the gold answer."
+  },
+  "E5T2_058||+90°": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the value +90° for Axis 2, matching the gold answer exactly in subject, attribute, and value."
+  },
+  "E5T2_095||The I/O power supply to NX units for the NX1P2-[] CPU Unit is 10 W max. Additional requirements when using the I/O power supply from NX bus are an additional I/O power supply unit with a maximum current capacity of 4 A.": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate correctly identifies the requirement for an additional I/O power supply unit (max 4 A) when using the I/O power supply from the NX bus, but incorrectly states that the I/O power supply to NX units is '10 W max' (which corresponds to a different specification or unit)."
+  },
+  "E5T2_094||The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 4 meters (100 mm).": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate incorrectly states the sensing distance as 4 meters instead of the gold answer's 3 meters."
+  },
+  "E5T2_010||The maximum impact energy in the end positions for DSBC-... with piston diameter 32, in combination with the trunnion mounting kit DAMT, is 0.1 J.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the impact energy with the trunnion mounting kit DAMT (0.1 J) but omits the base maximum impact energy in the end positions (0.4 J)."
+  },
+  "E5T2_029||E3Z-T61-M1J": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides 'E3Z-T61-M1J', which is a photoelectric sensor model, whereas the gold answer is 'XS2F-D421-DC0-A' for the Sensor I/O Connector. The value is completely incorrect."
+  },
+  "E5T2_028||E39-S65F": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer E39-S65F does not match the gold answer XS3F-M422-405-A."
+  },
+  "E5T2_036||The input current for NX1P2-40DT under General-purpose input A is 0.1 A.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of 0.1 A, whereas the gold answer is 5.8 mA typical. The value and unit are incorrect."
+  },
+  "E5T2_068||142": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided 142, whereas the gold answer is 187."
+  },
+  "E5T2_033||The Communications cycle for NX1P2-9B24DT is 125 to 10,000 microseconds.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides incorrect values (125 to 10,000 microseconds) compared to the gold answer (4,000 μs to 8,000 μs in 250-μs increments)."
+  },
+  "E5T2_056||1300": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides 1300, which does not match the gold answer of 1102 for the Z coordinate position at the wrist center of the IRB 1200-7/0.7."
+  },
+  "E5T2_057||-100°": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides -100 degrees, which does not match the gold answer of -200 degrees for Axis 3 at Pos5."
+  },
+  "E5T2_070||265.1": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the value 265.1 while the gold answer is 186.1 mm. The value is completely incorrect."
+  },
+  "E5T2_103||The minimum on time (tMIN_ON) for the TPS54302 is not explicitly provided in the given evidence.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate failed to provide the answer and stated that the information was not provided in the evidence, corresponding to a no_answer label."
+  },
+  "E5T2_028||E3Z-L61/66": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided E3Z-L61/66, which is completely incorrect and does not match the gold answer XS3F-M422-405-A."
+  },
+  "E5T2_086||RL-1283-15-4": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided 'RL-1283-15-4', which does not match the gold answer '67148790' for the inductor L34 under the SCHOTT manufacturer."
+  },
+  "E5T2_011||High-alloy stainless steel": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer for the material of the Spring of the DSBC-...-E1/E2/E3 variant without any missing parts or leaked claims."
+  },
+  "E5T2_060||-85°": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer -85° matches the gold value -85 perfectly, capturing the correct numerical value."
+  },
+  "E5T2_028||E3Z-LS": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answered E3Z-LS, which is completely incorrect compared to the gold answer XS3F-M422-405-A."
+  },
+  "E5T2_059||703": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the value 703, but the gold answer is 901. Therefore, the answer is wrong."
+  },
+  "E5T2_099||The SD/SS pin input voltage for the LM2596 is 6 V.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the 6 V SD/SS pin input voltage for the LM2596, but completely misses the limitation regarding the internal clamp and the 1 mA maximum current limitation when the clamp voltage is exceeded."
+  },
+  "E5T2_088||No": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer simply states 'No', which is incorrect and fails to provide the nuanced conditional availability described in the gold answer regarding variants E1, E2, and E3."
+  },
+  "E5T2_056||1102": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer value of 1102 for the requested position at wrist center along the Z coordinate."
+  },
+  "E5T2_034||The isolation method for NX1W-CIF12 is 'isolated'.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the isolation status ('isolated'), but misses the full descriptive detail provided in the gold answer regarding the terminals being isolated from the internal circuits of the CPU unit."
+  },
+  "E5T2_082||90,000": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The gold answer states that the feature is 'Not supported' for the NX1P2-[] CPU Unit, whereas the candidate incorrectly provided a numeric value ('90,000')."
+  },
+  "E5T2_034||The isolation method for NX1W-CIF12 is RS-422A/485 (isolated).": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer provides the communication method (RS-422A/485) instead of the correct isolation condition stating that the terminals are isolated from the internal circuits of the CPU unit."
+  },
+  "E5T2_053||±1650 \text{ Nm}": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and gold tuple precisely in value and unit."
+  },
+  "E5T2_051||±910 N": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided ±910 N, whereas the gold answer is ±1210 N."
+  },
+  "E5T2_015||The weight of the High corrosion protection design for piston diameter 50 mm is 353 g.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a weight of 353 g, whereas the gold answer is 526 g for the specified piston diameter and design."
+  },
+  "E5T2_067||The Part No. for the DSBC cylinder with Piston Ø 80 mm, stroke 50 mm, and With PPV cushioning is 136951.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides an incorrect part number (136951) instead of the gold answer (3656635)."
+  },
+  "E5T2_072||The D1 max. dimension for a cylinder with a piston diameter of 32 mm and a stroke range of 10 ... 50 mm is 29 mm.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of 29 mm, whereas the gold answer is 38 mm."
+  },
+  "E5T2_089||The Part No. for Clevis foot LBG-32 is 31761.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. (31761) for Clevis foot LBG-32, but fails to mention the compliance (ATEX-compliant) specified in the gold answer."
+  },
+  "E5T2_064||The Part No. for the Standard cylinder DSBC with a Piston diameter of 63 mm and a Stroke of 20 mm under 'With PPV cushioning' is 2125490.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 2125490, matching the gold answer exactly and addressing all conditions specified in the question."
+  },
+  "E5T2_085||RL-1283-22-4": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer RL-1283-22-4 is a truncated and incorrect version of the gold answer RL-1283-22-43."
+  },
+  "E5T2_033||The Communications cycle for NX1P2-9B24DT is 125 to 10,000 μs.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides incorrect values (125 to 10,000 μs) compared to the gold answer (4,000 μs to 8,000 μs in 250-μs increments)."
+  },
+  "E5T2_028||E3Z-L62": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides 'E3Z-L62', which is incorrect. The correct gold answer for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is 'XS3F-M422-405-A'."
+  },
+  "E5T2_030||NPN": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer 'NPN' directly contradicts the gold answer 'E3Z-D81/D86' for the PNP output model."
+  },
+  "E5T2_012||The maximum value for A1 when the DSBC standard cylinder has a diameter of 50 mm is 16.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of 16 for A1, whereas the gold answer is 70. Therefore, the value is incorrect."
+  },
+  "E5T2_096||The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 100 ns.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a completely incorrect value (100 ns) instead of the correct response time of 2.5 Ηs max. plus the software-set time of 0 to 32 ms."
+  },
+  "E5T2_056||110": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides 110 instead of the correct gold value of 1102."
+  },
+  "E5T2_014||The ZF dimension for DSBC-... with piston diameter 32 mm under the -C variant is 187 mm.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect value (187 mm) compared to the gold answer (174.1 mm), while correctly identifying the subject, attribute, and condition."
+  },
+  "E5T2_001||±1620 \text{ N}": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of ±1620 N, whereas the gold answer is ±1940 N, making the value incorrect."
+  },
+  "E5T2_050||0.10": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides 0.10, which does not match the gold answer of 0.25 for the Max Positioning accuracy of the robot IRB 1100-4/0.58."
+  },
+  "E5T2_049||0.08": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer value of 0.08 for the requested robot and attribute."
+  },
+  "E5T2_051||±910 \text{ N}": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides ±910 N, whereas the gold answer is ±1210 N, making the value incorrect."
+  },
+  "E5T2_040||PNP transistor": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states 'PNP transistor' which incorrectly answers the question about the condition, whereas the gold answer requires 'With the load short-circuit protection.'."
+  },
+  "E5T2_102||The thermal shutdown hiccup time for the TPS54302 is 10 °C.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a temperature value (10 °C) instead of the correct thermal shutdown hiccup time (32768 cycles; not production tested)."
+  },
+  "E5T2_002||±280 Nm": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer precisely matches the gold answer and gold tuple for the specified subject, attribute, and value."
+  },
+  "E5T2_012||The A1 max. value for the DSBC standard cylinder with a diameter of 50 mm is 50.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the value 50, but the correct gold answer value is 70."
+  },
+  "E5T2_014||The ZF dimension for DSBC-... with piston diameter 32 mm under the -C variant is 141.1 mm.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the wrong value (141.1 mm) compared to the gold answer (174.1 mm)."
+  },
+  "E5T2_070||141.1": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides 141.1, whereas the gold answer is 186.1 mm. The value is incorrect."
+  },
+  "E5T2_012||The A1 max. value for the DSBC standard cylinder with a diameter of 50 mm is 16.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided a value of 16, whereas the gold answer is 70."
+  },
+  "E5T2_047||SR502": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided SR502 instead of the gold answer 50WQ05."
+  },
+  "E5T2_062||63.6": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer 63.6 does not match the gold answer 74.3."
+  },
+  "E5T2_049||The Average Positioning accuracy (mm) for the robot IRB 1100-4/0.475 is 0.08 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value (0.08 mm) and matches the requested subject and attribute without any errors or leaked claims."
+  },
+  "E5T2_053||± 1550 Nm": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of ±1550 Nm, which does not match the gold answer value of ±1650."
+  },
+  "E5T2_004||The Maximum operating speed for Joint #3 of the LS3-B401S/C model is 1100 mm/sec.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum operating speed for Joint #3 of the LS3-B401S/C model as 1100 mm/sec, perfectly matching the gold answer and gold tuple."
+  },
+  "E5T2_052||±550 ±980 N": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a wrong value (±550 instead of -550) for the Endurance load."
+  },
+  "E5T2_030||The PNP output model for the Diffuse-reflective wide-beam sensor type is E3Z-D61/D66.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect model (E3Z-D61/D66) instead of the correct gold answer (E3Z-D81/D86), which represents an NPN model instead of a PNP model."
+  },
+  "E5T2_017||196941": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the exact correct part number matching the gold answer."
+  },
+  "E5T2_095||The I/O power supply to NX units for the NX1P2-40DT CPU Unit is 10 W max.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer provides a wrong value (10 W max) and a wrong subject/condition instead of addressing the requirement of an additional I/O power supply unit (max. 4 A) when using the I/O power supply from the NX bus."
+  },
+  "E5T2_065||DSBC-50-20-PPSA-N3": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer exactly for the requested type."
+  },
+  "E5T2_045||The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245°C.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum lead temperature for the KTW package under Infrared (10 s) soldering as 245°C, matching the gold answer exactly in subject, attribute, value, and unit."
+  },
+  "E5T2_094||The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 4 m.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect sensing distance of 4 m instead of 3 m, and completely omitted the second part of the question regarding the meaning of the value in parentheses."
+  },
+  "E5T2_013||365514": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer 365514 does not match the gold answer 3660619 for the specified cylinder parameters."
+  },
+  "E5T2_103||The minimum on time (tMIN_ON) for the TPS54302 is not explicitly stated in the provided data.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate failed to provide an answer, stating it was not explicitly stated, whereas the gold answer provides the specific minimum on time and its qualification."
+  },
+  "E5T2_047||The recommended SURFACE-MOUNT SCHOTTKY diode under the 4-A TO 6-A DIODES category for 50 V or more is HER601.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided HER601 instead of the gold answer 50WQ05."
+  },
+  "E5T2_049||The Average Positioning accuracy for the robot IRB 1100-4/0.475 is 0.08 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer value and correctly identifies the subject, attribute, and unit without any errors or leaked claims."
+  },
+  "E5T2_018||196939": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 196939, matching the gold answer exactly."
+  },
+  "E5T2_048||The production test status condition for the Thermal Shutdown (1) parameter in the TPS54302 Electrical Characteristics table is 160°C rising temperature.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate provided a wrong value (160°C rising temperature) instead of the correct value 'Not production tested'."
+  },
+  "E5T2_066||138580": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect part number (138580) instead of the gold answer (1383634)."
+  },
+  "E5T2_095||The I/O power supply to NX units for the NX1P2-[] CPU Unit is not provided. Additional I/O power supply units are required when using the I/O power supply from NX bus, and the maximum I/O power supply current from an additional I/O power supply unit is 4 A.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately captures both the lack of internal power supply (Not provided) and the requirement/limit (max 4 A) for using the I/O power supply from the NX bus, matching all key elements of the gold answer and tuple."
+  },
+  "E5T2_093||The sensing distance for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) E3Z-B62 / E3Z-B82 is 500 mm.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides an incorrect sensing distance of 500 mm instead of the correct 2 m with the E39-R1S reflector and 100 mm minimum distance, and fails to mention footnote *4 completely."
+  },
+  "E5T2_009||The maximum linear speed for the CRX-10iA/L robot is 2000 mm/s in high speed mode.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer mentions the high-speed mode speed (2000 mm/s) but omits the standard maximum linear speed of 1000 mm/s, making it a partial match."
+  },
+  "E5T2_060||-83°": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided -83 degrees, whereas the gold answer is -85 degrees. The value is incorrect."
+  },
+  "E5T2_015||The weight of the High corrosion protection design for piston diameter 50 mm is 341 g.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided a weight of 341 g, which does not match the gold answer of 526 g."
+  },
+  "E5T2_033||The Communications cycle for NX1P2-9B24DT is 125 to 10,000 μs in DC mode.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides incorrect values (125 to 10,000 μs in DC mode) compared to the gold answer (4,000 μs to 8,000 μs in 250-μs increments)."
+  },
+  "E5T2_098||The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 microseconds.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the value of the communications cycle in DC mode (125 to 10,000 microseconds), but fails to mention what it depends on (the specifications of the EtherCAT master and the unit configuration) as specified in the gold answer and tuple."
+  },
+  "E5T2_063||2098969": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 2098969, matching the gold answer exactly."
+  },
+  "E5T2_064||DSBC-63-20-PPVA-N3": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the order code (DSBC-63-20-PPVA-N3) instead of the Part No. (2125490) required by the question."
+  },
+  "E5T2_071||186.1": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided 186.1, which is incorrect compared to the gold answer of 141.1 mm."
+  },
+  "E5T2_037||The input current for NX1P2-[]40DT under General-purpose input B is not explicitly stated in the provided information.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the information is not provided, which constitutes a refusal/empty answer matching the no_answer label."
+  },
+  "E5T2_070||186.1": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the correct numeric value of 186.1, but omitted the unit (mm)."
+  },
+  "E5T2_086||The part number for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT is 67148790.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact part number (67148790) for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT without any extraneous or leaked claims."
+  },
+  "E5T2_010||0.41 J": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides 0.41 J, which is incorrect compared to the gold answer of 0.4 J and 0.1 J with the trunnion mounting kit."
+  },
+  "E5T2_069||The XA dimension for DSBC-... with a piston diameter of 50 mm is 45 mm.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the wrong value (45 mm) instead of the correct gold answer (173.8 mm) for the specified dimension and piston diameter."
+  },
+  "E5T2_102||The thermal shutdown hiccup time for the TPS54302 is 10°C.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a temperature value (10°C) instead of the correct thermal shutdown hiccup time (32768 cycles; not production tested)."
+  },
+  "E5T2_008||The Motion range for J1 axis of the CRX-10iA/L robot is 0-2836.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a completely incorrect value (0-2836) instead of the correct value (360 degrees) for the J1 axis motion range."
+  },
+  "E5T2_001||The Force xy Max. load (emergency stop) for the Wall mounted robot configuration is ±1940 N.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and gold tuple exactly in subject, attribute, value, and condition."
+  },
+  "E5T2_016||168.8": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer 168.8 does not match the gold answer 235.8."
+  },
+  "E5T2_016||The dimension for XC under DSBC-...-C for the Swivel flange SNCS with For Ø 50 mm is 168.8.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides an incorrect value of 168.8 instead of the gold answer 235.8."
+  },
+  "E5T2_048||The production test status condition for the Thermal Shutdown (1) parameter in the TPS54302 Electrical Characteristics table is TYP: 160 °C.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer provides the typical value (160 °C) instead of the production test status condition (\"Not production tested\"), making it completely incorrect."
+  },
+  "E5T2_033||The Communications cycle for NX1P2-9B24DT is 2,000 μs to 8,000 μs.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides an incorrect value (2,000 μs to 8,000 μs) instead of the correct gold value (4,000 μs to 8,000 μs in 250-μs increments)."
+  },
+  "E5T2_100||The typical oscillator frequency of the LM2596 at TJ = 25°C is 150 kHz.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly provides the typical oscillator frequency of 150 kHz, but completely misses the second part of the question regarding when it is reduced."
+  },
+  "E5T2_072||29": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer 29 does not match the gold answer 38."
+  },
+  "E5T2_015||341 g": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided 341 g, which does not match the gold answer of 526 g for the weight of the High corrosion protection design at piston diameter 50 mm."
+  },
+  "E5T2_101||The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the typical value of 500 mA for I(SKIP), but misses the crucial qualification that it is not production tested."
+  },
+  "E5T2_061||70.4": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer exactly."
+  },
+  "E5T2_004||1100 mm/sec": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct value and unit matching the gold answer and tuple."
+  },
+  "E5T2_052||-550 ±980 N": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact value and unit (-550 ±980 N) matching the gold answer for the specified configuration, attribute, and force direction."
+  },
+  "E5T2_047||The recommended SURFACE-MOUNT SCHOTTKY diode under the 4-A TO 6-A DIODES category for 50 V or more is SR502.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided SR502 as the diode, whereas the gold answer is 50WQ05."
+  },
+  "E5T2_062||74.3": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer exactly."
+  },
+  "E5T2_050||The Max Positioning accuracy (mm) for the robot IRB 1100-4/0.58 is 0.25.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum positioning accuracy as 0.25 mm for the specified robot model, matching the gold answer and tuple exactly without any leaked claims."
+  },
+  "E5T2_069||XA dimension for DSBC-... with piston diameter 50 mm is 50": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the wrong value of 50 instead of the correct gold value of 173.8 mm."
+  },
+  "E5T2_001||±1940 \text{ N}": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the exact value and unit (±1940 N), matching the gold answer, despite minor formatting artifacts."
+  },
+  "E5T2_103||The minimum on time (tMIN_ON) for the TPS54302 is not explicitly stated in the provided evidence.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate failed to provide an answer, stating the information was not explicitly stated in the provided evidence."
+  },
+  "E5T2_068||The SA dimension for DSBC-...-C with piston diameter 32 mm is 141.1.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides an incorrect value (141.1) instead of the gold answer (187) for the requested dimension."
+  },
+  "E5T2_046||The junction-to-ambient thermal resistance for the LM2596 under KTW (TO-263) 5 PINS with See(5) is 50 °C/W.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately matches the subject, attribute, value, unit, and condition specified in the gold answer and tuple."
+  },
+  "E5T2_013||136949": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides '136949' which does not match the gold answer '3660619'."
+  },
+  "E5T2_036||The input current for NX1P2-[]40DT under General-purpose input A is not explicitly stated in the provided information.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the information is not provided, which corresponds to the no_answer label."
+  },
+  "E5T2_095||The I/O power supply to NX units for the NX1P2-40DT CPU Unit is 24 VDC (20.4 to 28.8 VDC), and the required current capacity of the power supply terminal is 4 A max.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate provides specific voltage and current specifications that do not match the gold answer regarding the I/O power supply coming from the NX bus and the requirement for an additional I/O power supply unit."
+  },
+  "E5T2_051||±1210 N": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct value and unit for the requested attribute, matching the gold standard."
+  },
+  "E5T2_026||NPN output": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides 'NPN output', which is just the output type rather than the specific model number (E3Z-R66) requested by the gold answer."
+  },
+  "E5T2_012||160": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer 160 is incorrect. The correct gold value for the A1 max. value of the DSBC standard cylinder with a diameter of 50 mm is 70."
+  },
+  "E5T2_064||2125490": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 2125490, which matches the gold answer."
+  },
+  "E5T2_013||3660619": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the part number matching the gold answer."
+  },
+  "E5T2_098||The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 µs.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the correct communications cycle value (125 to 10,000 us) for the NX-ECC203 communication coupler, but it completely omits what it depends on (the specifications of the EtherCAT master and the unit configuration)."
+  },
+  "E5T2_015||341": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the value 341, whereas the gold answer is 526."
+  },
+  "E5T2_100||The typical oscillator frequency of the LM2596 at TJ = 25°C is 127 kHz.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides an incorrect oscillator frequency value of 127 kHz instead of the gold value of 150 kHz, and completely misses the reduction condition and detail."
+  },
+  "E5T2_098||The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 Ås.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the correct communications cycle value range (though with a typo in the unit as 'Ås' instead of 'us'), but it completely omits what the cycle depends on (the specifications of the EtherCAT master and the unit configuration)."
+  },
+  "E5T2_067||136951": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided (136951) does not match the gold answer (3656635) for the specified DSBC cylinder configuration."
+  },
+  "E5T2_018||174398": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the wrong part number (174398) instead of the correct gold answer (196939)."
+  },
+  "E5T2_086||67148400": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided part number 67148400, whereas the correct gold answer is 67148790."
+  },
+  "E5T2_061||63.6": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer 63.6 does not match the gold answer 70.4 for WH+A2 under the specified conditions."
+  },
+  "E5T2_092||The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 100 mm (White paper 100 x 100 mm).": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer provides incorrect values (100 mm with White paper 100 x 100 mm) which belong to a diffuse-reflective or different model, completely missing the correct sensing distance of 4 m for the retroreflective model with the E39-R1S reflector."
+  },
+  "E5T2_026||NPN": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided 'NPN' instead of the specific NPN output model 'E3Z-R66', which is incorrect."
+  },
+  "E5T2_037||The input current for NX1P2-40DT under General-purpose input B is not explicitly stated in the provided datasheets.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the information is not explicitly stated in the provided datasheets, effectively giving no answer."
+  },
+  "E5T2_057||-200°": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct numerical value for Axis 3 at Pos5 of the specified robot model, matching the gold answer."
+  },
+  "E5T2_027||The NPN output model for the 'Transparent PET bottle type Retro-reflective model (without M.S.R. function)' that uses Pre-wired models (2 m) with a sensing distance of 500mm [800mm] is E3Z-B61/66.": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate provided the correct model E3Z-B61, but incorrectly included '/66' which represents a different model variant, thereby leaking an incorrect claim."
+  },
+  "E5T2_071||141.1": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the exact correct value matching the gold answer."
+  },
+  "E5T2_036||The input current for NX1P2-40DT under General-purpose input A is not explicitly stated in the provided information.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the information is not provided, which constitutes a refusal to answer."
+  },
+  "E5T2_092||The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm).": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate provides the sensing distance of 4 m and mentions the parenthetical 100 mm, but fails to explain what those values actually signify (i.e., that 4 m requires the E39-R1S reflector and 100 mm is the minimum required distance between the sensor and reflector)."
+  },
+  "E5T2_090||-10 ... +80 °C": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the correct temperature value, but completely missed the required condition/note regarding the operating range of the proximity sensors and the cylinder."
+  },
+  "E5T2_072||38": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer exactly."
+  },
+  "E5T2_068||24": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer 24 does not match the gold answer 187."
+  },
+  "E5T2_042||The ON/OFF delay for Relay output in Digital I/O units is 15 ms.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides only the ON delay (15 ms) and misses the OFF delay (15 ms), making it a partial match."
+  },
+  "E5T2_082||The maximum number of forced variables for CJ-series under the NX1P2-[] CPU Unit, under the Debugging and Forced refreshing row-group, is 90,000.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The gold answer is 'Not supported' for the maximum number of forced variables for CJ-series under the specified row-group, but the candidate incorrectly provided the value '90,000'."
+  },
+  "E5T2_091||The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is 'Insertable in slot from above'.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect mounting type ('Insertable in slot from above' instead of 'Insertable in slot lengthwise') and completely missed the restriction regarding DSBC-...-D3."
+  },
+  "E5T2_071||228.5": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided 228.5, which does not match the gold answer of 141.1 mm."
+  },
+  "E5T2_065||DSBC-50-20-PPVA-N3": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided 'DSBC-50-20-PPVA-N3', which has the wrong cushioning type value compared to the gold answer 'DSBC-50-20-PPSA-N3'."
+  },
+  "E5T2_009||The maximum linear speed for the CRX-10iA/L robot is 2000 mm/s.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the speed in high speed mode (2000 mm/s) but misses the standard maximum linear speed of 1000 mm/s specified in the gold answer."
+  },
+  "E5T2_005||0.005 kg • m2": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the correct numerical value with the appropriate unit matching the gold answer."
+  },
+  "E5T2_019||The maximum rated DC collector current, limited by T_{vjmax} for IKW40N120H3 when Tc = 100 °C, is 40 A.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct value (40 A) matching the requested subject, attribute, condition, and unit without any leaked claims."
+  },
+  "E5T2_069||The XA dimension for DSBC-... with piston diameter 50 mm is 32.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides an incorrect value (32) instead of the gold answer (173.8)."
+  },
+  "E5T2_092||The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm) * (When using the E39-R1S) 3 m (100 mm) * (When using the E39-R1).": {
+    "label": "wrong",
+    "leaked_claims": 2,
+    "rationale": "The candidate provided incorrect values and mixed up models, including an unauthorized 3 m distance with the E39-R1 reflector which contradicts the gold answer."
+  },
+  "E5T2_007||The Maximum speed for J1 axis of the CRX-10iA/L robot is 2000mm/s.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answered with 2000mm/s, which is the wrong value and unit compared to the gold answer of 120."
+  },
+  "E5T2_030||The PNP output model for the Diffuse-reflective wide-beam sensor type is E3Z-D62/D67.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the incorrect model (E3Z-D62/D67) instead of the correct gold model (E3Z-D81/D86) for the specified sensor type."
+  },
+  "E5T2_097||The output points specification for the NX1P2-1140DT1 model is 16 points.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the output points specification (16 points), but it completely omits the transistor type (PNP) and the condition (with load short-circuit protection) specified in the gold answer."
+  },
+  "E5T2_006||The Standard cycle time for the LS3-B401S/C model is 0.42 seconds.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the correct standard cycle time value (0.42 seconds) for the specified model, but it completely omits the measurement conditions such as the round-trip arch motion, horizontal/vertical distances, acceleration, and payload."
+  },
+  "E5T2_067||The Part No. for the DSBC cylinder with Piston Ø 80 mm, stroke 50 mm, and With PPV cushioning is 136950.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect part number (136950) instead of the correct gold answer (3656635)."
+  },
+  "E5T2_026||The NPN output model for the 'Retroreflective model (with M.S.R. function)' having a Connector type connection method is E3Z-R61/R66.": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate included 'E3Z-R61', which is a leaked claim (wrong model for this specific condition/connector type), alongside the correct model 'E3Z-R66'."
+  },
+  "E5T2_013||136950": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided 136950, which does not match the gold answer 3660619."
+  },
+  "E5T2_040||The condition applied to the PNP transistor output models such as NX1P2-1140DT1 in the NX1P series CPU units table is that they provide load short-circuit protection.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately identifies the correct value regarding the load short-circuit protection for the PNP transistor output models, matching the gold answer in meaning and substance without any extraneous or leaked claims."
+  },
+  "E5T2_036||The input current for NX1P2-40DT under General-purpose input A is not explicitly stated in the provided datasheets.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answered that the information is not explicitly stated in the provided datasheets, which constitutes a refusal or empty response regarding the specific value."
+  },
+  "E5T2_058||-83°": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides -83° while the gold answer is +90°. The value is completely incorrect."
+  },
+  "E5T2_046||50": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer exactly, providing the correct numerical value for the requested junction-to-ambient thermal resistance."
+  },
+  "E5T2_027||Open collector output type": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states 'Open collector output type', which is a general category rather than the specific model number 'E3Z-B61' required by the gold answer."
+  },
+  "E5T2_019||40": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the exact numeric value (40) requested for the specified condition and attribute, matching the gold answer."
+  },
+  "E5T2_082||The maximum number of forced variables for CJ-series under the NX1P2-[] CPU Unit is 90,000.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer states the maximum number of forced variables for CJ-series is 90,000, whereas the gold answer is 'Not supported'."
+  },
+  "E5T2_048||The production test status condition for the Thermal Shutdown (1) parameter in the TPS54302 Electrical Characteristics table is 10 °C.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer provides an incorrect value ('10 °C') instead of the gold answer ('Not production tested')."
+  },
+  "E5T2_037||The input current for NX1P2-[]40DT[] under General-purpose input B is not explicitly stated in the provided information.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the information is not provided, which constitutes a refusal or no_answer."
+  },
+  "E5T2_093||The sensing distance for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) E3Z-B62 / E3Z-B82 is 500 mm (80 mm) * (When using the E39-R1S).": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided completely incorrect values (500 mm and 80 mm) instead of the correct gold values (2 m and 100 mm)."
+  },
+  "E5T2_007||The Maximum speed for J1 axis of the CRX-10iA/L robot is 2000mm/s in high speed mode.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer provides a speed of 2000mm/s in high speed mode, which corresponds to the linear TCP speed, whereas the gold answer requires the rotational speed of the J1 axis (120 °/s). The candidate value and unit are completely incorrect."
+  }
+}

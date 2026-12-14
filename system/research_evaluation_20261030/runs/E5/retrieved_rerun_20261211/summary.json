@@ -1,0 +1,67 @@
+{
+  "n": 40,
+  "ungraded": [],
+  "new": {
+    "E5-A": {
+      "acc": 0.825,
+      "tokens": 529.1
+    },
+    "E5-B": {
+      "acc": 0.775,
+      "tokens": 643.7
+    },
+    "E5-C": {
+      "acc": 0.825,
+      "tokens": 714.8
+    },
+    "E5-D": {
+      "acc": 0.85,
+      "tokens": 1814.9
+    }
+  },
+  "old_shared_evidence": {
+    "E5-A": 0.9,
+    "E5-B": 0.85,
+    "E5-C": 0.9,
+    "E5-D": 0.9
+  },
+  "links_mean": 3.1,
+  "old_grade_source": [
+    "blind_gemini_neon_llm_only_not_human_verified"
+  ],
+  "new vs old E5-A": {
+    "new_only": 0,
+    "old_only": 3,
+    "p": 0.25
+  },
+  "new vs old E5-B": {
+    "new_only": 0,
+    "old_only": 3,
+    "p": 0.25
+  },
+  "new vs old E5-C": {
+    "new_only": 0,
+    "old_only": 3,
+    "p": 0.25
+  },
+  "new vs old E5-D": {
+    "new_only": 0,
+    "old_only": 2,
+    "p": 0.5
+  },
+  "D vs E5-A": {
+    "D_only": 1,
+    "base_only": 0,
+    "p": 1.0
+  },
+  "D vs E5-B": {
+    "D_only": 3,
+    "base_only": 0,
+    "p": 0.25
+  },
+  "D vs E5-C": {
+    "D_only": 1,
+    "base_only": 0,
+    "p": 1.0
+  }
+}

@@ -1,0 +1,617 @@
+{
+ "P016||Nguyên nhân có thể là coil open và biện pháp là thay thế.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly identifies the cause as 'coil open' and the remedy as 'replace', matching both the reference answer and the gold tuples."
+ },
+ "P006||Khi vận hành, nhiệt độ và độ ẩm của Protective Box Light được giới hạn trong khoảng 0°C đến 40°C, 90% RH hoặc thấp hơn (không kondensating). Trong quá trình lưu kho/vận chuyển, nó được giới hạn trong khoảng -10°C đến 60°C, 75% RH hoặc thấp hơn (không kondensating).": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate's answer accurately captures both the operating and storage/transport limits for temperature and humidity of the Protective Box Light, matching all details in the reference answer and gold tuples."
+ },
+ "P025||Toyota Matrix và Toyota Sienna": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer only mentions the vehicle models (Toyota Matrix and Toyota Sienna) but fails to provide the specific years (2003-2004) and the condition under which the extension applies."
+ },
+ "P004||RC8 Controller Protective Box Light có khối lượng khoảng 17.5 kg (không bao gồm controller).": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer provides the weight (17.5 kg) and correctly states that it does not include the controller, but completely misses the protection level (IP54 or equivalent) mentioned in the reference answer."
+ },
+ "P050||RC8A đóng vai trò là một loại robot tương thích với Dual-arm Control trong tài liệu Protective Box Light và Dual-arm Control.": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "rationale": "The candidate incorrectly states that RC8A is a robot compatible with Dual-arm Control, whereas the reference clearly specifies that RC8A is a controller, and the compatible robots are HSR Series and HS-A1 Series."
+ },
+ "P007||Dụng cụ không được chạm vào các bộ phận sau khi điều chỉnh khe hở bugi Iridium Power: Iridium Center Electrode hoặc Porcelain Center. Để kiểm tra lại, sử dụng một công cụ gapping calibrated.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately identifies all components that the tool should not touch (Iridium Center Electrode, Porcelain Center, corresponding to the iridium center electrode and porcelain) and correctly specifies the check method (calibrated gapping tool, corresponding to the calibrated gap gauge)."
+ },
+ "P050||RC8A đóng vai trò như một controller cho robot trong Protective Box Light và Dual-arm Control. Tên robot tương thích với Dual-arm Control là HSR Series/HS-A1 Series.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate accurately identifies RC8A as a controller and correctly lists the compatible robots for Dual-arm Control as HSR Series and HS-A1 Series, matching the reference answer and gold tuples."
+ },
+ "P019||Thermosensitive tube gas leakage.": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "rationale": "The candidate answer discusses a thermosensitive tube gas leakage, which is completely different from the loose sensing tube mechanism described in the reference answer."
+ },
+ "P037||Chu kỳ 0,45 giây của LPH được đo với tải 3kg, khoảng cách hai điểm 400mm và độ cao 25mm.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identified the height (25mm), but provided incorrect values for the payload (3kg instead of 2kg) and distance (400mm instead of 300mm)."
+ },
+ "P018||Máy nén và van tiết lưu phía trước đã được kiểm tra và không có vấn đề gì. Trước khi xác định nguyên nhân phía sau, van tiết lưu phía trước đã được thay mới gần đây.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly states that the compressor was confirmed OK (checked and no issues) and the front expansion valve was recently replaced, matching all aspects of the reference answer."
+ },
+ "P013||Đường kính ren của IU01* là 10mm và IXU01* là 12mm. Chiều cao bugi của IU01* là 19mm và IXU01* cũng là 19mm.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies the thread diameters for both IU01* and IXU01*, but provides incorrect height values (19mm for both instead of 50mm and 51mm)."
+ },
+ "P006||Khi vận hành, nhiệt độ và độ ẩm của Protective Box Light là 0°C đến 40°C, 90% RH hoặc thấp hơn (không kondensing). Khi lưu kho/vận chuyển, nhiệt độ và độ ẩm là -10°C đến 60°C, 75% RH hoặc thấp hơn (không kondensing).": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately provides the operation and storage/transport temperature and humidity limits for the Protective Box Light, matching both the reference answer and gold tuples."
+ },
+ "P017||Nguyên nhân và cách xử lý tương ứng là: Nguyên nhân 1: Heat sensitizing tube gas leakage. Cách xử lý: Repair gas leakage point and charge refrigerant. Nguyên nhân 2: Amount of refrigerant in cycle insufficient. Cách xử lý: Charge to proper amount.": {
+  "label": "wrong",
+  "leaked_claims": 2,
+  "rationale": "The candidate matches the causes to the wrong treatments (crossed the solutions between heat sensing tube leak and insufficient refrigerant) and gives incorrect treatments compared to the reference."
+ },
+ "P037||Chu kỳ 0,45 giây của LPH được đo với tải 3kg, khoảng cách hai điểm 300 mm và độ cao 150 mm.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "Candidate matches the distance of 300 mm, but incorrectly states the payload as 3kg (reference is 2 kg) and height as 150 mm (reference is 25 mm)."
+ },
+ "P045||DENSO First Time Fit brake pad kits are 100% ceramic and copper-free, meeting OE-level manufacturing standards. They are designed to perform within the same tolerances as OE-level products, ensuring superior stopping performance compared to competitors. These kits include hardware and grease packets.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly identifies that the brake pad kits are 100% ceramic, copper-free, and include hardware (and grease packets), matching all aspects of the reference answer and gold tuples."
+ },
+ "P013||Đường kính ren của IU01* là 10 mm và IXU01* là 12 mm. Chiều cao bugi của IU01* là 50 mm và IXU01* là 51 mm.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly and accurately provides the thread diameter and height for both IU01* and IXU01* matching the reference answer completely."
+ },
+ "P006||Khi vận hành, nhiệt độ của Protective Box Light là 0°C đến 40°C, độ ẩm là 90% RH hoặc thấp hơn (không kondensing). Khi lưu kho/vận chuyển, nhiệt độ là -10°C đến 60°C, độ ẩm là 75% RH hoặc thấp hơn (không kondensing).": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately provides both the operation and storage/transport temperature and humidity limits for the Protective Box Light, matching all details in the reference answer and gold tuples."
+ },
+ "P021||Tiếng ồn kèm làm mát kém có thể liên quan đến việc lắp sai snap ring dùng để giữ stator và rotor.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate's answer correctly identifies that the noise and poor cooling are related to the improperly installed snap ring securing the stator and rotor, which matches the reference answer and gold tuples precisely."
+ },
+ "P038||Tính năng command-slave của LPH cho phép PLC điều khiển robot qua Function Block (FB), hỗ trợ 130 loại lệnh và không cần lập trình phía robot.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately matches all points in the reference answer regarding the command-slave feature of LPH (controlled via Function Block, supports 130 command types, and does not require robot-side programming)."
+ },
+ "P047||14 inch tương ứng với 355 mm và 26 inch tương ứng với 650 mm.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately provides the metric conversion for both 14 inch (355 mm) and 26 inch (650 mm) as requested in the reference answer, with no errors or leaked claims."
+ },
+ "P030||EVP2 Guidance và EVP2 Runtime có vai trò và yêu cầu thiết bị khác nhau như sau:\n- EVP2 Guidance là phần mềm chạy trên máy tính (PC software), được sử dụng để thiết lập các hoạt động xử lý hình ảnh mà không cần lập trình.\n- EVP2 Runtime là phần mềm được tích hợp sẵn trong robot controller, cung cấp khả năng xử lý hình ảnh cho robot.\n- EVP2 Guidance yêu cầu một máy tính để chạy, trong khi EVP2 Runtime chỉ yêu cầu robot controller và camera liên kết.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately describes the roles and device requirements for both EVP2 Guidance (running on a PC for setup) and EVP2 Runtime (running on the robot controller with connected cameras), perfectly matching the reference answer and gold tuples."
+ },
+ "P002||realvirtual.io Professional hỗ trợ các giao diện TwinCAT và OPC UA, PLC connections, và software wiring.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately includes all the required simulation interfaces and connections specified in the reference answer and gold tuples (TwinCAT, OPC UA, PLC connections, and software wiring)."
+ },
+ "P035||Chức năng独家控制 (exclusive control) và独家控制 (exclusive control) giúp hai tay robot tránh va chạm trong không gian hẹp, và chức năng独家控制 (exclusive control) phục vụ vật dài hoặc nặng.": {
+  "label": "wrong",
+  "leaked_claims": 2,
+  "rationale": "The candidate incorrectly attributes 'exclusive control' to all functions, including both collision avoidance and handling long or heavy objects, which directly contradicts the reference answer ('exclusive control và virtual fence giúp tránh va chạm; coordinated control dùng cho vật dài hoặc nặng')."
+ },
+ "P024||Thay thế bằng mã 90987-02028.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identified the replacement part number 90987-02028 for the specified Toyota P/N 90987-02022 relay matching the reference answer."
+ },
+ "P041||Có ngoại lệ trong phạm vi tuân thủ vật liệu tiếp xúc thực phẩm, ngoại trừ sewing thread. Không áp dụng cho tiêu chuẩn ngoài Nhật Bản.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately addresses both parts of the question: it identifies the exception (sewing thread) and correctly states that it does not apply to standards outside of Japan, matching the reference answer and gold tuple."
+ },
+ "P030||EVP2 Guidance và EVP2 Runtime có vai trò và yêu cầu thiết bị khác nhau như sau: EVP2 Guidance là phần mềm chạy trên máy tính PC, được sử dụng để thiết lập các hoạt động xử lý hình ảnh mà không cần lập trình. EVP2 Runtime là phần mềm tích hợp sẵn trong robot vision, được sử dụng để điều khiển robot và xử lý hình ảnh. EVP2 Guidance yêu cầu một máy tính PC để chạy, trong khi EVP2 Runtime chỉ yêu cầu robot controller và camera liên kết.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly explains the roles and equipment requirements for both EVP2 Guidance and EVP2 Runtime, matching all details in the reference answer."
+ },
+ "P033||Home Position Guidance giả định rằng đường chạy tự động của robot là an toàn, không có vật cản, và hệ thống sẽ tạo ra một đường chạy cho phép robot trở về vị trí ban đầu từ đường chạy được tự động thu thập.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly states the assumption that the automated path is safe and obstacle-free, but completely misses the second part of the reference answer regarding the requirement of a separate dedicated IPC when using RC8."
+ },
+ "P009||Nếu ren bugi được bôi trơn, tài liệu yêu cầu điều chỉnh mô-men siết như sau: 1. Mô-men siết cần giảm để phù hợp với ren bugi đã được bôi trơn. 2. Điều chỉnh mô-men siết cần được thực hiện bởi một người có kinh nghiệm và tuân thủ các quy định an toàn.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate mentions that the tightening torque needs to be reduced, which is partially correct. However, it fails to specify the exact reduction amount (approximately one-third) as stated in the reference and adds general safety/experience advice not present in the reference."
+ },
+ "P021||Chi tiết lắp sai có thể liên quan đến việc lắp sai snap ring dùng để giữ stator và rotor.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately identifies that the issue is related to the snap ring securing the stator and rotor, which matches the reference answer and gold tuples."
+ },
+ "P031||EVP2 liệt kê năm chức năng tìm kiếm ảnh cơ bản là: Shape search, Contrast search, Blob search, Color search và Auxiliary search.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately lists all five required search functions corresponding to the reference answer and gold tuples without any missing or incorrect information."
+ },
+ "P008||Mô-men siết cho nắp máy gang và nhôm lần lượt là 14 mm FLAT SEAT 35-40 Nm và 14 mm FLAT SEAT 20-27 Nm.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies the torque for cast iron (35-40 Nm), but for aluminum, the candidate states 20-27 Nm while the reference is 20-30 Nm."
+ },
+ "P045||DENSO First Time Fit premium brake pads are 100% ceramic and tested to perform within the same tolerances established in OE-level manufacturing processes. As a result, they are proven to perform better than competitors in terms of noise, vibration, durability, and low rotor wear.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies that the brake pads are 100% ceramic, but fails to mention the copper-free content and whether the hardware kit is included."
+ },
+ "P022||Snap rings with a beveled edge must be installed with the beveled edge facing away from the compressor.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly identifies that the beveled edge must face away from the compressor, but it misses the second part of the reference requirement (that the ring must be fully seated and securely retain the stator and rotor)."
+ },
+ "P005||Đối với các trường hợp sau, nên sử dụng RC8 Controller Protective Box nguyên bản thay vì bản Light:": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer provides no substantive answer and stops abruptly before listing the cases."
+ },
+ "P041||Vật liệu tiếp xúc thực phẩm của Robot Protective Jacket for Food Processing tuân thủ các tiêu chuẩn trong Bộ Luật An toàn Thực phẩm (Food Sanitation Act) của Bộ Y tế và Bảo vệ sức khỏe, ngoại trừ chỉ số sợi may. Tuy nhiên, vật liệu này không tuân thủ các tiêu chuẩn hiện hành ở các quốc gia ngoài Nhật Bản.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies that the food contact materials comply with Japanese standards with the exception of the sewing thread/yarn and do not comply with standards outside of Japan."
+ },
+ "P002||Realvirtual.io Professional hỗ trợ các giao diện và kết nối sau để mô phỏng thiết bị: TwinCAT, OPC UA, PLC, và software wiring.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies all the supported interfaces and connections (TwinCAT, OPC UA, PLC connections, and software wiring) matching the reference and gold tuples without any leaked claims."
+ },
+ "P022||Vòng hãm có mép vát phải quay về phía ngoài khi lắp vào máy nén.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly identifies that the beveled edge should face outward (away from the compressor), but completely misses the second part of the reference requirement regarding ensuring the ring is fully seated and securely retaining the stator and rotor."
+ },
+ "P015||Biện pháp là retighten bolts.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer provides the correct remedy (retighten bolts) but misses the location of the gas leak (Gas rò từ các phần bắt bu-lông), which was also requested in the question."
+ },
+ "P026||Tài liệu Water Temperature Switch hướng dẫn kiểm tra thông mạch ở nhiệt độ phòng giữa hai điểm sau: 1 và 2. Kết quả hở mạch có ý nghĩa là thiết bị đã bị hỏng và cần được thay thế.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies the consequence of an open circuit (device is broken and needs replacement) and the condition (room temperature), but gives incorrect measurement points (1 and 2 instead of between housing and switch terminal)."
+ },
+ "P041||Có ngoại lệ trong phạm vi tuân thủ vật liệu tiếp xúc thực phẩm, cụ thể là việc sử dụng chỉ dệt không tuân thủ theo tiêu chuẩn của Bộ Y tế và Dinh dưỡng, nhưng không áp dụng cho tiêu chuẩn ngoài Nhật Bản.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly identifies the exception (chỉ dệt/chỉ may) and confirms that it does not apply to standards outside of Japan, matching the reference answer and gold tuples."
+ },
+ "P001||Digital Twin Software kết hợp hai nền tảng là Unity và realvirtual.io. Nó hỗ trợ các công việc như kiểm tra thiết kế máy móc, huấn luyện nhân viên, và giảm thời gian điều chỉnh thiết bị.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly identifies both platforms (Unity and realvirtual.io) and accurately lists the supported tasks (checking machine design/layout before purchase, training operators, and reducing setup/adjustment time) matching the reference answer."
+ },
+ "P005||RC8 Controller Protective Box Light không phù hợp với các trường hợp sau:": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer starts a sentence but provides no substantive answer or details regarding which cases require the original RC8 Controller Protective Box instead of the Light version."
+ },
+ "P019||The poor cooling performance is caused by the thermosensitive tube of the rear expansion valve becoming loose and not reading the evaporator outlet temperature accurately.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies that the loose sensing tube causes inaccurate reading of the evaporator outlet temperature, but misses the subsequent chain of events explaining the poor cooling mechanism (van mở quá mức và nhiều môi chất chảy về dàn lạnh)."
+ },
+ "P010||14mm": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer provides an irrelevant value (14mm) and fails to address the materials and diameters of electrodes A and G as requested in the question."
+ },
+ "P011||Lớp silicone oil trên phần cách điện của bugi Iridium Racing được dùng để ngăn vấn đề碳沉积和桥接插头导致的起动问题。": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer mentions the prevention of starting issues caused by carbon deposition and plug bridging, which is part of the reference answer. However, it completely misses the primary function regarding water repellency (đẩy nước) and moisture/carbon limitation on the insulator surface."
+ },
+ "P029||COBOTTA Option Products Electric Vacuum Generator VGA Relay Cable Mini I/O Cable": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer fails to answer whether the vacuum option requires an external air compressor, instead listing unrelated product names."
+ },
+ "P012||Ký hiệu I biểu thị Iridium trong quy tắc mã bugi Iridium Racing.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly identifies that 'I' stands for 'Iridium', but fails to provide the thread sizes corresponding to 'U' and 'XU' as requested in the question."
+ },
+ "P039||Áo bảo vệ robot cho chế biến thực phẩm tương thích với robot VS068 và VS087, cũng như các controller RC8A và RC8.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly mentions the compatible robots (VS068, VS087) and controllers (RC8A, RC8), but completely misses the excluded configurations (Communication Interface Flange-A, UL specifications, Cleanroom type)."
+ },
+ "P003||Realvirtual.io Professional là phần bổ sung cho nền tảng Unity.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies Unity as the platform, but fails to mention the device examples (conveyors and motors) specified in the gold tuples."
+ },
+ "P011||Lớp silicone oil trên phần cách điện của bugi Iridium Racing được dùng để ngăn vấn đề bắt đầu xe bị hỏng do lắng cặn và các đầu tiếp xúc bị nối lại trước khi cuộc đua bắt đầu.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately captures the main function of the silicone oil layer on the insulation part of the Iridium Racing spark plug, which is to prevent moisture and carbon buildup/bridging issues before the race."
+ },
+ "P042||VS-050S2 có tầm với 520mm, tải trọng tối đa 4kg và chu kỳ 0.35 секунды.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly provides all three required values (reach 520 mm, payload 4 kg, and cycle time 0.35 seconds, with 'ceкунды' being just a slight typographical/language mix for seconds)."
+ },
+ "P046||NVH là viết tắt của Noise, Vibration, and Harshness.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate answered the second part of the question correctly (defining NVH) but missed the first part regarding the function of the multilayer shim."
+ },
+ "P019||Thermosensitive tube gas leakage": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "rationale": "The candidate answer mentions gas leakage in the thermosensitive tube, which completely contradicts the reference answer regarding a loose sensing tube causing incorrect temperature reading and excessive valve opening."
+ },
+ "P023||Bộ phận bị ngắt là Relay Clutch Magnétique.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identified the component that gets disconnected (Relay Clutch Magnétique / Rơ-le ly hợp từ), but failed to explain the full consequence as requested by the question (the clutch disengaging and the A/C light flashing), making it a partial answer."
+ },
+ "P002||realvirtual.io Professional hỗ trợ các giao diện TwinCAT và OPC UA, kết nối PLC và các liên kết phần mềm.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately lists all the core simulation interfaces and connections supported by realvirtual.io Professional, including TwinCAT, OPC UA, PLC connections, and software wiring, matching the reference answer completely."
+ },
+ "P049||LPH-040A1 và VS-050S2 đều có tầm với và tải trọng tối đa khác nhau. LPH-040A1 có tầm với 400mm và tải trọng tối đa 3kg, trong khi VS-050S2 có tầm với 520mm và tải trọng tối đa 4kg. Tuy nhiên, cả hai đều có chu kỳ 0.45sec và 0.35sec tương ứng. Chu kỳ của VS-050S2 được đo ở cùng tải 4kg, trong khi chu kỳ của LPH-040A1 được đo ở tải 2kg.": {
+  "label": "partial",
+  "leaked_claims": 1,
+  "rationale": "The candidate correctly identifies the reach and maximum payload for both models, as well as the cycle times. However, it incorrectly states that the cycle time of VS-050S2 was measured at the same maximum load (4kg), whereas the reference and specification show it was tested at 1kg."
+ },
+ "P021||Chi tiết lắp sai có thể liên quan đến việc lắp không đúng snap ring dùng để giữ stator và rotor.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate's answer accurately identifies that the noise and poor cooling are related to the improperly installed snap ring securing the stator and rotor, matching the reference answer and gold tuples completely."
+ },
+ "P014||Nguyên nhân và xử lý cho áp suất phía cao bất thường và ngay sau khi dừng máy nén giảm nhanh về khoảng 28 psi là do có khí vào trong chu trình làm lạnh. Để xử lý, cần thải khí khỏi chu trình làm lạnh và sau khi đã đủ hút chân không, mới bổ sung khí.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies the cause (air entered the refrigerating cycle), but the remedy is partially incorrect/vague (\"bổ sung khí\" instead of discharging, fully evacuating, and recharging the refrigerant)."
+ },
+ "P049||LPH-040A1 và VS-050S2 đều là robot với các thông số kỹ thuật khác nhau. Tầm với của LPH-040A1 là 400mm, trong khi VS-050S2 là 520mm. Tải trọng tối đa của LPH-040A1 là 3kg, còn VS-050S2 là 4kg. Chu kỳ của LPH-040A1 là 0.45sec, trong khi VS-050S2 là 0.35sec. Chu kỳ của VS-050S2 được đo ở cùng tải như LPH-040A1.": {
+  "label": "partial",
+  "leaked_claims": 1,
+  "rationale": "The candidate correctly compares the reach, maximum payload, and cycle times for both models. However, it fails the condition part regarding whether the cycle times were measured at the same load, falsely stating that VS-050S2 was measured at the same load as LPH-040A1, which contradicts the reference."
+ },
+ "P032||Để WINCAPS Plus tự sinh đường chạy tránh vật cản và có chu kỳ ngắn nhất, người dùng cần xác định những điểm sau:": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer ends abruptly with a colon and does not provide any substantive answer to the question."
+ },
+ "P028||Bộ Camera Built-in Set của COBOTTA liệt kê các thành phần sau: AF Camera (N10-W02), End-effector EtherNet Cable, Camera Stay.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately lists all the components of the Camera Built-in Set for COBOTTA as specified in the reference answer and gold tuples, with no missing items or leaked claims."
+ },
+ "P034||Dual-arm Control hỗ trợ các dòng robot HSR Series và HS-A1 Series, và sử dụng controller RC8A. Một controller điều khiển được 2 tay robot.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately identifies the supported robot series (HSR and HS-A1), the controller (RC8A), and the number of arms a single controller can manage (2), matching the reference and gold tuples completely."
+ },
+ "P015||Khi thấy các bu-lông của máy nén bị dính dầu, bảng chẩn đoán nêu vị trí rò gas và biện pháp là retighten bolts.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate provides the correct remedy (retighten bolts) in English, but completely misses the location of the gas leak (Gas rò từ các phần bắt bu-lông) which was requested by the question."
+ },
+ "P010||A. 100% PLATINUM 0.8 MM GROUND ELECTRODE và G. ULTRA-FINE 0.4-MM DIAMETER IRIDIUM CENTER ELECTRODE": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly identifies both electrodes A and G with their exact materials and diameters as specified in the reference answer."
+ },
+ "P047||14 inch tương ứng với 355 mm và 26 inch tương ứng với 650 mm": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately provides the mm equivalents for both 14 inch (355 mm) and 26 inch (650 mm) as stated in the reference answer, matching all gold tuple requirements without any errors or leaks."
+ },
+ "P029||Tùy chọn hút chân không của COBOTTA không cần máy nén khí bên ngoài.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly states that COBOTTA's vacuum option does not require an external air compressor, matching both the reference answer and the gold tuple."
+ },
+ "P030||EVP2 Guidance và EVP2 Runtime có vai trò và yêu cầu thiết bị khác nhau như sau:": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer provides no substantive information or completion after the colon, essentially giving no answer."
+ },
+ "P026||Tài liệu Water Temperature Switch hướng dẫn kiểm tra thông mạch ở nhiệt độ phòng giữa hai điểm là giữa hai điểm của van nhiệt độ nước. Kết quả hở mạch có ý nghĩa là van nhiệt độ nước đã bị hỏng và cần được thay thế.": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "rationale": "The candidate answer states the test is between 'hai điểm của van nhiệt độ nước' (two points of the water temperature valve), whereas the reference and gold tuples specify measuring between the housing and the switch terminal ('giữa vỏ và chân cực của công tắc nhiệt độ nước'). Thus, the subject/location of the continuity test is incorrect."
+ },
+ "P048||160-5512, 160-5612, 160-5712, 160-5912": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly lists all the product codes for the 12 inch/300 mm rear wiper blades as specified in the reference answer."
+ },
+ "P009||Nếu ren bugi được bôi trơn, tài liệu yêu cầu điều chỉnh mô-men siết như sau: k_F \textapprox k_0 \text{exp}(-\textalpha N^{0.5}).": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "rationale": "The candidate answer provides an irrelevant formula with LaTeX formatting instead of the required torque reduction value (approximately 1/3) specified in the reference."
+ },
+ "P012||I biểu thị Iridium, U tương ứng với ren 10mm, XU tương ứng với ren 12mm.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly identifies all code mappings matching the reference answer and gold tuples."
+ },
+ "P044||Khi chọn electric gripper connection flange specification-A, giới hạn góc J5 của VS-050S2 thay đổi thành ±115°.": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "rationale": "The candidate answer incorrectly states that the J5 angle limit remains ±115°, whereas the reference specifies it changes to +110° to -102°."
+ },
+ "P024||Thay thế bằng mã Toyota P/N 90987-02028.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly identifies the replacement part number (Toyota P/N 90987-02028) matching the reference answer."
+ },
+ "P001||Digital Twin Software kết hợp hai nền tảng là Unity và realvirtual.io-Professional. Nó hỗ trợ các công việc như: kiểm tra và tối ưu hóa quy trình, lập trình và huấn luyện nhân viên, giảm thời gian điều chỉnh thiết bị, và kiểm tra thiết kế máy móc mà không cần mua bất kỳ thiết bị thực tế nào.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly identifies the two platforms (Unity and realvirtual.io) and accurately captures the supported tasks such as testing layout/design without buying real equipment, training operators, and reducing setup/adjustment time, closely matching all key elements in the reference."
+ },
+ "P027||Khi lắp công tắc nhiệt độ nước A/C, tài liệu cho phép dùng dụng cụ gì và cấm những thao tác/vật liệu nào?": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer just repeats the question and provides no substantive answer."
+ },
+ "P018||Trước khi xác định nguyên nhân phía sau, van tiết lưu phía trước đã được kiểm tra và thay thế nếu cần thiết.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "Candidate mentions the front expansion valve was checked and replaced if needed, which captures part of the reference (recently replaced), but completely misses the state of the compressor (confirmed operating well)."
+ },
+ "P048||160-5512, 160-5612": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate provides some correct product codes (160-5512, 160-5612) but misses the remaining codes (160-5712, 160-5912) from the reference answer."
+ },
+ "P007||Dụng cụ không được chạm vào Iridium Center Electrode hoặc Porcelain Center.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly mentions the parts not to touch (Iridium Center Electrode and Porcelain Center), but misses the requirement to check the gap again using a calibrated gap gauge."
+ },
+ "P049||LPH-040A1 và VS-050S2 đều có chu kỳ 0.35 sec, nhưng không có thông tin về tải trọng tối đa và tầm với của cả hai thiết bị. Do đó, không thể so sánh về tải trọng tối đa và tầm với giữa LPH-040A1 và VS-050S2.": {
+  "label": "wrong",
+  "leaked_claims": 2,
+  "rationale": "The candidate answer contains incorrect information for the cycle times (claiming both are 0.35s) and falsely claims there is no information about max payload and reach, thus completely contradicting the reference answer."
+ },
+ "P004||RC8 Controller Protective Box Light có cấp bảo vệ IP54 và khối lượng khoảng 17.5 kg (không bao gồm controller).": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately identifies the protection level (IP54), the weight (17.5 kg), and clarifies that it does not include the controller, perfectly matching all details in the reference answer and gold tuples."
+ },
+ "P008||Mô-men siết cho nắp máy gang và nhôm lần lượt là 35-40 N·m và 26-30 N·m.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies the torque for cast iron (35-40 N·m) and partially identifies the torque for aluminum (26-30 N·m instead of 20-30 N·m), missing the precise range for the aluminum cylinder head."
+ },
+ "P037||Câu trả lời không đủ thông tin để xác định khoảng cách giữa hai điểm và độ cao.": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer states that there is insufficient information to answer the question, thereby providing no substantive answer."
+ },
+ "P011||Lớp silicone oil trên phần cách điện của bugi Iridium Racing được dùng để ngăn vấn đề bắt đầu xe bị hỏng do chất bám và các đầu nối bị nối lại trước cuộc đua.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer captures the essence of preventing issues caused by deposits and bridging before the race, but it uses awkward phrasing (\"bắt đầu xe bị hỏng do chất bám và các đầu nối bị nối lại\") instead of accurately translating the mechanism of preventing moisture, carbon accumulation, and loss of insulation properties."
+ },
+ "P020||Cố định lại ống cảm nhiệt phía sau ở vị trí sau của van mở rộng trên hệ thống làm lạnh sau. Cần tham khảo thông tin từ nhà sản xuất để đáp ứng các yêu cầu về cách nhiệt.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly conveys that the rear sensing tube should be secured at the appropriate position near the expansion valve on the rear cooling system and mentions consulting the manufacturer for insulation requirements, matching the reference and gold tuples well."
+ },
+ "P047||14 inch tương ứng 355 mm, 26 inch tương ứng 650 mm.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately provides the mm equivalents for both 14 inch and 26 inch as requested by the reference answer."
+ },
+ "P036||LPH-040A1 có tổng chiều dài hai tay là 400mm và tải trọng tối đa là 3kg.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly and fully states both the total arm length (400mm) and the maximum payload (3kg) of the LPH-040A1 as requested by the reference."
+ },
+ "P026||Có": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer only says 'Có' (Yes), which is not a substantive answer to the question about how to test and what an open circuit means."
+ },
+ "P038||Tính năng command-slave của LPH cho phép PLC điều khiển robot qua Function Block (FB) feature, hỗ trợ 130 loại lệnh và không cần lập trình phía robot.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately addresses all parts of the question, matching the reference answer and gold tuples regarding the interface (Function Block), number of command types (130), and lack of required robot-side programming."
+ },
+ "P020||Để cố định lại ống cảm nhiệt phía sau, bạn cần thực hiện các bước sau: 1. Truy cập vào ống cảm nhiệt của van mở rộng phía sau; 2. Bắt chặt nó chặt chẽ vào lỗ phù hợp trên ống áp suất thấp của đơn vị làm lạnh phía sau.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies how to secure the rear sensing tube to the low-pressure tube of the rear cooling unit, but completely misses the second part of the reference regarding consulting the manufacturer's service information for insulation requirements."
+ },
+ "P039||Áo bảo vệ robot cho chế biến thực phẩm tương thích robot/controller RC8A, RC8 và loại cấu hình robot HSR Series/HS-A1 Series.": {
+  "label": "wrong",
+  "leaked_claims": 2,
+  "rationale": "The candidate incorrectly states that the jacket is compatible with RC8A, RC8 controllers while omitting the compatible robots (VS068/VS087), and incorrectly lists HSR Series and HS-A1 Series as excluded configurations instead of Communication Interface Flange-A, UL specifications, and Cleanroom type."
+ },
+ "P007||Dụng cụ không được chạm vào các bộ phận sau khi điều chỉnh khe hở bugi Iridium Power: Iridium Center Electrode hoặc Porcelain.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identified the parts that the tool must not touch (Iridium Center Electrode and Porcelain), but completely missed the requirement to check the gap again using a calibrated gap tool."
+ },
+ "P043||VS-050S2 có cấp sạch và cấp bảo vệ ở cổ tay và thân máy.": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer merely restates the question without providing any substantive answer or specific values for cleanliness and protection."
+ },
+ "P033||Home Position Guidance giả định rằng đường chạy tự động của robot là an toàn, không có vật cản, và hệ thống sẽ tạo ra một đường đi cho phép robot trở về vị trí gốc từ đường đi tự động đã thu thập.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly mentions the assumption that the automatic path is safe and obstacle-free, but completely omits the requirement for a separate dedicated IPC when using RC8 as specified in the reference answer."
+ },
+ "P017||Nguyên nhân và cách xử lý khi đầu ra van tiết lưu không lạnh và không cảm nhận được chênh lệch nhiệt đầu vào/đầu ra là: Van tiết lưu bị rò khí, số lượng chất làm lạnh trong chu trình không đủ.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate mentions the two correct causes (leaking sensing tube / insufficient refrigerant) but completely fails to provide the corresponding solutions (replace expansion valve / repair leak and charge refrigerant) as specified in the reference."
+ },
+ "P034||Dual-arm Control hỗ trợ các dòng robot HSR Series và HS-A1 Series, cùng với controller RC8A.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate mentions the supported robot series (HSR and HS-A1) and controller (RC8A), but completely misses the information regarding how many robot arms a single controller can control (two arms)."
+ },
+ "P025||Toyota Matrix và Toyota Sienna được mở rộng phạm vi cho các đời xe sau: 2003-2004.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies the model years (2003-2004) for both Toyota Matrix and Toyota Sienna, but misses the condition that the issue may also be seen in models with similar system configurations."
+ },
+ "P024||Thay bằng mã 90987-02028.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies the replacement part number 90987-02028 as requested by the reference answer."
+ },
+ "P003||realvirtual.io Professional là phần bổ sung cho nền tảng Unity Industry.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies that realvirtual.io Professional is an add-on for Unity, but completely misses the library examples (conveyors and motors) requested in the question."
+ },
+ "P016||Nguyên nhân có thể là do cuộn cảm mở (coil open). Biện pháp cần thực hiện là thay thế cuộn cảm.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately identifies the cause as a coil open and the remedy as replacement, matching the reference answer and gold tuple without any errors or leaked claims."
+ },
+ "P043||VS-050S2 có cấp sạch và cấp bảo vệ như sau:\n- Cấp sạch: ISO Class 5\n- Cấp bảo vệ:\n  - Cổ tay: IP67\n  - Thân máy: IP65": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately provides all the requested details including cleanliness (ISO Class 5), wrist protection (IP67), and unit protection (IP65) matching the reference answer and gold tuples."
+ },
+ "P033||Home Position Guidance giả định rằng đường chạy tự động của robot là an toàn, không có vật cản, và hệ thống tạo ra một đường đi cho phép robot trở lại vị trí gốc từ đường đi tự động thu thập.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly describes the assumption that the automatic path is safe and obstacle-free, but completely misses the second part of the question regarding the requirement of a dedicated IPC when using RC8."
+ },
+ "P023||Magnetic Clutch Relay": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies the subject (Magnetic Clutch Relay) responsible for the issue, but provides an incomplete answer because it fails to explain the consequence mentioned in the reference (that the relay disengaging causes the clutch to release and the A/C light to flash)."
+ },
+ "P001||Digital Twin Software kết hợp hai nền tảng là realvirtual.io và Unity.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies the two platforms (realvirtual.io and Unity) but completely misses the tasks/uses supported before purchasing the equipment (kiểm tra bố trí trước khi mua, đào tạo người vận hành, giảm thời gian thiết lập/điều chỉnh)."
+ },
+ "P012||Ký hiệu I biểu thị Iridium, U tương ứng với ren 10mm, XU tương ứng với ren 12mm.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly identifies all code mappings matching the reference answer and gold tuples without any errors."
+ },
+ "P039||Áo bảo vệ robot cho chế biến thực phẩm tương thích với các robot và controller sau:\n- Robot: VS068, VS087\n- Controller: RC8A, RC8": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies the compatible robots (VS068, VS087) and controllers (RC8A, RC8), but completely misses the excluded configurations (Communication Interface Flange-A, UL specifications, Cleanroom type) mentioned in the reference answer."
+ },
+ "P018||Máy nén và van tiết lưu phía trước đã được kiểm tra và thay thế gần đây.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly notes that the compressor was checked and the front expansion valve was recently replaced, but omits the explicit confirmation that the compressor was operating well ('hoạt động tốt')."
+ },
+ "P046||Multilayer shim có chức năng mitigating NVH, NVH là viết tắt của Noise, Vibration, and Harshness.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies both the function of the multilayer shim (mitigating NVH) and the full form of NVH (Noise, Vibration, and Harshness), fully matching the reference answer."
+ },
+ "P043||VS-050S2 có cấp sạch ISO Class 5 và cấp bảo vệ Wrist IP67, Unit IP65.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately matches the reference answer and gold tuples, providing the correct cleanliness level (ISO Class 5), wrist protection (IP67), and unit protection (IP65) for the VS-050S2 model without any errors or leaked claims."
+ },
+ "P028||Camera Built-in Set": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer only mentions the name of the set ('Camera Built-in Set') and fails to list the specific components (AF Camera (N10-W02), End-effector EtherNet Cable, and Camera Stay) as required by the reference answer."
+ },
+ "P045||DENSO First Time Fit premium brake pads are 100% ceramic and tested to perform within the same tolerances established in OE-level manufacturing processes. They are proven to perform better than competitors in the categories of noise, vibration, durability, and low rotor wear.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly mentions that the brake pads are 100% ceramic, but completely misses the copper-free content and whether the hardware kit is included."
+ },
+ "P034||Dual-arm Control hỗ trợ các dòng robot HSR Series và HS-A1 Series, cũng như controller RC8A.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer mentions the supported robot series (HSR and HS-A1) and the controller (RC8A), but fails to answer the question about how many robot arms a single controller can control."
+ },
+ "P014||Nguyên nhân và xử lý cho áp suất phía cao bất thường và ngay sau khi dừng máy nén giảm nhanh về khoảng 28 psi là do có khí vào trong chu trình làm lạnh.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly identifies the cause (air entered the refrigerating cycle), but completely misses the required remedy (discharge refrigerant, evacuate sufficiently, recharge)."
+ },
+ "P040||Tải trọng tối đa của VS068 và VS087 không thay đổi khi lắp áo bảo vệ.": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer incorrectly states that the maximum payload does not change when the protective jacket is installed, whereas the reference answer states that the payload decreases from 7 kg to 6 kg for both models."
+ },
+ "P044||Khi chọn electric gripper connection flange specification-A, giới hạn góc J5 của VS-050S2 thay đổi thành +110, -102.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately states the modified angle limits for J5 of the VS-050S2 when selecting the electric gripper connection flange specification-A, matching the reference answer."
+ },
+ "P031||EVP2 liệt kê năm chức năng tìm kiếm ảnh cơ bản là: Shape search, Contrast search, Blob search, Color search, Auxiliary search.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately lists all five core image search functions of EVP2 as specified in the reference answer and gold tuples, with no errors or leaked claims."
+ },
+ "P020||Cố định lại ống cảm nhiệt phía sau ở vị trí phù hợp trên ống thấp áp của đơn vị làm lạnh phía sau. Cần tham khảo thông tin bảo dưỡng từ nhà sản xuất để đáp ứng yêu cầu cách nhiệt đúng.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately captures the instructions for securing the rear sensing tube to the low-pressure tube of the rear cooling unit and mentions consulting manufacturer service information for insulation requirements, perfectly matching the reference answer."
+ },
+ "P003||realvirtual.io Professional là phần bổ sung cho nền tảng Unity.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies Unity as the platform, but misses the device examples (conveyors and motors) mentioned in the reference answer and gold tuples."
+ },
+ "P042||VS-050S2 có tầm với 520mm, tải trọng tối đa 4kg và chu kỳ 0.35 sec.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately provides all the requested details (reach 520 mm, max payload 4 kg, and cycle time 0.35 s) matching the reference answer and gold tuples without any errors or leaked claims."
+ },
+ "P032||Để WINCAPS Plus tự sinh đường chạy tránh vật cản và có chu kỳ ngắn nhất, người dùng cần xác định những điểm start và end của robot.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identifies the start point and end point of the robot's movement required for WINCAPS Plus to generate an obstacle-avoidance path with the shortest cycle time, matching the reference answer."
+ },
+ "P035||Chức năng giúp hai tay robot tránh va chạm trong không gian hẹp là Exclusive control and virtual fence functions. Chức năng phục vụ vật dài hoặc nặng là Coordinated control function.": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer accurately identifies exclusive control and virtual fence for collision avoidance and coordinated control for long or heavy objects, perfectly matching the reference answer."
+ },
+ "P017||Nguyên nhân và cách xử lý khi đầu ra van tiết lưu không lạnh và không cảm nhận được chênh lệch nhiệt đầu vào/đầu ra là: Heat sensitizing tube gas leakage và Amount of refrigerant in cycle insufficient.": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "rationale": "The candidate correctly identified the two causes mentioned in the reference (heat sensing tube leak and insufficient refrigerant), but completely omitted the corresponding solutions (replace expansion valve, and repair leak and charge refrigerant)."
+ },
+ "P042||Tầm với: 520mm, Tải trọng tối đa: 4kg, Chu kỳ: 0.35 sec": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer correctly provides all requested specifications (reach 520 mm, maximum payload 4 kg, and cycle time 0.35 seconds) matching the reference answer."
+ },
+ "P005||Đối với các trường hợp sử dụng RC8 Controller Protective Box Light, không cần sử dụng RC8 Controller Protective Box nguyên bản thay cho bản Light nếu đáp ứng các điều kiện sau:": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "rationale": "The candidate answer provides no substantive answer and stops abruptly without listing any of the required cases."
+ }
+}

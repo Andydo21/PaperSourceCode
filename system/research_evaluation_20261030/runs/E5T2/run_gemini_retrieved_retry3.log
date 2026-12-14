@@ -1,0 +1,18 @@
+gemini: 9 calls (591 cached)
+D:\Django_project\Contract_DL\MultiModelAndExtract\evaluation\exp_protocol.py:103: UserWarning: tokenizers not installed: using char/4 token estimate, results are not comparable
+  total += 4 + count_text_tokens(text)
+  9/9 ok=False
+grading 20 unique answers (304 cached)
+  graded 20/20
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-C', 'd_correct': 56, 'base_correct': 59, 'd_only': 0, 'base_only': 3, 'p': 0.25, 'primary': True, 'p_holm': 0.25}
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-B', 'd_correct': 56, 'base_correct': 48, 'd_only': 10, 'base_only': 2, 'p': 0.0386, 'primary': True, 'p_holm': 0.0772}
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-A', 'd_correct': 56, 'base_correct': 52, 'd_only': 5, 'base_only': 1, 'p': 0.2188, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-C', 'd_correct': 56, 'base_correct': 59, 'd_only': 0, 'base_only': 3, 'p': 0.25, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-B', 'd_correct': 56, 'base_correct': 48, 'd_only': 10, 'base_only': 2, 'p': 0.0386, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-A', 'd_correct': 56, 'base_correct': 52, 'd_only': 5, 'base_only': 1, 'p': 0.2188, 'primary': False}
+{'mode': 'retrieved', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-C', 'd_correct': 43, 'base_correct': 45, 'd_only': 4, 'base_only': 6, 'p': 0.7539, 'primary': False}
+{'mode': 'retrieved', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-B', 'd_correct': 43, 'base_correct': 35, 'd_only': 13, 'base_only': 5, 'p': 0.0963, 'primary': False}
+{'mode': 'retrieved', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-A', 'd_correct': 43, 'base_correct': 43, 'd_only': 6, 'base_only': 6, 'p': 1.0, 'primary': False}
+{'mode': 'retrieved', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-C', 'd_correct': 42, 'base_correct': 44, 'd_only': 3, 'base_only': 5, 'p': 0.7266, 'primary': False}
+{'mode': 'retrieved', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-B', 'd_correct': 42, 'base_correct': 33, 'd_only': 13, 'base_only': 4, 'p': 0.049, 'primary': False}
+{'mode': 'retrieved', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-A', 'd_correct': 42, 'base_correct': 41, 'd_only': 6, 'base_only': 5, 'p': 1.0, 'primary': False}

@@ -1,0 +1,29 @@
+== MMLB-03 run 250: 105 pages, 2268 chunks (21.6/page)
+   layout types: {'paragraph': 1581, 'page_header': 201, 'title': 190, 'page_footer': 115, 'figure': 100, 'footnote': 45, 'table': 18, 'figure_caption': 16, 'tableofcontents': 1, 'list_group': 1}
+   tables: 18 {'cell_aware': 12, 'unresolved': 6}
+     p18 cell_aware rows=7 cols=3 merged=0 | Men Women Health professions major working in health-related job 61% 69% Computer major wo
+     p27 cell_aware rows=9 cols=2 merged=0 | All employed 131.3 STEM employed 17.3 Healthcare practitioners/technicians 9.0 Computer wo
+     p53 cell_aware rows=6 cols=5 merged=2 | Among women in STEM jobs in workplaces with ... More men Even mix of genders More women Th
+     p57 unresolved rows=0 cols=0 merged=0 | 
+     p57 unresolved rows=0 cols=0 merged=0 | 
+     p57 unresolved rows=0 cols=0 merged=0 | 
+     p64 cell_aware rows=8 cols=2 merged=0 | MOST COMMON TYPES OF RESPONSES % Hiring, promotion and salary barriers 22 Treatment by cow
+     p78 cell_aware rows=7 cols=3 merged=3 | Experienced any type of racial/ethnic discrimination Blacks in STEM jobs Whites in STEM jo
+     p80 cell_aware rows=10 cols=2 merged=0 | MOST COMMON TYPES OF RESPONSES % Treatment by coworkers 19 Affected by reverse discriminat
+     p88 unresolved rows=0 cols=0 merged=0 | 
+     p88 unresolved rows=0 cols=0 merged=0 | 
+     p88 cell_aware rows=6 cols=3 merged=0 | Concerns about teaching style and curriculum Too much emphasis is given to meeting state s
+     p89 unresolved rows=0 cols=0 merged=0 | 
+     p96 cell_aware rows=2 cols=4 merged=0 | Was very interested Was somewhat interested NET Those in non-STEM jobs 16% 24% 40%
+     p97 cell_aware rows=8 cols=2 merged=0 | Childhood/elementary school 10% Teenage years/high school 28 20s/college 41 Age 30 and old
+     p98 cell_aware rows=10 cols=4 merged=0 | Cost and time barriers 27% 24% 31% Found another interest; went a different path 20 23 17 
+     p102 cell_aware rows=25 cols=3 merged=0 | Sample size percentage points U.S. adults 4,914 +/-2.7 Has a STEM job 2344 +/-2.8 Does not
+     p103 cell_aware rows=9 cols=3 merged=0 | Sample size Margin of error in percentage points U.S. adults 4,914 +/-2.7 Parent or crime 
+   heading nodes: 1618 | e.g. ['page_header', 'Women and Men in STEM Often at Odds Over', 'BY Cary Funk and Kim Parker', 'FOR MEDIA OR OTHER INQUIRIES:', 'RECOMMENDED CITATION', 'page_header']
+   failed OCR regions: 0
+
+== reference links: 0 (status complete) by method {}
+   auto-checked right 0, wrong 0; to read 0
+
+== coverage of numbered Table/Fig mentions whose caption exists: 0/0
+   captions found: []

@@ -1,0 +1,623 @@
+{
+  "grader": "gemini_blind_subagent",
+  "seed": 20261125,
+  "source_sheet": "d:\\Django_project\\Contract_DL\\MultiModelAndExtract\\research_evaluation_20261030\\runs\\E3\\E3_grading_sheet.csv",
+  "graded_sheet": "d:\\Django_project\\Contract_DL\\MultiModelAndExtract\\research_evaluation_20261030\\runs\\E3\\E3_grading_sheet_gemini_blind.csv",
+  "failed_generation_rows": [
+    {
+      "question_id": "P009",
+      "arm": "F",
+      "stratum": "G1"
+    },
+    {
+      "question_id": "P027",
+      "arm": "F",
+      "stratum": "G1"
+    },
+    {
+      "question_id": "P038",
+      "arm": "F",
+      "stratum": "G1"
+    }
+  ],
+  "all_50": {
+    "all": {
+      "n": 50,
+      "F": {
+        "n": 50,
+        "counts": {
+          "correct": 23,
+          "partial": 15,
+          "wrong": 7,
+          "no_answer": 5
+        },
+        "strict_correct": 23,
+        "strict_acc": 0.46,
+        "partial_plus_correct": 38,
+        "partial_plus_correct_rate": 0.76,
+        "leaked_questions": 5,
+        "leakage_rate": 0.1,
+        "total_leaked_claims": 6
+      },
+      "B": {
+        "n": 50,
+        "counts": {
+          "correct": 20,
+          "partial": 13,
+          "wrong": 12,
+          "no_answer": 5
+        },
+        "strict_correct": 20,
+        "strict_acc": 0.4,
+        "partial_plus_correct": 33,
+        "partial_plus_correct_rate": 0.66,
+        "leaked_questions": 8,
+        "leakage_rate": 0.16,
+        "total_leaked_claims": 10
+      },
+      "mcnemar_strict": {
+        "both_correct": 13,
+        "F_only_correct": 10,
+        "B_only_correct": 7,
+        "neither_correct": 20,
+        "p_exact_two_sided": 0.629059,
+        "F_only_qids": [
+          "P010",
+          "P012",
+          "P013",
+          "P018",
+          "P028",
+          "P029",
+          "P032",
+          "P035",
+          "P043",
+          "P046"
+        ],
+        "B_only_qids": [
+          "P007",
+          "P014",
+          "P034",
+          "P038",
+          "P045",
+          "P048",
+          "P050"
+        ]
+      },
+      "mcnemar_partial_plus_correct": {
+        "F_only": 10,
+        "B_only": 5,
+        "p_exact_two_sided": 0.301758
+      },
+      "mcnemar_leakage": {
+        "F_only_leaked": 2,
+        "B_only_leaked": 5,
+        "p_exact_two_sided": 0.453125,
+        "F_leaked_qids": [
+          "P008",
+          "P037",
+          "P044",
+          "P049",
+          "P050"
+        ],
+        "B_leaked_qids": [
+          "P008",
+          "P013",
+          "P017",
+          "P019",
+          "P035",
+          "P037",
+          "P039",
+          "P049"
+        ]
+      }
+    },
+    "G1": {
+      "n": 30,
+      "F": {
+        "n": 30,
+        "counts": {
+          "correct": 16,
+          "partial": 8,
+          "wrong": 1,
+          "no_answer": 5
+        },
+        "strict_correct": 16,
+        "strict_acc": 0.5333,
+        "partial_plus_correct": 24,
+        "partial_plus_correct_rate": 0.8,
+        "leaked_questions": 0,
+        "leakage_rate": 0.0,
+        "total_leaked_claims": 0
+      },
+      "B": {
+        "n": 30,
+        "counts": {
+          "correct": 11,
+          "partial": 9,
+          "wrong": 5,
+          "no_answer": 5
+        },
+        "strict_correct": 11,
+        "strict_acc": 0.3667,
+        "partial_plus_correct": 20,
+        "partial_plus_correct_rate": 0.6667,
+        "leaked_questions": 2,
+        "leakage_rate": 0.0667,
+        "total_leaked_claims": 2
+      },
+      "mcnemar_strict": {
+        "both_correct": 8,
+        "F_only_correct": 8,
+        "B_only_correct": 3,
+        "neither_correct": 11,
+        "p_exact_two_sided": 0.226562,
+        "F_only_qids": [
+          "P010",
+          "P018",
+          "P028",
+          "P029",
+          "P032",
+          "P035",
+          "P043",
+          "P046"
+        ],
+        "B_only_qids": [
+          "P007",
+          "P038",
+          "P045"
+        ]
+      },
+      "mcnemar_partial_plus_correct": {
+        "F_only": 7,
+        "B_only": 3,
+        "p_exact_two_sided": 0.34375
+      },
+      "mcnemar_leakage": {
+        "F_only_leaked": 0,
+        "B_only_leaked": 2,
+        "p_exact_two_sided": 0.5,
+        "F_leaked_qids": [],
+        "B_leaked_qids": [
+          "P019",
+          "P035"
+        ]
+      }
+    },
+    "G2": {
+      "n": 7,
+      "F": {
+        "n": 7,
+        "counts": {
+          "correct": 3,
+          "partial": 3,
+          "wrong": 1,
+          "no_answer": 0
+        },
+        "strict_correct": 3,
+        "strict_acc": 0.4286,
+        "partial_plus_correct": 6,
+        "partial_plus_correct_rate": 0.8571,
+        "leaked_questions": 1,
+        "leakage_rate": 0.1429,
+        "total_leaked_claims": 1
+      },
+      "B": {
+        "n": 7,
+        "counts": {
+          "correct": 5,
+          "partial": 0,
+          "wrong": 2,
+          "no_answer": 0
+        },
+        "strict_correct": 5,
+        "strict_acc": 0.7143,
+        "partial_plus_correct": 5,
+        "partial_plus_correct_rate": 0.7143,
+        "leaked_questions": 2,
+        "leakage_rate": 0.2857,
+        "total_leaked_claims": 3
+      },
+      "mcnemar_strict": {
+        "both_correct": 2,
+        "F_only_correct": 1,
+        "B_only_correct": 3,
+        "neither_correct": 1,
+        "p_exact_two_sided": 0.625,
+        "F_only_qids": [
+          "P013"
+        ],
+        "B_only_qids": [
+          "P034",
+          "P048",
+          "P050"
+        ]
+      },
+      "mcnemar_partial_plus_correct": {
+        "F_only": 2,
+        "B_only": 1,
+        "p_exact_two_sided": 1.0
+      },
+      "mcnemar_leakage": {
+        "F_only_leaked": 1,
+        "B_only_leaked": 2,
+        "p_exact_two_sided": 1.0,
+        "F_leaked_qids": [
+          "P050"
+        ],
+        "B_leaked_qids": [
+          "P013",
+          "P039"
+        ]
+      }
+    },
+    "G3": {
+      "n": 13,
+      "F": {
+        "n": 13,
+        "counts": {
+          "correct": 4,
+          "partial": 4,
+          "wrong": 5,
+          "no_answer": 0
+        },
+        "strict_correct": 4,
+        "strict_acc": 0.3077,
+        "partial_plus_correct": 8,
+        "partial_plus_correct_rate": 0.6154,
+        "leaked_questions": 4,
+        "leakage_rate": 0.3077,
+        "total_leaked_claims": 5
+      },
+      "B": {
+        "n": 13,
+        "counts": {
+          "correct": 4,
+          "partial": 4,
+          "wrong": 5,
+          "no_answer": 0
+        },
+        "strict_correct": 4,
+        "strict_acc": 0.3077,
+        "partial_plus_correct": 8,
+        "partial_plus_correct_rate": 0.6154,
+        "leaked_questions": 4,
+        "leakage_rate": 0.3077,
+        "total_leaked_claims": 5
+      },
+      "mcnemar_strict": {
+        "both_correct": 3,
+        "F_only_correct": 1,
+        "B_only_correct": 1,
+        "neither_correct": 8,
+        "p_exact_two_sided": 1.0,
+        "F_only_qids": [
+          "P012"
+        ],
+        "B_only_qids": [
+          "P014"
+        ]
+      },
+      "mcnemar_partial_plus_correct": {
+        "F_only": 1,
+        "B_only": 1,
+        "p_exact_two_sided": 1.0
+      },
+      "mcnemar_leakage": {
+        "F_only_leaked": 1,
+        "B_only_leaked": 1,
+        "p_exact_two_sided": 1.0,
+        "F_leaked_qids": [
+          "P008",
+          "P037",
+          "P044",
+          "P049"
+        ],
+        "B_leaked_qids": [
+          "P008",
+          "P017",
+          "P037",
+          "P049"
+        ]
+      }
+    }
+  },
+  "matched_47": {
+    "all": {
+      "n": 47,
+      "F": {
+        "n": 47,
+        "counts": {
+          "correct": 23,
+          "partial": 15,
+          "wrong": 7,
+          "no_answer": 2
+        },
+        "strict_correct": 23,
+        "strict_acc": 0.4894,
+        "partial_plus_correct": 38,
+        "partial_plus_correct_rate": 0.8085,
+        "leaked_questions": 5,
+        "leakage_rate": 0.1064,
+        "total_leaked_claims": 6
+      },
+      "B": {
+        "n": 47,
+        "counts": {
+          "correct": 19,
+          "partial": 12,
+          "wrong": 12,
+          "no_answer": 4
+        },
+        "strict_correct": 19,
+        "strict_acc": 0.4043,
+        "partial_plus_correct": 31,
+        "partial_plus_correct_rate": 0.6596,
+        "leaked_questions": 8,
+        "leakage_rate": 0.1702,
+        "total_leaked_claims": 10
+      },
+      "mcnemar_strict": {
+        "both_correct": 13,
+        "F_only_correct": 10,
+        "B_only_correct": 6,
+        "neither_correct": 18,
+        "p_exact_two_sided": 0.454498,
+        "F_only_qids": [
+          "P010",
+          "P012",
+          "P013",
+          "P018",
+          "P028",
+          "P029",
+          "P032",
+          "P035",
+          "P043",
+          "P046"
+        ],
+        "B_only_qids": [
+          "P007",
+          "P014",
+          "P034",
+          "P045",
+          "P048",
+          "P050"
+        ]
+      },
+      "mcnemar_partial_plus_correct": {
+        "F_only": 10,
+        "B_only": 3,
+        "p_exact_two_sided": 0.092285
+      },
+      "mcnemar_leakage": {
+        "F_only_leaked": 2,
+        "B_only_leaked": 5,
+        "p_exact_two_sided": 0.453125,
+        "F_leaked_qids": [
+          "P008",
+          "P037",
+          "P044",
+          "P049",
+          "P050"
+        ],
+        "B_leaked_qids": [
+          "P008",
+          "P013",
+          "P017",
+          "P019",
+          "P035",
+          "P037",
+          "P039",
+          "P049"
+        ]
+      }
+    },
+    "G1": {
+      "n": 27,
+      "F": {
+        "n": 27,
+        "counts": {
+          "correct": 16,
+          "partial": 8,
+          "wrong": 1,
+          "no_answer": 2
+        },
+        "strict_correct": 16,
+        "strict_acc": 0.5926,
+        "partial_plus_correct": 24,
+        "partial_plus_correct_rate": 0.8889,
+        "leaked_questions": 0,
+        "leakage_rate": 0.0,
+        "total_leaked_claims": 0
+      },
+      "B": {
+        "n": 27,
+        "counts": {
+          "correct": 10,
+          "partial": 8,
+          "wrong": 5,
+          "no_answer": 4
+        },
+        "strict_correct": 10,
+        "strict_acc": 0.3704,
+        "partial_plus_correct": 18,
+        "partial_plus_correct_rate": 0.6667,
+        "leaked_questions": 2,
+        "leakage_rate": 0.0741,
+        "total_leaked_claims": 2
+      },
+      "mcnemar_strict": {
+        "both_correct": 8,
+        "F_only_correct": 8,
+        "B_only_correct": 2,
+        "neither_correct": 9,
+        "p_exact_two_sided": 0.109375,
+        "F_only_qids": [
+          "P010",
+          "P018",
+          "P028",
+          "P029",
+          "P032",
+          "P035",
+          "P043",
+          "P046"
+        ],
+        "B_only_qids": [
+          "P007",
+          "P045"
+        ]
+      },
+      "mcnemar_partial_plus_correct": {
+        "F_only": 7,
+        "B_only": 1,
+        "p_exact_two_sided": 0.070312
+      },
+      "mcnemar_leakage": {
+        "F_only_leaked": 0,
+        "B_only_leaked": 2,
+        "p_exact_two_sided": 0.5,
+        "F_leaked_qids": [],
+        "B_leaked_qids": [
+          "P019",
+          "P035"
+        ]
+      }
+    },
+    "G2": {
+      "n": 7,
+      "F": {
+        "n": 7,
+        "counts": {
+          "correct": 3,
+          "partial": 3,
+          "wrong": 1,
+          "no_answer": 0
+        },
+        "strict_correct": 3,
+        "strict_acc": 0.4286,
+        "partial_plus_correct": 6,
+        "partial_plus_correct_rate": 0.8571,
+        "leaked_questions": 1,
+        "leakage_rate": 0.1429,
+        "total_leaked_claims": 1
+      },
+      "B": {
+        "n": 7,
+        "counts": {
+          "correct": 5,
+          "partial": 0,
+          "wrong": 2,
+          "no_answer": 0
+        },
+        "strict_correct": 5,
+        "strict_acc": 0.7143,
+        "partial_plus_correct": 5,
+        "partial_plus_correct_rate": 0.7143,
+        "leaked_questions": 2,
+        "leakage_rate": 0.2857,
+        "total_leaked_claims": 3
+      },
+      "mcnemar_strict": {
+        "both_correct": 2,
+        "F_only_correct": 1,
+        "B_only_correct": 3,
+        "neither_correct": 1,
+        "p_exact_two_sided": 0.625,
+        "F_only_qids": [
+          "P013"
+        ],
+        "B_only_qids": [
+          "P034",
+          "P048",
+          "P050"
+        ]
+      },
+      "mcnemar_partial_plus_correct": {
+        "F_only": 2,
+        "B_only": 1,
+        "p_exact_two_sided": 1.0
+      },
+      "mcnemar_leakage": {
+        "F_only_leaked": 1,
+        "B_only_leaked": 2,
+        "p_exact_two_sided": 1.0,
+        "F_leaked_qids": [
+          "P050"
+        ],
+        "B_leaked_qids": [
+          "P013",
+          "P039"
+        ]
+      }
+    },
+    "G3": {
+      "n": 13,
+      "F": {
+        "n": 13,
+        "counts": {
+          "correct": 4,
+          "partial": 4,
+          "wrong": 5,
+          "no_answer": 0
+        },
+        "strict_correct": 4,
+        "strict_acc": 0.3077,
+        "partial_plus_correct": 8,
+        "partial_plus_correct_rate": 0.6154,
+        "leaked_questions": 4,
+        "leakage_rate": 0.3077,
+        "total_leaked_claims": 5
+      },
+      "B": {
+        "n": 13,
+        "counts": {
+          "correct": 4,
+          "partial": 4,
+          "wrong": 5,
+          "no_answer": 0
+        },
+        "strict_correct": 4,
+        "strict_acc": 0.3077,
+        "partial_plus_correct": 8,
+        "partial_plus_correct_rate": 0.6154,
+        "leaked_questions": 4,
+        "leakage_rate": 0.3077,
+        "total_leaked_claims": 5
+      },
+      "mcnemar_strict": {
+        "both_correct": 3,
+        "F_only_correct": 1,
+        "B_only_correct": 1,
+        "neither_correct": 8,
+        "p_exact_two_sided": 1.0,
+        "F_only_qids": [
+          "P012"
+        ],
+        "B_only_qids": [
+          "P014"
+        ]
+      },
+      "mcnemar_partial_plus_correct": {
+        "F_only": 1,
+        "B_only": 1,
+        "p_exact_two_sided": 1.0
+      },
+      "mcnemar_leakage": {
+        "F_only_leaked": 1,
+        "B_only_leaked": 1,
+        "p_exact_two_sided": 1.0,
+        "F_leaked_qids": [
+          "P008",
+          "P037",
+          "P044",
+          "P049"
+        ],
+        "B_leaked_qids": [
+          "P008",
+          "P017",
+          "P037",
+          "P049"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,337 @@
+{
+ "T2C_135": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_136": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_137": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says insufficient."
+ },
+ "T2C_138": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "2 m with E39-R1S and min distance given."
+ },
+ "T2C_139": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Omits 2.5 us value; gives the added 0-32 ms."
+ },
+ "T2C_140": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_141": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_142": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Value right, dependency not given."
+ },
+ "T2C_143": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "Part No. 138634 differs from 1383634."
+ },
+ "T2C_144": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "Gives SB550/50SQ080 instead of 50WQ05."
+ },
+ "T2C_145": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says insufficient."
+ },
+ "T2C_146": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "0.42 sec right, condition omitted."
+ },
+ "T2C_147": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says insufficient."
+ },
+ "T2C_148": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Gives E3Z-R61/R66, not resolved to R66 for connector."
+ },
+ "T2C_149": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_150": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_151": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_152": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_153": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_154": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "341 g instead of 526 g."
+ },
+ "T2C_155": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_156": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "173.8 mm right, extra -C value."
+ },
+ "T2C_157": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_158": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_159": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_160": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_161": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_162": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_163": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Value and condition match."
+ },
+ "T2C_164": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_165": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "500 mA right, not-production-tested qualification missing."
+ },
+ "T2C_166": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_167": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says insufficient."
+ },
+ "T2C_168": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_169": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_170": {
+  "label": "partial",
+  "leaked_claims": 1,
+  "note": "Adds E3Z-B66 besides E3Z-B61."
+ },
+ "T2C_171": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says insufficient."
+ },
+ "T2C_172": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_173": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_174": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_175": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_176": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says no information."
+ },
+ "T2C_177": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_178": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "500 mA right, lacks not production tested."
+ },
+ "T2C_179": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_180": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_181": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "note": "341 g instead of 526 g."
+ },
+ "T2C_182": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_183": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_184": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_185": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_186": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says insufficient."
+ },
+ "T2C_187": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says insufficient."
+ },
+ "T2C_188": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_189": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_190": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_191": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Sign plus-minus missing."
+ },
+ "T2C_192": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "4 m with E39-R1S and 100 mm min distance."
+ },
+ "T2C_193": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_194": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Truncated, gives E3Z-B61/ with garbled distance."
+ },
+ "T2C_195": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "note": "Says insufficient."
+ },
+ "T2C_196": {
+  "label": "partial",
+  "leaked_claims": 1,
+  "note": "Gives E3Z-B61/66 and wrong distance format."
+ },
+ "T2C_197": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Sensing distance right, footnote said unavailable."
+ },
+ "T2C_198": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "note": "Gives NX bus requirement, omits not provided."
+ },
+ "T2C_199": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_200": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ },
+ "T2C_201": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "note": "Matches."
+ }
+}

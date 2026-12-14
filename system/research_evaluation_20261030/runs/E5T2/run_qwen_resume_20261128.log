@@ -1,0 +1,12 @@
+qwen: 197 calls (403 cached)
+D:\Django_project\Contract_DL\MultiModelAndExtract\evaluation\exp_protocol.py:103: UserWarning: tokenizers not installed: using char/4 token estimate, results are not comparable
+  total += 4 + count_text_tokens(text)
+  20/197 ok=False
+  40/197 ok=False
+  60/197 ok=False
+  80/197 ok=False
+  100/197 ok=False
+  120/197 ok=False
+  140/197 ok=False
+  160/197 ok=False
+  180/197 ok=False

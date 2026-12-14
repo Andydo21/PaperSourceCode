@@ -1,0 +1,79 @@
+document_id,query_id,from_id,target_id,from_quote,hit_with_refs,hit_without_refs,n_sources_with_refs,n_sources_without_refs,latency_ms_with_refs,latency_ms_without_refs
+MMLB-01,MMLB-01_ref_01,block:21531:1:0,block:21530:1:0,Figure 1,1,1,16,16,24263.3,12546.9
+MMLB-01,MMLB-01_ref_02,block:21535:1:0,block:21530:1:0,Figure 1,1,1,16,16,13694.9,12417.2
+MMLB-01,MMLB-01_ref_03,block:21562:1:0,block:21580:1:0,Table 2,1,0,11,9,12293.2,11902.8
+MMLB-01,MMLB-01_ref_04,block:21562:1:0,block:21568:1:0,Table 1,1,0,11,9,11921.4,11570.7
+MMLB-01,MMLB-01_ref_05,block:21576:1:0,block:21582:1:0,Figure 2,1,1,16,16,13565.2,14708.0
+MMLB-01,MMLB-01_ref_06,block:21584:1:0,block:21582:1:0,Figure 2(a),1,1,16,16,12571.7,13957.6
+MMLB-01,MMLB-01_ref_07,block:21588:1:0,block:21582:1:0,Figure 2(b),1,1,16,16,13359.3,12160.0
+MMLB-01,MMLB-01_ref_08,block:21589:1:0,block:21582:1:0,Figure 2(c),1,1,16,16,13144.9,13056.7
+MMLB-01,MMLB-01_ref_09,block:21595:1:0,block:21593:1:0,Figure 3(a),1,1,16,16,12297.1,11639.4
+MMLB-01,MMLB-01_ref_10,block:21601:1:0,block:21593:1:0,Figure 3(b),1,1,16,16,11649.6,12543.6
+MMLB-05,MMLB-05_ref_01,block:25240:1:0,block:25238:1:0,Figure 1,1,1,16,16,13190.5,13158.2
+MMLB-05,MMLB-05_ref_02,block:25267:1:0,block:25290:1:0,Figure 2,1,0,16,16,12660.8,12898.2
+MMLB-05,MMLB-05_ref_03,block:25282:1:0,block:25290:1:0,Figure 2,1,1,16,16,13450.2,13292.0
+MMLB-05,MMLB-05_ref_04,block:25299:1:0,block:25303:1:0,Table 1,0,0,16,16,12046.1,12068.2
+MMLB-05,MMLB-05_ref_05,block:25307:1:0,block:25303:1:0,Table 1,1,1,16,16,11088.9,12328.5
+MMLB-05,MMLB-05_ref_06,block:25311:1:0,block:25303:1:0,Table 1,1,0,16,16,12842.9,11973.5
+MMLB-05,MMLB-05_ref_07,block:25314:1:0,block:25309:1:0,Table 2,1,1,16,16,12000.8,11401.5
+MMLB-05,MMLB-05_ref_08,block:25314:1:0,block:25323:1:0,Figure 3,1,1,16,16,11546.3,11610.5
+MMLB-05,MMLB-05_ref_09,block:25324:1:0,block:25330:1:0,Fig. 4,1,1,16,16,10829.2,11617.8
+MMLB-05,MMLB-05_ref_10,block:25325:1:0,block:25344:1:0,Fig. 6,1,1,16,16,11376.6,12079.2
+MMLB-08,MMLB-08_ref_01,block:26353:1:0,block:26359:1:0,Figure 1,1,1,16,16,12623.7,11850.7
+MMLB-08,MMLB-08_ref_02,block:26444:1:0,block:26445:1:0,Table 2,1,1,16,16,11832.1,11447.5
+MMLB-08,MMLB-08_ref_03,block:26459:1:0,block:26488:1:0,Figure 7,1,1,16,16,11319.3,11398.2
+MMLB-08,MMLB-08_ref_04,block:26530:1:0,block:26516:1:0,Figure 8,1,1,16,16,12050.8,12278.2
+MMLB-08,MMLB-08_ref_05,block:26539:1:0,block:26375:1:0,Figure 2,0,0,16,16,11802.6,11945.5
+MMLB-08,MMLB-08_ref_06,block:26544:1:0,block:26546:1:0,Figure 10,1,1,7,7,10210.9,10748.7
+MMLB-08,MMLB-08_ref_07,block:26553:1:0,block:26551:1:0,Table 4,1,1,11,11,11207.2,10137.4
+MMLB-08,MMLB-08_ref_08,block:26567:1:0,block:26568:1:0,Table 6,1,1,16,16,11077.2,11208.6
+MMLB-08,MMLB-08_ref_09,block:26579:1:0,block:26585:1:0,Table 7,0,0,16,16,11973.0,11772.5
+MMLB-08,MMLB-08_ref_10,block:26642:1:0,block:26640:1:0,Table 8,1,1,11,11,10723.3,10855.0
+MMLB-09,MMLB-09_ref_01,block:27468:1:0,block:28176:1:0,Note 20 — Acquisitions and Divestitures,0,0,16,16,13294.4,12897.6
+MMLB-09,MMLB-09_ref_02,block:27556:1:0,block:28176:1:0,Note 20 — Acquisitions and Divestitures,0,0,16,16,13610.0,13048.5
+MMLB-09,MMLB-09_ref_03,block:27602:1:0,block:28176:1:0,Note 20 — Acquisitions and Divestitures,0,0,16,16,11488.2,11659.5
+MMLB-09,MMLB-09_ref_04,block:27647:1:0,block:28061:1:0,Note 14 — Risk Management and Derivatives,0,0,16,16,12533.4,12505.9
+MMLB-09,MMLB-09_ref_05,block:27671:1:0,block:27969:1:0,Note 7 — Short-Term Borrowings and Credit Lines,1,1,13,13,11564.8,11615.8
+MMLB-09,MMLB-09_ref_06,block:27702:1:0,block:27839:1:0,Note 1,1,1,16,16,10923.3,12275.8
+MMLB-09,MMLB-09_ref_07,block:27716:1:0,block:27839:1:0,Note 1 — Summary of Significant Accounting Policies,1,1,16,16,12698.0,11256.2
+MMLB-09,MMLB-09_ref_08,block:27716:1:0,block:28120:1:0,Note 16 — Revenues,1,0,16,16,11653.5,11813.2
+MMLB-09,MMLB-09_ref_09,block:27747:1:0,block:28061:1:0,Note 14 — Risk Management and Derivatives,1,0,11,10,13092.6,13090.4
+MMLB-09,MMLB-09_ref_10,block:27785:1:0,block:27839:1:0,Note 1 to the consolidated financial statements,1,0,3,2,12962.4,13222.5
+MMLB-11,MMLB-11_ref_01,block:29128:1:0,block:29127:1:0,Figure 1,1,1,16,16,12965.1,12905.8
+MMLB-11,MMLB-11_ref_02,block:29132:1:0,block:29146:1:0,Figure 2,0,0,16,16,11956.0,12369.5
+MMLB-11,MMLB-11_ref_03,block:29141:1:0,block:29127:1:0,Figure 1,0,0,16,16,12902.1,13031.5
+MMLB-11,MMLB-11_ref_04,block:29142:1:0,block:29290:1:0,Table 4,1,1,16,16,11457.8,12546.7
+MMLB-11,MMLB-11_ref_05,block:29142:1:0,block:29127:1:0,Figure 1,0,0,16,16,11501.2,12465.4
+MMLB-11,MMLB-11_ref_06,block:29160:1:0,block:29405:1:0,Figure 10~13,1,0,16,14,11423.9,10631.6
+MMLB-11,MMLB-11_ref_07,block:29160:1:0,block:29485:1:0,Figure 10~13,1,0,16,14,10184.9,10335.4
+MMLB-11,MMLB-11_ref_08,block:29161:1:0,block:29146:1:0,Figure 2,1,0,16,16,11762.7,11791.6
+MMLB-11,MMLB-11_ref_09,block:29166:1:0,block:29156:1:0,Figure 3,1,1,16,16,12432.6,12598.1
+MMLB-11,MMLB-11_ref_10,block:29169:1:0,block:29368:1:0,Table 7,0,0,16,16,12014.2,12171.4
+MMLB-12,MMLB-12_ref_01,block:29634:1:0,block:29649:1:0,Figure 1,0,0,16,16,24772.7,12426.0
+MMLB-12,MMLB-12_ref_02,block:29674:1:0,block:29670:1:0,Table 1,1,1,16,16,13024.1,12306.4
+MMLB-12,MMLB-12_ref_03,block:29678:1:0,block:29682:1:0,Table 2,1,1,15,12,18075.3,13109.1
+MMLB-12,MMLB-12_ref_04,block:29678:1:0,block:29649:1:0,Figure 1,1,0,15,12,20059.5,11494.7
+MMLB-12,MMLB-12_ref_05,block:29679:1:0,block:29684:1:0,Figure 3,1,1,16,16,11609.7,11873.1
+MMLB-12,MMLB-12_ref_06,block:29680:1:0,block:29649:1:0,Figure 1,1,1,16,16,15001.9,11687.6
+MMLB-12,MMLB-12_ref_07,block:29687:1:0,block:29693:1:0,Table 3,1,0,16,16,15022.4,11132.4
+MMLB-12,MMLB-12_ref_08,block:29689:1:0,block:29693:1:0,Table 3,1,1,16,16,22530.0,11800.7
+MMLB-12,MMLB-12_ref_09,block:29695:1:0,block:29723:1:0,5 tables,0,0,16,16,14968.3,11365.8
+MMLB-12,MMLB-12_ref_10,block:29703:1:0,block:29705:1:0,Table 4,1,1,16,16,14002.7,11249.7
+MMLB-14,MMLB-14_ref_01,block:30760:1:0,block:30813:1:0,Note 1 to the consolidated financial statements,0,0,16,16,12332.1,13180.2
+MMLB-14,MMLB-14_ref_02,block:30831:1:0,block:30923:1:0,"Notes 3, 4, and 5",0,0,16,16,18748.8,11113.0
+MMLB-14,MMLB-14_ref_03,block:30831:1:0,block:30932:1:0,"Notes 3, 4, and 5",0,0,16,16,17881.6,12824.6
+MMLB-14,MMLB-14_ref_04,block:30868:1:0,block:30920:1:0,Note 2,1,1,7,7,11512.1,10819.6
+MMLB-14,MMLB-14_ref_05,block:30876:1:0,block:30932:1:0,Note 4,1,0,15,14,11263.9,10697.7
+MMLB-14,MMLB-14_ref_06,block:30908:1:0,block:30986:1:0,Note 8,1,1,16,16,15150.7,10732.4
+MMLB-14,MMLB-14_ref_07,block:30917:1:0,block:30979:1:0,Note 7,1,0,5,4,10430.8,12310.4
+MMLB-14,MMLB-14_ref_08,block:31064:1:0,block:30813:1:0,Note 1,1,0,9,8,10779.4,12721.4
+MMLB-16,MMLB-16_ref_01,block:31549:1:0,block:31500:1:0,Figure 1,1,1,16,16,11982.1,11940.8
+MMLB-16,MMLB-16_ref_02,block:31552:1:0,block:31544:1:0,Figure 2,1,1,16,16,11918.0,11233.4
+MMLB-16,MMLB-16_ref_03,block:31553:1:0,block:31544:1:0,Figure 2 bottom,1,1,16,16,10941.5,11557.0
+MMLB-16,MMLB-16_ref_04,block:31580:1:0,block:31576:1:0,Table 1,1,1,16,16,12144.6,11350.4
+MMLB-16,MMLB-16_ref_05,block:31586:1:0,block:31584:1:0,Figure 3,1,1,16,16,11257.5,10759.1
+MMLB-16,MMLB-16_ref_06,block:31587:1:0,block:31597:1:0,Figure 4,1,1,16,16,12996.8,12452.6
+MMLB-16,MMLB-16_ref_07,block:31595:1:0,block:31597:1:0,Figure 4,1,1,16,16,11182.0,10959.2
+MMLB-16,MMLB-16_ref_08,block:31603:1:0,block:31744:1:0,Table 12,0,0,16,16,11140.2,11831.6
+MMLB-16,MMLB-16_ref_09,block:31603:1:0,block:31544:1:0,Figure 2,1,1,16,16,11831.8,13315.9
+MMLB-16,MMLB-16_ref_10,block:31605:1:0,block:31592:1:0,Table 2,1,1,16,16,12145.0,10892.4

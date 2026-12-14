@@ -1,0 +1,6 @@
+config_id,method,n_questions,req_evidence_recall,req_recall_ci95_low,req_recall_ci95_high,multi_source_recall,single_source_recall,evidence_precision,mean_sources,mean_prompt_tokens,mean_latency_ms,budget_dropped_required,gate_dropped_required,g4_vs_cfg_wins,g4_vs_cfg_losses,g4_vs_cfg_ties,g4_vs_cfg_sign_p,answer_accuracy,attribute_leakage_rate
+G0,Seeds Only,50,0.8667,0.7933,0.93,0.6667,0.9697,0.3867,3.0,1145.2,13.24,0,0,9,0,41,0.0039,0.4,0.12
+G1,Adjacent Expansion,50,0.9183,0.8533,0.97,0.8186,0.9697,0.2162,6.38,1843.7,15.38,0,0,4,0,46,0.125,0.48,0.16
+G2,Structural One-hop,50,0.9517,0.895,0.995,0.9167,0.9697,0.0905,18.46,4270.7,179.94,1,0,1,1,48,1.0,0.44,0.08
+G3,Strict Scope-aware,50,0.9183,0.8533,0.97,0.8186,0.9697,0.154,10.18,2544.7,42.3,0,8,4,0,46,0.125,0.46,0.14
+G4,Adaptive Scope-aware,50,0.95,0.8933,0.9933,0.9118,0.9697,0.1394,11.7,2891.1,3116.08,0,2,0,0,50,1.0,0.5,0.08

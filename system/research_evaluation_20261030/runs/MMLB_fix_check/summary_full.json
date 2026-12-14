@@ -1,0 +1,50 @@
+{
+ "all": {
+  "n": 6,
+  "accuracy": 0.1667,
+  "f1": 0.0,
+  "evidence_page_recall": 1.0
+ },
+ "source: (none)": {
+  "n": 3,
+  "accuracy": 0.3333,
+  "f1": 0.0,
+  "evidence_page_recall": null
+ },
+ "source: Figure": {
+  "n": 2,
+  "accuracy": 0.0,
+  "f1": 0.0,
+  "evidence_page_recall": 1.0
+ },
+ "source: Pure-text (Plain-text)": {
+  "n": 2,
+  "accuracy": 0.0,
+  "f1": 0.0,
+  "evidence_page_recall": 1.0
+ },
+ "source: Table": {
+  "n": 1,
+  "accuracy": 0.0,
+  "f1": 0.0,
+  "evidence_page_recall": 1.0
+ },
+ "type: Academic paper": {
+  "n": 4,
+  "accuracy": 0.0,
+  "f1": 0.0,
+  "evidence_page_recall": 1.0
+ },
+ "type: Administration/Industry file": {
+  "n": 1,
+  "accuracy": 0.0,
+  "f1": 0.0,
+  "evidence_page_recall": 1.0
+ },
+ "type: Research report / Introduction": {
+  "n": 1,
+  "accuracy": 1.0,
+  "f1": 0.0,
+  "evidence_page_recall": null
+ }
+}

@@ -1,0 +1,15 @@
+{"qid": "M046", "answer": "Less well-off", "pred": "5%", "score": 0.0, "sources": ["Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M008", "answer": "12", "pred": "12", "score": 1.0, "sources": ["Table"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M026", "answer": "14%", "pred": "14", "score": 1.0, "sources": ["Table", "Chart", "Pure-text (Plain-text)"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M024", "answer": "15%", "pred": "133.4%", "score": 0.0, "sources": ["Chart", "Pure-text (Plain-text)"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M014", "answer": "14:04 CET", "pred": "09:00", "score": 0.0, "sources": ["Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M022", "answer": "41.67", "pred": "42.86", "score": 0.0, "sources": ["Pure-text (Plain-text)", "Table"], "doc_type": "Research report / Introduction", "evidence_page_recall": 1.0}
+{"qid": "M075", "answer": "9.67", "pred": "Not answerable", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M079", "answer": "1.02", "pred": "0.39", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M076", "answer": "1.02", "pred": "0.57", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M073", "answer": "3.46", "pred": "1.50", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 0.0}
+{"qid": "M002", "answer": "['3', '2', '3']", "pred": "[\"3\", \"Multiple\", \"3\"]", "score": 0.0, "sources": ["Figure"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M096", "answer": "['3', '1']", "pred": "[]", "score": 0.0, "sources": ["Figure", "Pure-text (Plain-text)"], "doc_type": "Academic paper", "evidence_page_recall": 1.0}
+{"qid": "M151", "answer": "1", "pred": "3", "score": 0.0, "sources": ["Pure-text (Plain-text)", "Table"], "doc_type": "Administration/Industry file", "evidence_page_recall": 1.0}
+{"qid": "M078", "answer": " 2.72", "pred": "1.02", "score": 0.0, "sources": ["Table"], "doc_type": "Financial report", "evidence_page_recall": 1.0}
+{"qid": "M027", "answer": "Were treated as if they were not competent and they feel the need to prove themselves at work all/some of the time.", "pred": "['earning less than a man doing the same job (29%)', 'being treated as if they are not competent because of their gender (29%)', 'experiencing repeated, small slights in their workplace (20%)', 'receiving less support from senior leaders than a man who was doing the same job (18%)']", "score": 0.0, "sources": ["Pure-text (Plain-text)", "Chart"], "doc_type": "Research report / Introduction", "evidence_page_recall": 0.5}

@@ -1,0 +1,88 @@
+{
+  "flash_lite_grader": {
+    "acc": {
+      "E5-A": 0.3733,
+      "E5-B": 0.3467,
+      "E5-C": 0.4267,
+      "E5-D": 0.4667
+    },
+    "D vs E5-C": {
+      "D_only": 4,
+      "base_only": 1,
+      "p": 0.375,
+      "p_holm": 0.375
+    },
+    "D vs E5-B": {
+      "D_only": 11,
+      "base_only": 2,
+      "p": 0.0225,
+      "p_holm": 0.0449
+    },
+    "D vs E5-A": {
+      "D_only": 8,
+      "base_only": 1,
+      "p": 0.0391
+    }
+  },
+  "claude": {
+    "acc": {
+      "E5-A": 0.3733,
+      "E5-B": 0.36,
+      "E5-C": 0.4267,
+      "E5-D": 0.48
+    },
+    "D vs E5-C": {
+      "D_only": 4,
+      "base_only": 0,
+      "p": 0.125,
+      "p_holm": 0.125
+    },
+    "D vs E5-B": {
+      "D_only": 10,
+      "base_only": 1,
+      "p": 0.0117,
+      "p_holm": 0.0234
+    },
+    "D vs E5-A": {
+      "D_only": 8,
+      "base_only": 0,
+      "p": 0.0078
+    }
+  },
+  "claude_with_human_override": {
+    "acc": {
+      "E5-A": 0.3733,
+      "E5-B": 0.36,
+      "E5-C": 0.4267,
+      "E5-D": 0.48
+    },
+    "D vs E5-C": {
+      "D_only": 4,
+      "base_only": 0,
+      "p": 0.125,
+      "p_holm": 0.125
+    },
+    "D vs E5-B": {
+      "D_only": 10,
+      "base_only": 1,
+      "p": 0.0117,
+      "p_holm": 0.0234
+    },
+    "D vs E5-A": {
+      "D_only": 8,
+      "base_only": 0,
+      "p": 0.0078
+    }
+  },
+  "agreement_flashlite_vs_claude": {
+    "exact": 0.933,
+    "correct_vs_not": 0.987,
+    "n": 300,
+    "claude_labels": {
+      "correct": 123,
+      "wrong": 89,
+      "partial": 49,
+      "no_answer": 39
+    }
+  }
+}

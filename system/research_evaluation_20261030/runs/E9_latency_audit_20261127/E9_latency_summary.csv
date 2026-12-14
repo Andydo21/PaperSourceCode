@@ -1,0 +1,15 @@
+metric,runs,mean,median,p95,per_run
+r2_total_ms (sum over 8 docs per run),5,6843.551,2024.057,26105.629,26105.6 2018.1 2010.3 2059.6 2024.1
+embedding_ms (sum over 8 docs per run),5,6599.122,1781.054,25897.362,25897.4 1763.2 1781.1 1797.4 1756.6
+linker_internal_ms (sum over 8 docs per run),5,244.429,254.904,267.445,208.3 254.9 229.3 262.2 267.4
+llm_confirmation_ms (sum over 8 docs per run),5,170683.06,0.36,853413.91,853413.9 0.3 0.3 0.4 0.4
+api_ms (sum over 8 docs per run),5,44536.107,0.0,222680.536,222680.5 0.0 0.0 0.0 0.0
+throttle_ms (sum over 8 docs per run),5,114076.799,0.0,570383.996,570384.0 0.0 0.0 0.0 0.0
+rate_limited (sum over 8 docs per run),5,0.2,0.0,1.0,1.0 0.0 0.0 0.0 0.0
+r3_total_end_to_end_ms (sum over 8 docs per run),5,177526.611,2024.417,879519.539,879519.5 2018.5 2010.6 2060.0 2024.4
+api_requests (sum over 8 docs per run),5,37.8,0.0,189.0,189.0 0.0 0.0 0.0 0.0
+uncertain_pairs (sum over 8 docs per run),5,188.0,188.0,188.0,188.0 188.0 188.0 188.0 188.0
+confirm_errors (sum over 8 docs per run),5,0.0,0.0,0.0,0.0 0.0 0.0 0.0 0.0
+prompt_tokens (sum over 8 docs per run),5,9174.8,0.0,45874.0,45874.0 0.0 0.0 0.0 0.0
+completion_tokens (sum over 8 docs per run),5,1792.4,0.0,8962.0,8962.0 0.0 0.0 0.0 0.0
+r3_kept_uncertain (sum over 8 docs per run),5,41.0,41.0,41.0,41.0 41.0 41.0 41.0 41.0

@@ -1,0 +1,1135 @@
+{
+ "MMLB-01::block:21530:1:0": [],
+ "MMLB-01::block:21531:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:21530:1:0",
+   "reason": "Explicit reference to Figure 1 presented in the document target catalog."
+  }
+ ],
+ "MMLB-01::block:21535:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:21530:1:0",
+   "reason": "Reference to the conceptual framework figure presented in the paper."
+  }
+ ],
+ "MMLB-01::block:21540:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": false,
+   "target_block_id": "no_target",
+   "reason": "The text points to multiple subsequent sections collectively, which do not map to a single target block in the catalog."
+  }
+ ],
+ "MMLB-01::block:21560:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:21573:1:0",
+   "reason": "Reference to Section 3 Methodologies"
+  }
+ ],
+ "MMLB-01::block:21562:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:21568:1:0",
+   "reason": "Explicit reference to Table 1, pointing to its caption block."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:21580:1:0",
+   "reason": "Explicit reference to Table 2, pointing to its caption block."
+  }
+ ],
+ "MMLB-01::block:21568:1:0": [],
+ "MMLB-01::block:21570:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:21630:1:0",
+   "reason": "Explicit cross-reference to Section 4.1, which corresponds to block:21630:1:0."
+  }
+ ],
+ "MMLB-01::block:21571:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:21554:1:0",
+   "reason": "Explicit reference to section 2.4 in the document"
+  }
+ ],
+ "MMLB-01::block:21574:1:0": [],
+ "MMLB-01::block:21576:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:21582:1:0",
+   "reason": "The text references Figure 2, which corresponds to the figure caption block describing the three typical strategies of training-time correction."
+  }
+ ],
+ "MMLB-01::block:21580:1:0": [],
+ "MMLB-01::block:21582:1:0": [],
+ "MMLB-01::block:21584:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:21582:1:0",
+   "reason": "The text explicitly refers to Figure 2(a) detailing the training-time correction framework, which matches Figure 2 in the catalog."
+  }
+ ],
+ "MMLB-01::block:21588:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:21582:1:0",
+   "reason": "Explicit reference to Figure 2, which corresponds to block:21582:1:0."
+  }
+ ],
+ "MMLB-01::block:21589:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:21582:1:0",
+   "reason": "Explicit reference to Figure 2 subfigure c, which corresponds to the figure caption block outlining the three typical strategies."
+  }
+ ],
+ "MMLB-01::block:21593:1:0": [],
+ "MMLB-01::block:21595:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:21593:1:0",
+   "reason": "Explicit cross-reference to Figure 3 illustrating the generation-time correction strategies."
+  }
+ ],
+ "MMLB-01::block:21601:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:21593:1:0",
+   "reason": "Explicit reference to Figure 3 illustrating generation-time correction strategies."
+  }
+ ],
+ "MMLB-01::block:21607:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:21614:1:0",
+   "reason": "Explicit cross-reference to Figure 4 detailing the three post-hoc correction strategies."
+  }
+ ],
+ "MMLB-01::block:21614:1:0": [],
+ "MMLB-01::block:21615:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:21614:1:0",
+   "reason": "The text explicitly refers to Figure 4(a), which points to Figure 4 detailing post-hoc correction strategies including self-correction."
+  }
+ ],
+ "MMLB-01::block:21617:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:21614:1:0",
+   "reason": "Explicit reference to Figure 4 which illustrates external tools as feedback"
+  }
+ ],
+ "MMLB-05::block:25228:1:0": [],
+ "MMLB-05::block:25238:1:0": [],
+ "MMLB-05::block:25240:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:25238:1:0",
+   "reason": "The text references Figure 1 to point the reader to the corresponding figure."
+  }
+ ],
+ "MMLB-05::block:25241:1:0": [],
+ "MMLB-05::block:25252:1:0": [],
+ "MMLB-05::block:25257:1:0": [],
+ "MMLB-05::block:25267:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:25290:1:0",
+   "reason": "Explicit cross-reference to Figure 2 describing the architecture in detail."
+  }
+ ],
+ "MMLB-05::block:25272:1:0": [],
+ "MMLB-05::block:25275:1:0": [],
+ "MMLB-05::block:25279:1:0": [],
+ "MMLB-05::block:25282:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:25290:1:0",
+   "reason": "Explicit reference to Figure 2 depicted in the architecture description."
+  }
+ ],
+ "MMLB-05::block:25290:1:0": [],
+ "MMLB-05::block:25299:1:0": [],
+ "MMLB-05::block:25303:1:0": [],
+ "MMLB-05::block:25305:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:25428:1:0",
+   "reason": "Explicit reference to section A.4 detailing training hyperparameters."
+  }
+ ],
+ "MMLB-05::block:25307:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:25303:1:0",
+   "reason": "Refers to Table 1, which compares Faster R-CNN with backbones on the COCO validation set."
+  }
+ ],
+ "MMLB-05::block:25309:1:0": [],
+ "MMLB-05::block:25311:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:25303:1:0",
+   "reason": "Reference to Table 1 providing results for multiple DETR models."
+  }
+ ],
+ "MMLB-05::block:25314:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:25309:1:0",
+   "reason": "Explicit reference to Table 2 (Effect of encoder size)"
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:25323:1:0",
+   "reason": "Explicit reference to Figure 3 (Encoder self-attention)"
+  }
+ ],
+ "MMLB-05::block:25315:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:25281:1:0",
+   "reason": "Reference to Section 3.2 DETR architecture"
+  }
+ ],
+ "MMLB-05::block:25323:1:0": [],
+ "MMLB-05::block:25324:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:25330:1:0",
+   "reason": "Reference points to Fig. 4 detailing AP and AP50 performance after each decoder layer."
+  }
+ ],
+ "MMLB-05::block:25325:1:0": [],
+ "MMLB-05::block:25330:1:0": [],
+ "MMLB-05::block:25332:1:0": [],
+ "MMLB-05::block:25333:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:25345:1:0",
+   "reason": "The text explicitly refers to results found in table 3, which corresponds to Table 3 in the document."
+  }
+ ],
+ "MMLB-05::block:25335:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:25347:1:0",
+   "reason": "The text refers the reader to table 4, which corresponds to Table 4 detailing the effect of loss components on AP."
+  }
+ ],
+ "MMLB-05::block:25344:1:0": [],
+ "MMLB-05::block:25345:1:0": [],
+ "MMLB-05::block:25347:1:0": [],
+ "MMLB-05::block:25352:1:0": [],
+ "MMLB-05::block:25355:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:25352:1:0",
+   "reason": "The text references Fig. 7 which corresponds to the figure caption block for Figure 7."
+  }
+ ],
+ "MMLB-05::block:25356:1:0": [],
+ "MMLB-05::block:25358:1:0": [],
+ "MMLB-05::block:25363:1:0": [],
+ "MMLB-05::block:25365:1:0": [],
+ "MMLB-05::block:25367:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:25363:1:0",
+   "reason": "Direct numbered reference to Figure 8 explaining the panoptic head illustration."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": false,
+   "target_block_id": "block:25390:1:0",
+   "reason": "Unnumbered pointer to the appendix/supplement section containing architecture details."
+  }
+ ],
+ "MMLB-05::block:25370:1:0": [],
+ "MMLB-05::block:25373:1:0": [],
+ "MMLB-05::block:25374:1:0": [],
+ "MMLB-05::block:25390:1:0": [],
+ "MMLB-05::block:25392:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "equation",
+   "is_numbered": true,
+   "target_block_id": "no_target",
+   "reason": "Equation 8 is referenced in the text, but there is no block corresponding to Equation 8 in the Document Target Catalog."
+  }
+ ],
+ "MMLB-05::block:25393:1:0": [],
+ "MMLB-05::block:25408:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "equation",
+   "is_numbered": true,
+   "target_block_id": "block:25399:1:0",
+   "reason": "Refers to equation 6 in the appendix."
+  }
+ ],
+ "MMLB-05::block:25421:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:25423:1:0",
+   "reason": "Explicit reference to Figure 10."
+  }
+ ],
+ "MMLB-05::block:25423:1:0": [],
+ "MMLB-05::block:25430:1:0": [],
+ "MMLB-05::block:25436:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:25442:1:0",
+   "reason": "The text references Fig.11 which corresponds to the figure caption block for Figure 11 comparing panoptic predictions."
+  }
+ ],
+ "MMLB-05::block:25442:1:0": [],
+ "MMLB-05::block:25443:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:25448:1:0",
+   "reason": "Explicit reference to Figure 12 showing the results of the instance repetition experiment."
+  }
+ ],
+ "MMLB-05::block:25448:1:0": [],
+ "MMLB-08::block:26347:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": false,
+   "target_block_id": "block:26601:1:0",
+   "reason": "Reference points the reader to the Contributions section for the full author list."
+  }
+ ],
+ "MMLB-08::block:26352:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "no_target",
+   "reason": "The reference points to a range of figures (Figures 2 to 4) spanning multiple target blocks, but the catalog has distinct blocks for each figure."
+  }
+ ],
+ "MMLB-08::block:26353:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26359:1:0",
+   "reason": "Explicit reference to Figure 1 representing all modalities as discrete tokens."
+  }
+ ],
+ "MMLB-08::block:26354:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:26421:1:0",
+   "reason": "Explicit cross-reference to Section 2.3 (Stability)"
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:26456:1:0",
+   "reason": "Explicit cross-reference to Section 3 (Alignment)"
+  }
+ ],
+ "MMLB-08::block:26359:1:0": [],
+ "MMLB-08::block:26360:1:0": [],
+ "MMLB-08::block:26361:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:26518:1:0",
+   "reason": "Reference to Section 4 Human Evaluations and Safety Testing"
+  }
+ ],
+ "MMLB-08::block:26362:1:0": [],
+ "MMLB-08::block:26375:1:0": [],
+ "MMLB-08::block:26388:1:0": [],
+ "MMLB-08::block:26391:1:0": [],
+ "MMLB-08::block:26404:1:0": [],
+ "MMLB-08::block:26408:1:0": [],
+ "MMLB-08::block:26415:1:0": [],
+ "MMLB-08::block:26422:1:0": [],
+ "MMLB-08::block:26424:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26429:1:0",
+   "reason": "Explicit reference to Figure 6b discussing ablations without image generation."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26412:1:0",
+   "reason": "Explicit reference to Figure 5a plotting output norms of the last transformer layer."
+  }
+ ],
+ "MMLB-08::block:26431:1:0": [],
+ "MMLB-08::block:26432:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26413:1:0",
+   "reason": "The text references Figure 5b which points to the ablation figure with Chameleon-7B with and without QK-Norm."
+  }
+ ],
+ "MMLB-08::block:26433:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26414:1:0",
+   "reason": "Reference to Figure 5c showing an ablation with Chameleon-7E with and without dropout."
+  }
+ ],
+ "MMLB-08::block:26435:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26430:1:0",
+   "reason": "Reference to Figure 6c illustrating the Chameleon-34B dropout ablation."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26428:1:0",
+   "reason": "Reference to Figure 6a showing training curves for the first 600k steps."
+  }
+ ],
+ "MMLB-08::block:26436:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26414:1:0",
+   "reason": "Explicit reference to Figure 5c subfigure."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26430:1:0",
+   "reason": "Explicit reference to Figure 6c subfigure."
+  }
+ ],
+ "MMLB-08::block:26437:1:0": [],
+ "MMLB-08::block:26438:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26431:1:0",
+   "reason": "Explicit reference to Figure 6c pointing to training loss curves for Chameleon models."
+  }
+ ],
+ "MMLB-08::block:26441:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26431:1:0",
+   "reason": "Explicit reference to Figure 6 (subpart a)"
+  }
+ ],
+ "MMLB-08::block:26444:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:26445:1:0",
+   "reason": "The text references Table 2 for GPU usage reporting."
+  }
+ ],
+ "MMLB-08::block:26445:1:0": [],
+ "MMLB-08::block:26454:1:0": [],
+ "MMLB-08::block:26459:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26488:1:0",
+   "reason": "Reference to Figure 7 containing alignment data examples from the Chameleon-SFT dataset."
+  }
+ ],
+ "MMLB-08::block:26461:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "no_target",
+   "reason": "Refers to dataset statistics in Table 3, but Table 3 is missing from the provided Document Target Catalog."
+  }
+ ],
+ "MMLB-08::block:26488:1:0": [],
+ "MMLB-08::block:26507:1:0": [],
+ "MMLB-08::block:26511:1:0": [],
+ "MMLB-08::block:26516:1:0": [],
+ "MMLB-08::block:26519:1:0": [],
+ "MMLB-08::block:26529:1:0": [],
+ "MMLB-08::block:26530:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26516:1:0",
+   "reason": "The text points the reader to Figure 8 which contains the task categories and example prompts."
+  }
+ ],
+ "MMLB-08::block:26532:1:0": [],
+ "MMLB-08::block:26534:1:0": [],
+ "MMLB-08::block:26535:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26529:1:0",
+   "reason": "Refers to Figure 9 showing the task fulfillment rates."
+  }
+ ],
+ "MMLB-08::block:26536:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:26639:1:0",
+   "reason": "The text points the reader to Appendix B which contains additional information of human evaluations."
+  }
+ ],
+ "MMLB-08::block:26539:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26375:1:0",
+   "reason": "The text explicitly refers to Figure 2, which shows an example of Chameleon's response to a brainstorming prompt."
+  }
+ ],
+ "MMLB-08::block:26541:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26528:1:0",
+   "reason": "References sub-figure 9b showing Chameleon's win rates over baselines."
+  }
+ ],
+ "MMLB-08::block:26544:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:26546:1:0",
+   "reason": "The text references Figure 10 which displays the inter-annotator agreement on absolute evaluation questions, matching the target catalog entry for Figure 10."
+  }
+ ],
+ "MMLB-08::block:26546:1:0": [],
+ "MMLB-08::block:26551:1:0": [],
+ "MMLB-08::block:26553:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:26551:1:0",
+   "reason": "Reference to Table 4 showing the numbers of cases for inter-annotator agreement on relative evaluations."
+  }
+ ],
+ "MMLB-08::block:26562:1:0": [],
+ "MMLB-08::block:26567:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:26568:1:0",
+   "reason": "Refers to Table 6 which contains the comparison results on collective academic benchmarks."
+  }
+ ],
+ "MMLB-08::block:26568:1:0": [],
+ "MMLB-08::block:26571:1:0": [],
+ "MMLB-08::block:26572:1:0": [],
+ "MMLB-08::block:26579:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:26585:1:0",
+   "reason": "The text explicitly refers to Table 7 which points to the image-to-text capabilities results table."
+  }
+ ],
+ "MMLB-08::block:26585:1:0": [],
+ "MMLB-08::block:26617:1:0": [],
+ "MMLB-08::block:26638:1:0": [],
+ "MMLB-08::block:26640:1:0": [],
+ "MMLB-08::block:26642:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:26640:1:0",
+   "reason": "Explicit reference to Table 8 containing descriptions of the prompt task categories."
+  }
+ ],
+ "MMLB-08::block:26643:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:26646:1:0",
+   "reason": "Explicit reference to Table 9 in the document."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:26649:1:0",
+   "reason": "Explicit reference to Table 10 in the document."
+  }
+ ],
+ "MMLB-08::block:26644:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:26653:1:0",
+   "reason": "Reference to Table 11 in the appendix containing win rates."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:26655:1:0",
+   "reason": "Reference to Table 12 in the appendix containing win rates."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:26658:1:0",
+   "reason": "Reference to Table 13 in the appendix containing win rates."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:26660:1:0",
+   "reason": "Reference to Table 14 in the appendix containing win rates."
+  }
+ ],
+ "MMLB-08::block:26646:1:0": [],
+ "MMLB-08::block:26649:1:0": [],
+ "MMLB-08::block:26653:1:0": [],
+ "MMLB-08::block:26655:1:0": [],
+ "MMLB-08::block:26658:1:0": [],
+ "MMLB-08::block:26660:1:0": [],
+ "MMLB-16::block:31495:1:0": [],
+ "MMLB-16::block:31498:1:0": [],
+ "MMLB-16::block:31500:1:0": [],
+ "MMLB-16::block:31505:1:0": [],
+ "MMLB-16::block:31509:1:0": [],
+ "MMLB-16::block:31544:1:0": [],
+ "MMLB-16::block:31549:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:31500:1:0",
+   "reason": "Explicit reference to Figure 1 summarizing the key results."
+  }
+ ],
+ "MMLB-16::block:31552:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:31544:1:0",
+   "reason": "References Figure 2 to point out an example of a Physics question."
+  }
+ ],
+ "MMLB-16::block:31553:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:31544:1:0",
+   "reason": "References Figure 2 to illustrate the step-back question."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:31544:1:0",
+   "reason": "References Figure 2 to show an example from Chain-of-Thought."
+  }
+ ],
+ "MMLB-16::block:31555:1:0": [],
+ "MMLB-16::block:31559:1:0": [],
+ "MMLB-16::block:31564:1:0": [],
+ "MMLB-16::block:31566:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:31682:1:0",
+   "reason": "Refers the reader to Appendix C for evaluation details and prompts."
+  }
+ ],
+ "MMLB-16::block:31571:1:0": [],
+ "MMLB-16::block:31576:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31576:1:0",
+   "reason": "Refers to Table 1, which corresponds to the current block itself as its opening label."
+  }
+ ],
+ "MMLB-16::block:31578:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "no_target",
+   "reason": "Refers to Appendix D.1 for few-shot exemplars, which is part of section D.1 but not present as a specific catalog entry block."
+  }
+ ],
+ "MMLB-16::block:31580:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31576:1:0",
+   "reason": "Explicit reference to Table 1, which introduces STEM results."
+  }
+ ],
+ "MMLB-16::block:31584:1:0": [],
+ "MMLB-16::block:31586:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:31584:1:0",
+   "reason": "Explicit reference to Figure 3 describing the few-shot ablation results."
+  }
+ ],
+ "MMLB-16::block:31587:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:31597:1:0",
+   "reason": "Reference to Figure 4 which contains the error analysis details."
+  }
+ ],
+ "MMLB-16::block:31588:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:31766:1:0",
+   "reason": "The text explicitly references Appendix E.1 which corresponds to section block 31766:1:0 in the catalog."
+  }
+ ],
+ "MMLB-16::block:31592:1:0": [],
+ "MMLB-16::block:31595:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:31597:1:0",
+   "reason": "Refers to Figure 4 of the document, which provides error analysis charts."
+  }
+ ],
+ "MMLB-16::block:31597:1:0": [],
+ "MMLB-16::block:31599:1:0": [],
+ "MMLB-16::block:31603:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:31544:1:0",
+   "reason": "Explicit reference to Figure 2 illustrating step-back prompting"
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:31732:1:0",
+   "reason": "Explicit reference to Appendix D.2 for details"
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31744:1:0",
+   "reason": "Explicit reference to Table 12 for the prompting template"
+  }
+ ],
+ "MMLB-16::block:31605:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31592:1:0",
+   "reason": "Explicit cross-reference to Table 2 which shows performance on Knowledge QA tasks."
+  }
+ ],
+ "MMLB-16::block:31611:1:0": [],
+ "MMLB-16::block:31613:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:31611:1:0",
+   "reason": "The text references Figure 5, which corresponds to the ablation analysis figure for TimeQA."
+  }
+ ],
+ "MMLB-16::block:31614:1:0": [],
+ "MMLB-16::block:31618:1:0": [],
+ "MMLB-16::block:31621:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:31650:1:0",
+   "reason": "The text points the reader to Appendix A, which is a section in the document."
+  }
+ ],
+ "MMLB-16::block:31623:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "no_target",
+   "reason": "The reference points to Section 5, but Section 5 itself does not appear in the provided catalog."
+  }
+ ],
+ "MMLB-16::block:31625:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31618:1:0",
+   "reason": "The text refers explicitly to Table 3, which presents the results of Multi-Hop Reasoning."
+  }
+ ],
+ "MMLB-16::block:31627:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "section",
+   "is_numbered": true,
+   "target_block_id": "block:31655:1:0",
+   "reason": "Explicit cross-reference to section A.2 in the appendix."
+  }
+ ],
+ "MMLB-16::block:31652:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:31654:1:0",
+   "reason": "The text references Figure 6 to point the reader to the error analysis figure for TimeQA."
+  }
+ ],
+ "MMLB-16::block:31654:1:0": [],
+ "MMLB-16::block:31656:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "figure",
+   "is_numbered": true,
+   "target_block_id": "block:31658:1:0",
+   "reason": "Explicitly references Figure 7 in the same document."
+  }
+ ],
+ "MMLB-16::block:31658:1:0": [],
+ "MMLB-16::block:31661:1:0": [],
+ "MMLB-16::block:31663:1:0": [],
+ "MMLB-16::block:31679:1:0": [],
+ "MMLB-16::block:31681:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31661:1:0",
+   "reason": "Refers to Table 4 which shows the dataset stats."
+  }
+ ],
+ "MMLB-16::block:31684:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31679:1:0",
+   "reason": "The text references Table 5 which illustrates the prompt used for the scoring model."
+  }
+ ],
+ "MMLB-16::block:31698:1:0": [],
+ "MMLB-16::block:31700:1:0": [],
+ "MMLB-16::block:31711:1:0": [],
+ "MMLB-16::block:31715:1:0": [],
+ "MMLB-16::block:31716:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31711:1:0",
+   "reason": "Refers to Table 7 which contains the prompt of querying the model for final answer."
+  }
+ ],
+ "MMLB-16::block:31717:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31721:1:0",
+   "reason": "Explicit reference to Table 8"
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31725:1:0",
+   "reason": "Explicit reference to Table 9"
+  }
+ ],
+ "MMLB-16::block:31720:1:0": [],
+ "MMLB-16::block:31721:1:0": [],
+ "MMLB-16::block:31724:1:0": [],
+ "MMLB-16::block:31725:1:0": [],
+ "MMLB-16::block:31729:1:0": [],
+ "MMLB-16::block:31731:1:0": [],
+ "MMLB-16::block:31733:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31729:1:0",
+   "reason": "The text references Table 10 which contains the prompting for Knowledge QA tasks."
+  }
+ ],
+ "MMLB-16::block:31734:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31731:1:0",
+   "reason": "Explicit reference to Table 11 presenting exemplars from Train split of TimeQA and SituatedQA."
+  }
+ ],
+ "MMLB-16::block:31735:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31744:1:0",
+   "reason": "The text references Table 12 which shows the prompt containing additional contexts from original and step-back retrievals."
+  }
+ ],
+ "MMLB-16::block:31739:1:0": [],
+ "MMLB-16::block:31744:1:0": [],
+ "MMLB-16::block:31746:1:0": [],
+ "MMLB-16::block:31748:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31746:1:0",
+   "reason": "The text references Table 13 which corresponds to the demonstration exemplars table for MuSiQue and StrategyQA in the catalog."
+  }
+ ],
+ "MMLB-16::block:31752:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "no_target",
+   "reason": "The text references Tables 25 through 27, but only individual table targets are listed in the catalog without a specific combined target block."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "no_target",
+   "reason": "The text references Tables 28 and 29 jointly, which do not have a single combined entry in the target catalog."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31832:1:0",
+   "reason": "The text refers to Table 30, which corresponds to Table 30 illustration of wins on SituatedQA."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31836:1:0",
+   "reason": "The text refers to Table 31, which corresponds to Table 31 illustration of wins on StrategyQA."
+  }
+ ],
+ "MMLB-16::block:31757:1:0": [],
+ "MMLB-16::block:31759:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31757:1:0",
+   "reason": "Explicit reference to Table 14 pointing to the baseline few-shot prompt template."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31773:1:0",
+   "reason": "Explicit reference to Table 15 pointing to the baseline few-shot exemplars."
+  }
+ ],
+ "MMLB-16::block:31762:1:0": [],
+ "MMLB-16::block:31767:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "no_target",
+   "reason": "The reference points to a range of tables (20 through 24) where individual targets for tables 21-23 do not map to a single catalog entry, or are partially missing as a discrete block range."
+  }
+ ],
+ "MMLB-16::block:31769:1:0": [
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "no_target",
+   "reason": "Range of tables mentioned spanning multiple unlisted blocks."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "no_target",
+   "reason": "Range of tables mentioned spanning multiple unlisted blocks."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31833:1:0",
+   "reason": "Refers to Table 30."
+  },
+  {
+   "text": "[source text removed]",
+   "kind": "table",
+   "is_numbered": true,
+   "target_block_id": "block:31837:1:0",
+   "reason": "Refers to Table 31."
+  }
+ ],
+ "MMLB-16::block:31773:1:0": [],
+ "MMLB-16::block:31776:1:0": [],
+ "MMLB-16::block:31777:1:0": [],
+ "MMLB-16::block:31780:1:0": [],
+ "MMLB-16::block:31781:1:0": [],
+ "MMLB-16::block:31785:1:0": [],
+ "MMLB-16::block:31789:1:0": [],
+ "MMLB-16::block:31792:1:0": [],
+ "MMLB-16::block:31793:1:0": [],
+ "MMLB-16::block:31796:1:0": [],
+ "MMLB-16::block:31797:1:0": [],
+ "MMLB-16::block:31800:1:0": [],
+ "MMLB-16::block:31801:1:0": [],
+ "MMLB-16::block:31804:1:0": [],
+ "MMLB-16::block:31805:1:0": [],
+ "MMLB-16::block:31808:1:0": [],
+ "MMLB-16::block:31809:1:0": [],
+ "MMLB-16::block:31812:1:0": [],
+ "MMLB-16::block:31813:1:0": [],
+ "MMLB-16::block:31817:1:0": [],
+ "MMLB-16::block:31820:1:0": [],
+ "MMLB-16::block:31821:1:0": [],
+ "MMLB-16::block:31824:1:0": [],
+ "MMLB-16::block:31825:1:0": [],
+ "MMLB-16::block:31829:1:0": [],
+ "MMLB-16::block:31833:1:0": [],
+ "MMLB-16::block:31837:1:0": []
+}

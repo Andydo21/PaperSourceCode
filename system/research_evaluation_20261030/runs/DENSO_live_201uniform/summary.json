@@ -1,0 +1,115 @@
+{
+  "ALL": {
+    "n": 50,
+    "counts": {
+      "correct": 25,
+      "partial": 13,
+      "wrong": 11,
+      "no_answer": 1
+    },
+    "strict_acc": 0.5,
+    "partial_plus_correct": 0.76,
+    "partial_credit": 0.63,
+    "leaked_questions": 10,
+    "leakage_rate": 0.2,
+    "leaked_claims": 15,
+    "vs_E3_B": {
+      "live_only": 12,
+      "B_only": 7,
+      "p": 0.3593
+    },
+    "vs_E3_F": {
+      "live_only": 8,
+      "F_only": 6,
+      "p": 0.7905
+    }
+  },
+  "G1": {
+    "n": 30,
+    "counts": {
+      "correct": 17,
+      "partial": 10,
+      "no_answer": 1,
+      "wrong": 2
+    },
+    "strict_acc": 0.5667,
+    "partial_plus_correct": 0.9,
+    "partial_credit": 0.7333,
+    "leaked_questions": 2,
+    "leakage_rate": 0.0667,
+    "leaked_claims": 2,
+    "vs_E3_B": {
+      "live_only": 9,
+      "B_only": 3,
+      "p": 0.146
+    },
+    "vs_E3_F": {
+      "live_only": 6,
+      "F_only": 5,
+      "p": 1.0
+    }
+  },
+  "G2": {
+    "n": 7,
+    "counts": {
+      "correct": 4,
+      "partial": 1,
+      "wrong": 2
+    },
+    "strict_acc": 0.5714,
+    "partial_plus_correct": 0.7143,
+    "partial_credit": 0.6429,
+    "leaked_questions": 1,
+    "leakage_rate": 0.1429,
+    "leaked_claims": 1,
+    "vs_E3_B": {
+      "live_only": 1,
+      "B_only": 2,
+      "p": 1.0
+    },
+    "vs_E3_F": {
+      "live_only": 1,
+      "F_only": 0,
+      "p": 1.0
+    }
+  },
+  "G3": {
+    "n": 13,
+    "counts": {
+      "wrong": 7,
+      "correct": 4,
+      "partial": 2
+    },
+    "strict_acc": 0.3077,
+    "partial_plus_correct": 0.4615,
+    "partial_credit": 0.3846,
+    "leaked_questions": 7,
+    "leakage_rate": 0.5385,
+    "leaked_claims": 12,
+    "vs_E3_B": {
+      "live_only": 2,
+      "B_only": 2,
+      "p": 1.0
+    },
+    "vs_E3_F": {
+      "live_only": 1,
+      "F_only": 1,
+      "p": 1.0
+    }
+  },
+  "key_value_recall": {
+    "mean": 0.1752,
+    "n": 50
+  },
+  "gold_doc_recall": {
+    "hits": 48,
+    "n": 50,
+    "rate": 0.96
+  },
+  "mean_sources": 19.04,
+  "p036": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Exact match: overall arm length 400 mm and max payload 3 kg."
+  }
+}

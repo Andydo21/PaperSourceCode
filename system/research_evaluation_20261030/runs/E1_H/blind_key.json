@@ -1,0 +1,207 @@
+{
+  "H001": {
+    "question_id": "P002",
+    "evidence_mode": "retrieved",
+    "stratum": "G1"
+  },
+  "H002": {
+    "question_id": "P003",
+    "evidence_mode": "retrieved",
+    "stratum": "G1"
+  },
+  "H003": {
+    "question_id": "P004",
+    "evidence_mode": "retrieved",
+    "stratum": "G3"
+  },
+  "H004": {
+    "question_id": "P006",
+    "evidence_mode": "gold",
+    "stratum": "G3"
+  },
+  "H005": {
+    "question_id": "P006",
+    "evidence_mode": "retrieved",
+    "stratum": "G3"
+  },
+  "H006": {
+    "question_id": "P008",
+    "evidence_mode": "gold",
+    "stratum": "G3"
+  },
+  "H007": {
+    "question_id": "P012",
+    "evidence_mode": "retrieved",
+    "stratum": "G3"
+  },
+  "H008": {
+    "question_id": "P014",
+    "evidence_mode": "gold",
+    "stratum": "G3"
+  },
+  "H009": {
+    "question_id": "P014",
+    "evidence_mode": "retrieved",
+    "stratum": "G3"
+  },
+  "H010": {
+    "question_id": "P015",
+    "evidence_mode": "gold",
+    "stratum": "G3"
+  },
+  "H011": {
+    "question_id": "P015",
+    "evidence_mode": "retrieved",
+    "stratum": "G3"
+  },
+  "H012": {
+    "question_id": "P016",
+    "evidence_mode": "gold",
+    "stratum": "G3"
+  },
+  "H013": {
+    "question_id": "P016",
+    "evidence_mode": "retrieved",
+    "stratum": "G3"
+  },
+  "H014": {
+    "question_id": "P019",
+    "evidence_mode": "retrieved",
+    "stratum": "G1"
+  },
+  "H015": {
+    "question_id": "P020",
+    "evidence_mode": "retrieved",
+    "stratum": "G1"
+  },
+  "H016": {
+    "question_id": "P022",
+    "evidence_mode": "retrieved",
+    "stratum": "G1"
+  },
+  "H017": {
+    "question_id": "P024",
+    "evidence_mode": "retrieved",
+    "stratum": "G1"
+  },
+  "H018": {
+    "question_id": "P025",
+    "evidence_mode": "retrieved",
+    "stratum": "G1"
+  },
+  "H019": {
+    "question_id": "P026",
+    "evidence_mode": "gold",
+    "stratum": "G1"
+  },
+  "H020": {
+    "question_id": "P027",
+    "evidence_mode": "retrieved",
+    "stratum": "G1"
+  },
+  "H021": {
+    "question_id": "P030",
+    "evidence_mode": "retrieved",
+    "stratum": "G1"
+  },
+  "H022": {
+    "question_id": "P033",
+    "evidence_mode": "retrieved",
+    "stratum": "G1"
+  },
+  "H023": {
+    "question_id": "P034",
+    "evidence_mode": "gold",
+    "stratum": "G2"
+  },
+  "H024": {
+    "question_id": "P036",
+    "evidence_mode": "retrieved",
+    "stratum": "G3"
+  },
+  "H025": {
+    "question_id": "P037",
+    "evidence_mode": "gold",
+    "stratum": "G3"
+  },
+  "H026": {
+    "question_id": "P037",
+    "evidence_mode": "retrieved",
+    "stratum": "G3"
+  },
+  "H027": {
+    "question_id": "P039",
+    "evidence_mode": "gold",
+    "stratum": "G2"
+  },
+  "H028": {
+    "question_id": "P039",
+    "evidence_mode": "retrieved",
+    "stratum": "G2"
+  },
+  "H029": {
+    "question_id": "P041",
+    "evidence_mode": "retrieved",
+    "stratum": "G1"
+  },
+  "H030": {
+    "question_id": "P042",
+    "evidence_mode": "gold",
+    "stratum": "G2"
+  },
+  "H031": {
+    "question_id": "P042",
+    "evidence_mode": "retrieved",
+    "stratum": "G2"
+  },
+  "H032": {
+    "question_id": "P043",
+    "evidence_mode": "retrieved",
+    "stratum": "G1"
+  },
+  "H033": {
+    "question_id": "P045",
+    "evidence_mode": "retrieved",
+    "stratum": "G1"
+  },
+  "H034": {
+    "question_id": "P047",
+    "evidence_mode": "gold",
+    "stratum": "G2"
+  },
+  "H035": {
+    "question_id": "P047",
+    "evidence_mode": "retrieved",
+    "stratum": "G2"
+  },
+  "H036": {
+    "question_id": "P048",
+    "evidence_mode": "gold",
+    "stratum": "G2"
+  },
+  "H037": {
+    "question_id": "P048",
+    "evidence_mode": "retrieved",
+    "stratum": "G2"
+  },
+  "H038": {
+    "question_id": "P049",
+    "evidence_mode": "gold",
+    "stratum": "G3"
+  },
+  "H039": {
+    "question_id": "P049",
+    "evidence_mode": "retrieved",
+    "stratum": "G3"
+  },
+  "H040": {
+    "question_id": "P050",
+    "evidence_mode": "gold",
+    "stratum": "G2"
+  },
+  "H041": {
+    "question_id": "P050",
+    "evidence_mode": "retrieved",
+    "stratum": "G2"
+  }
+}

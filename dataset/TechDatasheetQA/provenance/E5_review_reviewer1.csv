@@ -1,0 +1,61 @@
+question_id,answer_correct,subject_ok,attribute_ok,value_ok,unit_ok,condition_ok,region_ok,needs_mc,needs_mlh,needs_fn,needs_none,corrected_answer,note,reviewer
+E5_001,correct,yes,yes,yes,yes,yes,yes,,,,yes,,"Bảng ghi ""Power consumption (average)"" cho ""Moderate operating settings: 200 W"" (còn ""Maximum power"" là 570 W); trường value ghi kèm đơn vị ""200 W"".",reviewer1
+E5_002,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_003,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_004,correct,yes,yes,yes,yes,yes,yes,,,yes,,,,reviewer1
+E5_005,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_006,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_007,correct,yes,yes,yes,yes,yes,yes,yes,,,,,,reviewer1
+E5_008,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_009,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_010,partial,yes,yes,yes,yes,yes,yes,,,,yes,2.5 kV,Đáp án thiếu đơn vị kV.,reviewer1
+E5_011,partial,yes,yes,yes,yes,yes,yes,,,,yes,> 15 mm,Đáp án thiếu đơn vị mm.,reviewer1
+E5_012,partial,yes,yes,yes,yes,yes,yes,,,,yes,20 nH,Đáp án thiếu đơn vị nH.,reviewer1
+E5_013,partial,yes,yes,yes,yes,yes,yes,yes,,,,2.10 V,Đáp án thiếu đơn vị V.,reviewer1
+E5_014,partial,yes,yes,yes,yes,yes,yes,yes,,,,83 mJ,"Đáp án thiếu đơn vị mJ; bảng còn ghi thêm điều kiện thử I_C = 600 A, V_CC = 600 V...",reviewer1
+E5_015,partial,yes,no,yes,yes,yes,yes,yes,,,,420 A,"Đáp án thiếu đơn vị A; trường attribute bị lỗi OCR ""/RM"", đúng là ""I_RM"".",reviewer1
+E5_016,partial,yes,yes,yes,yes,yes,yes,,,,yes,5 kΩ,Đáp án thiếu đơn vị kΩ.,reviewer1
+E5_017,partial,yes,yes,yes,yes,yes,yes,,,,yes,10 kg,Đáp án thiếu đơn vị kg.,reviewer1
+E5_018,partial,yes,yes,yes,yes,yes,yes,,,,yes,±0.1 mm,"Đáp án thiếu đơn vị mm và dùng chuỗi LaTeX ""\pm"" thay vì ""±"".",reviewer1
+E5_019,partial,yes,yes,yes,yes,yes,yes,,,,yes,"1,200 mm",Đáp án thiếu đơn vị mm.,reviewer1
+E5_020,partial,yes,yes,yes,yes,yes,yes,,,,yes,1.0 kVA,Đáp án thiếu đơn vị kVA.,reviewer1
+E5_021,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_022,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_023,correct,yes,yes,no,no,yes,yes,,,,yes,,"Tách sai đơn vị: value đúng là ""±120"", unit đúng là ""°/s"" (hiện tách nhầm thành ""±120°"" và ""/s"").",reviewer1
+E5_024,correct,yes,yes,yes,no,yes,yes,,,,yes,,"Trường unit chứa cả giá trị quy đổi ""(73.9 lbs)""; unit đúng là ""kg"".",reviewer1
+E5_025,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_026,partial,yes,yes,yes,yes,yes,yes,,,,yes,±0.01 mm,"Đáp án thiếu đơn vị mm và ghi ký hiệu ""★"" thay vì dấu chú thích ""*"".",reviewer1
+E5_027,partial,yes,yes,yes,yes,yes,yes,,,,yes,727 mm,Đáp án thiếu đơn vị mm.,reviewer1
+E5_028,partial,yes,yes,yes,yes,yes,yes,,,,yes,35 kg,Đáp án thiếu đơn vị kg.,reviewer1
+E5_029,partial,yes,yes,yes,yes,yes,yes,,,,yes,0 to +45 °C,Đáp án thiếu đơn vị °C.,reviewer1
+E5_030,partial,no,yes,yes,yes,no,yes,,,yes,,±60 max. deg.,"Đáp án thiếu đơn vị deg.; subject sai vì bảng này thuộc điều kiện lắp nghiêng ""tilt*"" của GP8 chứ không phải ""Cleanroom class 5""; condition bị lỗi mất ký tự ""\t"" (""30 < heta ≤ 35""), đúng là ""30 < θ ≤ 35"".",reviewer1
+E5_031,correct,yes,yes,yes,yes,yes,yes,,,yes,,,,reviewer1
+E5_032,correct,yes,yes,yes,yes,yes,yes,,,yes,,,,reviewer1
+E5_033,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_034,partial,yes,yes,yes,yes,yes,yes,,,,yes,400 mm,Đáp án thiếu đơn vị mm.,reviewer1
+E5_035,partial,yes,yes,yes,yes,yes,yes,yes,,,,3 kg,Đáp án thiếu đơn vị kg.,reviewer1
+E5_036,partial,yes,yes,yes,yes,yes,yes,yes,,,,± 0.020 mm,Đáp án thiếu đơn vị mm.,reviewer1
+E5_037,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_038,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_039,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_040,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_041,partial,yes,yes,yes,yes,yes,yes,,,,yes,6 kg,Đáp án thiếu đơn vị kg.,reviewer1
+E5_042,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_043,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_044,correct,yes,yes,yes,yes,yes,yes,,yes,,,,,reviewer1
+E5_045,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_046,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_047,correct,yes,yes,yes,yes,yes,yes,,,,yes,,"Đáp án và value dùng chuỗi LaTeX ""\pm 0.08"" thay vì ""±0.08"".",reviewer1
+E5_048,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_049,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_050,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_051,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_052,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_053,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_054,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_055,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_056,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_057,correct,yes,yes,yes,yes,yes,yes,,,yes,,,"Dùng chuỗi LaTeX ""\leq 40\%"" thay vì ""≤ 40%"".",reviewer1
+E5_058,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_059,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1
+E5_060,correct,yes,yes,yes,yes,yes,yes,,,,yes,,,reviewer1

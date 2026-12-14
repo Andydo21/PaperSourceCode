@@ -1,0 +1,124 @@
+{
+ "n_items": 118,
+ "agreement": 0.8813559322033898,
+ "kappa": 0.6352395672333848,
+ "disagreements": [
+  [
+   "G017",
+   "partial",
+   "correct"
+  ],
+  [
+   "G032",
+   "correct",
+   "partial"
+  ],
+  [
+   "G033",
+   "correct",
+   "partial"
+  ],
+  [
+   "G035",
+   "correct",
+   "partial"
+  ],
+  [
+   "G036",
+   "correct",
+   "partial"
+  ],
+  [
+   "G038",
+   "correct",
+   "wrong"
+  ],
+  [
+   "G039",
+   "correct",
+   "partial"
+  ],
+  [
+   "G059",
+   "no_answer",
+   "wrong"
+  ],
+  [
+   "G081",
+   "partial",
+   "wrong"
+  ],
+  [
+   "G085",
+   "no_answer",
+   "wrong"
+  ],
+  [
+   "G088",
+   "correct",
+   "partial"
+  ],
+  [
+   "G092",
+   "correct",
+   "partial"
+  ],
+  [
+   "G111",
+   "partial",
+   "wrong"
+  ],
+  [
+   "G117",
+   "correct",
+   "partial"
+  ]
+ ],
+ "status": "final (An + reviewer2)",
+ "flash_lite_labels_changed": {
+  "gemini-3.5-flash-lite": 11,
+  "gemini-3.5-flash": 7
+ },
+ "gemini-3.5-flash": {
+  "n": 75,
+  "accuracy": {
+   "E5-A": 0.7733,
+   "E5-B": 0.8,
+   "E5-C": 0.8,
+   "E5-D": 0.7867
+  },
+  "D_vs_C": [
+   0,
+   1,
+   1.0,
+   1
+  ],
+  "D_vs_B": [
+   0,
+   1,
+   1.0,
+   1
+  ]
+ },
+ "gemini-3.5-flash-lite": {
+  "n": 75,
+  "accuracy": {
+   "E5-A": 0.6933,
+   "E5-B": 0.6533,
+   "E5-C": 0.7733,
+   "E5-D": 0.7467
+  },
+  "D_vs_C": [
+   0,
+   2,
+   0.5,
+   0.5
+  ],
+  "D_vs_B": [
+   8,
+   1,
+   0.0390625,
+   0.078125
+  ]
+ }
+}

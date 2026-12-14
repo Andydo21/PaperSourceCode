@@ -1,0 +1,62 @@
+{
+  "model": "gemini-3.5-flash",
+  "n": 40,
+  "gold": {
+    "acc": {
+      "E5-A": 0.975,
+      "E5-B": 0.975,
+      "E5-C": 1.0,
+      "E5-D": 0.95
+    },
+    "tokens": {
+      "E5-A": 343.1,
+      "E5-B": 420.7,
+      "E5-C": 445.5,
+      "E5-D": 503.6
+    },
+    "D vs E5-A": {
+      "D_only": 1,
+      "base_only": 2,
+      "p": 1.0
+    },
+    "D vs E5-B": {
+      "D_only": 1,
+      "base_only": 2,
+      "p": 1.0
+    },
+    "D vs E5-C": {
+      "D_only": 0,
+      "base_only": 2,
+      "p": 0.5
+    }
+  },
+  "retrieved": {
+    "acc": {
+      "E5-A": 0.925,
+      "E5-B": 0.95,
+      "E5-C": 0.95,
+      "E5-D": 0.95
+    },
+    "tokens": {
+      "E5-A": 540.7,
+      "E5-B": 654.8,
+      "E5-C": 738.2,
+      "E5-D": 1966.2
+    },
+    "D vs E5-A": {
+      "D_only": 1,
+      "base_only": 0,
+      "p": 1.0
+    },
+    "D vs E5-B": {
+      "D_only": 0,
+      "base_only": 0,
+      "p": 1.0
+    },
+    "D vs E5-C": {
+      "D_only": 0,
+      "base_only": 0,
+      "p": 1.0
+    }
+  }
+}

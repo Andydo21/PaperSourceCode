@@ -1,0 +1,2611 @@
+{
+ "seed": 20261211,
+ "claude": {
+  "T2Q_001": {
+   "question_id": "E5T2_098",
+   "answer": "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 Ås.",
+   "uses": [
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_002": {
+   "question_id": "E5T2_048",
+   "answer": "(1) Not production tested",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_003": {
+   "question_id": "E5T2_010",
+   "answer": "The maximum impact energy in the end positions for DSBC-... with piston diameter 32 is 2.5 J.",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_004": {
+   "question_id": "E5T2_066",
+   "answer": "138580",
+   "uses": [
+    "E5-A",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_005": {
+   "question_id": "E5T2_070",
+   "answer": "The XC dimension for piston diameter 32 under the DSBC-...-C column is not provided.",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_006": {
+   "question_id": "E5T2_063",
+   "answer": "2098969",
+   "uses": [
+    "E5-A",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_007": {
+   "question_id": "E5T2_082",
+   "answer": "Not supported",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_008": {
+   "question_id": "E5T2_016",
+   "answer": "The dimension for XC under DSBC-...-C for the Swivel flange SNCS with For Ø 50 mm is 235.8.",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_009": {
+   "question_id": "E5T2_008",
+   "answer": "Insufficient information",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_010": {
+   "question_id": "E5T2_007",
+   "answer": "Insufficient information",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_011": {
+   "question_id": "E5T2_008",
+   "answer": "The Motion range for J1 axis of the CRX-10iA/L robot is not explicitly stated in the provided evidence.",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_012": {
+   "question_id": "E5T2_090",
+   "answer": "-10 ... +80 °C",
+   "uses": [
+    "E5-A"
+   ]
+  },
+  "T2Q_013": {
+   "question_id": "E5T2_009",
+   "answer": "2000mm/s",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_014": {
+   "question_id": "E5T2_029",
+   "answer": "The Model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length is not explicitly provided in the given evidence.",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_015": {
+   "question_id": "E5T2_095",
+   "answer": "The I/O power supply to NX units for the NX1P2-40DT CPU Unit is 10 W max., and for the NX1P2-24DT it is also 10 W max.",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_016": {
+   "question_id": "E5T2_091",
+   "answer": "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is 'Insertable in slot from above'.",
+   "uses": [
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_017": {
+   "question_id": "E5T2_095",
+   "answer": "The I/O power supply to NX units for the NX1P2-40DT CPU Unit is 10 W max.",
+   "uses": [
+    "E5-A"
+   ]
+  },
+  "T2Q_018": {
+   "question_id": "E5T2_053",
+   "answer": "±1650 Nm",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_019": {
+   "question_id": "E5T2_093",
+   "answer": "The sensing distance for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) E3Z-B62 / E3Z-B82 is 500mm [80mm].",
+   "uses": [
+    "E5-A",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_020": {
+   "question_id": "E5T2_058",
+   "answer": "-85°",
+   "uses": [
+    "E5-A"
+   ]
+  },
+  "T2Q_021": {
+   "question_id": "E5T2_086",
+   "answer": "The part number for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT is 67148790.",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_022": {
+   "question_id": "E5T2_045",
+   "answer": "The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245°C.",
+   "uses": [
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_023": {
+   "question_id": "E5T2_071",
+   "answer": "Insufficient information",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_024": {
+   "question_id": "E5T2_004",
+   "answer": "1100 mm/sec",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_025": {
+   "question_id": "E5T2_070",
+   "answer": "The XC dimension for piston diameter 32 under the DSBC-...-C column is not provided in the given evidence.",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_026": {
+   "question_id": "E5T2_051",
+   "answer": "The Endurance load (in operation) for Force xy when the manipulator is Wall mounted is ±1210 N.",
+   "uses": [
+    "E5-A"
+   ]
+  },
+  "T2Q_027": {
+   "question_id": "E5T2_059",
+   "answer": "901",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_028": {
+   "question_id": "E5T2_048",
+   "answer": "Not production tested",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-D"
+   ]
+  },
+  "T2Q_029": {
+   "question_id": "E5T2_050",
+   "answer": "The Max Positioning accuracy for the robot IRB 1100-4/0.58 is 0.25 mm.",
+   "uses": [
+    "E5-A",
+    "E5-D"
+   ]
+  },
+  "T2Q_030": {
+   "question_id": "E5T2_047",
+   "answer": "The recommended SURFACE-MOUNT SCHOTTKY diode under the 4-A TO 6-A DIODES category for 50 V or more is SR502.",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_031": {
+   "question_id": "E5T2_049",
+   "answer": "0.08",
+   "uses": [
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_032": {
+   "question_id": "E5T2_089",
+   "answer": "The Part No. for Clevis foot LBG-32 is 31761.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_033": {
+   "question_id": "E5T2_011",
+   "answer": "High-alloy stainless steel",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_034": {
+   "question_id": "E5T2_060",
+   "answer": "-85°",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_035": {
+   "question_id": "E5T2_014",
+   "answer": "The ZF dimension for DSBC-... with a piston diameter of 32 mm under the -C variant is not explicitly provided in the given evidence.",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_036": {
+   "question_id": "E5T2_006",
+   "answer": "The Standard cycle time for the LS3-B401S/C model is 0.42 seconds.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_037": {
+   "question_id": "E5T2_086",
+   "answer": "67148400",
+   "uses": [
+    "E5-B",
+    "E5-C"
+   ]
+  },
+  "T2Q_038": {
+   "question_id": "E5T2_012",
+   "answer": "32",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_039": {
+   "question_id": "E5T2_068",
+   "answer": "6.5",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_040": {
+   "question_id": "E5T2_090",
+   "answer": "The ambient temperature for the protective bellows kit DADB-V6 is -10°C to +80°C.",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_041": {
+   "question_id": "E5T2_001",
+   "answer": "±1940 N",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_042": {
+   "question_id": "E5T2_082",
+   "answer": "Not supported.",
+   "uses": [
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_043": {
+   "question_id": "E5T2_010",
+   "answer": "The maximum impact energy in the end positions for DSBC-... with piston diameter 32 is 0.41 J, and in combination with the trunnion mounting kit DAMT is 0.1 J.",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_044": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 2000 mm/s.",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_045": {
+   "question_id": "E5T2_068",
+   "answer": "24",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_046": {
+   "question_id": "E5T2_050",
+   "answer": "0.25",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_047": {
+   "question_id": "E5T2_015",
+   "answer": "536",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_048": {
+   "question_id": "E5T2_062",
+   "answer": "74.3",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_049": {
+   "question_id": "E5T2_062",
+   "answer": "70.4",
+   "uses": [
+    "E5-A",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_050": {
+   "question_id": "E5T2_037",
+   "answer": "5.3 mA typical",
+   "uses": [
+    "E5-A",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_051": {
+   "question_id": "E5T2_053",
+   "answer": "±700 Nm",
+   "uses": [
+    "E5-A"
+   ]
+  },
+  "T2Q_052": {
+   "question_id": "E5T2_010",
+   "answer": "The maximum impact energy in the end positions for DSBC-... with piston diameter 32 is 1.8 J.",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_053": {
+   "question_id": "E5T2_095",
+   "answer": "The I/O power supply to NX units for the NX1P2-[] CPU Unit is not provided, but it is required that an additional I/O power supply unit is needed when using the I/O power supply from NX bus.",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_054": {
+   "question_id": "E5T2_091",
+   "answer": "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is 'Insertable in slot from above', and the restriction that applies to it is 'Can only be used in combination with DSBC-...-D3.'",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_055": {
+   "question_id": "E5T2_034",
+   "answer": "The terminals are isolated from the internal circuits of the CPU unit.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_056": {
+   "question_id": "E5T2_029",
+   "answer": "E3Z-M1J",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_057": {
+   "question_id": "E5T2_005",
+   "answer": "0.005 kg • m2",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_058": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 4m [100mm].",
+   "uses": [
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_059": {
+   "question_id": "E5T2_085",
+   "answer": "RL-1283-22-4",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_060": {
+   "question_id": "E5T2_064",
+   "answer": "DSBC-63-20-PPVA-N3",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_061": {
+   "question_id": "E5T2_042",
+   "answer": "The ON/OFF delay for Relay output in Digital I/O units is 15 ms.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_062": {
+   "question_id": "E5T2_033",
+   "answer": "The Communications cycle for NX1P2-9B24DT is 2,000 μs to 8,000 μs.",
+   "uses": [
+    "E5-A",
+    "E5-D"
+   ]
+  },
+  "T2Q_063": {
+   "question_id": "E5T2_072",
+   "answer": "The D1 max. dimension for a cylinder with a piston diameter of 32 and a stroke range of 10 to 50 mm is 40 mm.",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_064": {
+   "question_id": "E5T2_019",
+   "answer": "The maximum rated DC collector current, limited by Tvjmax for IKW40N120H3 when Tc = 100 °C, is not explicitly provided in the given evidence.",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_065": {
+   "question_id": "E5T2_100",
+   "answer": "The typical oscillator frequency of the LM2596 at TJ = 25°C is 127 kHz.",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_066": {
+   "question_id": "E5T2_018",
+   "answer": "196939",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_067": {
+   "question_id": "E5T2_058",
+   "answer": "+90°",
+   "uses": [
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_068": {
+   "question_id": "E5T2_050",
+   "answer": "The Max Positioning accuracy (mm) for the robot IRB 1100-4/0.58 is 0.25.",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_069": {
+   "question_id": "E5T2_068",
+   "answer": "142",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_070": {
+   "question_id": "E5T2_027",
+   "answer": "E3Z-B61",
+   "uses": [
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_071": {
+   "question_id": "E5T2_071",
+   "answer": "The XC dimension for piston diameter 32 under the DSBC-... column is not provided.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C"
+   ]
+  },
+  "T2Q_072": {
+   "question_id": "E5T2_013",
+   "answer": "DSBC-40-50-D3-PPVA-N3",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_073": {
+   "question_id": "E5T2_068",
+   "answer": "45",
+   "uses": [
+    "E5-A"
+   ]
+  },
+  "T2Q_074": {
+   "question_id": "E5T2_051",
+   "answer": "±1210 N",
+   "uses": [
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_075": {
+   "question_id": "E5T2_099",
+   "answer": "The SD/SS pin input voltage for the LM2596 is 6 V.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_076": {
+   "question_id": "E5T2_094",
+   "answer": "The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 4 m (100 mm).",
+   "uses": [
+    "E5-A",
+    "E5-D"
+   ]
+  },
+  "T2Q_077": {
+   "question_id": "E5T2_045",
+   "answer": "The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245 °C.",
+   "uses": [
+    "E5-A"
+   ]
+  },
+  "T2Q_078": {
+   "question_id": "E5T2_014",
+   "answer": "The ZF dimension for DSBC-... with piston diameter 32 mm under the -C variant is 315.",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_079": {
+   "question_id": "E5T2_098",
+   "answer": "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 µs.",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_080": {
+   "question_id": "E5T2_030",
+   "answer": "Insufficient information",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_081": {
+   "question_id": "E5T2_036",
+   "answer": "5.8 mA",
+   "uses": [
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_082": {
+   "question_id": "E5T2_028",
+   "answer": "The Model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is not specified in the provided evidence.",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_083": {
+   "question_id": "E5T2_046",
+   "answer": "50 °C/W",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_084": {
+   "question_id": "E5T2_057",
+   "answer": "-100°",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_085": {
+   "question_id": "E5T2_052",
+   "answer": "-550 ±980 N",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_086": {
+   "question_id": "E5T2_017",
+   "answer": "196941",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_087": {
+   "question_id": "E5T2_002",
+   "answer": "+280 Nm",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_088": {
+   "question_id": "E5T2_069",
+   "answer": "62.6",
+   "uses": [
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_089": {
+   "question_id": "E5T2_030",
+   "answer": "The PNP output model for the Diffuse-reflective wide-beam sensor type is not specified.",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_090": {
+   "question_id": "E5T2_094",
+   "answer": "The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 4 meters (100 mm).",
+   "uses": [
+    "E5-B",
+    "E5-C"
+   ]
+  },
+  "T2Q_091": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 2000 mm/s in high speed mode.",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_092": {
+   "question_id": "E5T2_026",
+   "answer": "The NPN output model for the 'Retroreflective model (with M.S.R. function)' having a Connector type connection method is E3Z-R66.",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_093": {
+   "question_id": "E5T2_101",
+   "answer": "The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_094": {
+   "question_id": "E5T2_067",
+   "answer": "365635",
+   "uses": [
+    "E5-A"
+   ]
+  },
+  "T2Q_095": {
+   "question_id": "E5T2_097",
+   "answer": "The output points specification for the NX1P2-1140DT1 model is 16 points.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_096": {
+   "question_id": "E5T2_088",
+   "answer": "No",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_097": {
+   "question_id": "E5T2_019",
+   "answer": "The maximum rated DC collector current, limited by Tvjmax for IKW40N120H3 when Tc = 100 °C, cannot be determined from the provided information.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-D"
+   ]
+  },
+  "T2Q_098": {
+   "question_id": "E5T2_100",
+   "answer": "The typical oscillator frequency of the LM2596 at TJ = 25°C is 150 kHz.",
+   "uses": [
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_099": {
+   "question_id": "E5T2_028",
+   "answer": "The Model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is not explicitly provided in the given evidence.",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_100": {
+   "question_id": "E5T2_093",
+   "answer": "The sensing distance for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) E3Z-B62 / E3Z-B82 is 2 meters.",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_101": {
+   "question_id": "E5T2_008",
+   "answer": "The Motion range for J1 axis of the CRX-10iA/L robot is not specified.",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_102": {
+   "question_id": "E5T2_057",
+   "answer": "-200",
+   "uses": [
+    "E5-A"
+   ]
+  },
+  "T2Q_103": {
+   "question_id": "E5T2_029",
+   "answer": "The Model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length is not specified in the provided evidence.",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_104": {
+   "question_id": "E5T2_036",
+   "answer": "5.8 mA typical",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_105": {
+   "question_id": "E5T2_086",
+   "answer": "RL-1283-15-4",
+   "uses": [
+    "E5-A"
+   ]
+  },
+  "T2Q_106": {
+   "question_id": "E5T2_047",
+   "answer": "SK35",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_107": {
+   "question_id": "E5T2_033",
+   "answer": "The Communications cycle for NX1P2-9B24DT is 4,000 μs to 8,000 μs.",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_108": {
+   "question_id": "E5T2_096",
+   "answer": "The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 2.5 μs max.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_109": {
+   "question_id": "E5T2_033",
+   "answer": "The Communications cycle for NX1P2-9B24DT is 2,000 μs to 8,000 μs with a jitter of 1 μs max.",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_110": {
+   "question_id": "E5T2_066",
+   "answer": "DSBC-63-50-PPVA-N3",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_111": {
+   "question_id": "E5T2_046",
+   "answer": "The junction-to-ambient thermal resistance for the LM2596 under KTW (TO-263) 5 PINS with See(5) is 50 °C/W.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-D"
+   ]
+  },
+  "T2Q_112": {
+   "question_id": "E5T2_047",
+   "answer": "SR502",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_113": {
+   "question_id": "E5T2_090",
+   "answer": "The ambient temperature for the protective bellows kit DADB-V6 is -10 ... +80 °C.",
+   "uses": [
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_114": {
+   "question_id": "E5T2_013",
+   "answer": "3660619",
+   "uses": [
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_115": {
+   "question_id": "E5T2_056",
+   "answer": "1102",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-D"
+   ]
+  },
+  "T2Q_116": {
+   "question_id": "E5T2_057",
+   "answer": "-200°",
+   "uses": [
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_117": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is not explicitly stated in the provided evidence.",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_118": {
+   "question_id": "E5T2_012",
+   "answer": "50",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_119": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 4m.",
+   "uses": [
+    "E5-A"
+   ]
+  },
+  "T2Q_120": {
+   "question_id": "E5T2_014",
+   "answer": "Insufficient information",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_121": {
+   "question_id": "E5T2_065",
+   "answer": "DSBC-50-20-PPSA-N3",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_122": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is not specified in the provided information.",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_123": {
+   "question_id": "E5T2_069",
+   "answer": "50",
+   "uses": [
+    "E5-A"
+   ]
+  },
+  "T2Q_124": {
+   "question_id": "E5T2_067",
+   "answer": "3656335",
+   "uses": [
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_125": {
+   "question_id": "E5T2_026",
+   "answer": "NPN output",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_126": {
+   "question_id": "E5T2_030",
+   "answer": "PNP",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_127": {
+   "question_id": "E5T2_007",
+   "answer": "The Maximum speed for J1 axis of the CRX-10iA/L robot is not explicitly stated in the provided evidence.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C"
+   ]
+  },
+  "T2Q_128": {
+   "question_id": "E5T2_102",
+   "answer": "The thermal shutdown hiccup time for the TPS54302 is not specified in the provided datasheets.",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_129": {
+   "question_id": "E5T2_063",
+   "answer": "DSBC-50-20-PPVA-N3",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_130": {
+   "question_id": "E5T2_049",
+   "answer": "The Average Positioning accuracy for the robot IRB 1100-4/0.475 is 0.08 mm.",
+   "uses": [
+    "E5-A"
+   ]
+  },
+  "T2Q_131": {
+   "question_id": "E5T2_056",
+   "answer": "110",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_132": {
+   "question_id": "E5T2_012",
+   "answer": "70",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_133": {
+   "question_id": "E5T2_095",
+   "answer": "The I/O power supply to NX units for the NX1P2-40DT CPU Unit is 24 VDC (20.4 to 28.8 VDC), and the required additional I/O power supply unit when using the I/O power supply from NX bus is a unit with a maximum current capacity of 4 A.",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_134": {
+   "question_id": "E5T2_064",
+   "answer": "2125490",
+   "uses": [
+    "E5-A",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_135": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 10m.",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_136": {
+   "question_id": "E5T2_027",
+   "answer": "NPN output",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_137": {
+   "question_id": "E5T2_061",
+   "answer": "70.4",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_138": {
+   "question_id": "E5T2_041",
+   "answer": "The ON/OFF delay for AC input in Digital I/O units is 10 ms/40 ms.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_139": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is not specified.",
+   "uses": [
+    "E5-A",
+    "E5-B"
+   ]
+  },
+  "T2Q_140": {
+   "question_id": "E5T2_037",
+   "answer": "5.3 mA",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_141": {
+   "question_id": "E5T2_072",
+   "answer": "38",
+   "uses": [
+    "E5-A",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_142": {
+   "question_id": "E5T2_040",
+   "answer": "The PNP transistor output models such as NX1P2-1140DT1 in the NX1P series CPU units table have load short-circuit protection.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_143": {
+   "question_id": "E5T2_026",
+   "answer": "E3Z-R66",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_144": {
+   "question_id": "E5T2_070",
+   "answer": "Insufficient information",
+   "uses": [
+    "E5-D"
+   ]
+  },
+  "T2Q_145": {
+   "question_id": "E5T2_069",
+   "answer": "32",
+   "uses": [
+    "E5-B"
+   ]
+  },
+  "T2Q_146": {
+   "question_id": "E5T2_102",
+   "answer": "The thermal shutdown hiccup time for the TPS54302 is not specified.",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C"
+   ]
+  },
+  "T2Q_147": {
+   "question_id": "E5T2_053",
+   "answer": "±1650 \text{ Nm}",
+   "uses": [
+    "E5-C",
+    "E5-D"
+   ]
+  },
+  "T2Q_148": {
+   "question_id": "E5T2_016",
+   "answer": "168.8",
+   "uses": [
+    "E5-A",
+    "E5-B",
+    "E5-C"
+   ]
+  },
+  "T2Q_149": {
+   "question_id": "E5T2_028",
+   "answer": "E3Z-M8-5M-L",
+   "uses": [
+    "E5-C"
+   ]
+  },
+  "T2Q_150": {
+   "question_id": "E5T2_091",
+   "answer": "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is 'Insertable in slot from above', and the restriction is that it can only be used in combination with DSBC-...-D3.",
+   "uses": [
+    "E5-A"
+   ]
+  }
+ },
+ "human": {
+  "Q001": {
+   "question_id": "E5T2_008",
+   "answer": "Insufficient information"
+  },
+  "Q002": {
+   "question_id": "E5T2_036",
+   "answer": "5.8 mA typical"
+  },
+  "Q003": {
+   "question_id": "E5T2_057",
+   "answer": "-200"
+  },
+  "Q004": {
+   "question_id": "E5T2_012",
+   "answer": "70"
+  },
+  "Q005": {
+   "question_id": "E5T2_027",
+   "answer": "E3Z-B61"
+  },
+  "Q006": {
+   "question_id": "E5T2_095",
+   "answer": "The I/O power supply to NX units for the NX1P2-40DT CPU Unit is 24 VDC (20.4 to 28.8 VDC), and the required additional I/O power supply unit when using the I/O power supply from NX bus is a unit with a maximum current capacity of 4 A."
+  },
+  "Q007": {
+   "question_id": "E5T2_013",
+   "answer": "3660619"
+  },
+  "Q008": {
+   "question_id": "E5T2_036",
+   "answer": "5.8 mA"
+  },
+  "Q009": {
+   "question_id": "E5T2_011",
+   "answer": "High-alloy stainless steel"
+  },
+  "Q010": {
+   "question_id": "E5T2_086",
+   "answer": "67148400"
+  },
+  "Q011": {
+   "question_id": "E5T2_056",
+   "answer": "110"
+  },
+  "Q012": {
+   "question_id": "E5T2_064",
+   "answer": "DSBC-63-20-PPVA-N3"
+  },
+  "Q013": {
+   "question_id": "E5T2_026",
+   "answer": "NPN output"
+  },
+  "Q014": {
+   "question_id": "E5T2_063",
+   "answer": "2098969"
+  },
+  "Q015": {
+   "question_id": "E5T2_012",
+   "answer": "50"
+  },
+  "Q016": {
+   "question_id": "E5T2_008",
+   "answer": "The Motion range for J1 axis of the CRX-10iA/L robot is not explicitly stated in the provided evidence."
+  },
+  "Q017": {
+   "question_id": "E5T2_037",
+   "answer": "5.3 mA typical"
+  },
+  "Q018": {
+   "question_id": "E5T2_095",
+   "answer": "The I/O power supply to NX units for the NX1P2-40DT CPU Unit is 10 W max."
+  },
+  "Q019": {
+   "question_id": "E5T2_086",
+   "answer": "The part number for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT is 67148790."
+  },
+  "Q020": {
+   "question_id": "E5T2_016",
+   "answer": "168.8"
+  },
+  "Q021": {
+   "question_id": "E5T2_008",
+   "answer": "The Motion range for J1 axis of the CRX-10iA/L robot is not specified."
+  },
+  "Q022": {
+   "question_id": "E5T2_052",
+   "answer": "-550 ±980 N"
+  },
+  "Q023": {
+   "question_id": "E5T2_095",
+   "answer": "The I/O power supply to NX units for the NX1P2-40DT CPU Unit is 10 W max., and for the NX1P2-24DT it is also 10 W max."
+  },
+  "Q024": {
+   "question_id": "E5T2_026",
+   "answer": "E3Z-R66"
+  },
+  "Q025": {
+   "question_id": "E5T2_027",
+   "answer": "NPN output"
+  },
+  "Q026": {
+   "question_id": "E5T2_012",
+   "answer": "32"
+  },
+  "Q027": {
+   "question_id": "E5T2_072",
+   "answer": "38"
+  },
+  "Q028": {
+   "question_id": "E5T2_016",
+   "answer": "The dimension for XC under DSBC-...-C for the Swivel flange SNCS with For Ø 50 mm is 235.8."
+  },
+  "Q029": {
+   "question_id": "E5T2_056",
+   "answer": "1102"
+  },
+  "Q030": {
+   "question_id": "E5T2_057",
+   "answer": "-100°"
+  },
+  "Q031": {
+   "question_id": "E5T2_063",
+   "answer": "DSBC-50-20-PPVA-N3"
+  },
+  "Q032": {
+   "question_id": "E5T2_072",
+   "answer": "The D1 max. dimension for a cylinder with a piston diameter of 32 and a stroke range of 10 to 50 mm is 40 mm."
+  },
+  "Q033": {
+   "question_id": "E5T2_064",
+   "answer": "2125490"
+  },
+  "Q034": {
+   "question_id": "E5T2_086",
+   "answer": "RL-1283-15-4"
+  },
+  "Q035": {
+   "question_id": "E5T2_062",
+   "answer": "74.3"
+  },
+  "Q036": {
+   "question_id": "E5T2_026",
+   "answer": "The NPN output model for the 'Retroreflective model (with M.S.R. function)' having a Connector type connection method is E3Z-R66."
+  },
+  "Q037": {
+   "question_id": "E5T2_013",
+   "answer": "DSBC-40-50-D3-PPVA-N3"
+  },
+  "Q038": {
+   "question_id": "E5T2_062",
+   "answer": "70.4"
+  },
+  "Q039": {
+   "question_id": "E5T2_057",
+   "answer": "-200°"
+  },
+  "Q040": {
+   "question_id": "E5T2_095",
+   "answer": "The I/O power supply to NX units for the NX1P2-[] CPU Unit is not provided, but it is required that an additional I/O power supply unit is needed when using the I/O power supply from NX bus."
+  },
+  "Q041": {
+   "question_id": "E5T2_037",
+   "answer": "5.3 mA"
+  }
+ },
+ "human_questions": [
+  "E5T2_008",
+  "E5T2_011",
+  "E5T2_012",
+  "E5T2_013",
+  "E5T2_016",
+  "E5T2_026",
+  "E5T2_027",
+  "E5T2_036",
+  "E5T2_037",
+  "E5T2_052",
+  "E5T2_056",
+  "E5T2_057",
+  "E5T2_062",
+  "E5T2_063",
+  "E5T2_064",
+  "E5T2_072",
+  "E5T2_086",
+  "E5T2_095"
+ ],
+ "discordant": [
+  "E5T2_012",
+  "E5T2_013",
+  "E5T2_016",
+  "E5T2_026",
+  "E5T2_027",
+  "E5T2_036",
+  "E5T2_037",
+  "E5T2_056",
+  "E5T2_057",
+  "E5T2_062",
+  "E5T2_063",
+  "E5T2_064",
+  "E5T2_072",
+  "E5T2_086",
+  "E5T2_095"
+ ],
+ "empty_answers": [],
+ "answers": {
+  "E5-A|E5T2_001": [
+   "±1940 N",
+   "correct"
+  ],
+  "E5-B|E5T2_001": [
+   "±1940 N",
+   "correct"
+  ],
+  "E5-C|E5T2_001": [
+   "±1940 N",
+   "correct"
+  ],
+  "E5-D|E5T2_001": [
+   "±1940 N",
+   "correct"
+  ],
+  "E5-A|E5T2_002": [
+   "+280 Nm",
+   "partial"
+  ],
+  "E5-B|E5T2_002": [
+   "+280 Nm",
+   "partial"
+  ],
+  "E5-C|E5T2_002": [
+   "+280 Nm",
+   "partial"
+  ],
+  "E5-D|E5T2_002": [
+   "+280 Nm",
+   "partial"
+  ],
+  "E5-A|E5T2_004": [
+   "1100 mm/sec",
+   "correct"
+  ],
+  "E5-B|E5T2_004": [
+   "1100 mm/sec",
+   "correct"
+  ],
+  "E5-C|E5T2_004": [
+   "1100 mm/sec",
+   "correct"
+  ],
+  "E5-D|E5T2_004": [
+   "1100 mm/sec",
+   "correct"
+  ],
+  "E5-A|E5T2_005": [
+   "0.005 kg • m2",
+   "correct"
+  ],
+  "E5-B|E5T2_005": [
+   "0.005 kg • m2",
+   "correct"
+  ],
+  "E5-C|E5T2_005": [
+   "0.005 kg • m2",
+   "correct"
+  ],
+  "E5-D|E5T2_005": [
+   "0.005 kg • m2",
+   "correct"
+  ],
+  "E5-A|E5T2_006": [
+   "The Standard cycle time for the LS3-B401S/C model is 0.42 seconds.",
+   "partial"
+  ],
+  "E5-B|E5T2_006": [
+   "The Standard cycle time for the LS3-B401S/C model is 0.42 seconds.",
+   "partial"
+  ],
+  "E5-C|E5T2_006": [
+   "The Standard cycle time for the LS3-B401S/C model is 0.42 seconds.",
+   "partial"
+  ],
+  "E5-D|E5T2_006": [
+   "The Standard cycle time for the LS3-B401S/C model is 0.42 seconds.",
+   "partial"
+  ],
+  "E5-A|E5T2_007": [
+   "The Maximum speed for J1 axis of the CRX-10iA/L robot is not explicitly stated in the provided evidence.",
+   "no_answer"
+  ],
+  "E5-B|E5T2_007": [
+   "The Maximum speed for J1 axis of the CRX-10iA/L robot is not explicitly stated in the provided evidence.",
+   "no_answer"
+  ],
+  "E5-C|E5T2_007": [
+   "The Maximum speed for J1 axis of the CRX-10iA/L robot is not explicitly stated in the provided evidence.",
+   "no_answer"
+  ],
+  "E5-D|E5T2_007": [
+   "Insufficient information",
+   "no_answer"
+  ],
+  "E5-A|E5T2_008": [
+   "The Motion range for J1 axis of the CRX-10iA/L robot is not specified.",
+   "no_answer"
+  ],
+  "E5-B|E5T2_008": [
+   "The Motion range for J1 axis of the CRX-10iA/L robot is not specified.",
+   "no_answer"
+  ],
+  "E5-C|E5T2_008": [
+   "The Motion range for J1 axis of the CRX-10iA/L robot is not explicitly stated in the provided evidence.",
+   "no_answer"
+  ],
+  "E5-D|E5T2_008": [
+   "Insufficient information",
+   "no_answer"
+  ],
+  "E5-A|E5T2_009": [
+   "2000mm/s",
+   "partial"
+  ],
+  "E5-B|E5T2_009": [
+   "2000mm/s",
+   "partial"
+  ],
+  "E5-C|E5T2_009": [
+   "The maximum linear speed for the CRX-10iA/L robot is 2000 mm/s in high speed mode.",
+   "partial"
+  ],
+  "E5-D|E5T2_009": [
+   "The maximum linear speed for the CRX-10iA/L robot is 2000 mm/s.",
+   "partial"
+  ],
+  "E5-A|E5T2_010": [
+   "The maximum impact energy in the end positions for DSBC-... with piston diameter 32 is 1.8 J.",
+   "wrong"
+  ],
+  "E5-B|E5T2_010": [
+   "The maximum impact energy in the end positions for DSBC-... with piston diameter 32 is 1.8 J.",
+   "wrong"
+  ],
+  "E5-C|E5T2_010": [
+   "The maximum impact energy in the end positions for DSBC-... with piston diameter 32 is 0.41 J, and in combination with the trunnion mounting kit DAMT is 0.1 J.",
+   "wrong"
+  ],
+  "E5-D|E5T2_010": [
+   "The maximum impact energy in the end positions for DSBC-... with piston diameter 32 is 2.5 J.",
+   "wrong"
+  ],
+  "E5-A|E5T2_011": [
+   "High-alloy stainless steel",
+   "correct"
+  ],
+  "E5-B|E5T2_011": [
+   "High-alloy stainless steel",
+   "correct"
+  ],
+  "E5-C|E5T2_011": [
+   "High-alloy stainless steel",
+   "correct"
+  ],
+  "E5-D|E5T2_011": [
+   "High-alloy stainless steel",
+   "correct"
+  ],
+  "E5-A|E5T2_012": [
+   "50",
+   "wrong"
+  ],
+  "E5-B|E5T2_012": [
+   "50",
+   "wrong"
+  ],
+  "E5-C|E5T2_012": [
+   "32",
+   "wrong"
+  ],
+  "E5-D|E5T2_012": [
+   "70",
+   "correct"
+  ],
+  "E5-A|E5T2_013": [
+   "DSBC-40-50-D3-PPVA-N3",
+   "wrong"
+  ],
+  "E5-B|E5T2_013": [
+   "DSBC-40-50-D3-PPVA-N3",
+   "wrong"
+  ],
+  "E5-C|E5T2_013": [
+   "3660619",
+   "correct"
+  ],
+  "E5-D|E5T2_013": [
+   "3660619",
+   "correct"
+  ],
+  "E5-A|E5T2_014": [
+   "The ZF dimension for DSBC-... with piston diameter 32 mm under the -C variant is 315.",
+   "wrong"
+  ],
+  "E5-B|E5T2_014": [
+   "The ZF dimension for DSBC-... with piston diameter 32 mm under the -C variant is 315.",
+   "wrong"
+  ],
+  "E5-C|E5T2_014": [
+   "The ZF dimension for DSBC-... with a piston diameter of 32 mm under the -C variant is not explicitly provided in the given evidence.",
+   "no_answer"
+  ],
+  "E5-D|E5T2_014": [
+   "Insufficient information",
+   "no_answer"
+  ],
+  "E5-A|E5T2_015": [
+   "536",
+   "wrong"
+  ],
+  "E5-B|E5T2_015": [
+   "536",
+   "wrong"
+  ],
+  "E5-C|E5T2_015": [
+   "536",
+   "wrong"
+  ],
+  "E5-D|E5T2_015": [
+   "536",
+   "wrong"
+  ],
+  "E5-A|E5T2_016": [
+   "168.8",
+   "wrong"
+  ],
+  "E5-B|E5T2_016": [
+   "168.8",
+   "wrong"
+  ],
+  "E5-C|E5T2_016": [
+   "168.8",
+   "wrong"
+  ],
+  "E5-D|E5T2_016": [
+   "The dimension for XC under DSBC-...-C for the Swivel flange SNCS with For Ø 50 mm is 235.8.",
+   "correct"
+  ],
+  "E5-A|E5T2_017": [
+   "196941",
+   "correct"
+  ],
+  "E5-B|E5T2_017": [
+   "196941",
+   "correct"
+  ],
+  "E5-C|E5T2_017": [
+   "196941",
+   "correct"
+  ],
+  "E5-D|E5T2_017": [
+   "196941",
+   "correct"
+  ],
+  "E5-A|E5T2_018": [
+   "196939",
+   "correct"
+  ],
+  "E5-B|E5T2_018": [
+   "196939",
+   "correct"
+  ],
+  "E5-C|E5T2_018": [
+   "196939",
+   "correct"
+  ],
+  "E5-D|E5T2_018": [
+   "196939",
+   "correct"
+  ],
+  "E5-A|E5T2_019": [
+   "The maximum rated DC collector current, limited by Tvjmax for IKW40N120H3 when Tc = 100 °C, cannot be determined from the provided information.",
+   "no_answer"
+  ],
+  "E5-B|E5T2_019": [
+   "The maximum rated DC collector current, limited by Tvjmax for IKW40N120H3 when Tc = 100 °C, cannot be determined from the provided information.",
+   "no_answer"
+  ],
+  "E5-C|E5T2_019": [
+   "The maximum rated DC collector current, limited by Tvjmax for IKW40N120H3 when Tc = 100 °C, is not explicitly provided in the given evidence.",
+   "no_answer"
+  ],
+  "E5-D|E5T2_019": [
+   "The maximum rated DC collector current, limited by Tvjmax for IKW40N120H3 when Tc = 100 °C, cannot be determined from the provided information.",
+   "no_answer"
+  ],
+  "E5-A|E5T2_026": [
+   "NPN output",
+   "wrong"
+  ],
+  "E5-B|E5T2_026": [
+   "NPN output",
+   "wrong"
+  ],
+  "E5-C|E5T2_026": [
+   "E3Z-R66",
+   "correct"
+  ],
+  "E5-D|E5T2_026": [
+   "The NPN output model for the 'Retroreflective model (with M.S.R. function)' having a Connector type connection method is E3Z-R66.",
+   "correct"
+  ],
+  "E5-A|E5T2_027": [
+   "NPN output",
+   "wrong"
+  ],
+  "E5-B|E5T2_027": [
+   "NPN output",
+   "wrong"
+  ],
+  "E5-C|E5T2_027": [
+   "E3Z-B61",
+   "correct"
+  ],
+  "E5-D|E5T2_027": [
+   "E3Z-B61",
+   "correct"
+  ],
+  "E5-A|E5T2_028": [
+   "The Model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is not specified in the provided evidence.",
+   "no_answer"
+  ],
+  "E5-B|E5T2_028": [
+   "The Model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is not specified in the provided evidence.",
+   "no_answer"
+  ],
+  "E5-C|E5T2_028": [
+   "E3Z-M8-5M-L",
+   "wrong"
+  ],
+  "E5-D|E5T2_028": [
+   "The Model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is not explicitly provided in the given evidence.",
+   "no_answer"
+  ],
+  "E5-A|E5T2_029": [
+   "The Model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length is not specified in the provided evidence.",
+   "no_answer"
+  ],
+  "E5-B|E5T2_029": [
+   "The Model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length is not specified in the provided evidence.",
+   "no_answer"
+  ],
+  "E5-C|E5T2_029": [
+   "E3Z-M1J",
+   "wrong"
+  ],
+  "E5-D|E5T2_029": [
+   "The Model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length is not explicitly provided in the given evidence.",
+   "no_answer"
+  ],
+  "E5-A|E5T2_030": [
+   "The PNP output model for the Diffuse-reflective wide-beam sensor type is not specified.",
+   "no_answer"
+  ],
+  "E5-B|E5T2_030": [
+   "The PNP output model for the Diffuse-reflective wide-beam sensor type is not specified.",
+   "no_answer"
+  ],
+  "E5-C|E5T2_030": [
+   "PNP",
+   "partial"
+  ],
+  "E5-D|E5T2_030": [
+   "Insufficient information",
+   "no_answer"
+  ],
+  "E5-A|E5T2_033": [
+   "The Communications cycle for NX1P2-9B24DT is 2,000 μs to 8,000 μs.",
+   "partial"
+  ],
+  "E5-B|E5T2_033": [
+   "The Communications cycle for NX1P2-9B24DT is 2,000 μs to 8,000 μs with a jitter of 1 μs max.",
+   "partial"
+  ],
+  "E5-C|E5T2_033": [
+   "The Communications cycle for NX1P2-9B24DT is 4,000 μs to 8,000 μs.",
+   "partial"
+  ],
+  "E5-D|E5T2_033": [
+   "The Communications cycle for NX1P2-9B24DT is 2,000 μs to 8,000 μs.",
+   "partial"
+  ],
+  "E5-A|E5T2_034": [
+   "The terminals are isolated from the internal circuits of the CPU unit.",
+   "correct"
+  ],
+  "E5-B|E5T2_034": [
+   "The terminals are isolated from the internal circuits of the CPU unit.",
+   "correct"
+  ],
+  "E5-C|E5T2_034": [
+   "The terminals are isolated from the internal circuits of the CPU unit.",
+   "correct"
+  ],
+  "E5-D|E5T2_034": [
+   "The terminals are isolated from the internal circuits of the CPU unit.",
+   "correct"
+  ],
+  "E5-A|E5T2_036": [
+   "5.8 mA typical",
+   "correct"
+  ],
+  "E5-B|E5T2_036": [
+   "5.8 mA typical",
+   "correct"
+  ],
+  "E5-C|E5T2_036": [
+   "5.8 mA",
+   "partial"
+  ],
+  "E5-D|E5T2_036": [
+   "5.8 mA",
+   "partial"
+  ],
+  "E5-A|E5T2_037": [
+   "5.3 mA typical",
+   "correct"
+  ],
+  "E5-B|E5T2_037": [
+   "5.3 mA",
+   "partial"
+  ],
+  "E5-C|E5T2_037": [
+   "5.3 mA typical",
+   "correct"
+  ],
+  "E5-D|E5T2_037": [
+   "5.3 mA typical",
+   "correct"
+  ],
+  "E5-A|E5T2_040": [
+   "The PNP transistor output models such as NX1P2-1140DT1 in the NX1P series CPU units table have load short-circuit protection.",
+   "correct"
+  ],
+  "E5-B|E5T2_040": [
+   "The PNP transistor output models such as NX1P2-1140DT1 in the NX1P series CPU units table have load short-circuit protection.",
+   "correct"
+  ],
+  "E5-C|E5T2_040": [
+   "The PNP transistor output models such as NX1P2-1140DT1 in the NX1P series CPU units table have load short-circuit protection.",
+   "correct"
+  ],
+  "E5-D|E5T2_040": [
+   "The PNP transistor output models such as NX1P2-1140DT1 in the NX1P series CPU units table have load short-circuit protection.",
+   "correct"
+  ],
+  "E5-A|E5T2_041": [
+   "The ON/OFF delay for AC input in Digital I/O units is 10 ms/40 ms.",
+   "correct"
+  ],
+  "E5-B|E5T2_041": [
+   "The ON/OFF delay for AC input in Digital I/O units is 10 ms/40 ms.",
+   "correct"
+  ],
+  "E5-C|E5T2_041": [
+   "The ON/OFF delay for AC input in Digital I/O units is 10 ms/40 ms.",
+   "correct"
+  ],
+  "E5-D|E5T2_041": [
+   "The ON/OFF delay for AC input in Digital I/O units is 10 ms/40 ms.",
+   "correct"
+  ],
+  "E5-A|E5T2_042": [
+   "The ON/OFF delay for Relay output in Digital I/O units is 15 ms.",
+   "partial"
+  ],
+  "E5-B|E5T2_042": [
+   "The ON/OFF delay for Relay output in Digital I/O units is 15 ms.",
+   "partial"
+  ],
+  "E5-C|E5T2_042": [
+   "The ON/OFF delay for Relay output in Digital I/O units is 15 ms.",
+   "partial"
+  ],
+  "E5-D|E5T2_042": [
+   "The ON/OFF delay for Relay output in Digital I/O units is 15 ms.",
+   "partial"
+  ],
+  "E5-A|E5T2_045": [
+   "The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245 °C.",
+   "correct"
+  ],
+  "E5-B|E5T2_045": [
+   "The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245°C.",
+   "correct"
+  ],
+  "E5-C|E5T2_045": [
+   "The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245°C.",
+   "correct"
+  ],
+  "E5-D|E5T2_045": [
+   "The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245°C.",
+   "correct"
+  ],
+  "E5-A|E5T2_046": [
+   "The junction-to-ambient thermal resistance for the LM2596 under KTW (TO-263) 5 PINS with See(5) is 50 °C/W.",
+   "correct"
+  ],
+  "E5-B|E5T2_046": [
+   "The junction-to-ambient thermal resistance for the LM2596 under KTW (TO-263) 5 PINS with See(5) is 50 °C/W.",
+   "correct"
+  ],
+  "E5-C|E5T2_046": [
+   "50 °C/W",
+   "correct"
+  ],
+  "E5-D|E5T2_046": [
+   "The junction-to-ambient thermal resistance for the LM2596 under KTW (TO-263) 5 PINS with See(5) is 50 °C/W.",
+   "correct"
+  ],
+  "E5-A|E5T2_047": [
+   "SR502",
+   "wrong"
+  ],
+  "E5-B|E5T2_047": [
+   "SR502",
+   "wrong"
+  ],
+  "E5-C|E5T2_047": [
+   "SK35",
+   "wrong"
+  ],
+  "E5-D|E5T2_047": [
+   "The recommended SURFACE-MOUNT SCHOTTKY diode under the 4-A TO 6-A DIODES category for 50 V or more is SR502.",
+   "wrong"
+  ],
+  "E5-A|E5T2_048": [
+   "Not production tested",
+   "correct"
+  ],
+  "E5-B|E5T2_048": [
+   "Not production tested",
+   "correct"
+  ],
+  "E5-C|E5T2_048": [
+   "(1) Not production tested",
+   "correct"
+  ],
+  "E5-D|E5T2_048": [
+   "Not production tested",
+   "correct"
+  ],
+  "E5-A|E5T2_049": [
+   "The Average Positioning accuracy for the robot IRB 1100-4/0.475 is 0.08 mm.",
+   "correct"
+  ],
+  "E5-B|E5T2_049": [
+   "0.08",
+   "correct"
+  ],
+  "E5-C|E5T2_049": [
+   "0.08",
+   "correct"
+  ],
+  "E5-D|E5T2_049": [
+   "0.08",
+   "correct"
+  ],
+  "E5-A|E5T2_050": [
+   "The Max Positioning accuracy for the robot IRB 1100-4/0.58 is 0.25 mm.",
+   "correct"
+  ],
+  "E5-B|E5T2_050": [
+   "The Max Positioning accuracy (mm) for the robot IRB 1100-4/0.58 is 0.25.",
+   "correct"
+  ],
+  "E5-C|E5T2_050": [
+   "0.25",
+   "correct"
+  ],
+  "E5-D|E5T2_050": [
+   "The Max Positioning accuracy for the robot IRB 1100-4/0.58 is 0.25 mm.",
+   "correct"
+  ],
+  "E5-A|E5T2_051": [
+   "The Endurance load (in operation) for Force xy when the manipulator is Wall mounted is ±1210 N.",
+   "correct"
+  ],
+  "E5-B|E5T2_051": [
+   "±1210 N",
+   "correct"
+  ],
+  "E5-C|E5T2_051": [
+   "±1210 N",
+   "correct"
+  ],
+  "E5-D|E5T2_051": [
+   "±1210 N",
+   "correct"
+  ],
+  "E5-A|E5T2_052": [
+   "-550 ±980 N",
+   "correct"
+  ],
+  "E5-B|E5T2_052": [
+   "-550 ±980 N",
+   "correct"
+  ],
+  "E5-C|E5T2_052": [
+   "-550 ±980 N",
+   "correct"
+  ],
+  "E5-D|E5T2_052": [
+   "-550 ±980 N",
+   "correct"
+  ],
+  "E5-A|E5T2_053": [
+   "±700 Nm",
+   "wrong"
+  ],
+  "E5-B|E5T2_053": [
+   "±1650 Nm",
+   "correct"
+  ],
+  "E5-C|E5T2_053": [
+   "±1650 \text{ Nm}",
+   "correct"
+  ],
+  "E5-D|E5T2_053": [
+   "±1650 \text{ Nm}",
+   "correct"
+  ],
+  "E5-A|E5T2_056": [
+   "1102",
+   "correct"
+  ],
+  "E5-B|E5T2_056": [
+   "1102",
+   "correct"
+  ],
+  "E5-C|E5T2_056": [
+   "110",
+   "wrong"
+  ],
+  "E5-D|E5T2_056": [
+   "1102",
+   "correct"
+  ],
+  "E5-A|E5T2_057": [
+   "-200",
+   "correct"
+  ],
+  "E5-B|E5T2_057": [
+   "-100°",
+   "wrong"
+  ],
+  "E5-C|E5T2_057": [
+   "-200°",
+   "correct"
+  ],
+  "E5-D|E5T2_057": [
+   "-200°",
+   "correct"
+  ],
+  "E5-A|E5T2_058": [
+   "-85°",
+   "wrong"
+  ],
+  "E5-B|E5T2_058": [
+   "+90°",
+   "correct"
+  ],
+  "E5-C|E5T2_058": [
+   "+90°",
+   "correct"
+  ],
+  "E5-D|E5T2_058": [
+   "+90°",
+   "correct"
+  ],
+  "E5-A|E5T2_059": [
+   "901",
+   "correct"
+  ],
+  "E5-B|E5T2_059": [
+   "901",
+   "correct"
+  ],
+  "E5-C|E5T2_059": [
+   "901",
+   "correct"
+  ],
+  "E5-D|E5T2_059": [
+   "901",
+   "correct"
+  ],
+  "E5-A|E5T2_060": [
+   "-85°",
+   "correct"
+  ],
+  "E5-B|E5T2_060": [
+   "-85°",
+   "correct"
+  ],
+  "E5-C|E5T2_060": [
+   "-85°",
+   "correct"
+  ],
+  "E5-D|E5T2_060": [
+   "-85°",
+   "correct"
+  ],
+  "E5-A|E5T2_061": [
+   "70.4",
+   "correct"
+  ],
+  "E5-B|E5T2_061": [
+   "70.4",
+   "correct"
+  ],
+  "E5-C|E5T2_061": [
+   "70.4",
+   "correct"
+  ],
+  "E5-D|E5T2_061": [
+   "70.4",
+   "correct"
+  ],
+  "E5-A|E5T2_062": [
+   "70.4",
+   "wrong"
+  ],
+  "E5-B|E5T2_062": [
+   "74.3",
+   "correct"
+  ],
+  "E5-C|E5T2_062": [
+   "70.4",
+   "wrong"
+  ],
+  "E5-D|E5T2_062": [
+   "70.4",
+   "wrong"
+  ],
+  "E5-A|E5T2_063": [
+   "2098969",
+   "correct"
+  ],
+  "E5-B|E5T2_063": [
+   "DSBC-50-20-PPVA-N3",
+   "wrong"
+  ],
+  "E5-C|E5T2_063": [
+   "2098969",
+   "correct"
+  ],
+  "E5-D|E5T2_063": [
+   "2098969",
+   "correct"
+  ],
+  "E5-A|E5T2_064": [
+   "2125490",
+   "correct"
+  ],
+  "E5-B|E5T2_064": [
+   "DSBC-63-20-PPVA-N3",
+   "wrong"
+  ],
+  "E5-C|E5T2_064": [
+   "2125490",
+   "correct"
+  ],
+  "E5-D|E5T2_064": [
+   "2125490",
+   "correct"
+  ],
+  "E5-A|E5T2_065": [
+   "DSBC-50-20-PPSA-N3",
+   "correct"
+  ],
+  "E5-B|E5T2_065": [
+   "DSBC-50-20-PPSA-N3",
+   "correct"
+  ],
+  "E5-C|E5T2_065": [
+   "DSBC-50-20-PPSA-N3",
+   "correct"
+  ],
+  "E5-D|E5T2_065": [
+   "DSBC-50-20-PPSA-N3",
+   "correct"
+  ],
+  "E5-A|E5T2_066": [
+   "138580",
+   "wrong"
+  ],
+  "E5-B|E5T2_066": [
+   "DSBC-63-50-PPVA-N3",
+   "wrong"
+  ],
+  "E5-C|E5T2_066": [
+   "138580",
+   "wrong"
+  ],
+  "E5-D|E5T2_066": [
+   "138580",
+   "wrong"
+  ],
+  "E5-A|E5T2_067": [
+   "365635",
+   "wrong"
+  ],
+  "E5-B|E5T2_067": [
+   "3656335",
+   "wrong"
+  ],
+  "E5-C|E5T2_067": [
+   "3656335",
+   "wrong"
+  ],
+  "E5-D|E5T2_067": [
+   "3656335",
+   "wrong"
+  ],
+  "E5-A|E5T2_068": [
+   "45",
+   "wrong"
+  ],
+  "E5-B|E5T2_068": [
+   "6.5",
+   "wrong"
+  ],
+  "E5-C|E5T2_068": [
+   "24",
+   "wrong"
+  ],
+  "E5-D|E5T2_068": [
+   "142",
+   "wrong"
+  ],
+  "E5-A|E5T2_069": [
+   "50",
+   "wrong"
+  ],
+  "E5-B|E5T2_069": [
+   "32",
+   "wrong"
+  ],
+  "E5-C|E5T2_069": [
+   "62.6",
+   "wrong"
+  ],
+  "E5-D|E5T2_069": [
+   "62.6",
+   "wrong"
+  ],
+  "E5-A|E5T2_070": [
+   "The XC dimension for piston diameter 32 under the DSBC-...-C column is not provided.",
+   "no_answer"
+  ],
+  "E5-B|E5T2_070": [
+   "The XC dimension for piston diameter 32 under the DSBC-...-C column is not provided.",
+   "no_answer"
+  ],
+  "E5-C|E5T2_070": [
+   "The XC dimension for piston diameter 32 under the DSBC-...-C column is not provided in the given evidence.",
+   "no_answer"
+  ],
+  "E5-D|E5T2_070": [
+   "Insufficient information",
+   "no_answer"
+  ],
+  "E5-A|E5T2_071": [
+   "The XC dimension for piston diameter 32 under the DSBC-... column is not provided.",
+   "no_answer"
+  ],
+  "E5-B|E5T2_071": [
+   "The XC dimension for piston diameter 32 under the DSBC-... column is not provided.",
+   "no_answer"
+  ],
+  "E5-C|E5T2_071": [
+   "The XC dimension for piston diameter 32 under the DSBC-... column is not provided.",
+   "no_answer"
+  ],
+  "E5-D|E5T2_071": [
+   "Insufficient information",
+   "no_answer"
+  ],
+  "E5-A|E5T2_072": [
+   "38",
+   "correct"
+  ],
+  "E5-B|E5T2_072": [
+   "The D1 max. dimension for a cylinder with a piston diameter of 32 and a stroke range of 10 to 50 mm is 40 mm.",
+   "wrong"
+  ],
+  "E5-C|E5T2_072": [
+   "38",
+   "correct"
+  ],
+  "E5-D|E5T2_072": [
+   "38",
+   "correct"
+  ],
+  "E5-A|E5T2_082": [
+   "Not supported",
+   "correct"
+  ],
+  "E5-B|E5T2_082": [
+   "Not supported",
+   "correct"
+  ],
+  "E5-C|E5T2_082": [
+   "Not supported.",
+   "correct"
+  ],
+  "E5-D|E5T2_082": [
+   "Not supported.",
+   "correct"
+  ],
+  "E5-A|E5T2_085": [
+   "RL-1283-22-4",
+   "wrong"
+  ],
+  "E5-B|E5T2_085": [
+   "RL-1283-22-4",
+   "wrong"
+  ],
+  "E5-C|E5T2_085": [
+   "RL-1283-22-4",
+   "wrong"
+  ],
+  "E5-D|E5T2_085": [
+   "RL-1283-22-4",
+   "wrong"
+  ],
+  "E5-A|E5T2_086": [
+   "RL-1283-15-4",
+   "wrong"
+  ],
+  "E5-B|E5T2_086": [
+   "67148400",
+   "wrong"
+  ],
+  "E5-C|E5T2_086": [
+   "67148400",
+   "wrong"
+  ],
+  "E5-D|E5T2_086": [
+   "The part number for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT is 67148790.",
+   "correct"
+  ],
+  "E5-A|E5T2_088": [
+   "No",
+   "wrong"
+  ],
+  "E5-B|E5T2_088": [
+   "No",
+   "wrong"
+  ],
+  "E5-C|E5T2_088": [
+   "No",
+   "wrong"
+  ],
+  "E5-D|E5T2_088": [
+   "No",
+   "wrong"
+  ],
+  "E5-A|E5T2_089": [
+   "The Part No. for Clevis foot LBG-32 is 31761.",
+   "partial"
+  ],
+  "E5-B|E5T2_089": [
+   "The Part No. for Clevis foot LBG-32 is 31761.",
+   "partial"
+  ],
+  "E5-C|E5T2_089": [
+   "The Part No. for Clevis foot LBG-32 is 31761.",
+   "partial"
+  ],
+  "E5-D|E5T2_089": [
+   "The Part No. for Clevis foot LBG-32 is 31761.",
+   "partial"
+  ],
+  "E5-A|E5T2_090": [
+   "-10 ... +80 °C",
+   "partial"
+  ],
+  "E5-B|E5T2_090": [
+   "The ambient temperature for the protective bellows kit DADB-V6 is -10°C to +80°C.",
+   "partial"
+  ],
+  "E5-C|E5T2_090": [
+   "The ambient temperature for the protective bellows kit DADB-V6 is -10 ... +80 °C.",
+   "partial"
+  ],
+  "E5-D|E5T2_090": [
+   "The ambient temperature for the protective bellows kit DADB-V6 is -10 ... +80 °C.",
+   "partial"
+  ],
+  "E5-A|E5T2_091": [
+   "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is 'Insertable in slot from above', and the restriction is that it can only be used in combination with DSBC-...-D3.",
+   "wrong"
+  ],
+  "E5-B|E5T2_091": [
+   "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is 'Insertable in slot from above', and the restriction that applies to it is 'Can only be used in combination with DSBC-...-D3.'",
+   "wrong"
+  ],
+  "E5-C|E5T2_091": [
+   "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is 'Insertable in slot from above'.",
+   "wrong"
+  ],
+  "E5-D|E5T2_091": [
+   "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is 'Insertable in slot from above'.",
+   "wrong"
+  ],
+  "E5-A|E5T2_092": [
+   "The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 4m.",
+   "partial"
+  ],
+  "E5-B|E5T2_092": [
+   "The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 10m.",
+   "wrong"
+  ],
+  "E5-C|E5T2_092": [
+   "The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 4m [100mm].",
+   "partial"
+  ],
+  "E5-D|E5T2_092": [
+   "The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 4m [100mm].",
+   "partial"
+  ],
+  "E5-A|E5T2_093": [
+   "The sensing distance for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) E3Z-B62 / E3Z-B82 is 500mm [80mm].",
+   "wrong"
+  ],
+  "E5-B|E5T2_093": [
+   "The sensing distance for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) E3Z-B62 / E3Z-B82 is 2 meters.",
+   "partial"
+  ],
+  "E5-C|E5T2_093": [
+   "The sensing distance for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) E3Z-B62 / E3Z-B82 is 500mm [80mm].",
+   "wrong"
+  ],
+  "E5-D|E5T2_093": [
+   "The sensing distance for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) E3Z-B62 / E3Z-B82 is 500mm [80mm].",
+   "wrong"
+  ],
+  "E5-A|E5T2_094": [
+   "The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 4 m (100 mm).",
+   "wrong"
+  ],
+  "E5-B|E5T2_094": [
+   "The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 4 meters (100 mm).",
+   "wrong"
+  ],
+  "E5-C|E5T2_094": [
+   "The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 4 meters (100 mm).",
+   "wrong"
+  ],
+  "E5-D|E5T2_094": [
+   "The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 4 m (100 mm).",
+   "wrong"
+  ],
+  "E5-A|E5T2_095": [
+   "The I/O power supply to NX units for the NX1P2-40DT CPU Unit is 10 W max.",
+   "wrong"
+  ],
+  "E5-B|E5T2_095": [
+   "The I/O power supply to NX units for the NX1P2-40DT CPU Unit is 24 VDC (20.4 to 28.8 VDC), and the required additional I/O power supply unit when using the I/O power supply from NX bus is a unit with a maximum current capacity of 4 A.",
+   "partial"
+  ],
+  "E5-C|E5T2_095": [
+   "The I/O power supply to NX units for the NX1P2-[] CPU Unit is not provided, but it is required that an additional I/O power supply unit is needed when using the I/O power supply from NX bus.",
+   "correct"
+  ],
+  "E5-D|E5T2_095": [
+   "The I/O power supply to NX units for the NX1P2-40DT CPU Unit is 10 W max., and for the NX1P2-24DT it is also 10 W max.",
+   "wrong"
+  ],
+  "E5-A|E5T2_096": [
+   "The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 2.5 μs max.",
+   "partial"
+  ],
+  "E5-B|E5T2_096": [
+   "The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 2.5 μs max.",
+   "partial"
+  ],
+  "E5-C|E5T2_096": [
+   "The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 2.5 μs max.",
+   "partial"
+  ],
+  "E5-D|E5T2_096": [
+   "The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 2.5 μs max.",
+   "partial"
+  ],
+  "E5-A|E5T2_097": [
+   "The output points specification for the NX1P2-1140DT1 model is 16 points.",
+   "partial"
+  ],
+  "E5-B|E5T2_097": [
+   "The output points specification for the NX1P2-1140DT1 model is 16 points.",
+   "partial"
+  ],
+  "E5-C|E5T2_097": [
+   "The output points specification for the NX1P2-1140DT1 model is 16 points.",
+   "partial"
+  ],
+  "E5-D|E5T2_097": [
+   "The output points specification for the NX1P2-1140DT1 model is 16 points.",
+   "partial"
+  ],
+  "E5-A|E5T2_098": [
+   "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 µs.",
+   "partial"
+  ],
+  "E5-B|E5T2_098": [
+   "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 µs.",
+   "partial"
+  ],
+  "E5-C|E5T2_098": [
+   "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 Ås.",
+   "partial"
+  ],
+  "E5-D|E5T2_098": [
+   "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 Ås.",
+   "partial"
+  ],
+  "E5-A|E5T2_099": [
+   "The SD/SS pin input voltage for the LM2596 is 6 V.",
+   "partial"
+  ],
+  "E5-B|E5T2_099": [
+   "The SD/SS pin input voltage for the LM2596 is 6 V.",
+   "partial"
+  ],
+  "E5-C|E5T2_099": [
+   "The SD/SS pin input voltage for the LM2596 is 6 V.",
+   "partial"
+  ],
+  "E5-D|E5T2_099": [
+   "The SD/SS pin input voltage for the LM2596 is 6 V.",
+   "partial"
+  ],
+  "E5-A|E5T2_100": [
+   "The typical oscillator frequency of the LM2596 at TJ = 25°C is 127 kHz.",
+   "wrong"
+  ],
+  "E5-B|E5T2_100": [
+   "The typical oscillator frequency of the LM2596 at TJ = 25°C is 127 kHz.",
+   "wrong"
+  ],
+  "E5-C|E5T2_100": [
+   "The typical oscillator frequency of the LM2596 at TJ = 25°C is 150 kHz.",
+   "partial"
+  ],
+  "E5-D|E5T2_100": [
+   "The typical oscillator frequency of the LM2596 at TJ = 25°C is 150 kHz.",
+   "partial"
+  ],
+  "E5-A|E5T2_101": [
+   "The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA.",
+   "partial"
+  ],
+  "E5-B|E5T2_101": [
+   "The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA.",
+   "partial"
+  ],
+  "E5-C|E5T2_101": [
+   "The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA.",
+   "partial"
+  ],
+  "E5-D|E5T2_101": [
+   "The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA.",
+   "partial"
+  ],
+  "E5-A|E5T2_102": [
+   "The thermal shutdown hiccup time for the TPS54302 is not specified.",
+   "no_answer"
+  ],
+  "E5-B|E5T2_102": [
+   "The thermal shutdown hiccup time for the TPS54302 is not specified.",
+   "no_answer"
+  ],
+  "E5-C|E5T2_102": [
+   "The thermal shutdown hiccup time for the TPS54302 is not specified.",
+   "no_answer"
+  ],
+  "E5-D|E5T2_102": [
+   "The thermal shutdown hiccup time for the TPS54302 is not specified in the provided datasheets.",
+   "no_answer"
+  ],
+  "E5-A|E5T2_103": [
+   "The minimum on time (tMIN_ON) for the TPS54302 is not specified.",
+   "wrong"
+  ],
+  "E5-B|E5T2_103": [
+   "The minimum on time (tMIN_ON) for the TPS54302 is not specified.",
+   "wrong"
+  ],
+  "E5-C|E5T2_103": [
+   "The minimum on time (tMIN_ON) for the TPS54302 is not explicitly stated in the provided evidence.",
+   "no_answer"
+  ],
+  "E5-D|E5T2_103": [
+   "The minimum on time (tMIN_ON) for the TPS54302 is not specified in the provided information.",
+   "no_answer"
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "file": "UR5e_User_Manual.pdf",
+    "url": "https://www.universal-robots.com/manuals/EN/PDF/SW5_25_1/user-manual-UR5e-PDF_online/710-965-00_UR5e_User_Manual_en_Global.pdf",
+    "pages": 241,
+    "sha256": "2e6a3e17e59fd8435069421f52251429ee88c50440cf7e696e6846b6b72dbd3d",
+    "downloaded": "2026-11-28"
+  },
+  {
+    "file": "Kinova_Gen3_User_Guide_R07.pdf",
+    "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf",
+    "pages": 225,
+    "sha256": "353b0bc80a8c1868aac75b16ee11d8fe0e2331ef8ca87cdf63f8fd0defb00319",
+    "downloaded": "2026-11-28"
+  },
+  {
+    "file": "Motoman_178958-1CD.pdf",
+    "url": "https://www.motoman.com/getmedia/D4E7B207-D5AF-43DC-B2D8-3F72E0F0DD23/178958-1CD",
+    "pages": 108,
+    "sha256": "37af4ec4b4de6ee0bcf36e5debab133d2b3ee5f4c98aa4a61799bfada54794b9",
+    "downloaded": "2026-11-28"
+  },
+  {
+    "file": "Motoman_180704-1CD.pdf",
+    "url": "https://www.motoman.com/getmedia/36690F87-7E83-4B05-8381-060709A1DEAA/180704-1CD",
+    "pages": 108,
+    "sha256": "bb6993a0a8064b2594159e7142b9dafdd398978b92b5212599422816f0d83f44",
+    "downloaded": "2026-11-28"
+  },
+  {
+    "file": "Motoman_191351-1CD.pdf",
+    "url": "https://motoman.com/getmedia/d6f85dcb-93fc-4c40-b17a-dc0cd8c92efc/191351-1CD",
+    "pages": 94,
+    "sha256": "45c59da491c663b9919b282d48b8e0385c9fc49474a82cdb4357e611495c6e7e",
+    "downloaded": "2026-11-28"
+  },
+  {
+    "file": "ABB_IRB120_Product_Manual_3HAC035728.pdf",
+    "url": "https://library.e.abb.com/public/35c8d30aebad4d13b945a1943e354ac5/3HAC035728%20PM%20IRB%20120-en.pdf",
+    "pages": 262,
+    "sha256": "4ccd98dc0050018f32f290b976f7fd3a93400cbddbfe0f6e9a06bbab240520fa",
+    "downloaded": "2026-11-28"
+  }
+]

@@ -1,0 +1,1858 @@
+{
+  "E7_001": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 17,
+    "note": "The candidate answer correctly identifies the VM Series, VS068/087 with additional axis, and MC8 (with total motor capacity of 2,000 W or greater) as the cases that require using the original RC8 Controller Protective Box instead of the Lig"
+  },
+  "E7_002": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly matches the reference answer in terms of temperature and humidity limits for both operating conditions and storage/transport conditions."
+  },
+  "E7_003": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer incorrectly states the maximum speed in meters per second instead of degrees per second."
+  },
+  "E7_004": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 0,
+    "note": "The candidate's answer correctly states that the torque value should be reduced by approximately 1/3 if the threads are lubricated, which aligns with the reference answer."
+  },
+  "E7_005": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer correctly identifies the cause as 'air entering the refrigeration cycle' and provides the appropriate corrective action of discharging the air from the refrigeration cycle."
+  },
+  "E7_006": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 2,
+    "cited_claims_total": 2,
+    "note": "The candidate answer incorrectly attributes the cause of high discharge pressure and rapid pressure drop to 'air entering the cooling cycle' instead of 'air entering the refrigeration cycle'. Additionally, it cites two references that are n"
+  },
+  "E7_007": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate's answer accurately matches the reference answer, providing the correct information about the compatible robots and controllers for Dual-arm Control, and correctly states that one controller can control two robot arms."
+  },
+  "E7_008": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 0,
+    "note": "The candidate answer incorrectly states the maximum load capacity as 650 kg instead of 6 kg."
+  },
+  "E7_009": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies 'I' as Iridium, 'U' as 10mm thread size, and 'XU' as 12mm thread size."
+  },
+  "E7_010": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies where to fix the thermosensitive tube and mentions consulting the manufacturer's service information for thermal insulation requirements."
+  },
+  "E7_011": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer correctly identifies the function of multilayer shim as reducing NVH and correctly defines NVH as Noise, Vibration, and Harshness."
+  },
+  "E7_012": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer correctly identifies the exception for sewing thread and accurately states that it does not apply to standards outside Japan."
+  },
+  "E7_013": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer correctly states that snap rings with a beveled edge should be installed with the beveled edge facing away from the compressor and that the snap ring must be fully seated and retain the stator and rotor securely."
+  },
+  "E7_014": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_015": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 2,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer only lists 'Camera Built-in Set' which is a component of the set, but omits the specific components listed in the reference answer."
+  },
+  "E7_016": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_017": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer correctly identifies the replacement part as 'rơ-le mới Toyota P/N 90987-02028' based on the reference answer and source evidence."
+  },
+  "E7_018": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the use of silicone oil on the insulator of the Iridium Racing spark plug to prevent starting problems caused by carbon deposits and bridged plugs. The answer aligns with the reference answer and th"
+  },
+  "E7_019": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate answer correctly identifies RC8A as a controller compatible with Dual-arm Control in the context of the Dual-arm Control system."
+  },
+  "E7_020": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 0,
+    "note": "The candidate answer correctly identifies that the motion range for J1 of the FANUC SR-6iA SCARA Robot is not explicitly provided in the given evidence. However, it omits the specific value ±148 which is part of the reference answer."
+  },
+  "E7_021": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 4,
+    "note": "The candidate answer correctly identifies the differences in reach and maximum payload between LPH-040A1 and VS-050S2. It also accurately states that the cycle times are not provided to compare them."
+  },
+  "E7_022": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the points needed for WINCAPS Plus to generate paths avoiding obstacles and having the shortest cycle time, which are the start and end points of the robot's motion. The citations provided are also "
+  },
+  "E7_023": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer matches the reference answer in terms of the PLC controlling the robot through Function Block (FB), supporting 130 types of robot commands, and not requiring programming on the robot side."
+  },
+  "E7_024": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer correctly describes the material composition and hardware inclusion of the DENSO First Time Fit brake pad kits as per the reference answer. The answer also includes additional information about the OE-level manufactur"
+  },
+  "E7_025": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 8,
+    "note": "The candidate answer incorrectly states that the RC8 Controller Protective Box Light is not suitable for the VM Series, VS068/087 with additional axes, and MC8 with total motor capacity of 2,000 W or greater. These are the exact cases where"
+  },
+  "E7_026": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the compatible robots and controllers as per the reference answer. It also correctly mentions that it is not suitable for Communication Interface Flange-A, UL specifications, and Cleanroom type."
+  },
+  "E7_027": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the cleanliness and protection levels for the wrist and body of the VS-050S2 robot, which are ISO Class 5 and IP67/IP65 respectively."
+  },
+  "E7_028": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly states that selecting 'electric gripper connection flange specification-A' changes the angle limit of J5 in VS-050S2 to +110, -102 degrees compared to the standard, which is ±115 degrees as per the reference a"
+  },
+  "E7_029": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer correctly identifies the exception for sewing thread and accurately states that it does not apply to standards outside Japan."
+  },
+  "E7_030": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly matches the reference answer in terms of the assumptions made about the robot's path during automatic operation and the additional requirement for a dedicated IPC when using RC8."
+  },
+  "E7_031": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer is partially correct as it mentions the cycle time, load, distance, and height correctly. However, the load mentioned is incorrect according to the reference answer."
+  },
+  "E7_032": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 8,
+    "note": "The candidate's answer matches the reference answer exactly."
+  },
+  "E7_033": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer correctly identifies NVH as Noise, Vibration, and Harshness and cites the correct source."
+  },
+  "E7_034": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 5,
+    "note": "The candidate's answer correctly identifies the PLC's ability to control the robot via Function Block (FB), supports 130 types of robot commands, and does not require programming on the robot side."
+  },
+  "E7_035": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 4,
+    "note": ""
+  },
+  "E7_036": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the conditions under which the original RC8 Controller Protective Box should be used instead of the Light version."
+  },
+  "E7_037": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies that the compressor has been confirmed to be working well and the front expansion valve has been replaced recently."
+  },
+  "E7_038": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the purpose of silicone oil on the insulator of the Iridium Racing spark plug as preventing starting problems due to carbon deposits and bridged plugs before the race. The answer aligns with the ref"
+  },
+  "E7_039": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer matches the reference answer exactly, providing the total arm length and maximum payload correctly."
+  },
+  "E7_040": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 2,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer mentions the models but omits the specific years mentioned in the reference answer."
+  },
+  "E7_041": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly states the maximum load capacity as 6 kg, which matches the reference answer."
+  },
+  "E7_042": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer incorrectly states the speed in meters per second instead of degrees per second, which is the correct unit for angular velocity."
+  },
+  "E7_043": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer correctly identifies that the compressor has been confirmed to be okay and the front expansion valve was replaced recently, which aligns with the reference answer."
+  },
+  "E7_044": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate answer correctly identifies RC8A as a compatible controller in both Protective Box Light and Dual-arm Control. It also correctly states that the robot series compatible with Dual-arm Control are HSR Series and HS-A1 Series."
+  },
+  "E7_045": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate's answer correctly identifies the component that causes the symptoms mentioned in the question."
+  },
+  "E7_046": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 0,
+    "note": "The candidate answer 'not available' does not match the reference answer '●'."
+  },
+  "E7_047": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer correctly identifies the weight of the RC8 Controller Protective Box Light as approximately 17.5 kg and specifies that it does not include the robot controller."
+  },
+  "E7_048": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly matches the reference answer for both thread diameter and plug height."
+  },
+  "E7_049": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer matches the reference answer in terms of the direction of the beveled edge when installing the snap ring into the compressor and ensuring that the stator and rotor are securely retained."
+  },
+  "E7_050": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_051": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer is incorrect as it states '210 mm' instead of the correct reach which is '650 mm'."
+  },
+  "E7_052": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 0,
+    "note": "The candidate answer contradicts the reference answer by providing a different motion range for J1."
+  },
+  "E7_053": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "missing_info_items": 3,
+    "unsupported_citations": 0,
+    "cited_claims_total": 0,
+    "note": "The candidate answer does not provide any specific information about the cycle time of 0.45 seconds for LPH measured with a load, distance between two points, and height."
+  },
+  "E7_054": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly states that the snap ring with a beveled edge should be installed with the beveled edge facing away from the compressor, which aligns with the reference answer."
+  },
+  "E7_055": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer contradicts the reference answer. The reference states that both VS068 and VS087 reduce their maximum payload from 7 kg to 6 kg when fitted with a jacket, while the candidate answer claims that the maximum payload does "
+  },
+  "E7_056": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the points needed to be specified by the user to make WINCAPS Plus generate paths that avoid obstacles and have the shortest cycle time."
+  },
+  "E7_057": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the interfaces and connections supported by Realvirtual.io Professional for simulating devices as mentioned in the reference answer."
+  },
+  "E7_058": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 2,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer does not address the question about whether COBOTTA needs an external air compressor. Instead, it lists various products related to COBOTTA, which are not relevant to the question."
+  },
+  "E7_059": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate's answer matches the reference answer exactly, including the payload weight, distance between two points, and height."
+  },
+  "E7_060": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 2,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate answer correctly states that the pads are 100% ceramic and tested to perform within OE-level tolerances, but it omits the information about being copper-free and whether the kit includes hardware."
+  },
+  "E7_061": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer correctly identifies the component that is disconnected as 'Relay Clutch Magnétique', which matches the reference answer. The citation provided is also correct."
+  },
+  "E7_062": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the reach, maximum payload, and cycle time for model VS-050S2 as stated in the reference answer."
+  },
+  "E7_063": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies that the compressor and the front expansion valve were checked and found to be operating normally before determining the cause behind the poor cooling performance."
+  },
+  "E7_064": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the location for securing the thermosensitive tube behind the expansion valve and mentions consulting the manufacturer's service information for thermal insulation requirements."
+  },
+  "E7_065": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 0,
+    "note": "The candidate answer contradicts the reference answer by stating that the mechanical weight is not explicitly provided when it actually is."
+  },
+  "E7_066": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer incorrectly states the motion range as 30 ±148 instead of just ±148."
+  },
+  "E7_067": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 10,
+    "note": ""
+  },
+  "E7_068": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 4,
+    "note": "The candidate answer correctly matches the reference answer for both IU01* and IXU01*, providing the correct thread diameter and plug height for each model."
+  },
+  "E7_069": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer correctly identifies the solution as 'retighten bolts' based on the reference answer. The citation provided is also relevant to the context."
+  },
+  "E7_070": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies where to fix the thermosensitive tube and suggests consulting the manufacturer's service information for proper insulation requirements."
+  },
+  "E7_071": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly in terms of the Cleanroom classification, velocity, and payload."
+  },
+  "E7_072": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer matches the reference answer in terms of allowed tools and prohibited actions. The source evidence excerpt supports the claims made in the candidate's answer."
+  },
+  "E7_073": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer provides the wrong precision value for the force sensing tool flange for the x-y-z torque on the UR10e. The reference answer specifies ± 0.2 Nm, while the candidate answer incorrectly states ±5.0 N."
+  },
+  "E7_074": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_075": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer incorrectly states that 'Based on ISO9283' represents standard features in the FANUC M-10iD/10L Datasheet. The reference answer is simply the symbol '●', which does not correspond to ISO9283."
+  },
+  "E7_076": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies RC8A as the compatible controller in Dual-arm Control and lists the compatible robots as HSR Series and HS-A1 Series."
+  },
+  "E7_077": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly matches the reference answer in terms of temperature and humidity limits during operation and storage/transport."
+  },
+  "E7_078": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_079": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer matches the reference answer exactly, including the maximum speed of the Elbow axis movement on the Universal Robots UR16e as ±180°/s."
+  },
+  "E7_080": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer accurately matches the reference answer, mentioning that the silicone oil coating on the insulator of the Iridium Racing spark plug is used to prevent starting problems caused by carbon deposits and bridged plugs before"
+  },
+  "E7_081": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly, including the required information and citation."
+  },
+  "E7_082": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly states that the weight of the RC8 Controller Protective Box Light is about 17.5 kg and does not include the controller."
+  },
+  "E7_083": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer matches the reference answer exactly, including the order and spelling of the five basic image search functions listed."
+  },
+  "E7_084": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the points needed for WINCAPS Plus to generate paths avoiding obstacles and having the shortest cycle time, which are the start and end points of the robot's motion. The citations provided are also "
+  },
+  "E7_085": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 4,
+    "note": ""
+  },
+  "E7_086": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate answer correctly identifies the compatible robots and controllers as well as the excluded configurations from the reference answer."
+  },
+  "E7_087": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the years for which the extension applies to both Toyota Matrix and Toyota Sienna, and cites the source correctly."
+  },
+  "E7_088": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer is incorrect as it states '210 mm' instead of the correct reach which is '650 mm'."
+  },
+  "E7_089": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the change in the J5 angle limit when selecting electric gripper connection flange specification-A, but it omits the specific range of +110° to −102° as stated in the reference answer."
+  },
+  "E7_090": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies that the front expansion valve was checked and replaced if necessary before determining the cause behind the poor cooling performance."
+  },
+  "E7_091": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer matches the reference answer exactly, including the details about the command-slave function, the number of supported robot commands, and the fact that no programming is required on the robot side."
+  },
+  "E7_092": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies two causes and their corresponding remedies as stated in the reference answer."
+  },
+  "E7_093": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate's answer correctly identifies the compatible robots (VS068 and VS087) and the types of configurations that are excluded (Communication Interface Flange-A, UL specifications, and Cleanroom type). The citations provided are all "
+  },
+  "E7_094": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the points needed to be specified by the user to achieve the desired functionality of WINCAPS Plus, which aligns with the reference answer."
+  },
+  "E7_095": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the two points to check continuity between (1 and 2) and correctly interprets the meaning of an open circuit as indicating a faulty device that needs replacement."
+  },
+  "E7_096": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the exception to the scope of compliance for food-contact materials as 'sewing thread' and correctly states that the standard does not apply to standards in effect in countries outside Japan."
+  },
+  "E7_097": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer provides the correct motion range for J1 (º) of the FANUC SR-6iA SCARA Robot, which is ±148 as per the reference answer. However, it slightly exceeds this value by ±150."
+  },
+  "E7_098": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 4,
+    "note": "The candidate's answer correctly matches the reference answer for both 14 inch and 26 inch measurements in millimeters."
+  },
+  "E7_099": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer correctly matches the reference answer for both 14 inch and 26 inch measurements in millimeters."
+  },
+  "E7_100": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 1,
+    "cited_claims_total": 1,
+    "note": "The candidate answer provides a value of ±5.0 N which does not match the reference answer of ±0.2 Nm. The reference answer specifies the precision in Newton-meters (Nm), while the candidate answer uses Newtons (N)."
+  },
+  "E7_101": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer matches the reference answer exactly, including the maximum speed of the Elbow axis movement on the Universal Robots UR16e as ±180°/s."
+  },
+  "E7_102": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 4,
+    "note": "The candidate answer correctly matches the reference answer for both IU01* and IXU01*, providing the correct thread diameter and plug height for each."
+  },
+  "E7_103": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate's answer accurately matches the reference answer, providing the correct information about the supported robot series and the controller for dual-arm control. The candidate also correctly states that one controller can control "
+  },
+  "E7_104": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 4,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_105": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the change in the J5 angle limit when selecting electric gripper connection flange specification-A as +110° to -102°, which matches the reference answer."
+  },
+  "E7_106": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_107": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the cleanliness and protection levels for VS-050S2 as ISO Class 5 and wrist IP67, unit IP65 respectively."
+  },
+  "E7_108": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the functions that help robot hands avoid collisions in confined spaces and those that serve long or heavy objects."
+  },
+  "E7_109": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 6,
+    "note": "The candidate answer correctly identifies the differences in reach and maximum payload between LPH-040A1 and VS-050S2. It also accurately states that the cycle times are not provided to compare them."
+  },
+  "E7_110": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer states that the snap ring should face behind when installed into the compressor, which contradicts the reference answer that states it should face away from the compressor."
+  },
+  "E7_111": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly matches the reference answer and source evidence excerpt."
+  },
+  "E7_112": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_113": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer incorrectly states the maximum load capacity as 5 kg instead of 6 kg."
+  },
+  "E7_114": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer correctly identifies RC8A as a controller in both Protective Box Light and Dual-arm Control, and correctly states that the compatible robots for Dual-arm Control are HSR Series and HS-A1 Series."
+  },
+  "E7_115": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer matches the reference answer exactly in terms of temperature and humidity limits during operation and storage/transport."
+  },
+  "E7_116": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer matches the reference answer exactly, including the maximum speed for the Shoulder axis of the Universal Robots UR10e."
+  },
+  "E7_117": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies Realvirtual.io Professional as an add-on for Unity and mentions examples of assets like conveyors and motors."
+  },
+  "E7_118": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer matches the reference answer exactly, including the allowed tools and prohibited actions."
+  },
+  "E7_119": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the exceptions to the compliance of materials that may come into contact with food, specifically mentioning sewing thread as an exception. It also accurately states that these materials do not compl"
+  },
+  "E7_120": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies 'I' as 'Iridium' in the context of the Iridium Racing spark plug code. The citation provided is from the source evidence excerpt."
+  },
+  "E7_121": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer incorrectly states the maximum speed in meters per second instead of degrees per second, which is the correct unit for angular velocity."
+  },
+  "E7_122": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the thread diameter for both IU01* and IXU01*, as well as the plug height for both. The information provided in the candidate answer matches the reference answer."
+  },
+  "E7_123": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies that RC8A is a compatible controller for Dual-arm Control in the document 'Protective Box Light and Dual-arm Control'. However, it incorrectly states that RC8A is also a type of robot, which contrad"
+  },
+  "E7_124": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer correctly identifies 'coil open' as the possible cause and 'replace' as the remedy for the given condition."
+  },
+  "E7_125": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 0,
+    "note": "The candidate answer correctly matches the reference answer in terms of the comparison of LPH-040A1 and VS-050S2 regarding reach, maximum load, and cycle time. It also correctly states that the cycle time of VS-050S2 was measured at the sam"
+  },
+  "E7_126": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the points that need to be specified for WINCAPS Plus to automatically generate a path avoiding obstacles and having the shortest cycle time."
+  },
+  "E7_127": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly, including the subject, attributes, values, units, and conditions."
+  },
+  "E7_128": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the potential issue as improper installation of the snap ring used to secure the stator and rotor, which matches the reference answer."
+  },
+  "E7_129": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 0,
+    "note": "The candidate answer contradicts the reference answer by stating that the maximum load capacity is not explicitly stated when it should be 6."
+  },
+  "E7_130": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the two platforms that Digital Twin Software combines (Unity and realvirtual.io) and accurately describes the tasks it supports (layout verification, worker training, and reduced setup adjustment ti"
+  },
+  "E7_131": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 1,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the need to retighten bolts when they are greasy, but it omits the specific mention of the gas leak location as stated in the reference answer. Additionally, the citation provided does not support t"
+  },
+  "E7_132": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate's answer accurately matches the reference answer and source evidence excerpt."
+  },
+  "E7_133": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate answer correctly identifies the cycle time as 0.45 seconds and mentions the robot model as LPH. However, it incorrectly states that the maximum payload is 3 kg instead of 2 kg, and the distance between two points is 400 mm ins"
+  },
+  "E7_134": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly states that the snap ring with a beveled edge should face away from the compressor when installed, and it also mentions that the snap ring must be fully seated and retain the stator and rotor securely."
+  },
+  "E7_135": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_136": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 0,
+    "note": "The candidate answer 'not available' does not match the reference answer '●'."
+  },
+  "E7_137": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_138": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 5,
+    "note": "The candidate answer correctly identifies RC8A as a controller compatible with Dual-arm Control and mentions its role in the system. It also correctly cites the relevant sections from the source evidence."
+  },
+  "E7_139": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the two causes and corresponding remedies for the given condition as stated in the reference answer."
+  },
+  "E7_140": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the change in the J5 angle limit when selecting electric gripper connection flange specification-A as +110, -102, which matches the reference answer."
+  },
+  "E7_141": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the torque values for both cast iron and aluminum heads, which are 35-40 N·m and 20-30 N·m respectively. The citation provided is also correct."
+  },
+  "E7_142": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 2,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer provides a detailed explanation of the roles and requirements of EVP2 Guidance and EVP2 Runtime, but it repeats the same information multiple times. There are two missing information items in the claims section."
+  },
+  "E7_143": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate answer correctly identifies the cause of poor cooling performance as the thermosensitive tube of the rear expansion valve becoming loose and not reading the evaporator outlet temperature accurately. The answer aligns with the "
+  },
+  "E7_144": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies where to fix the thermosensitive tube and what to consult for thermal insulation."
+  },
+  "E7_145": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly in terms of precision and units."
+  },
+  "E7_146": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the supported interfaces and connections as mentioned in the reference answer and source evidence excerpt."
+  },
+  "E7_147": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly matches the reference answer in terms of temperature and humidity limits for both operating conditions and storage/transport conditions."
+  },
+  "E7_148": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_149": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer accurately describes the roles and requirements of EVP2 Guidance and EVP2 Runtime based on the provided reference and source evidence."
+  },
+  "E7_150": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer provides a range which includes the reference answer, but it also includes an additional value that is not specified in the reference answer."
+  },
+  "E7_151": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly matches the reference answer in terms of temperature and humidity limits during operation and storage/transport."
+  },
+  "E7_152": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate answer correctly matches the reference answer with the total arm length being 400mm and the maximum payload being 3kg."
+  },
+  "E7_153": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 2,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer is partially correct as it lists two out of the four products that fit the criteria of being 12 inches/300 mm in size. However, it omits the other two products: 160-5712 and 160-5912."
+  },
+  "E7_154": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 4,
+    "note": "The candidate answer correctly matches the reference answer for both 14 inch and 26 inch measurements in millimeters."
+  },
+  "E7_155": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer correctly identifies the possible cause as 'cuộn cảm mở' (coil open) and suggests the remedy as 'thay thế cuộn cảm' (replace the coil), which matches the reference answer."
+  },
+  "E7_156": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate's answer correctly matches the reference answer with the total arm length being 400mm and the maximum payload being 3kg."
+  },
+  "E7_157": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the situations where the original RC8 Controller Protective Box should be used instead of the Light version. It matches the reference answer in terms of the specific models and conditions mentioned."
+  },
+  "E7_158": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly matches the reference answer in terms of the assumptions made about the robot's path during automatic operation and the additional requirement for a dedicated IPC when using RC8."
+  },
+  "E7_159": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer matches the reference answer exactly."
+  },
+  "E7_160": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer in terms of weight and unit."
+  },
+  "E7_161": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the weight of the RC8 Controller Protective Box Light as approximately 17.5 kg and specifies that it does not include the robot controller."
+  },
+  "E7_162": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate answer correctly states that the compressor and the front expansion valve were checked and found to be operating normally. However, it incorrectly mentions that the rear expansion valve was replaced instead of the front one as"
+  },
+  "E7_163": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 2,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer incorrectly states that both robots have a cycle time of 0.35 seconds when in fact LPH-040A1 has a cycle time of 0.45 seconds. Additionally, it omits information about the maximum payload and reach of both robots."
+  },
+  "E7_164": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly matches the reference answer with the total arm length being 400 mm and the maximum payload being 3 kg."
+  },
+  "E7_165": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 6,
+    "note": "The candidate answer correctly compares the reach, maximum payload, and cycle times of LPH-040A1 and VS-050S2. It also accurately states that the cycle times were measured at different payloads."
+  },
+  "E7_166": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_167": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 4,
+    "note": "The candidate's answer correctly identifies the compatible robots as VS068 and VS087, and correctly states that the configurations excluded are Communication Interface Flange-A, UL specifications, and Cleanroom type."
+  },
+  "E7_168": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_169": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the VM Series, VS068/087 with additional axis, and MC8 as the cases where the original RC8 Controller Protective Box should be used instead of the Light version."
+  },
+  "E7_170": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer matches the reference answer exactly."
+  },
+  "E7_171": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the potential issue as improper installation of the snap ring used to secure the stator and rotor, which matches the reference answer."
+  },
+  "E7_172": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer correctly identifies the parts that should not be touched after adjusting the Iridium Power spark plug gap and specifies the calibration check using a calibrated gapping tool."
+  },
+  "E7_173": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_174": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies 'I' as indicating Iridium and 'U' as corresponding to thread size 10mm. However, it omits the information about 'XU' which corresponds to thread size 12mm."
+  },
+  "E7_175": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer accurately matches the reference answer, providing the correct information about the compatible robots and controllers for Dual-arm Control, and correctly states that one controller can control two robot arms."
+  },
+  "E7_176": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly in terms of the Cleanroom classification, velocity, and payload."
+  },
+  "E7_177": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 4,
+    "note": "The candidate's answer correctly matches the reference answer for both 14 inch and 26 inch measurements in millimeters."
+  },
+  "E7_178": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate answer correctly identifies the compatible robots and controllers as RC8A and RC8, but it incorrectly omits the information about the types of configurations that are excluded."
+  },
+  "E7_179": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly matches the reference answer for both 14 inch and 26 inch dimensions in millimeters."
+  },
+  "E7_180": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 2,
+    "unsupported_citations": 1,
+    "cited_claims_total": 2,
+    "note": "The candidate answer '14mm' does not match the reference answer which specifies the material and diameter of the electrodes. The candidate answer also omits the information about the material of the electrodes."
+  },
+  "E7_181": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer accurately describes the roles and requirements of EVP2 Guidance and EVP2 Runtime as per the reference answer and source evidence excerpt."
+  },
+  "E7_182": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 0,
+    "note": "The candidate's answer matches the reference answer exactly."
+  },
+  "E7_183": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer provides the wrong precision value for the force sensing tool flange for the x-y-z torque on the UR10e. The correct value is ± 0.2 Nm as stated in the reference answer."
+  },
+  "E7_184": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the steps for securing the thermosensitive tube behind the expansion valve and refers to the manufacturer's service information as needed."
+  },
+  "E7_185": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the compatible robots and controllers as RC8A and RC8, which matches the reference answer."
+  },
+  "E7_186": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies 'I' as Iridium, 'U' as 10mm thread size, and 'XU' as 12mm thread size, which matches the reference answer."
+  },
+  "E7_187": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_188": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_189": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer provides a range which includes the reference answer, but it also includes an additional value that is not specified in the reference answer."
+  },
+  "E7_190": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer correctly identifies the function of multilayer shim as reducing NVH and correctly defines NVH as Noise, Vibration, and Harshness."
+  },
+  "E7_191": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the meaning of 'I' as Iridium and the corresponding thread sizes for 'U' and 'XU'. The citation provided is also correct."
+  },
+  "E7_192": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 5,
+    "note": ""
+  },
+  "E7_193": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_194": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly states that the torque should be reduced by approximately one-third when the threads are lubricated, as per the reference answer."
+  },
+  "E7_195": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate answer correctly identifies the compatible robots and controllers as well as the configurations that are excluded."
+  },
+  "E7_196": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer matches the reference answer and the source evidence excerpt."
+  },
+  "E7_197": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 4,
+    "note": "The candidate's answer accurately describes the roles and device requirements of EVP2 Guidance and EVP2 Runtime based on the provided reference and source evidence."
+  },
+  "E7_198": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 4,
+    "note": "The candidate's answer correctly matches the reference answer in terms of the protective rating and weight of the RC8 Controller Protective Box Light. It also accurately states that the weight does not include the robot controller."
+  },
+  "E7_199": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_200": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer contradicts the reference answer by stating that the maximum weight capacity does not change when the jacket is installed, whereas the reference answer states that both VS068 and VS087 reduce from 7 kg in standard confi"
+  },
+  "E7_201": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly matches the reference answer, including the assumptions about the safety of the robot's path and the additional requirement for a dedicated IPC when using RC8."
+  },
+  "E7_202": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 2,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer 'Có' does not provide any information about which two points to check continuity between in the water temperature switch. It also does not explain what the result of an open circuit means."
+  },
+  "E7_203": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies 'Exclusive control' as a function that helps avoid collisions in confined spaces. However, it incorrectly repeats '独家控制' instead of 'virtual fence', which is also mentioned in the reference answer. "
+  },
+  "E7_204": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate answer correctly identifies Realvirtual.io Professional as an add-on for Unity and provides examples of assets from the library."
+  },
+  "E7_205": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer correctly identifies the position of gas leakage as 'Gas leaking from bolted parts' and the corrective action as 'Retighten bolts'. The citation provided is also relevant to the context."
+  },
+  "E7_206": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer matches the reference answer exactly in terms of the Cleanroom classification, velocity, and payload."
+  },
+  "E7_207": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the materials and diameters for both electrodes A and G as Iridium and 0.4-mm respectively, which matches the reference answer."
+  },
+  "E7_208": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 8,
+    "note": "The candidate answer correctly identifies the two platforms used by Digital Twin Software (Unity and realvirtual.io) and accurately describes the tasks it supports before purchasing real equipment."
+  },
+  "E7_209": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 5,
+    "note": "The candidate's answer correctly identifies that the tool should not touch the Iridium Center Electrode or Porcelain after adjusting the gap on an Iridium Power spark plug. The answer also mentions re-checking the gap using a calibrated gap"
+  },
+  "E7_210": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the torque values for both cast iron and aluminum heads for a 14mm flat seat spark plug as stated in the reference answer."
+  },
+  "E7_211": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer incorrectly states the speed in meters per second instead of degrees per second, which is the correct unit for angular velocity."
+  },
+  "E7_212": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer suggests 'Thermosensitive tube gas leakage', which does not match the reference answer that describes the thermosensitive tube being loose and not reading the evaporator outlet temperature accurately. The candidate answ"
+  },
+  "E7_213": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 1,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer 'standard' does not provide a symbol as requested. The reference answer is '●', which is a symbol representing standard features."
+  },
+  "E7_214": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the torque values for both cast iron and aluminum heads as per the reference answer."
+  },
+  "E7_215": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer accurately matches the reference answer, mentioning that the silicone oil layer on the insulator of the Iridium Racing spark plug is used to prevent starting problems caused by carbon deposits and bridged plugs."
+  },
+  "E7_216": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 0,
+    "note": "The candidate's answer correctly matches the reference answer, providing the same information about the command-slave function of LPH allowing PLC to control the robot through Function Block (FB), supporting 130 types of robot commands, and"
+  },
+  "E7_217": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer correctly matches the reference answer in terms of the protective rating and weight, without contradicting any information."
+  },
+  "E7_218": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 5,
+    "note": ""
+  },
+  "E7_219": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer correctly identifies the points needed for WINCAPS Plus to generate paths avoiding obstacles and having the shortest cycle time."
+  },
+  "E7_220": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate answer correctly identifies both labels A and G as specified in the reference answer."
+  },
+  "E7_221": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer matches the reference answer exactly, stating that the solution is to retighten the bolts."
+  },
+  "E7_222": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer correctly identifies the material and diameter of electrode A as '100% platinum' and '0.8 mm'. There are no additional claims or information about electrode G in the candidate answer."
+  },
+  "E7_223": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer accurately matches the reference answer, citing the correct information from the source evidence excerpt."
+  },
+  "E7_224": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer contradicts the reference answer."
+  },
+  "E7_225": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate's answer correctly identifies the protective rating as IP54 or equivalent and the weight as approximately 17.5 kg, excluding the robot controller."
+  },
+  "E7_226": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "missing_info_items": 2,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer only mentions 'command-slave' which is correct but lacks information about how PLC controls the robot, the number of supported commands, and whether programming is needed for the robot."
+  },
+  "E7_227": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer correctly identifies the supported robots and controller for dual-arm control as per the reference answer and source evidence."
+  },
+  "E7_228": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 3,
+    "note": "The candidate's answer matches the reference answer exactly, listing all the components provided in the reference answer."
+  },
+  "E7_229": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 4,
+    "note": "The candidate's answer correctly matches the reference answer in terms of the protective rating and weight of the RC8 Controller Protective Box Light. It also accurately states that the weight does not include the robot controller."
+  },
+  "E7_230": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 2,
+    "note": "The candidate answer matches the reference answer exactly."
+  },
+  "E7_231": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate's answer correctly identifies the issue as leakage from the bolts and suggests retightening them as the solution."
+  },
+  "E7_232": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "missing_info_items": 0,
+    "unsupported_citations": 0,
+    "cited_claims_total": 1,
+    "note": "The candidate answer is incorrect as it states '210 mm' instead of the correct reach which is '650 mm'."
+  }
+}

@@ -1,0 +1,10 @@
+﻿blind_id,config_question,sheet_1,sheet_2,final_label,adjudication_reason
+R01,E5-A|E5_044,no_answer,wrong,no_answer,Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer (cùng quy tắc human_grading_20261128).
+R02,E5-C|E5_024,correct,correct,correct,agreed
+R03,E5-A|E5_043,no_answer,wrong,no_answer,Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer (cùng quy tắc human_grading_20261128).
+R04,E5-D|E5_030,correct,correct,correct,agreed
+R05,E5-B|E5_043,no_answer,wrong,no_answer,Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer (cùng quy tắc human_grading_20261128).
+R06,E5-D|E5_044,no_answer,wrong,no_answer,Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer (cùng quy tắc human_grading_20261128).
+R07,E5-C|E5_023,correct,correct,correct,agreed
+R08,E5-D|E5_025,correct,correct,correct,agreed
+R09,E5-B|E5_044,no_answer,wrong,no_answer,Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer (cùng quy tắc human_grading_20261128).

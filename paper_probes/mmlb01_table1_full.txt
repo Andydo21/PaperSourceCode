@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/367 [00:00<?, ?it/s]Loading weights: 100%|██████████| 367/367 [00:00<00:00, 4423.04it/s]
+[transformers] [1mTableTransformerForObjectDetection LOAD REPORT[0m from: D:\Django_project\Contract_DL\MultiModelAndExtract\scratch\a3-models\table-transformer
+Key                                                                         | Status     |  | 
+----------------------------------------------------------------------------+------------+--+-
+model.backbone.conv_encoder.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.conv_encoder.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.conv_encoder.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/276 [00:00<?, ?it/s]Loading weights: 100%|██████████| 276/276 [00:00<00:00, 4142.20it/s]
+Traceback (most recent call last):
+  File "D:\Django_project\Contract_DL\paper_journal\probes\debug_table_mmlb01.py", line 43, in <module>
+    out = surya.recognize_physical_table(crop, pred, source)
+  File "D:\Django_project\Contract_DL\MultiModelAndExtract\extraction\services\surya_inference_service.py", line 424, in recognize_physical_table
+    return _recognize_physical_table(image,predictor,source_cells,column_predictor=lambda im:prediction)
+  File "D:\Django_project\Contract_DL\MultiModelAndExtract\extraction\services\surya_inference_service.py", line 627, in _recognize_physical_table
+    lines=read_table_lines(image,predictor,boxes)
+  File "D:\Django_project\Contract_DL\paper_journal\probes\debug_table_mmlb01.py", line 39, in keep
+    lines = original(image, predictor, boxes)
+  File "D:\Django_project\Contract_DL\MultiModelAndExtract\extraction\services\surya_inference_service.py", line 582, in read_table_lines
+    results.extend(predictor.manager.generate(batch[offset:offset+128]))
+  File "D:\Django_project\Contract_DL\MultiModelAndExtract\extraction\services\surya_inference_service.py", line 958, in generate
+    handle = self.manager.backend.start()
+  File "C:\Users\Windows 10\AppData\Local\Programs\Python\Python310\lib\site-packages\surya\inference\backends\llamacpp.py", line 85, in start
+    spawned = attach_or_spawn(
+  File "C:\Users\Windows 10\AppData\Local\Programs\Python\Python310\lib\site-packages\surya\inference\backends\spawn.py", line 214, in attach_or_spawn
+    raise SpawnError(
+surya.inference.backends.spawn.SpawnError: SURYA_INFERENCE_URL=http://127.0.0.1:8011/v1 is not reachable at /health. Start the server or unset the variable.

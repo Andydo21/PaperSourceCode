@@ -1,0 +1,252 @@
+{
+ "P001": {
+  "source": "vi",
+  "target": "en",
+  "text": "Digital Twin Software combines two platforms and supports what tasks before purchasing real devices?"
+ },
+ "P002": {
+  "source": "vi",
+  "target": "en",
+  "text": "realvirtual.io Professional supports which interfaces and connections to simulate devices?"
+ },
+ "P003": {
+  "source": "vi",
+  "target": "en",
+  "text": "realvirtual.io Professional is a supplement to which platform, and what examples of devices does its library include?"
+ },
+ "P004": {
+  "source": "vi",
+  "target": "en",
+  "text": "RC8 Controller Protective Box Light has what level of protection and what is its weight? Does this weight include the controller?"
+ },
+ "P005": {
+  "source": "vi",
+  "target": "en",
+  "text": "What are the cases where the original RC8 Controller Protective Box should be used instead of the Light version?"
+ },
+ "P006": {
+  "source": "vi",
+  "target": "en",
+  "text": "What are the temperature and humidity limits of the Protective Box Light when in operation compared to when stored or transported?"
+ },
+ "P007": {
+  "source": "vi",
+  "target": "en",
+  "text": "When adjusting the gap of the Iridium Power spark plug, which tools should not be touched and what should be used to check again?"
+ },
+ "P008": {
+  "source": "vi",
+  "target": "en",
+  "text": "With a new spark plug of 14 mm flat seat, without oiling the threads, what are the torque values for the engine cap and aluminum respectively?"
+ },
+ "P009": {
+  "source": "vi",
+  "target": "en",
+  "text": "If the spark plug threads are lubricated, what adjustments are required to the torque setting according to the documentation, and why?"
+ },
+ "P010": {
+  "source": "vi",
+  "target": "en",
+  "text": "In the diagram and notes of Iridium Racing, labels A and G refer to two electrodes with what material and diameter?"
+ },
+ "P011": {
+  "source": "vi",
+  "target": "en",
+  "text": "The silicone oil layer on the insulating part of the Iridium Racing spark plug is used to prevent what issues before the race?"
+ },
+ "P012": {
+  "source": "vi",
+  "target": "lv",
+  "text": "Irīdija Rēžings kļūdas kods, kāds ir I, U un XU simboli attiecīgi redzē, kāda izmēra uzraksts?"
+ },
+ "P013": {
+  "source": "vi",
+  "target": "lv",
+  "text": "So sánh IU01* và IXU01*: đường kính ren và chiều cao bugi của mỗi loại là bao nhiêu?"
+ },
+ "P014": {
+  "source": "vi",
+  "target": "en",
+  "text": "In the diagnostic table of the compressor, when high pressure is abnormal and quickly drops to around 28 psi after stopping the compressor, what are the causes and solutions mentioned?"
+ },
+ "P015": {
+  "source": "vi",
+  "target": "en",
+  "text": "When you see the bolts of the compressor getting greasy, what is the diagnostic table showing about the gas leak location and what measures should be taken?"
+ },
+ "P016": {
+  "source": "vi",
+  "target": "en",
+  "text": "When the clutch does not engage but the electrical system is normal, what are the causes and solutions in Table Clutch?"
+ },
+ "P017": {
+  "source": "vi",
+  "target": "en",
+  "text": "When the outlet of a flow control valve is not cold and does not feel temperature difference between input and output, what are the two causes and corresponding solutions mentioned in the table?"
+ },
+ "P018": {
+  "source": "vi",
+  "target": "en",
+  "text": "In the case of a two-stage air conditioning system with poor cooling performance, how were the compressor and the bypass valve checked or handled before determining the cause behind it?"
+ },
+ "P019": {
+  "source": "vi",
+  "target": "en",
+  "text": "The thermal sensor of the valve after the flow control is loose causing poor cooling through which mechanism?"
+ },
+ "P020": {
+  "source": "vi",
+  "target": "en",
+  "text": "Technical documents on how to fix the rear temperature sensor pipe and what to refer to about thermal insulation?"
+ },
+ "P021": {
+  "source": "vi",
+  "target": "en",
+  "text": "After installing the compressor and removing/installing the clutch, noise accompanied by poor cooling may be related to which incorrect assembly part?"
+ },
+ "P022": {
+  "source": "vi",
+  "target": "en",
+  "text": "The bearing with a chamfered edge should be installed facing which direction when installed on the compressor, and what must be ensured?"
+ },
+ "P023": {
+  "source": "vi",
+  "target": "en",
+  "text": "When the clutch of the air compressor is not engaged and the AC lights flash in the car, which part is disconnected and causing these two symptoms?"
+ },
+ "P024": {
+  "source": "vi",
+  "target": "en",
+  "text": "If there are the symptoms of the document and relay with Toyota P/N 90987-02022, what is the replacement code?"
+ },
+ "P025": {
+  "source": "vi",
+  "target": "en",
+  "text": "Extended annotations for Toyota Matrix and Toyota Sienna, specifying which models are covered, and what conditions apply to this extension?"
+ },
+ "P026": {
+  "source": "vi",
+  "target": "en",
+  "text": "Water Temperature Switch guide to testing the circuit at room temperature between two points? What does open circuit result mean?"
+ },
+ "P027": {
+  "source": "vi",
+  "target": "en",
+  "text": "When installing a temperature water switch for A/C, what tools are allowed and which actions/materials are prohibited according to the documentation?"
+ },
+ "P028": {
+  "source": "vi",
+  "target": "en",
+  "text": "What components does the Built-in Set of COBOTTA's Camera include?"
+ },
+ "P029": {
+  "source": "vi",
+  "target": "en",
+  "text": "Does the vacuum option of COBOTTA require an external air compressor?"
+ },
+ "P030": {
+  "source": "vi",
+  "target": "en",
+  "text": "What are the differences in roles and device requirements between EVP2 Guidance and EVP2 Runtime?"
+ },
+ "P031": {
+  "source": "vi",
+  "target": "en",
+  "text": "EVP2 lists what basic image search functions are included?"
+ },
+ "P032": {
+  "source": "vi",
+  "target": "en",
+  "text": "To make WINCAPS Plus automatically generate a path avoiding obstacles and with the shortest cycle, users need to determine which points?"
+ },
+ "P033": {
+  "source": "vi",
+  "target": "en",
+  "text": "Home Position Guidance assumes what about automatic running, and what additional devices does RC8 need according to the instructions?"
+ },
+ "P034": {
+  "source": "vi",
+  "target": "en",
+  "text": "What are the robot models that Dual-arm Control supports and what controllers does it support? How many robotic arms can one controller control?"
+ },
+ "P035": {
+  "source": "vi",
+  "target": "en",
+  "text": "What functions help a robot's hands avoid collisions in a narrow space, and what function serves long or heavy objects?"
+ },
+ "P036": {
+  "source": "vi",
+  "target": "en",
+  "text": "What is the total length of two arms and the maximum load capacity of LPH-040A1?"
+ },
+ "P037": {
+  "source": "vi",
+  "target": "en",
+  "text": "The period of 0.45 seconds of LPH is measured with load, distance between two points, and what height?"
+ },
+ "P038": {
+  "source": "vi",
+  "target": "en",
+  "text": "The command-slave feature of LPH allows PLC to control the robot through what, supports how many types of commands, and does it require programming on the robot side?"
+ },
+ "P039": {
+  "source": "vi",
+  "target": "en",
+  "text": "Clothing for food processing robots compatible with which robot/controller and which configuration is excluded?"
+ },
+ "P040": {
+  "source": "vi",
+  "target": "en",
+  "text": "When installing protective clothing, how does the maximum load of VS068 and VS087 change compared to the standard configuration?"
+ },
+ "P041": {
+  "source": "vi",
+  "target": "en",
+  "text": "What are the exceptions to the compliance range of contact materials with food, and does it apply to standards outside Japan?"
+ },
+ "P042": {
+  "source": "vi",
+  "target": "en",
+  "text": "What are the range, maximum load capacity, and cycle time announced for the VS-050S2?"
+ },
+ "P043": {
+  "source": "vi",
+  "target": "en",
+  "text": "What are the clean and protective supplies at the wrist and body of the VS-050S2?"
+ },
+ "P044": {
+  "source": "vi",
+  "target": "en",
+  "text": "When selecting electric gripper connection flange specification-A, how does the angle limit J5 of VS-050S2 change compared to the standard?"
+ },
+ "P045": {
+  "source": "vi",
+  "target": "en",
+  "text": "How is the DENSO First Time Fit brake described in terms of ceramic material and copper content, and does the kit include hardware?"
+ },
+ "P046": {
+  "source": "vi",
+  "target": "en",
+  "text": "In the brake assembly diagram, what is the function of the multilayer shim and what does NVH stand for?"
+ },
+ "P047": {
+  "source": "vi",
+  "target": "en",
+  "text": "In the table of Conventional & Designer Wiper Blades, what are the lengths in millimeters corresponding to 14 inches and 26 inches?"
+ },
+ "P048": {
+  "source": "vi",
+  "target": "en",
+  "text": "In the Rear Wiper Blades table, what product codes are listed for a size of 12 inches/300 mm?"
+ },
+ "P049": {
+  "source": "vi",
+  "target": "en",
+  "text": "Compare LPH-040A1 and VS-050S2 in terms of range, maximum load, and cycle time. Are the two cycle values measured at the same load?"
+ },
+ "P050": {
+  "source": "vi",
+  "target": "en",
+  "text": "In the document Protective Box Light and Dual-arm Control, what role does RC8A play? What is the compatible robot name with Dual-arm Control?"
+ }
+}

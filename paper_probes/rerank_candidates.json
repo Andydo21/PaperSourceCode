@@ -1,0 +1,377 @@
+[
+ {
+  "code": "EVAL-1000185",
+  "mention": "PostgreSQL metadata store",
+  "right": false,
+  "sentence": "[source text removed]",
+  "candidates": [
+   {
+    "id": "block:9333:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:9356:1:0",
+    "text": "[source text removed]",
+    "linked": true
+   },
+   {
+    "id": "block:9357:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   }
+  ]
+ },
+ {
+  "code": "EVAL-1000185",
+  "mention": "PostgreSQL DB heartbeat table",
+  "right": false,
+  "sentence": "[source text removed]",
+  "candidates": [
+   {
+    "id": "block:9333:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:9356:1:0",
+    "text": "[source text removed]",
+    "linked": true
+   },
+   {
+    "id": "block:9357:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   }
+  ]
+ },
+ {
+  "code": "EVAL-1000079",
+  "mention": "tabella di Word",
+  "right": false,
+  "sentence": "[source text removed]",
+  "candidates": [
+   {
+    "id": "block:4967:1:0",
+    "text": "[source text removed]",
+    "linked": true
+   },
+   {
+    "id": "block:4975:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:4978:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   }
+  ]
+ },
+ {
+  "code": "EVAL-1000079",
+  "mention": "tabella precedente",
+  "right": true,
+  "sentence": "[source text removed]",
+  "candidates": [
+   {
+    "id": "block:4967:1:0",
+    "text": "[source text removed]",
+    "linked": true
+   },
+   {
+    "id": "block:4975:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:4978:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   }
+  ]
+ },
+ {
+  "code": "EVAL-1000037",
+  "mention": "figure",
+  "right": false,
+  "sentence": "[source text removed]",
+  "candidates": [
+   {
+    "id": "block:21014:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:21015:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:21016:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:21017:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:21018:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:21019:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:21026:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:21027:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:21028:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:21029:1:0",
+    "text": "[source text removed]",
+    "linked": true
+   },
+   {
+    "id": "block:21040:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:21053:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:21054:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   }
+  ]
+ },
+ {
+  "code": "EVAL-1000154",
+  "mention": "table",
+  "right": true,
+  "sentence": "[source text removed]",
+  "candidates": [
+   {
+    "id": "block:7918:1:0",
+    "text": "[source text removed]",
+    "linked": true
+   },
+   {
+    "id": "block:7919:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   }
+  ]
+ },
+ {
+  "code": "EVAL-1000024",
+  "mention": "pooled table",
+  "right": false,
+  "sentence": "[source text removed]",
+  "candidates": [
+   {
+    "id": "block:2465:1:0",
+    "text": "[source text removed]",
+    "linked": true
+   },
+   {
+    "id": "block:2466:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:2468:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   }
+  ]
+ },
+ {
+  "code": "EVAL-1000048",
+  "mention": "quantization index tables",
+  "right": false,
+  "sentence": "[source text removed]",
+  "candidates": [
+   {
+    "id": "block:201:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:209:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:232:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:238:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:245:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:246:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:250:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:254:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:258:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:260:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:262:1:0",
+    "text": "[source text removed]",
+    "linked": true
+   },
+   {
+    "id": "block:263:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   }
+  ]
+ },
+ {
+  "code": "EVAL-1000039",
+  "mention": "digital portrait",
+  "right": false,
+  "sentence": "[source text removed]",
+  "candidates": [
+   {
+    "id": "block:3281:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:3287:1:0",
+    "text": "[source text removed]",
+    "linked": true
+   },
+   {
+    "id": "block:3289:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:3290:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:3294:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:3295:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   }
+  ]
+ },
+ {
+  "code": "EVAL-1000059",
+  "mention": "decision table",
+  "right": null,
+  "sentence": "[source text removed]",
+  "candidates": [
+   {
+    "id": "block:20922:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:20923:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:20924:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:20932:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:20933:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:20934:1:0",
+    "text": "[source text removed]",
+    "linked": true
+   },
+   {
+    "id": "block:20936:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:20937:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:20938:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:20939:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   },
+   {
+    "id": "block:20943:1:0",
+    "text": "[source text removed]",
+    "linked": false
+   }
+  ]
+ }
+]

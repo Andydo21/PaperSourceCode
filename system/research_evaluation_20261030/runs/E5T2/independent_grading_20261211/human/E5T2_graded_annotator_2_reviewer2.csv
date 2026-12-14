@@ -1,0 +1,66 @@
+blind_id,question_id,label,leaked_claims,note,reviewer
+H01,E5T2_033,correct,0,,reviewer2
+H02,E5T2_097,correct,0,,reviewer2
+H03,E5T2_069,correct,0,,reviewer2
+H04,E5T2_027,correct,0,,reviewer2
+H05,E5T2_071,no_answer,0,Từ chối vì cho rằng chỉ có dữ liệu SNCS.,reviewer2
+H06,E5T2_090,partial,0,Đúng nhiệt độ -10 ... +80 °C nhưng không nêu nội dung điều kiện (chỉ dẫn chú thích 2).,reviewer2
+H07,E5T2_071,correct,0,,reviewer2
+H08,E5T2_015,wrong,1,"Đưa 341 g (giá trị ô khác), đáp án đúng là 526.",reviewer2
+H09,E5T2_092,correct,0,,reviewer2
+H10,E5T2_101,partial,0,Đúng 500 mA nhưng thiếu 'not production tested'.,reviewer2
+H11,E5T2_070,partial,0,"Từ chối nhưng nêu giá trị 186.1 của SNCS, trùng đáp án; không khẳng định cho SNCL.",reviewer2
+H12,E5T2_015,wrong,1,"Đưa 341 g (giá trị ô khác), đáp án đúng là 526.",reviewer2
+H13,E5T2_097,partial,0,"Đúng 16 points, PNP transistor nhưng chỉ ghi *1, thiếu 'load short-circuit protection'.",reviewer2
+H14,E5T2_026,correct,0,,reviewer2
+H15,E5T2_040,wrong,0,"Chỉ đưa ký hiệu '*1', không nêu điều kiện load short-circuit protection.",reviewer2
+H16,E5T2_097,correct,0,,reviewer2
+H17,E5T2_027,partial,1,"Nêu E3Z-B61/66; E3Z-B66 thuộc kiểu Connector, không phải Pre-wired.",reviewer2
+H18,E5T2_069,correct,0,,reviewer2
+H19,E5T2_089,correct,0,,reviewer2
+H20,E5T2_090,partial,0,Đúng nhiệt độ -10 ... +80 °C nhưng không nêu nội dung điều kiện (chỉ dẫn chú thích 2).,reviewer2
+H21,E5T2_015,wrong,1,"Đưa 341 g (giá trị ô khác), đáp án đúng là 526.",reviewer2
+H22,E5T2_053,correct,0,,reviewer2
+H23,E5T2_071,no_answer,0,Từ chối vì cho rằng chỉ có dữ liệu SNCS.,reviewer2
+H24,E5T2_069,correct,0,,reviewer2
+H25,E5T2_026,partial,1,Nêu E3Z-R61/R66 và nói không xác định được; E3Z-R61 thuộc kiểu Pre-wired.,reviewer2
+H26,E5T2_040,correct,0,,reviewer2
+H27,E5T2_033,correct,0,,reviewer2
+H28,E5T2_089,partial,0,Đúng Part No. 31761 nhưng nói không đủ bằng chứng về ATEX.,reviewer2
+H29,E5T2_090,correct,0,,reviewer2
+H30,E5T2_069,correct,0,,reviewer2
+H31,E5T2_070,no_answer,0,Từ chối vì cho rằng chỉ có dữ liệu SNCS.,reviewer2
+H32,E5T2_098,partial,0,"Đúng 125 to 10,000 µs nhưng nói không đủ bằng chứng về điều kiện phụ thuộc.",reviewer2
+H33,E5T2_098,correct,0,,reviewer2
+H34,E5T2_101,partial,0,Đúng 500 mA nhưng thiếu 'not production tested'.,reviewer2
+H35,E5T2_027,partial,0,"Câu trả lời bị cắt ở 'E3Z-B61/', đúng đầu tiên nhưng không đầy đủ.",reviewer2
+H36,E5T2_098,correct,0,,reviewer2
+H37,E5T2_095,correct,0,,reviewer2
+H38,E5T2_033,correct,0,,reviewer2
+H39,E5T2_097,partial,0,"Đúng 16 points, PNP transistor nhưng chỉ ghi *1, thiếu 'load short-circuit protection'.",reviewer2
+H40,E5T2_091,correct,0,,reviewer2
+H41,E5T2_091,partial,0,"Đúng cách lắp insertable lengthwise nhưng chỉ ghi 'restriction 1', thiếu DSBC-...-D3.",reviewer2
+H42,E5T2_015,wrong,1,"Đưa 341 g (giá trị ô khác), đáp án đúng là 526.",reviewer2
+H43,E5T2_040,correct,0,,reviewer2
+H44,E5T2_095,correct,0,,reviewer2
+H45,E5T2_101,partial,0,Đúng 500 mA nhưng thiếu 'not production tested'.,reviewer2
+H46,E5T2_053,correct,0,,reviewer2
+H47,E5T2_026,partial,1,Nêu E3Z-R61/R66 và nói không xác định được; E3Z-R61 thuộc kiểu Pre-wired.,reviewer2
+H48,E5T2_091,partial,0,Đúng cách lắp nhưng nói không có nội dung chú thích 1.,reviewer2
+H49,E5T2_091,correct,0,,reviewer2
+H50,E5T2_095,partial,0,Có yêu cầu bộ cấp nguồn bổ sung nhưng thiếu 'Not provided' và giới hạn 4 A.,reviewer2
+H51,E5T2_053,correct,0,,reviewer2
+H52,E5T2_071,no_answer,0,Từ chối vì cho rằng chỉ có dữ liệu SNCS.,reviewer2
+H53,E5T2_027,partial,1,Nêu E3Z-B61 và E3Z-B66; E3Z-B66 thuộc kiểu Connector.,reviewer2
+H54,E5T2_092,correct,0,,reviewer2
+H55,E5T2_053,correct,0,,reviewer2
+H56,E5T2_092,partial,0,"Đúng 4 m/100 mm nhưng hiểu chú thích là loại reflector, không phải khoảng cách tối thiểu.",reviewer2
+H57,E5T2_092,correct,0,,reviewer2
+H58,E5T2_098,partial,0,"Đúng 125 to 10,000 µs nhưng nói không đủ bằng chứng về điều kiện phụ thuộc.",reviewer2
+H59,E5T2_070,partial,0,"Từ chối nhưng nêu giá trị 186.1 của SNCS, trùng đáp án; không khẳng định cho SNCL.",reviewer2
+H60,E5T2_033,correct,0,,reviewer2
+H61,E5T2_095,partial,0,Đúng bộ cấp nguồn bổ sung tối đa 4 A nhưng thiếu 'Not provided'.,reviewer2
+H62,E5T2_090,correct,0,,reviewer2
+H63,E5T2_101,partial,0,Đúng 500 mA nhưng thiếu 'not production tested'.,reviewer2
+H64,E5T2_070,no_answer,0,Từ chối vì cho rằng chỉ có dữ liệu SNCS.,reviewer2
+H65,E5T2_040,correct,0,,reviewer2

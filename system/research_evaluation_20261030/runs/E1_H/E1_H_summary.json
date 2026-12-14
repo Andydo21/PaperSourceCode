@@ -1,0 +1,146 @@
+{
+  "gold_ALL": {
+    "n": 50,
+    "A_acc": 0.56,
+    "H_acc": 0.54,
+    "E_acc": 0.62,
+    "E_vs_H": [
+      7,
+      3,
+      0.3438
+    ],
+    "H_vs_A": [
+      1,
+      2,
+      1.0
+    ],
+    "H_leaked_q": 2,
+    "H_leaked_claims": 3
+  },
+  "gold_G1": {
+    "n": 30,
+    "A_acc": 0.5333,
+    "H_acc": 0.5333,
+    "E_acc": 0.5667,
+    "E_vs_H": [
+      3,
+      2,
+      1.0
+    ],
+    "H_vs_A": [
+      0,
+      0,
+      1.0
+    ],
+    "H_leaked_q": 0,
+    "H_leaked_claims": 0
+  },
+  "gold_G2": {
+    "n": 7,
+    "A_acc": 0.5714,
+    "H_acc": 0.4286,
+    "E_acc": 0.7143,
+    "E_vs_H": [
+      2,
+      0,
+      0.5
+    ],
+    "H_vs_A": [
+      0,
+      1,
+      1.0
+    ],
+    "H_leaked_q": 1,
+    "H_leaked_claims": 2
+  },
+  "gold_G3": {
+    "n": 13,
+    "A_acc": 0.6154,
+    "H_acc": 0.6154,
+    "E_acc": 0.6923,
+    "E_vs_H": [
+      2,
+      1,
+      1.0
+    ],
+    "H_vs_A": [
+      1,
+      1,
+      1.0
+    ],
+    "H_leaked_q": 1,
+    "H_leaked_claims": 1
+  },
+  "retrieved_ALL": {
+    "n": 50,
+    "A_acc": 0.52,
+    "H_acc": 0.48,
+    "E_acc": 0.48,
+    "E_vs_H": [
+      4,
+      4,
+      1.0
+    ],
+    "H_vs_A": [
+      3,
+      5,
+      0.7266
+    ],
+    "H_leaked_q": 3,
+    "H_leaked_claims": 4
+  },
+  "retrieved_G1": {
+    "n": 30,
+    "A_acc": 0.5333,
+    "H_acc": 0.5,
+    "E_acc": 0.4333,
+    "E_vs_H": [
+      2,
+      4,
+      0.6875
+    ],
+    "H_vs_A": [
+      2,
+      3,
+      1.0
+    ],
+    "H_leaked_q": 0,
+    "H_leaked_claims": 0
+  },
+  "retrieved_G2": {
+    "n": 7,
+    "A_acc": 0.4286,
+    "H_acc": 0.4286,
+    "E_acc": 0.4286,
+    "E_vs_H": [
+      0,
+      0,
+      1.0
+    ],
+    "H_vs_A": [
+      0,
+      0,
+      1.0
+    ],
+    "H_leaked_q": 2,
+    "H_leaked_claims": 2
+  },
+  "retrieved_G3": {
+    "n": 13,
+    "A_acc": 0.5385,
+    "H_acc": 0.4615,
+    "E_acc": 0.6154,
+    "E_vs_H": [
+      2,
+      0,
+      0.5
+    ],
+    "H_vs_A": [
+      1,
+      2,
+      1.0
+    ],
+    "H_leaked_q": 1,
+    "H_leaked_claims": 2
+  }
+}

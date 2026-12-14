@@ -1,0 +1,15 @@
+{"qid": "M046", "arm": "full", "extraction": "Extracted answer: 5%\nAnswer format: Integer", "pred": "5%"}
+{"qid": "M008", "arm": "full", "extraction": "Extracted answer: 12\nAnswer format: Integer", "pred": "12"}
+{"qid": "M026", "arm": "full", "extraction": "Extracted answer: 14\nAnswer format: Integer", "pred": "14"}
+{"qid": "M024", "arm": "full", "extraction": "Extracted answer: 133.4%\nAnswer format: Float", "pred": "133.4%"}
+{"qid": "M014", "arm": "full", "extraction": "Extracted answer: 09:00\nAnswer format: String", "pred": "09:00"}
+{"qid": "M022", "arm": "full", "extraction": "Extracted answer: 42.86\nAnswer format: Float", "pred": "42.86"}
+{"qid": "M075", "arm": "full", "extraction": "Extracted answer: Not answerable\nAnswer format: String", "pred": "Not answerable"}
+{"qid": "M079", "arm": "full", "extraction": "Extracted answer: 0.39\nAnswer format: Float", "pred": "0.39"}
+{"qid": "M076", "arm": "full", "extraction": "Extracted answer: 0.57\nAnswer format: Float", "pred": "0.57"}
+{"qid": "M073", "arm": "full", "extraction": "Extracted answer: 1.50\nAnswer format: Float", "pred": "1.50"}
+{"qid": "M002", "arm": "full", "extraction": "Extracted answer: [\"3\", \"Multiple\", \"3\"]\nAnswer format: List", "pred": "[\"3\", \"Multiple\", \"3\"]"}
+{"qid": "M096", "arm": "full", "extraction": "Extracted answer: []\nAnswer format: List", "pred": "[]"}
+{"qid": "M151", "arm": "full", "extraction": "Extracted answer: 3\nAnswer format: Integer", "pred": "3"}
+{"qid": "M078", "arm": "full", "extraction": "Extracted answer: 1.02\nAnswer format: Float", "pred": "1.02"}
+{"qid": "M027", "arm": "full", "extraction": "Extracted answer: ['earning less than a man doing the same job (29%)', 'being treated as if they are not competent because of their gender (29%)', 'experiencing repeated, small slights in their workplace (20%)', 'receiving less support from senior leaders than a man who was doing the same job (18%)']\nAnswer format: List", "pred": "['earning less than a man doing the same job (29%)', 'being treated as if they are not competent because of their gender (29%)', 'experiencing repeated, small slights in their workplace (20%)', 'receiving less support from senior leaders than a man who was doing the same job (18%)']"}

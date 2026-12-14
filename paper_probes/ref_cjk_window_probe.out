@@ -1,0 +1,33 @@
+[transformers] You are using a model of type `extractor` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+=== A: CJK and other languages, default vs CJK-aware splitter
+-- default
+  ja p  [] -> []
+  ja c  ['図3'] -> [[]]
+  ja t  [] -> []
+  zh p  [] -> []
+  zh c  ['图3'] -> [[]]
+  zh t  ['表2'] -> [[]]
+  ko p  ['표 2와', '그림 3에'] -> [[('table', '2와')], []]
+  ko t  [] -> []
+  vi p  ['Bảng 2', 'Hình 3'] -> [[('table', '2')], [('figure', '3')]]
+  vi t  ['Bảng 2'] -> [[('table', '2')]]
+  en p  ['Table 1'] -> [[('table', '1')]]
+-- cjk-aware
+  ja p  ['図3'] -> [[('figure', '3')]]
+  ja c  ['図3'] -> [[('figure', '3')]]
+  ja t  ['表2'] -> [[('table', '2')]]
+  zh p  ['表2', '图3'] -> [[('table', '2')], [('figure', '3')]]
+  zh c  ['图3'] -> [[('figure', '3')]]
+  zh t  ['表2'] -> [[('table', '2')]]
+  ko p  ['그림 3'] -> [[('figure', '3')]]
+  ko t  [] -> []
+  vi p  ['Bảng 2', 'Hình 3'] -> [[('table', '2')], [('figure', '3')]]
+  vi t  ['Bảng 2'] -> [[('table', '2')]]
+  en p  ['Table 1'] -> [[('table', '1')]]
+=== B: footnote markers in the LPH table, whole block vs word windows
+  window=None: 1 windows, 0 spans, footnote markers [] of [319, 579]
+      other spans: []
+  window=64: 5 windows, 1 spans, footnote markers [] of [319, 579]
+      other spans: ['15']
+  window=32: 10 windows, 1 spans, footnote markers [] of [319, 579]
+      other spans: ['15']

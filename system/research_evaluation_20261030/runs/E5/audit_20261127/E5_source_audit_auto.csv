@@ -1,0 +1,61 @@
+﻿question_id,split,missing_in_source,cells,span_cells,header_cells,flagged_merged,flagged_mlh,subject,attribute,value,unit
+E5_001,dev,attribute,20,0,0,false,false,Universal Robots UR5e,Moderate operating settings power,200 W,W
+E5_002,dev,subject,12,0,0,false,false,Universal Robots UR5e tool flange/torque sensor,Precision,± 3.5,N
+E5_003,dev,subject,27,0,0,false,false,Universal Robots UR5e Shoulder axis,Maximum speed,±180,°/s
+E5_004,dev,subject,20,0,0,false,false,Universal Robots UR5e Cleanroom classification,ISO 14644-1,Class 4,
+E5_005,dev,subject,16,0,0,false,false,Universal Robots UR5e robot arm,Weight including cable,"20,6",kg
+E5_006,dev,subject,160,6,0,true,false,FANUC LR Mate 200iD/7H,Controlled axes,5,axes
+E5_007,dev,,160,6,0,true,false,FANUC LR Mate 200iD,Reach,717,mm
+E5_008,dev,subject,160,6,0,true,false,FANUC LR Mate 200iD/4S,Reach,550,mm
+E5_009,dev,subject,160,6,0,true,false,FANUC LR Mate 200iD series,Installation,Note 2,None
+E5_010,dev,,75,0,5,false,false,Isolations-Prüfspannung,VISOL,2.5,kV
+E5_011,dev,,75,0,5,false,false,Kriechstrecke,dCreep nom,> 15,mm
+E5_012,dev,,66,5,7,true,true,Modulstreuinduktivität,LsCE,20,nH
+E5_013,dev,,148,11,8,true,true,Kollektor-Emitter- Sättigungsspannung,VCE sat,2.10,V
+E5_014,dev,,106,9,8,true,true,Einschaltverlustenergie pro Puls,Eon,83,mJ
+E5_015,dev,,80,6,8,true,true,Rückstromspitze,/RM,420,A
+E5_016,dev,"attribute,unit",50,5,8,true,true,Nennwiderstand,R_25,5,kΩ
+E5_017,dev,,32,0,2,false,false,HC10,Maximum payload,10,kg
+E5_018,dev,,32,0,2,false,false,HC10,Repeatability,\pm 0.1,mm
+E5_019,dev,,32,0,2,false,false,HC10,Maximum reach,"1,200",mm
+E5_020,dev,,32,0,2,false,false,HC10,Power rating,1.0,kVA
+E5_021,test,,20,0,0,false,false,Universal Robots UR10e,Maximum power,615,W
+E5_022,test,value,12,0,0,false,false,Universal Robots UR10e,Precision,± 0.2,Nm
+E5_023,test,subject,27,0,0,false,false,Universal Robots UR10e Shoulder axis,Maximum speed,±120°,/s
+E5_024,test,subject,16,0,0,false,false,Universal Robots UR10e robot arm,Weight including cable,"33,5",kg (73.9 lbs)
+E5_025,test,subject,6,0,0,false,false,Universal Robots UR10e Control Box,Size (W x H x D),460 mm x 449 mm x 254 mm,mm
+E5_026,test,,59,2,0,true,false,GP8,Repeatability,±0.01,mm
+E5_027,test,,59,2,0,true,false,GP8,Max. working range R,727,mm
+E5_028,test,,59,2,0,true,false,GP8,Weight,35,kg
+E5_029,test,,59,2,0,true,false,GP8,Temperature,0 to +45,°C
+E5_030,test,"subject,value",10,0,2,false,false,GP Series Cleanroom class 5,S-axis operating range,±60 max.,deg.
+E5_031,test,attribute,0,0,0,false,false,FANUC M-10iD/10L,legend symbol for standard,●,
+E5_032,test,attribute,0,0,0,false,false,FANUC M-10iD/10L,specification standard,ISO9283,
+E5_033,test,,185,8,10,true,true,T3-B SCARA Robot,Model Number,T3-B401SS,
+E5_034,test,,185,8,10,true,true,T3-B401SS,Arm Length,400,mm
+E5_035,test,,185,8,10,true,true,T3-B401SS,Payload,3,kg
+E5_036,test,,185,8,10,true,true,T3-B401SS,Repeatability,± 0.020,mm
+E5_037,test,,16,0,0,false,false,KUKA KR 6 R700-2,Maximum reach,726,mm
+E5_038,test,,16,0,0,false,false,KUKA KR 6 R700-2,Weight,approx. 53,kg
+E5_039,test,,4,0,0,false,false,KUKA KR 6 R700-2,"Protection rating, robot wrist (IEC 60529)",IP65 / IP67,
+E5_040,test,value,2,0,0,false,false,KUKA KR 6 R700-2,Controller,KR C5 micro; KR C4 compact,
+E5_041,test,,64,28,29,true,true,FANUC SR-6iA,Max.load capacity,6,kg
+E5_042,test,,64,28,29,true,true,FANUC SR-6iA,Reach,650,mm
+E5_043,test,,64,28,29,true,true,FANUC SR-6iA,Mechanical weight,30,kg
+E5_044,test,attribute,64,28,29,true,true,FANUC SR-6iA,Motion range J1,±148,º
+E5_045,test,,33,0,1,false,false,GP12,Controlled axes,6,
+E5_046,test,,33,0,1,false,false,GP12,Maximum payload,12,kg
+E5_047,test,,33,0,1,false,false,GP12,Repeatability,\pm 0.08,mm
+E5_048,test,,33,0,1,false,false,GP12,Horizontal reach,"1,440",mm
+E5_049,test,,33,0,1,false,false,GP12,Power rating,1.5,kVA
+E5_050,test,,18,0,0,false,false,KUKA KR 10 R1100-2,Maximum reach,1101,mm
+E5_051,test,,18,0,0,false,false,KUKA KR 10 R1100-2,Maximum payload,10.9,kg
+E5_052,test,,18,0,0,false,false,KUKA KR 10 R1100-2,Weight,approx. 56.5,kg
+E5_053,test,,2,0,0,false,false,KUKA KR 10 R1100-2,Protection rating (IEC 60529),IP65 / IP67,
+E5_054,test,,20,0,0,false,false,Universal Robots UR16e,Maximum power,585,W
+E5_055,test,"subject,value",12,0,0,false,false,Universal Robots UR16e tool flange/torque sensor,Accuracy,± 5.5,N
+E5_056,test,,27,0,0,false,false,Universal Robots UR16e,Maximum speed,±180,°/s
+E5_057,test,"attribute,unit",20,0,0,false,false,Universal Robots UR16e,Cleanroom classification ISO 14644-1,Class 5,none
+E5_058,test,subject,6,0,0,false,false,Universal Robots UR16e Control Box,Size (W x H x D),460 mm x 449 mm x 254 mm,mm
+E5_059,test,subject,0,0,0,false,false,Epson Synthis T6 All-in-One SCARA Robot,reach,600,mm
+E5_060,test,subject,0,0,0,false,false,Epson Synthis T6 All-in-One SCARA Robot,payload,6,kg

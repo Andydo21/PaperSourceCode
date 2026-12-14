@@ -1,0 +1,81 @@
+﻿evidence_mode,question_id,groups,question,gold,E5-A_grade,E5-A_leaked,E5-A_tokens,E5-B_grade,E5-B_leaked,E5-B_tokens,E5-C_grade,E5-C_leaked,E5-C_tokens,E5-D_grade,E5-D_leaked,E5-D_tokens,D_vs_A,D_vs_B,D_vs_C
+gold,E5_021,plain,What is the maximum power consumption specification for the Universal Robots UR10e?,615 W,correct,0,266,correct,0,370,correct,0,339,correct,0,343,tie,tie,tie
+gold,E5_022,plain,What is the precision of the force sensing tool flange for the x-y-z torque on the UR10e?,± 0.2 Nm,correct,0,233,wrong,1,276,wrong,1,312,wrong,1,309,loss,tie,tie
+gold,E5_023,plain,What is the maximum speed for the Shoulder axis of the Universal Robots UR10e?,±120°/s,correct,0,277,wrong,1,337,correct,0,355,correct,0,357,tie,win,tie
+gold,E5_024,plain,What is the weight including cable for the robot arm of the Universal Robots UR10e?,"33,5 kg (73.9 lbs)",correct,0,235,correct,0,244,correct,0,309,correct,0,311,tie,tie,tie
+gold,E5_025,plain,What is the Control Box Size (W x H x D) of the Universal Robots UR10e?,460 mm x 449 mm x 254 mm (18.2 in x 17.6 in x 10 in),correct,0,193,correct,0,239,correct,0,279,correct,0,262,tie,tie,tie
+gold,E5_026,"merged_cells,footnotes",What is the repeatability of the Yaskawa MOTOMAN GP8 robot?,±0.01 ★,correct,0,376,correct,0,435,correct,0,473,correct,0,530,tie,tie,tie
+gold,E5_027,"merged_cells,footnotes",What is the max working range R of the Yaskawa MOTOMAN GP8 robot?,727,correct,0,377,correct,0,436,correct,0,474,correct,0,531,tie,tie,tie
+gold,E5_028,"merged_cells,footnotes",What is the weight of the Yaskawa MOTOMAN GP8 robot?,35,correct,0,374,correct,0,433,correct,0,471,correct,0,528,tie,tie,tie
+gold,E5_029,"merged_cells,footnotes",What is the operating temperature range for the Yaskawa MOTOMAN GP8 robot?,0 to +45,correct,0,376,correct,0,435,correct,0,473,correct,0,530,tie,tie,tie
+gold,E5_030,footnotes,What is the S-axis operating range for the Cleanroom class 5 option when the robot installation angle theta is between 30 and 35 degrees (30 < theta <= 35)?,±60 max.,correct,0,258,correct,0,337,correct,0,359,correct,0,343,tie,tie,tie
+gold,E5_031,plain,What symbol represents standard features in the FANUC M-10iD/10L Datasheet?,●,wrong,0,151,wrong,0,151,wrong,0,168,wrong,0,193,tie,tie,tie
+gold,E5_032,plain,What standard is the basis for the specifications in the FANUC M-10iD/10L Datasheet?,ISO9283,correct,0,154,correct,0,154,correct,0,171,correct,0,196,tie,tie,tie
+gold,E5_033,"merged_cells,multi_level_headers",What is the Model Number for the Epson T3-B SCARA Robot?,T3-B401SS,correct,0,1030,correct,0,1486,correct,0,1219,correct,0,1324,tie,tie,tie
+gold,E5_034,"merged_cells,multi_level_headers",What is the Arm Length (Joint #1 plus Joint #2) of the T3-B401SS robot?,400,correct,0,1039,correct,0,1495,correct,0,1228,correct,0,1333,tie,tie,tie
+gold,E5_035,"merged_cells,multi_level_headers",What is the Max Payload for the T3-B401SS robot?,3,correct,0,1030,correct,0,1486,correct,0,1219,correct,0,1324,tie,tie,tie
+gold,E5_036,"merged_cells,multi_level_headers",What is the Repeatability for Joint #3 on the T3-B401SS robot?,± 0.020,partial,0,1036,correct,0,1492,correct,0,1225,correct,0,1330,win,tie,tie
+gold,E5_037,plain,What is the maximum reach of the KUKA KR 6 R700-2?,726 mm,correct,0,212,correct,0,261,correct,0,301,correct,0,348,tie,tie,tie
+gold,E5_038,plain,What is the approximate weight of the KUKA KR 6 R700-2?,approx. 53 kg,correct,0,212,correct,0,261,correct,0,301,correct,0,348,tie,tie,tie
+gold,E5_039,plain,What is the protection rating for the robot wrist (IEC 60529) of the KUKA KR 6 R700-2?,IP65 / IP67,correct,0,183,correct,0,181,correct,0,254,correct,0,256,tie,tie,tie
+gold,E5_040,plain,Which controllers are compatible with the KUKA KR 6 R700-2?,KR C5 micro; KR C4 compact,correct,0,135,correct,0,135,correct,0,164,correct,0,208,tie,tie,tie
+gold,E5_041,"merged_cells,multi_level_headers",What is the maximum load capacity for the FANUC SR-6iA SCARA Robot according to the datasheet?,6,no_answer,0,529,correct,0,505,wrong,0,658,wrong,1,956,tie,loss,tie
+gold,E5_042,"merged_cells,multi_level_headers",What is the reach (mm) for the FANUC SR-6iA SCARA Robot?,650,wrong,1,525,correct,0,501,wrong,1,654,wrong,1,952,tie,loss,tie
+gold,E5_043,"merged_cells,multi_level_headers",What is the mechanical weight (kg) for the FANUC SR-6iA SCARA Robot?,30,wrong,1,526,no_answer,0,502,wrong,1,655,wrong,1,953,tie,tie,tie
+gold,E5_044,"merged_cells,multi_level_headers",What is the motion range for J1 (º) of the FANUC SR-6iA SCARA Robot?,±148,no_answer,0,529,wrong,1,505,wrong,1,658,wrong,1,956,tie,tie,tie
+gold,E5_045,footnotes,What is the controlled axes count for the Yaskawa MOTOMAN GP12 robot?,6,correct,0,263,correct,0,300,correct,0,386,correct,0,407,tie,tie,tie
+gold,E5_046,footnotes,What is the maximum payload in kg for the Yaskawa MOTOMAN GP12 robot?,12,correct,0,264,correct,0,301,correct,0,387,correct,0,408,tie,tie,tie
+gold,E5_047,footnotes,What is the repeatability in mm for the Yaskawa MOTOMAN GP12 robot?,\pm 0.08,correct,0,265,correct,0,302,correct,0,388,correct,0,409,tie,tie,tie
+gold,E5_048,footnotes,What is the horizontal reach in mm for the Yaskawa MOTOMAN GP12 robot?,"1,440",correct,0,264,correct,0,301,correct,0,387,correct,0,408,tie,tie,tie
+gold,E5_049,footnotes,What is the power rating in kVA for the Yaskawa MOTOMAN GP12 robot?,1.5,correct,0,265,correct,0,302,correct,0,388,correct,0,409,tie,tie,tie
+gold,E5_050,plain,What is the maximum reach of the KUKA KR 10 R1100-2?,1101 mm,correct,0,217,correct,0,292,correct,0,308,correct,0,304,tie,tie,tie
+gold,E5_051,plain,What is the maximum payload of the KUKA KR 10 R1100-2?,10.9 kg,correct,0,217,correct,0,292,correct,0,308,correct,0,304,tie,tie,tie
+gold,E5_052,plain,What is the approximate weight of the KUKA KR 10 R1100-2?,approx. 56.5 kg,correct,0,217,correct,0,292,correct,0,308,correct,0,304,tie,tie,tie
+gold,E5_053,plain,What is the protection rating (IEC 60529) for the KUKA KR 10 R1100-2?,IP65 / IP67,correct,0,157,correct,0,157,correct,0,198,correct,0,231,tie,tie,tie
+gold,E5_054,plain,What is the maximum power consumption specification for the Universal Robots UR16e?,585 W,correct,0,263,correct,0,353,correct,0,334,correct,0,340,tie,tie,tie
+gold,E5_055,plain,What is the force accuracy specification for x-y-z axes on the Universal Robots UR16e tool flange/torque sensor?,± 5.5 N,correct,0,235,correct,0,278,correct,0,314,correct,0,311,tie,tie,tie
+gold,E5_056,plain,What is the maximum speed of the Elbow axis movement on the Universal Robots UR16e?,±180°/s,correct,0,280,wrong,1,347,correct,0,354,correct,0,359,tie,win,tie
+gold,E5_057,plain,What is the Cleanroom classification for ISO 14644-1 at <= 40% velocity and payload for the Universal Robots UR16e?,Class 5 at \leq 40\%,correct,0,261,correct,0,311,correct,0,341,correct,0,341,tie,tie,tie
+gold,E5_058,plain,What is the control box size (W x H x D) for the Universal Robots UR16e?,460 mm x 449 mm x 254 mm (18.2 in x 17.6 in x 10 in),correct,0,193,correct,0,239,correct,0,279,correct,0,262,tie,tie,tie
+gold,E5_059,plain,What is the reach of the Epson Synthis T6 All-in-One SCARA Robot arm design?,600 mm,correct,0,148,correct,0,148,correct,0,194,correct,0,197,tie,tie,tie
+gold,E5_060,plain,What is the maximum payload capacity of the Epson Synthis T6 All-in-One SCARA Robot?,6 kg,correct,0,148,correct,0,148,correct,0,194,correct,0,197,tie,tie,tie
+retrieved,E5_021,plain,What is the maximum power consumption specification for the Universal Robots UR10e?,615 W,correct,0,1114,correct,0,1397,correct,0,1667,correct,0,2653,tie,tie,tie
+retrieved,E5_022,plain,What is the precision of the force sensing tool flange for the x-y-z torque on the UR10e?,± 0.2 Nm,wrong,1,581,wrong,1,624,wrong,1,993,wrong,1,1086,tie,tie,tie
+retrieved,E5_023,plain,What is the maximum speed for the Shoulder axis of the Universal Robots UR10e?,±120°/s,correct,0,301,wrong,1,361,correct,0,389,correct,0,415,tie,win,tie
+retrieved,E5_024,plain,What is the weight including cable for the robot arm of the Universal Robots UR10e?,"33,5 kg (73.9 lbs)",correct,0,905,correct,0,1069,correct,0,1313,correct,0,2178,tie,tie,tie
+retrieved,E5_025,plain,What is the Control Box Size (W x H x D) of the Universal Robots UR10e?,460 mm x 449 mm x 254 mm (18.2 in x 17.6 in x 10 in),correct,0,904,correct,0,1068,correct,0,1454,correct,0,2464,tie,tie,tie
+retrieved,E5_026,"merged_cells,footnotes",What is the repeatability of the Yaskawa MOTOMAN GP8 robot?,±0.01 ★,correct,0,1072,correct,0,1210,correct,0,1556,correct,0,2348,tie,tie,tie
+retrieved,E5_027,"merged_cells,footnotes",What is the max working range R of the Yaskawa MOTOMAN GP8 robot?,727,correct,0,1087,correct,0,1225,correct,0,1579,correct,0,2382,tie,tie,tie
+retrieved,E5_028,"merged_cells,footnotes",What is the weight of the Yaskawa MOTOMAN GP8 robot?,35,correct,0,1082,correct,0,1220,correct,0,1572,correct,0,2373,tie,tie,tie
+retrieved,E5_029,"merged_cells,footnotes",What is the operating temperature range for the Yaskawa MOTOMAN GP8 robot?,0 to +45,correct,0,598,correct,0,736,correct,0,888,correct,0,1258,tie,tie,tie
+retrieved,E5_030,footnotes,What is the S-axis operating range for the Cleanroom class 5 option when the robot installation angle theta is between 30 and 35 degrees (30 < theta <= 35)?,±60 max.,correct,0,320,correct,0,399,correct,0,485,correct,0,457,tie,tie,tie
+retrieved,E5_031,plain,What symbol represents standard features in the FANUC M-10iD/10L Datasheet?,●,wrong,1,225,wrong,1,225,wrong,0,325,wrong,1,502,tie,tie,tie
+retrieved,E5_032,plain,What standard is the basis for the specifications in the FANUC M-10iD/10L Datasheet?,ISO9283,correct,0,361,correct,0,361,correct,0,552,correct,0,1080,tie,tie,tie
+retrieved,E5_033,"merged_cells,multi_level_headers",What is the Model Number for the Epson T3-B SCARA Robot?,T3-B401SS,correct,0,1591,correct,0,2047,correct,0,1967,correct,0,2671,tie,tie,tie
+retrieved,E5_034,"merged_cells,multi_level_headers",What is the Arm Length (Joint #1 plus Joint #2) of the T3-B401SS robot?,400,correct,0,1170,correct,0,1626,correct,0,1454,correct,0,1645,tie,tie,tie
+retrieved,E5_035,"merged_cells,multi_level_headers",What is the Max Payload for the T3-B401SS robot?,3,correct,0,1161,correct,0,1617,correct,0,1445,correct,0,1636,tie,tie,tie
+retrieved,E5_036,"merged_cells,multi_level_headers",What is the Repeatability for Joint #3 on the T3-B401SS robot?,± 0.020,correct,0,1167,correct,0,1623,correct,0,1451,correct,0,1642,tie,tie,tie
+retrieved,E5_037,plain,What is the maximum reach of the KUKA KR 6 R700-2?,726 mm,correct,0,460,correct,0,509,correct,0,671,correct,0,1120,tie,tie,tie
+retrieved,E5_038,plain,What is the approximate weight of the KUKA KR 6 R700-2?,approx. 53 kg,correct,0,603,correct,0,652,correct,0,927,correct,0,1355,tie,tie,tie
+retrieved,E5_039,plain,What is the protection rating for the robot wrist (IEC 60529) of the KUKA KR 6 R700-2?,IP65 / IP67,correct,0,208,correct,0,206,correct,0,296,correct,0,321,tie,tie,tie
+retrieved,E5_040,plain,Which controllers are compatible with the KUKA KR 6 R700-2?,KR C5 micro; KR C4 compact,correct,0,159,correct,0,159,correct,0,205,correct,0,272,tie,tie,tie
+retrieved,E5_041,"merged_cells,multi_level_headers",What is the maximum load capacity for the FANUC SR-6iA SCARA Robot according to the datasheet?,6,correct,0,245,correct,0,245,correct,0,354,correct,0,506,tie,tie,tie
+retrieved,E5_042,"merged_cells,multi_level_headers",What is the reach (mm) for the FANUC SR-6iA SCARA Robot?,650,correct,0,240,correct,0,240,correct,0,349,correct,0,502,tie,tie,tie
+retrieved,E5_043,"merged_cells,multi_level_headers",What is the mechanical weight (kg) for the FANUC SR-6iA SCARA Robot?,30,no_answer,0,242,no_answer,0,242,no_answer,0,351,no_answer,0,503,tie,tie,tie
+retrieved,E5_044,"merged_cells,multi_level_headers",What is the motion range for J1 (º) of the FANUC SR-6iA SCARA Robot?,±148,no_answer,0,407,no_answer,0,407,no_answer,0,652,no_answer,0,1256,tie,tie,tie
+retrieved,E5_045,footnotes,What is the controlled axes count for the Yaskawa MOTOMAN GP12 robot?,6,correct,0,1077,correct,0,1217,correct,0,1555,correct,0,2349,tie,tie,tie
+retrieved,E5_046,footnotes,What is the maximum payload in kg for the Yaskawa MOTOMAN GP12 robot?,12,correct,0,960,correct,0,1100,correct,0,1403,correct,0,2127,tie,tie,tie
+retrieved,E5_047,footnotes,What is the repeatability in mm for the Yaskawa MOTOMAN GP12 robot?,\pm 0.08,correct,0,855,correct,0,892,correct,0,1254,correct,0,2003,tie,tie,tie
+retrieved,E5_048,footnotes,What is the horizontal reach in mm for the Yaskawa MOTOMAN GP12 robot?,"1,440",correct,0,523,correct,0,560,correct,0,845,correct,0,1423,tie,tie,tie
+retrieved,E5_049,footnotes,What is the power rating in kVA for the Yaskawa MOTOMAN GP12 robot?,1.5,correct,0,681,correct,0,718,correct,0,971,correct,0,1438,tie,tie,tie
+retrieved,E5_050,plain,What is the maximum reach of the KUKA KR 10 R1100-2?,1101 mm,correct,0,445,correct,0,520,correct,0,672,correct,0,1123,tie,tie,tie
+retrieved,E5_051,plain,What is the maximum payload of the KUKA KR 10 R1100-2?,10.9 kg,correct,0,445,correct,0,520,correct,0,672,correct,0,1123,tie,tie,tie
+retrieved,E5_052,plain,What is the approximate weight of the KUKA KR 10 R1100-2?,approx. 56.5 kg,correct,0,594,correct,0,669,correct,0,978,correct,0,1790,tie,tie,tie
+retrieved,E5_053,plain,What is the protection rating (IEC 60529) for the KUKA KR 10 R1100-2?,IP65 / IP67,correct,0,523,correct,0,598,correct,0,811,correct,0,1388,tie,tie,tie
+retrieved,E5_054,plain,What is the maximum power consumption specification for the Universal Robots UR16e?,585 W,correct,0,1240,correct,0,1560,correct,0,1851,correct,0,2863,tie,tie,tie
+retrieved,E5_055,plain,What is the force accuracy specification for x-y-z axes on the Universal Robots UR16e tool flange/torque sensor?,± 5.5 N,correct,0,644,correct,0,754,correct,0,958,correct,0,1582,tie,tie,tie
+retrieved,E5_056,plain,What is the maximum speed of the Elbow axis movement on the Universal Robots UR16e?,±180°/s,correct,0,304,wrong,1,371,correct,0,388,correct,0,417,tie,win,tie
+retrieved,E5_057,plain,What is the Cleanroom classification for ISO 14644-1 at <= 40% velocity and payload for the Universal Robots UR16e?,Class 5 at \leq 40\%,correct,0,657,correct,0,797,correct,0,969,correct,0,1585,tie,tie,tie
+retrieved,E5_058,plain,What is the control box size (W x H x D) for the Universal Robots UR16e?,460 mm x 449 mm x 254 mm (18.2 in x 17.6 in x 10 in),correct,0,756,correct,0,906,correct,0,1150,correct,0,1924,tie,tie,tie
+retrieved,E5_059,plain,What is the reach of the Epson Synthis T6 All-in-One SCARA Robot arm design?,600 mm,correct,0,1119,correct,0,1119,correct,0,1568,correct,0,2378,tie,tie,tie
+retrieved,E5_060,plain,What is the maximum payload capacity of the Epson Synthis T6 All-in-One SCARA Robot?,6 kg,correct,0,1221,correct,0,1221,correct,0,1648,correct,0,2429,tie,tie,tie

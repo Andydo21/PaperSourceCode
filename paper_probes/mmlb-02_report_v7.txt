@@ -1,0 +1,12 @@
+== MMLB-02 run 249: 23 pages, 745 chunks (32.4/page)
+   layout types: {'paragraph': 454, 'page_header': 99, 'title': 79, 'figure': 60, 'page_footer': 24, 'list_group': 23, 'figure_caption': 5, 'table': 1}
+   tables: 1 {'cell_aware': 1}
+     p16 cell_aware rows=4 cols=2 merged=0 | Company Germanwings 24 Lufthansa 12 Airbus 5
+   heading nodes: 696 | e.g. ['GERMANWINGS 9525: THE FIRST 6 HOURS DIGI', '25-03-2015', 'BRENDAN HODGSON + AHMED ALSHARIQI', 'HILL + KNOWLTON STRATEGIES', 'HILL+KNOWLTON STRATEGIES', 'GERMANWINGS 4U9525 ~ QUICK FACTS']
+   failed OCR regions: 0
+
+== reference links: 0 (status complete) by method {}
+   auto-checked right 0, wrong 0; to read 0
+
+== coverage of numbered Table/Fig mentions whose caption exists: 0/0
+   captions found: []

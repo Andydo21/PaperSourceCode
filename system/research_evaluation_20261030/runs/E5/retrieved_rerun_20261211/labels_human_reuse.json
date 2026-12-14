@@ -1,0 +1,642 @@
+{
+"E5-A|E5_021": [
+"correct",
+"H"
+],
+"E5-B|E5_021": [
+"correct",
+"H"
+],
+"E5-C|E5_021": [
+"correct",
+"H"
+],
+"E5-D|E5_021": [
+"correct",
+"H"
+],
+"E5-A|E5_022": [
+"wrong",
+"H"
+],
+"E5-B|E5_022": [
+"wrong",
+"H"
+],
+"E5-C|E5_022": [
+"wrong",
+"H"
+],
+"E5-D|E5_022": [
+"wrong",
+"H"
+],
+"E5-A|E5_023": [
+"correct",
+"H"
+],
+"E5-B|E5_023": [
+"wrong",
+"H"
+],
+"E5-C|E5_023": [
+"partial",
+"LLM"
+],
+"E5-D|E5_023": [
+"correct",
+"H"
+],
+"E5-A|E5_024": [
+"correct",
+"H"
+],
+"E5-B|E5_024": [
+"correct",
+"H"
+],
+"E5-C|E5_024": [
+"correct",
+"LLM"
+],
+"E5-D|E5_024": [
+"correct",
+"H"
+],
+"E5-A|E5_025": [
+"correct",
+"H"
+],
+"E5-B|E5_025": [
+"correct",
+"H"
+],
+"E5-C|E5_025": [
+"correct",
+"H"
+],
+"E5-D|E5_025": [
+"correct",
+"LLM"
+],
+"E5-A|E5_026": [
+"correct",
+"H"
+],
+"E5-B|E5_026": [
+"correct",
+"H"
+],
+"E5-C|E5_026": [
+"correct",
+"H"
+],
+"E5-D|E5_026": [
+"correct",
+"H"
+],
+"E5-A|E5_027": [
+"correct",
+"H"
+],
+"E5-B|E5_027": [
+"correct",
+"H"
+],
+"E5-C|E5_027": [
+"correct",
+"H"
+],
+"E5-D|E5_027": [
+"correct",
+"H"
+],
+"E5-A|E5_028": [
+"correct",
+"H"
+],
+"E5-B|E5_028": [
+"correct",
+"H"
+],
+"E5-C|E5_028": [
+"correct",
+"H"
+],
+"E5-D|E5_028": [
+"correct",
+"H"
+],
+"E5-A|E5_029": [
+"correct",
+"H"
+],
+"E5-B|E5_029": [
+"correct",
+"H"
+],
+"E5-C|E5_029": [
+"correct",
+"H"
+],
+"E5-D|E5_029": [
+"correct",
+"H"
+],
+"E5-A|E5_030": [
+"correct",
+"H"
+],
+"E5-B|E5_030": [
+"correct",
+"H"
+],
+"E5-C|E5_030": [
+"correct",
+"H"
+],
+"E5-D|E5_030": [
+"partial",
+"LLM"
+],
+"E5-A|E5_031": [
+"wrong",
+"H"
+],
+"E5-B|E5_031": [
+"wrong",
+"H"
+],
+"E5-C|E5_031": [
+"wrong",
+"H"
+],
+"E5-D|E5_031": [
+"wrong",
+"H"
+],
+"E5-A|E5_032": [
+"correct",
+"H"
+],
+"E5-B|E5_032": [
+"correct",
+"H"
+],
+"E5-C|E5_032": [
+"correct",
+"H"
+],
+"E5-D|E5_032": [
+"correct",
+"H"
+],
+"E5-A|E5_033": [
+"correct",
+"H"
+],
+"E5-B|E5_033": [
+"correct",
+"H"
+],
+"E5-C|E5_033": [
+"correct",
+"H"
+],
+"E5-D|E5_033": [
+"correct",
+"H"
+],
+"E5-A|E5_034": [
+"correct",
+"H"
+],
+"E5-B|E5_034": [
+"correct",
+"H"
+],
+"E5-C|E5_034": [
+"correct",
+"H"
+],
+"E5-D|E5_034": [
+"correct",
+"H"
+],
+"E5-A|E5_035": [
+"correct",
+"H"
+],
+"E5-B|E5_035": [
+"correct",
+"H"
+],
+"E5-C|E5_035": [
+"correct",
+"H"
+],
+"E5-D|E5_035": [
+"correct",
+"H"
+],
+"E5-A|E5_036": [
+"partial",
+"H"
+],
+"E5-B|E5_036": [
+"correct",
+"H"
+],
+"E5-C|E5_036": [
+"correct",
+"H"
+],
+"E5-D|E5_036": [
+"correct",
+"H"
+],
+"E5-A|E5_037": [
+"correct",
+"H"
+],
+"E5-B|E5_037": [
+"correct",
+"H"
+],
+"E5-C|E5_037": [
+"correct",
+"H"
+],
+"E5-D|E5_037": [
+"correct",
+"H"
+],
+"E5-A|E5_038": [
+"correct",
+"H"
+],
+"E5-B|E5_038": [
+"correct",
+"H"
+],
+"E5-C|E5_038": [
+"correct",
+"H"
+],
+"E5-D|E5_038": [
+"correct",
+"H"
+],
+"E5-A|E5_039": [
+"correct",
+"H"
+],
+"E5-B|E5_039": [
+"correct",
+"H"
+],
+"E5-C|E5_039": [
+"correct",
+"H"
+],
+"E5-D|E5_039": [
+"correct",
+"H"
+],
+"E5-A|E5_040": [
+"correct",
+"H"
+],
+"E5-B|E5_040": [
+"correct",
+"H"
+],
+"E5-C|E5_040": [
+"correct",
+"H"
+],
+"E5-D|E5_040": [
+"correct",
+"H"
+],
+"E5-A|E5_041": [
+"correct",
+"H"
+],
+"E5-B|E5_041": [
+"correct",
+"H"
+],
+"E5-C|E5_041": [
+"correct",
+"H"
+],
+"E5-D|E5_041": [
+"correct",
+"H"
+],
+"E5-A|E5_042": [
+"correct",
+"H"
+],
+"E5-B|E5_042": [
+"correct",
+"H"
+],
+"E5-C|E5_042": [
+"correct",
+"H"
+],
+"E5-D|E5_042": [
+"correct",
+"H"
+],
+"E5-A|E5_043": [
+"no_answer",
+"LLM"
+],
+"E5-B|E5_043": [
+"no_answer",
+"LLM"
+],
+"E5-C|E5_043": [
+"no_answer",
+"H"
+],
+"E5-D|E5_043": [
+"no_answer",
+"H"
+],
+"E5-A|E5_044": [
+"no_answer",
+"LLM"
+],
+"E5-B|E5_044": [
+"no_answer",
+"LLM"
+],
+"E5-C|E5_044": [
+"no_answer",
+"H"
+],
+"E5-D|E5_044": [
+"no_answer",
+"LLM"
+],
+"E5-A|E5_045": [
+"correct",
+"H"
+],
+"E5-B|E5_045": [
+"correct",
+"H"
+],
+"E5-C|E5_045": [
+"correct",
+"H"
+],
+"E5-D|E5_045": [
+"correct",
+"H"
+],
+"E5-A|E5_046": [
+"correct",
+"H"
+],
+"E5-B|E5_046": [
+"correct",
+"H"
+],
+"E5-C|E5_046": [
+"correct",
+"H"
+],
+"E5-D|E5_046": [
+"correct",
+"H"
+],
+"E5-A|E5_047": [
+"correct",
+"H"
+],
+"E5-B|E5_047": [
+"correct",
+"H"
+],
+"E5-C|E5_047": [
+"correct",
+"H"
+],
+"E5-D|E5_047": [
+"correct",
+"H"
+],
+"E5-A|E5_048": [
+"correct",
+"H"
+],
+"E5-B|E5_048": [
+"correct",
+"H"
+],
+"E5-C|E5_048": [
+"correct",
+"H"
+],
+"E5-D|E5_048": [
+"correct",
+"H"
+],
+"E5-A|E5_049": [
+"correct",
+"H"
+],
+"E5-B|E5_049": [
+"correct",
+"H"
+],
+"E5-C|E5_049": [
+"correct",
+"H"
+],
+"E5-D|E5_049": [
+"correct",
+"H"
+],
+"E5-A|E5_050": [
+"correct",
+"H"
+],
+"E5-B|E5_050": [
+"correct",
+"H"
+],
+"E5-C|E5_050": [
+"correct",
+"H"
+],
+"E5-D|E5_050": [
+"correct",
+"H"
+],
+"E5-A|E5_051": [
+"correct",
+"H"
+],
+"E5-B|E5_051": [
+"correct",
+"H"
+],
+"E5-C|E5_051": [
+"correct",
+"H"
+],
+"E5-D|E5_051": [
+"correct",
+"H"
+],
+"E5-A|E5_052": [
+"correct",
+"H"
+],
+"E5-B|E5_052": [
+"correct",
+"H"
+],
+"E5-C|E5_052": [
+"correct",
+"H"
+],
+"E5-D|E5_052": [
+"correct",
+"H"
+],
+"E5-A|E5_053": [
+"correct",
+"H"
+],
+"E5-B|E5_053": [
+"correct",
+"H"
+],
+"E5-C|E5_053": [
+"correct",
+"H"
+],
+"E5-D|E5_053": [
+"correct",
+"H"
+],
+"E5-A|E5_054": [
+"correct",
+"H"
+],
+"E5-B|E5_054": [
+"correct",
+"H"
+],
+"E5-C|E5_054": [
+"correct",
+"H"
+],
+"E5-D|E5_054": [
+"correct",
+"H"
+],
+"E5-A|E5_055": [
+"correct",
+"H"
+],
+"E5-B|E5_055": [
+"correct",
+"H"
+],
+"E5-C|E5_055": [
+"correct",
+"H"
+],
+"E5-D|E5_055": [
+"correct",
+"H"
+],
+"E5-A|E5_056": [
+"correct",
+"H"
+],
+"E5-B|E5_056": [
+"wrong",
+"H"
+],
+"E5-C|E5_056": [
+"correct",
+"H"
+],
+"E5-D|E5_056": [
+"correct",
+"H"
+],
+"E5-A|E5_057": [
+"partial",
+"H"
+],
+"E5-B|E5_057": [
+"partial",
+"H"
+],
+"E5-C|E5_057": [
+"correct",
+"H"
+],
+"E5-D|E5_057": [
+"correct",
+"H"
+],
+"E5-A|E5_058": [
+"correct",
+"H"
+],
+"E5-B|E5_058": [
+"correct",
+"H"
+],
+"E5-C|E5_058": [
+"correct",
+"H"
+],
+"E5-D|E5_058": [
+"correct",
+"H"
+],
+"E5-A|E5_059": [
+"correct",
+"H"
+],
+"E5-B|E5_059": [
+"correct",
+"H"
+],
+"E5-C|E5_059": [
+"correct",
+"H"
+],
+"E5-D|E5_059": [
+"correct",
+"H"
+],
+"E5-A|E5_060": [
+"correct",
+"H"
+],
+"E5-B|E5_060": [
+"correct",
+"H"
+],
+"E5-C|E5_060": [
+"correct",
+"H"
+],
+"E5-D|E5_060": [
+"correct",
+"H"
+]
+}

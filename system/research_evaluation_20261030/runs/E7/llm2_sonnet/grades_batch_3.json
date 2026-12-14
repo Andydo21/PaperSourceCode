@@ -1,0 +1,466 @@
+{
+ "E7_117": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Unity right but conveyors/motors omitted."
+ },
+ "E7_118": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "missing_info_items": 5,
+  "cited_claims_total": 0,
+  "unsupported_citations": 0,
+  "note": "Restates the question only."
+ },
+ "E7_119": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Exception and non-Japan statement both right."
+ },
+ "E7_120": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 2,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Only I=Iridium; U and XU thread sizes omitted."
+ },
+ "E7_121": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Gives 4 m/s TCP speed instead of 120 deg/s."
+ },
+ "E7_122": {
+  "label": "partial",
+  "leaked_claims": 2,
+  "missing_info_items": 0,
+  "cited_claims_total": 4,
+  "unsupported_citations": 2,
+  "note": "Diameters right; heights wrong (thread length 19 mm given)."
+ },
+ "E7_123": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Calls RC8A a robot; robot name omitted."
+ },
+ "E7_124": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Coil open, replace."
+ },
+ "E7_125": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "missing_info_items": 0,
+  "cited_claims_total": 0,
+  "unsupported_citations": 0,
+  "note": "Values right but claims VS cycle measured at same load as LPH."
+ },
+ "E7_126": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Start and end points; cited S2 does not state it."
+ },
+ "E7_127": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "All five listed."
+ },
+ "E7_128": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Snap ring."
+ },
+ "E7_129": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 0,
+  "unsupported_citations": 0,
+  "note": "Says not stated."
+ },
+ "E7_130": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Platforms right; 'before purchase' layout verification only loosely stated."
+ },
+ "E7_131": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Retighten bolts right; leak location omitted; cited S2 irrelevant."
+ },
+ "E7_132": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Both right."
+ },
+ "E7_133": {
+  "label": "wrong",
+  "leaked_claims": 2,
+  "missing_info_items": 0,
+  "cited_claims_total": 3,
+  "unsupported_citations": 3,
+  "note": "Gives 3 kg and 400 mm instead of 2 kg and 300 mm."
+ },
+ "E7_134": {
+  "label": "partial",
+  "leaked_claims": 1,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 1,
+  "note": "Direction wrong ('rear' vs away from compressor); seating right."
+ },
+ "E7_135": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Value right; cited S2 only 'Movement'."
+ },
+ "E7_136": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Gives '- not available' instead of the filled circle."
+ },
+ "E7_137": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_138": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "RC8A as controller right; robot name HSR/HS-A1 omitted."
+ },
+ "E7_139": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 2,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Causes loosely stated; remedies omitted."
+ },
+ "E7_140": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "+110/-102 right."
+ },
+ "E7_141": {
+  "label": "partial",
+  "leaked_claims": 1,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Cast iron right; aluminum given as 26-30 lb-ft (cast iron lb-ft)."
+ },
+ "E7_142": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 3,
+  "unsupported_citations": 3,
+  "note": "Content right; messy repeated JSON and bad citations."
+ },
+ "E7_143": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Loose tube cause given; excessive valve opening/more refrigerant omitted."
+ },
+ "E7_144": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "missing_info_items": 2,
+  "cited_claims_total": 0,
+  "unsupported_citations": 0,
+  "note": "Restates the question only."
+ },
+ "E7_145": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_146": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Interfaces right; S3 not support/S2 minimal."
+ },
+ "E7_147": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 2,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Only upper limits given; lower bounds omitted."
+ },
+ "E7_148": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_149": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_150": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "30 present but extra '±148' appended."
+ },
+ "E7_151": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_152": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_153": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 2,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Only two of four codes."
+ },
+ "E7_154": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_155": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_156": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_157": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "All three cases."
+ },
+ "E7_158": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Assumption right; RC8 IPC omitted."
+ },
+ "E7_159": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_160": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_161": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Weight right; IP54 omitted; S2 does not support."
+ },
+ "E7_162": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "missing_info_items": 0,
+  "cited_claims_total": 3,
+  "unsupported_citations": 2,
+  "note": "Says front valve verified normal and invents rear valve replacement."
+ },
+ "E7_163": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "missing_info_items": 3,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Claims both 0.35 s and no data on payload/reach."
+ },
+ "E7_164": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_165": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "missing_info_items": 1,
+  "cited_claims_total": 3,
+  "unsupported_citations": 1,
+  "note": "Says VS cycle at same 2 kg load; VS is 1 kg."
+ },
+ "E7_166": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Right; S2 only 'Movement'."
+ },
+ "E7_167": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Robots and exclusions right; controllers omitted."
+ },
+ "E7_168": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_169": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "missing_info_items": 3,
+  "cited_claims_total": 0,
+  "unsupported_citations": 0,
+  "note": "No cases listed."
+ },
+ "E7_170": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_171": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_172": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Right."
+ },
+ "E7_173": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Class 5."
+ },
+ "E7_174": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "XU 12 mm omitted."
+ }
+}

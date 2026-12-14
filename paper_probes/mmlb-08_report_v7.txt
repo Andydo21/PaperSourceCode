@@ -1,0 +1,54 @@
+== MMLB-08 run 255: 27 pages, 320 chunks (11.9/page)
+   layout types: {'paragraph': 149, 'title': 45, 'figure_caption': 39, 'page_footer': 27, 'figure': 23, 'list_group': 16, 'table': 16, 'footnote': 4, 'page_header': 1}
+   tables: 16 {'cell_aware': 16}
+     p8 cell_aware rows=7 cols=10 merged=3 | Model Params Context Length GQA Tokens LR Epochs Dropout Zloss Qknorm LLaMa-1 — 78 — 2k 1.
+     p8 cell_aware rows=3 cols=3 merged=0 | Chameleon Concurrent GPUs ; GPU Hours 7B 1024 : 856481 34B 3072 ; 428407
+     p9 cell_aware rows=7 cols=5 merged=1 | Category # of Samples # of Tokens # of Images Chameleon-SFT Text 1.6M 940.01 VI Code 14.1K
+     p14 cell_aware rows=5 cols=4 merged=0 | All 3 annotators agree 2 of 3 annotators agree No Agreement Chameleon vs. Gemini+ 3 }31 (3
+     p15 cell_aware rows=2 cols=5 merged=0 | Dataset Params 7B Safe 99.2% Unsafe 0.4% Unsure 0.4% Crowdsourced Red Team \frac{34B}{34B}
+     p15 cell_aware rows=21 cols=10 merged=2 | Chameleon Llama-2 Mistral Gemini Pro GPT- 4 7B 34B 7B 34B 70B 7B 8x7B Commonsense Reasonin
+     p17 cell_aware rows=15 cols=6 merged=3 | Model Model Size COCO Flickr30k VQAv2 Flamingo-80B 80B 113.8 75.1 67.6 Pre-trained 32-shot
+     p24 cell_aware rows=15 cols=2 merged=0 | Task category Description How-to Instructions on how to complete a task or accomplish a go
+     p25 cell_aware rows=13 cols=10 merged=0 | Task Type Fulfills Chameleon Partially fulfills Does not fulfill Fulfills Gemini+ Partiall
+     p25 cell_aware rows=13 cols=7 merged=0 | Task Type Fulfills Gemini Partially fulfills Does not fulfill Fulfills GPT-4V Partially fu
+     p25 cell_aware rows=2 cols=10 merged=0 | 
+     p25 cell_aware rows=1 cols=8 merged=0 | Fulfills Gemini Partially fulfills Does not fulfill Fulfills GP1 Part fulf T-4V ;ially E i
+     p26 cell_aware rows=15 cols=5 merged=0 | Wins Ties Loses Win rate Overall 43'5 362 251 58.8% Advice 48 35 24 61.2% Article 14 14 4 
+     p26 cell_aware rows=14 cols=5 merged=0 | Wins Ties Loses Win rate Overall 375 331 342 51.6% Advice 54 27 26 63.1% Article 9 11 12 4
+     p27 cell_aware rows=15 cols=5 merged=0 | Wins Ties Loses Win rate Overall 561 327 160 69.1% Advice 59 25 23 66.8% Article 18 11 3 7
+     p27 cell_aware rows=15 cols=5 merged=0 | Wins Ties Loses Win rate Overall 482 329 237 61.7% Advice 53 30 24 63.6% Article 18 9 5 70
+   heading nodes: 155 | e.g. ['arXiv:24105.09818v1 [cs.CL] 16 May 2024', 'Chameleon: Mixed-Modal Early-Fusion Foun', 'Chameleon Team1,*', '1FAIR at Meta', 'figure', '1 Introduction']
+   failed OCR regions: 0
+
+== reference links: 25 (status complete) by method {'identifier': 16, 'described_similarity': 9}
+   auto-checked right 16, wrong 0; to read 9
+   [READ] described_similarity: '<img>' -> 'Figure 1'
+        FROM p3 [paragraph] Keel-Billed Toucan The Keel-Billed Toucan is a brightly colored bird native to South American rainforests and 
+        TO   p2 [figure_caption] Figure 1 Chameleon represents all modalities — images, text, and code, as discrete tokens and uses a uniform t
+   [READ] described_similarity: '<img>' -> 'Figure 1'
+        FROM p3 [paragraph] Puffin Puffins are small, aquatic birds that are found in the northern hemisphere. They have distinctive black
+        TO   p2 [figure_caption] Figure 1 Chameleon represents all modalities — images, text, and code, as discrete tokens and uses a uniform t
+   [READ] described_similarity: '<img>' -> 'Figure 1'
+        FROM p3 [paragraph] Golden Pheasant The Golden Pheasant is a brightly colored bird native to the forests of China. It is a member 
+        TO   p2 [figure_caption] Figure 1 Chameleon represents all modalities — images, text, and code, as discrete tokens and uses a uniform t
+   [READ] described_similarity: '<img>' -> 'Figure 4'
+        FROM p5 [list_group] Gradually mix in the dry ingredients until just combined, being careful not to overmix. If using walnuts, fold
+        TO   p5 [figure_caption] Figure 4 Sample Chameleon outputs.
+   [READ] described_similarity: '<img>' -> 'Figure 3'
+        FROM p11 [paragraph] I've been studying classical French art, and my favorite so far is his painting seen here: <img> Could you ple
+        TO   p4 [figure_caption] Figure 3 Sample generation from Chameleon.
+   [READ] described_similarity: '<img1>' -> 'Figure 3'
+        FROM p11 [paragraph] Show me a Middle Eastern alternative to these dishes. <img1> <img2>
+        TO   p4 [figure_caption] Figure 3 Sample generation from Chameleon.
+   [READ] described_similarity: '<img2>' -> 'Figure 3'
+        FROM p11 [paragraph] Please tell me what the difference between these two creatures is, and show me some more examples. <img1> <img
+        TO   p4 [figure_caption] Figure 3 Sample generation from Chameleon.
+   [READ] described_similarity: '<img>' -> 'Figure 3'
+        FROM p23 [paragraph] Response: Sure! Mountain Cur dogs are a type of hunting dog that originated in the Appalachian Mountains. They
+        TO   p4 [figure_caption] Figure 3 Sample generation from Chameleon.
+   [READ] described_similarity: '<img>' -> 'Figure 3'
+        FROM p23 [paragraph] Response: Polar bears have white fur, which helps them blend in with their snowy and icy surroundings. This ca
+        TO   p4 [figure_caption] Figure 3 Sample generation from Chameleon.
+
+== coverage of numbered Table/Fig mentions whose caption exists: 16/16
+   captions found: ['figure 1', 'figure 10', 'figure 2', 'figure 3', 'figure 4', 'figure 5', 'figure 6', 'figure 7', 'figure 8', 'figure 9', 'table 10', 'table 11', 'table 12', 'table 13', 'table 14', 'table 2', 'table 4', 'table 5', 'table 6', 'table 7', 'table 8', 'table 9']

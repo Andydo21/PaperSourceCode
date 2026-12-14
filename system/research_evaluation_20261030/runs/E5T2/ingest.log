@@ -1,0 +1,981 @@
+page subsets: {'abb_irb1100_spec.pdf': 1, 'abb_irb1200_spec.pdf': 7, 'festo_dsbc.pdf': 18, 'omron_e3z.pdf': 6, 'ti_lm2596.pdf': 5, 'ti_tps54302.pdf': 1}
+[1/11] E5T2-FANUC-CRX10IA {"document_id": "E5T2-FANUC-CRX10IA", "file": "fanuc_crx10ia.pdf", "pages": 1, "sha256": "8bfc9bd9cef9", "status": "COMPLETED", "run_id": 306, "version_id": 234, "leaves": 71, "tables": 0, "graph": "ready", "seconds": 0.0}
+[2/11] E5T2-UR-UR3E {"document_id": "E5T2-UR-UR3E", "file": "ur_ur3e.pdf", "pages": 1, "sha256": "650ab769ce7b", "status": "COMPLETED", "run_id": 307, "version_id": 235, "leaves": 40, "tables": 9, "graph": "ready", "seconds": 0.0}
+[3/11] E5T2-EPSON-LS3-SPEC {"document_id": "E5T2-EPSON-LS3-SPEC", "file": "epson_ls3_spec.pdf", "pages": 2, "sha256": "c4ebc8f387d6", "status": "COMPLETED", "run_id": 308, "version_id": 236, "leaves": 44, "tables": 3, "graph": "ready", "seconds": 0.0}
+[4/11] E5T2-INFINEON-IKW40N120 {"document_id": "E5T2-INFINEON-IKW40N120", "file": "infineon_ikw40n120.pdf", "pages": 17, "sha256": "54fca5a2b5ff", "status": "COMPLETED", "run_id": 309, "version_id": 237, "leaves": 303, "tables": 10, "graph": "ready", "seconds": 0.0}
+[5/11] E5T2-OMRON-NX1P2 {"document_id": "E5T2-OMRON-NX1P2", "file": "omron_nx1p2.pdf", "pages": 19, "sha256": "31706ece8dba", "status": "COMPLETED", "run_id": 310, "version_id": 238, "leaves": 256, "tables": 43, "graph": "ready", "seconds": 0.0}
+2026-11-28 04:36:40,881 INFO A3 {"run": 312, "stage": "pipeline", "event": "started", "version_id": 240, "contract_id": 240}
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+2026-11-28 04:36:41,554 INFO A3 {"run": 312, "stage": "render", "event": "completed", "page": 1, "total_pages": 6, "width": 1241, "height": 1755}
+2026-11-28 04:36:41,560 INFO A3 {"run": 312, "stage": "surya", "event": "started", "page": 1, "total_pages": 6}
+2026-11-28 04:36:56,563 INFO A3 {"run": 312, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 1, "total_pages": 6}
+2026-11-28 04:37:11,565 INFO A3 {"run": 312, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 1, "total_pages": 6}
+2026-11-28 04:37:26,569 INFO A3 {"run": 312, "stage": "surya", "event": "waiting", "elapsed_s": 45.0, "page": 1, "total_pages": 6}
+2026-11-28 04:37:41,580 INFO A3 {"run": 312, "stage": "surya", "event": "waiting", "elapsed_s": 60.0, "page": 1, "total_pages": 6}
+2026-11-28 04:37:43,423 INFO A3 {"run": 312, "stage": "surya", "event": "completed", "elapsed_s": 61.87, "page": 1, "total_pages": 6, "blocks": 15, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 1, "model_elapsed_s": 60.828, "generation_calls": 16, "crop_retries": 0, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 15}}
+2026-11-28 04:37:43,430 INFO A3 {"run": 312, "stage": "chunking", "event": "started", "page": 1}
+2026-11-28 04:37:43,431 INFO A3 {"run": 312, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 1, "blocks": 15}
+2026-11-28 04:37:43,438 INFO A3 {"run": 312, "stage": "table_cells", "event": "started", "page": 1}
+2026-11-28 04:37:58,449 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 1}
+2026-11-28 04:38:13,463 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 1}
+2026-11-28 04:38:28,464 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 1}
+2026-11-28 04:38:43,465 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 1}
+2026-11-28 04:38:58,466 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 75.0, "page": 1}
+2026-11-28 04:39:13,468 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 90.0, "page": 1}
+2026-11-28 04:39:28,468 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 105.0, "page": 1}
+2026-11-28 04:39:38,234 INFO A3 {"run": 312, "stage": "table_cells", "event": "completed", "elapsed_s": 114.8, "page": 1, "status": "cell_aware", "rows": 24, "columns": 8, "cache_hit": false}
+2026-11-28 04:39:38,234 INFO A3 {"run": 312, "stage": "table_cells", "event": "started", "page": 1}
+2026-11-28 04:39:53,250 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 1}
+2026-11-28 04:40:08,257 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 1}
+2026-11-28 04:40:08,672 INFO A3 {"run": 312, "stage": "table_cells", "event": "completed", "elapsed_s": 30.44, "page": 1, "status": "cell_aware", "rows": 8, "columns": 6, "cache_hit": false}
+2026-11-28 04:40:08,900 INFO A3 {"run": 312, "stage": "structure", "event": "started", "page": 1, "total_pages": 6}
+2026-11-28 04:40:08,904 INFO A3 {"run": 312, "stage": "structure", "event": "completed", "elapsed_s": 0.0, "page": 1, "total_pages": 6, "status": "structured", "chunks": 15}
+2026-11-28 04:40:08,924 INFO A3 {"run": 312, "stage": "wait_colpali", "event": "started", "page": 1}
+2026-11-28 04:40:08,925 INFO A3 {"run": 312, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 1}
+2026-11-28 04:40:08,943 INFO A3 {"run": 312, "stage": "page", "event": "completed", "page": 1, "total_pages": 6, "blocks": 15, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 04:40:09,620 INFO A3 {"run": 312, "stage": "render", "event": "completed", "page": 2, "total_pages": 6, "width": 1241, "height": 1755}
+2026-11-28 04:40:09,636 INFO A3 {"run": 312, "stage": "surya", "event": "started", "page": 2, "total_pages": 6}
+2026-11-28 04:40:24,636 INFO A3 {"run": 312, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 2, "total_pages": 6}
+2026-11-28 04:40:24,651 INFO A3 {"run": 312, "stage": "surya", "event": "completed", "elapsed_s": 15.02, "page": 2, "total_pages": 6, "blocks": 6, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 14.324, "generation_calls": 7, "crop_retries": 0, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 6}}
+2026-11-28 04:40:24,656 INFO A3 {"run": 312, "stage": "chunking", "event": "started", "page": 2}
+2026-11-28 04:40:24,657 INFO A3 {"run": 312, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 2, "blocks": 6}
+2026-11-28 04:40:24,663 INFO A3 {"run": 312, "stage": "table_cells", "event": "started", "page": 2}
+2026-11-28 04:40:29,362 INFO A3 {"run": 312, "stage": "table_cells", "event": "completed", "elapsed_s": 4.7, "page": 2, "status": "unresolved", "error_type": "ValueError"}
+2026-11-28 04:40:29,394 INFO A3 {"run": 312, "stage": "structure", "event": "started", "page": 2, "total_pages": 6}
+2026-11-28 04:40:29,397 INFO A3 {"run": 312, "stage": "structure", "event": "completed", "elapsed_s": 0.0, "page": 2, "total_pages": 6, "status": "structured", "chunks": 21}
+2026-11-28 04:40:29,421 INFO A3 {"run": 312, "stage": "wait_colpali", "event": "started", "page": 2}
+2026-11-28 04:40:29,421 INFO A3 {"run": 312, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 2}
+2026-11-28 04:40:29,445 INFO A3 {"run": 312, "stage": "page", "event": "completed", "page": 2, "total_pages": 6, "blocks": 6, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 04:40:30,041 INFO A3 {"run": 312, "stage": "render", "event": "completed", "page": 3, "total_pages": 6, "width": 1241, "height": 1755}
+2026-11-28 04:40:30,068 INFO A3 {"run": 312, "stage": "surya", "event": "started", "page": 3, "total_pages": 6}
+2026-11-28 04:40:45,072 INFO A3 {"run": 312, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 3, "total_pages": 6}
+2026-11-28 04:41:00,078 INFO A3 {"run": 312, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 3, "total_pages": 6}
+2026-11-28 04:41:15,084 INFO A3 {"run": 312, "stage": "surya", "event": "waiting", "elapsed_s": 45.0, "page": 3, "total_pages": 6}
+2026-11-28 04:41:24,054 INFO A3 {"run": 312, "stage": "surya", "event": "completed", "elapsed_s": 53.99, "page": 3, "total_pages": 6, "blocks": 6, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 53.061, "generation_calls": 7, "crop_retries": 0, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 6}}
+2026-11-28 04:41:24,058 INFO A3 {"run": 312, "stage": "chunking", "event": "started", "page": 3}
+2026-11-28 04:41:24,058 INFO A3 {"run": 312, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 3, "blocks": 6}
+2026-11-28 04:41:24,061 INFO A3 {"run": 312, "stage": "table_cells", "event": "started", "page": 3}
+2026-11-28 04:41:39,072 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 3}
+2026-11-28 04:41:54,087 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 3}
+2026-11-28 04:42:09,093 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 3}
+2026-11-28 04:42:24,106 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 3}
+2026-11-28 04:42:39,121 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 75.1, "page": 3}
+2026-11-28 04:42:54,134 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 90.1, "page": 3}
+2026-11-28 04:43:09,140 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 105.1, "page": 3}
+2026-11-28 04:43:12,473 INFO A3 {"run": 312, "stage": "table_cells", "event": "completed", "elapsed_s": 108.42, "page": 3, "status": "cell_aware", "rows": 30, "columns": 8, "cache_hit": false}
+2026-11-28 04:43:12,519 INFO A3 {"run": 312, "stage": "structure", "event": "started", "page": 3, "total_pages": 6}
+2026-11-28 04:43:12,528 INFO A3 {"run": 312, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 3, "total_pages": 6, "status": "structured", "chunks": 27}
+2026-11-28 04:43:12,558 INFO A3 {"run": 312, "stage": "wait_colpali", "event": "started", "page": 3}
+2026-11-28 04:43:12,559 INFO A3 {"run": 312, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 3}
+2026-11-28 04:43:12,582 INFO A3 {"run": 312, "stage": "page", "event": "completed", "page": 3, "total_pages": 6, "blocks": 6, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 04:43:13,207 INFO A3 {"run": 312, "stage": "render", "event": "completed", "page": 4, "total_pages": 6, "width": 1241, "height": 1755}
+2026-11-28 04:43:13,231 INFO A3 {"run": 312, "stage": "surya", "event": "started", "page": 4, "total_pages": 6}
+2026-11-28 04:43:28,236 INFO A3 {"run": 312, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 4, "total_pages": 6}
+2026-11-28 04:43:43,238 INFO A3 {"run": 312, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 4, "total_pages": 6}
+2026-11-28 04:43:58,246 INFO A3 {"run": 312, "stage": "surya", "event": "waiting", "elapsed_s": 45.0, "page": 4, "total_pages": 6}
+2026-11-28 04:44:01,156 INFO A3 {"run": 312, "stage": "surya", "event": "completed", "elapsed_s": 47.93, "page": 4, "total_pages": 6, "blocks": 6, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 47.013, "generation_calls": 7, "crop_retries": 0, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 6}}
+2026-11-28 04:44:01,160 INFO A3 {"run": 312, "stage": "chunking", "event": "started", "page": 4}
+2026-11-28 04:44:01,161 INFO A3 {"run": 312, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 4, "blocks": 6}
+2026-11-28 04:44:01,170 INFO A3 {"run": 312, "stage": "table_cells", "event": "started", "page": 4}
+2026-11-28 04:44:16,182 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 4}
+2026-11-28 04:44:31,190 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 4}
+2026-11-28 04:44:46,199 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 4}
+2026-11-28 04:45:01,211 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 4}
+2026-11-28 04:45:16,219 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 75.1, "page": 4}
+2026-11-28 04:45:28,359 INFO A3 {"run": 312, "stage": "table_cells", "event": "completed", "elapsed_s": 87.19, "page": 4, "status": "cell_aware", "rows": 27, "columns": 6, "cache_hit": false}
+2026-11-28 04:45:28,414 INFO A3 {"run": 312, "stage": "structure", "event": "started", "page": 4, "total_pages": 6}
+2026-11-28 04:45:28,421 INFO A3 {"run": 312, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 4, "total_pages": 6, "status": "structured", "chunks": 33}
+2026-11-28 04:45:28,451 INFO A3 {"run": 312, "stage": "wait_colpali", "event": "started", "page": 4}
+2026-11-28 04:45:28,452 INFO A3 {"run": 312, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 4}
+2026-11-28 04:45:28,485 INFO A3 {"run": 312, "stage": "page", "event": "completed", "page": 4, "total_pages": 6, "blocks": 6, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 04:45:29,174 INFO A3 {"run": 312, "stage": "render", "event": "completed", "page": 5, "total_pages": 6, "width": 1241, "height": 1755}
+2026-11-28 04:45:29,201 INFO A3 {"run": 312, "stage": "surya", "event": "started", "page": 5, "total_pages": 6}
+2026-11-28 04:45:44,207 INFO A3 {"run": 312, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 5, "total_pages": 6}
+2026-11-28 04:45:59,220 INFO A3 {"run": 312, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 5, "total_pages": 6}
+2026-11-28 04:46:00,206 INFO A3 {"run": 312, "stage": "surya", "event": "completed", "elapsed_s": 31.01, "page": 5, "total_pages": 6, "blocks": 5, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 30.255, "generation_calls": 6, "crop_retries": 0, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 5}}
+2026-11-28 04:46:00,209 INFO A3 {"run": 312, "stage": "chunking", "event": "started", "page": 5}
+2026-11-28 04:46:00,210 INFO A3 {"run": 312, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 5, "blocks": 5}
+2026-11-28 04:46:00,214 INFO A3 {"run": 312, "stage": "table_cells", "event": "started", "page": 5}
+2026-11-28 04:46:08,195 INFO A3 {"run": 312, "stage": "table_cells", "event": "completed", "elapsed_s": 7.98, "page": 5, "status": "unresolved", "error_type": "ValueError"}
+2026-11-28 04:46:08,236 INFO A3 {"run": 312, "stage": "structure", "event": "started", "page": 5, "total_pages": 6}
+2026-11-28 04:46:08,246 INFO A3 {"run": 312, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 5, "total_pages": 6, "status": "structured", "chunks": 38}
+2026-11-28 04:46:08,285 INFO A3 {"run": 312, "stage": "wait_colpali", "event": "started", "page": 5}
+2026-11-28 04:46:08,286 INFO A3 {"run": 312, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 5}
+2026-11-28 04:46:08,355 INFO A3 {"run": 312, "stage": "page", "event": "completed", "page": 5, "total_pages": 6, "blocks": 5, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 04:46:08,903 INFO A3 {"run": 312, "stage": "render", "event": "completed", "page": 6, "total_pages": 6, "width": 1241, "height": 1755}
+2026-11-28 04:46:08,931 INFO A3 {"run": 312, "stage": "surya", "event": "started", "page": 6, "total_pages": 6}
+2026-11-28 04:46:22,034 INFO A3 {"run": 312, "stage": "surya", "event": "completed", "elapsed_s": 13.1, "page": 6, "total_pages": 6, "blocks": 6, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 12.403, "generation_calls": 7, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 0, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 0, "elapsed_s": 1.029, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 6}}
+2026-11-28 04:46:22,037 INFO A3 {"run": 312, "stage": "chunking", "event": "started", "page": 6}
+2026-11-28 04:46:22,037 INFO A3 {"run": 312, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 6, "blocks": 6}
+2026-11-28 04:46:22,043 INFO A3 {"run": 312, "stage": "table_cells", "event": "started", "page": 6}
+2026-11-28 04:46:37,048 INFO A3 {"run": 312, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 6}
+2026-11-28 04:46:44,383 INFO A3 {"run": 312, "stage": "table_cells", "event": "completed", "elapsed_s": 22.34, "page": 6, "status": "cell_aware", "rows": 6, "columns": 6, "cache_hit": false}
+2026-11-28 04:46:44,415 INFO A3 {"run": 312, "stage": "structure", "event": "started", "page": 6, "total_pages": 6}
+2026-11-28 04:46:44,422 INFO A3 {"run": 312, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 6, "total_pages": 6, "status": "structured", "chunks": 44}
+2026-11-28 04:46:44,452 INFO A3 {"run": 312, "stage": "wait_colpali", "event": "started", "page": 6}
+2026-11-28 04:46:44,452 INFO A3 {"run": 312, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 6}
+2026-11-28 04:46:44,486 INFO A3 {"run": 312, "stage": "page", "event": "completed", "page": 6, "total_pages": 6, "blocks": 6, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 04:46:45,017 INFO A3 {"run": 312, "stage": "pregraph_source_reading", "event": "started", "pages": 6}
+2026-11-28 04:46:45,048 INFO A3 {"run": 312, "stage": "pregraph_source_reading", "event": "completed", "elapsed_s": 0.03, "pages": 6, "status": "complete", "sources": 44, "source_order_preserved": true, "new_reading_edges": 0, "provider": "surya_source", "semantic_review": "disabled"}
+2026-11-28 04:46:45,048 INFO A3 {"run": 312, "stage": "document_reference_relations", "event": "started", "pages": 6, "model": "gliner2"}
+2026-11-28 04:46:48,978 INFO A3 {"run": 312, "stage": "document_reference_relations", "event": "completed", "elapsed_s": 3.93, "pages": 6, "model": "gliner2", "status": "complete", "references": 0, "pairs": 0}
+2026-11-28 04:46:49,043 INFO A3 {"run": 312, "stage": "dense_index", "event": "started", "pages": 6, "chunks": 44}
+2026-11-28 04:46:52,938 INFO A3 {"run": 312, "stage": "bge_batch", "event": "started", "batch": 1, "total_batches": 3, "chunks": 16, "chunks_total": 40}
+D:\Django_project\Contract_DL\Contract_DL\.venv\Lib\site-packages\qdrant_client\qdrant_remote.py:284: UserWarning: Qdrant client version 1.19.1 is incompatible with server version 1.13.6. Major versions should match and minor version difference must not exceed 1. Set check_compatibility=False to skip version check.
+  show_warning(
+2026-11-28 04:46:58,931 INFO A3 {"run": 312, "stage": "bge_batch", "event": "completed", "elapsed_s": 5.99, "batch": 1, "total_batches": 3, "chunks": 16, "chunks_total": 40}
+2026-11-28 04:46:58,932 INFO A3 {"run": 312, "stage": "bge_batch", "event": "started", "batch": 2, "total_batches": 3, "chunks": 16, "chunks_total": 40}
+2026-11-28 04:46:59,822 INFO A3 {"run": 312, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.89, "batch": 2, "total_batches": 3, "chunks": 16, "chunks_total": 40}
+2026-11-28 04:46:59,822 INFO A3 {"run": 312, "stage": "bge_batch", "event": "started", "batch": 3, "total_batches": 3, "chunks": 8, "chunks_total": 40}
+2026-11-28 04:46:59,921 INFO A3 {"run": 312, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.1, "batch": 3, "total_batches": 3, "chunks": 8, "chunks_total": 40}
+2026-11-28 04:47:04,054 INFO A3 {"run": 312, "stage": "dense_index", "event": "waiting", "elapsed_s": 15.0, "pages": 6, "chunks": 44}
+2026-11-28 04:47:04,083 INFO A3 {"run": 312, "stage": "qdrant_dense_write", "event": "started", "points": 40}
+2026-11-28 04:47:06,288 INFO A3 {"run": 312, "stage": "qdrant_dense_write", "event": "completed", "elapsed_s": 2.21, "points": 40}
+2026-11-28 04:47:06,288 INFO A3 {"run": 312, "stage": "dense_index", "event": "completed", "elapsed_s": 17.25, "pages": 6, "chunks": 44, "status": "COMPLETED", "points": 40}
+2026-11-28 04:47:06,288 INFO A3 {"run": 312, "stage": "related_passages", "event": "started", "pages": 6, "provider": "bge"}
+2026-11-28 04:47:17,386 INFO A3 {"run": 312, "stage": "related_passages", "event": "completed", "elapsed_s": 11.1, "pages": 6, "provider": "bge", "status": "complete", "links": 9}
+2026-11-28 04:47:17,423 INFO A3 {"run": 312, "stage": "neo4j_final", "event": "started", "pages": 6, "chunks": 44}
+2026-11-28 04:47:24,335 INFO A3 {"run": 312, "stage": "neo4j_final", "event": "completed", "elapsed_s": 6.91, "pages": 6, "chunks": 44, "structure_review": {}, "status": "ready"}
+2026-11-28 04:47:24,435 INFO A3 {"run": 312, "stage": "neo4j_cleanup", "event": "started"}
+2026-11-28 04:47:24,483 INFO A3 {"run": 312, "stage": "neo4j_cleanup", "event": "completed", "elapsed_s": 0.05, "status": "completed", "deleted_snapshots": 0}
+2026-11-28 04:47:24,483 INFO A3 {"run": 312, "stage": "artifact_cleanup", "event": "started"}
+2026-11-28 04:47:31,704 INFO A3 {"run": 312, "stage": "artifact_cleanup", "event": "completed", "elapsed_s": 7.22, "page_contexts_deleted": 0, "vectors": {"dense": "completed", "colpali": "skipped"}, "status": "completed"}
+2026-11-28 04:47:31,704 INFO A3 {"run": 312, "stage": "retrieval_index", "event": "started"}
+2026-11-28 04:47:32,112 INFO A3 {"run": 312, "stage": "retrieval_index", "event": "completed", "elapsed_s": 0.41}
+2026-11-28 04:47:32,112 WARNING A3 {"run": 312, "stage": "pipeline", "event": "completed_with_source_warnings", "pages": 6, "blocks": 44, "indexes_ready": true, "dense": "COMPLETED", "colpali": "SKIPPED", "graph": "ready"}
+[6/11] E5T2-OMRON-E3Z-P {"document_id": "E5T2-OMRON-E3Z-P", "file": "omron_e3z.pdf", "pages": 6, "sha256": "715fa7273562", "page_subset": true, "original_pages": [5, 7, 8, 9, 10, 18], "status": "COMPLETED", "run_id": 312, "version_id": 240, "leaves": 44, "tables": 5, "graph": "ready", "seconds": 656.5}
+2026-11-28 04:47:37,293 INFO A3 {"run": 313, "stage": "pipeline", "event": "started", "version_id": 241, "contract_id": 241}
+2026-11-28 04:47:37,872 INFO A3 {"run": 313, "stage": "render", "event": "completed", "page": 1, "total_pages": 1, "width": 1275, "height": 1650}
+2026-11-28 04:47:37,880 INFO A3 {"run": 313, "stage": "surya", "event": "started", "page": 1, "total_pages": 1}
+2026-11-28 04:47:52,885 INFO A3 {"run": 313, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 1, "total_pages": 1}
+2026-11-28 04:48:07,897 INFO A3 {"run": 313, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 1, "total_pages": 1}
+2026-11-28 04:48:22,898 INFO A3 {"run": 313, "stage": "surya", "event": "waiting", "elapsed_s": 45.0, "page": 1, "total_pages": 1}
+2026-11-28 04:48:30,741 INFO A3 {"run": 313, "stage": "surya", "event": "completed", "elapsed_s": 52.86, "page": 1, "total_pages": 1, "blocks": 12, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 51.993, "generation_calls": 13, "crop_retries": 0, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 12}}
+2026-11-28 04:48:30,747 INFO A3 {"run": 313, "stage": "chunking", "event": "started", "page": 1}
+2026-11-28 04:48:30,747 INFO A3 {"run": 313, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 1, "blocks": 12}
+2026-11-28 04:48:30,753 INFO A3 {"run": 313, "stage": "table_cells", "event": "started", "page": 1}
+2026-11-28 04:48:45,754 INFO A3 {"run": 313, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 1}
+2026-11-28 04:49:00,767 INFO A3 {"run": 313, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 1}
+2026-11-28 04:49:15,772 INFO A3 {"run": 313, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 1}
+2026-11-28 04:49:30,772 INFO A3 {"run": 313, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 1}
+2026-11-28 04:49:45,783 INFO A3 {"run": 313, "stage": "table_cells", "event": "waiting", "elapsed_s": 75.0, "page": 1}
+2026-11-28 04:50:00,797 INFO A3 {"run": 313, "stage": "table_cells", "event": "waiting", "elapsed_s": 90.0, "page": 1}
+2026-11-28 04:50:15,809 INFO A3 {"run": 313, "stage": "table_cells", "event": "waiting", "elapsed_s": 105.1, "page": 1}
+2026-11-28 04:50:17,375 INFO A3 {"run": 313, "stage": "table_cells", "event": "completed", "elapsed_s": 106.63, "page": 1, "status": "cell_aware", "rows": 28, "columns": 7, "cache_hit": false}
+2026-11-28 04:50:17,375 INFO A3 {"run": 313, "stage": "table_cells", "event": "started", "page": 1}
+2026-11-28 04:50:21,293 INFO A3 {"run": 313, "stage": "table_cells", "event": "completed", "elapsed_s": 3.92, "page": 1, "status": "unresolved", "error_type": "ValueError"}
+2026-11-28 04:50:21,619 INFO A3 {"run": 313, "stage": "structure", "event": "started", "page": 1, "total_pages": 1}
+2026-11-28 04:50:21,624 INFO A3 {"run": 313, "stage": "structure", "event": "completed", "elapsed_s": 0.0, "page": 1, "total_pages": 1, "status": "structured", "chunks": 12}
+2026-11-28 04:50:21,644 INFO A3 {"run": 313, "stage": "wait_colpali", "event": "started", "page": 1}
+2026-11-28 04:50:21,645 INFO A3 {"run": 313, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 1}
+2026-11-28 04:50:21,664 INFO A3 {"run": 313, "stage": "page", "event": "completed", "page": 1, "total_pages": 1, "blocks": 12, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 04:50:22,848 INFO A3 {"run": 313, "stage": "pregraph_source_reading", "event": "started", "pages": 1}
+2026-11-28 04:50:22,868 INFO A3 {"run": 313, "stage": "pregraph_source_reading", "event": "completed", "elapsed_s": 0.02, "pages": 1, "status": "complete", "sources": 12, "source_order_preserved": true, "new_reading_edges": 0, "provider": "surya_source", "semantic_review": "disabled"}
+2026-11-28 04:50:22,868 INFO A3 {"run": 313, "stage": "document_reference_relations", "event": "started", "pages": 1, "model": "gliner2"}
+2026-11-28 04:50:26,016 INFO A3 {"run": 313, "stage": "document_reference_relations", "event": "completed", "elapsed_s": 3.15, "pages": 1, "model": "gliner2", "status": "complete", "references": 0, "pairs": 0}
+2026-11-28 04:50:26,051 INFO A3 {"run": 313, "stage": "dense_index", "event": "started", "pages": 1, "chunks": 12}
+2026-11-28 04:50:26,063 INFO A3 {"run": 313, "stage": "bge_batch", "event": "started", "batch": 1, "total_batches": 1, "chunks": 11, "chunks_total": 11}
+2026-11-28 04:50:32,610 INFO A3 {"run": 313, "stage": "bge_batch", "event": "completed", "elapsed_s": 6.55, "batch": 1, "total_batches": 1, "chunks": 11, "chunks_total": 11}
+2026-11-28 04:50:36,799 INFO A3 {"run": 313, "stage": "qdrant_dense_write", "event": "started", "points": 11}
+2026-11-28 04:50:38,926 INFO A3 {"run": 313, "stage": "qdrant_dense_write", "event": "completed", "elapsed_s": 2.13, "points": 11}
+2026-11-28 04:50:38,927 INFO A3 {"run": 313, "stage": "dense_index", "event": "completed", "elapsed_s": 12.88, "pages": 1, "chunks": 12, "status": "COMPLETED", "points": 11}
+2026-11-28 04:50:38,927 INFO A3 {"run": 313, "stage": "related_passages", "event": "started", "pages": 1, "provider": "bge"}
+2026-11-28 04:50:45,978 INFO A3 {"run": 313, "stage": "related_passages", "event": "completed", "elapsed_s": 7.05, "pages": 1, "provider": "bge", "status": "complete", "links": 1}
+2026-11-28 04:50:45,996 INFO A3 {"run": 313, "stage": "neo4j_final", "event": "started", "pages": 1, "chunks": 12}
+2026-11-28 04:50:49,050 INFO A3 {"run": 313, "stage": "neo4j_final", "event": "completed", "elapsed_s": 3.05, "pages": 1, "chunks": 12, "structure_review": {}, "status": "ready"}
+2026-11-28 04:50:49,082 INFO A3 {"run": 313, "stage": "neo4j_cleanup", "event": "started"}
+2026-11-28 04:50:49,111 INFO A3 {"run": 313, "stage": "neo4j_cleanup", "event": "completed", "elapsed_s": 0.03, "status": "completed", "deleted_snapshots": 0}
+2026-11-28 04:50:49,111 INFO A3 {"run": 313, "stage": "artifact_cleanup", "event": "started"}
+2026-11-28 04:50:56,082 INFO A3 {"run": 313, "stage": "artifact_cleanup", "event": "completed", "elapsed_s": 6.97, "page_contexts_deleted": 0, "vectors": {"dense": "completed", "colpali": "not_created"}, "status": "completed"}
+2026-11-28 04:50:56,082 INFO A3 {"run": 313, "stage": "retrieval_index", "event": "started"}
+2026-11-28 04:50:56,172 INFO A3 {"run": 313, "stage": "retrieval_index", "event": "completed", "elapsed_s": 0.09}
+2026-11-28 04:50:56,172 WARNING A3 {"run": 313, "stage": "pipeline", "event": "completed_with_source_warnings", "pages": 1, "blocks": 12, "indexes_ready": true, "dense": "COMPLETED", "colpali": "SKIPPED", "graph": "ready"}
+[7/11] E5T2-TI-TPS54302-P {"document_id": "E5T2-TI-TPS54302-P", "file": "ti_tps54302.pdf", "pages": 1, "sha256": "9fbe6b98a753", "page_subset": true, "original_pages": [5], "status": "COMPLETED", "run_id": 313, "version_id": 241, "leaves": 12, "tables": 1, "graph": "ready", "seconds": 204.1}
+2026-11-28 04:51:01,368 INFO A3 {"run": 314, "stage": "pipeline", "event": "started", "version_id": 242, "contract_id": 242}
+2026-11-28 04:51:02,065 INFO A3 {"run": 314, "stage": "render", "event": "completed", "page": 1, "total_pages": 5, "width": 1275, "height": 1650}
+2026-11-28 04:51:02,072 INFO A3 {"run": 314, "stage": "surya", "event": "started", "page": 1, "total_pages": 5}
+2026-11-28 04:51:17,084 INFO A3 {"run": 314, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 1, "total_pages": 5}
+2026-11-28 04:51:32,088 INFO A3 {"run": 314, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 1, "total_pages": 5}
+2026-11-28 04:51:44,982 INFO A3 {"run": 314, "stage": "surya", "event": "completed", "elapsed_s": 42.91, "page": 1, "total_pages": 5, "blocks": 19, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 1, "model_elapsed_s": 42.023, "generation_calls": 20, "crop_retries": 0, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 19}}
+2026-11-28 04:51:44,990 INFO A3 {"run": 314, "stage": "chunking", "event": "started", "page": 1}
+2026-11-28 04:51:44,990 INFO A3 {"run": 314, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 1, "blocks": 19}
+2026-11-28 04:51:45,001 INFO A3 {"run": 314, "stage": "table_cells", "event": "started", "page": 1}
+2026-11-28 04:52:00,001 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 1}
+2026-11-28 04:52:15,008 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 1}
+2026-11-28 04:52:19,589 INFO A3 {"run": 314, "stage": "table_cells", "event": "completed", "elapsed_s": 34.59, "page": 1, "status": "cell_aware", "rows": 13, "columns": 6, "cache_hit": false}
+2026-11-28 04:52:19,590 INFO A3 {"run": 314, "stage": "table_cells", "event": "started", "page": 1}
+2026-11-28 04:52:26,811 INFO A3 {"run": 314, "stage": "table_cells", "event": "completed", "elapsed_s": 7.22, "page": 1, "status": "cell_aware", "rows": 2, "columns": 5, "cache_hit": false}
+2026-11-28 04:52:26,811 INFO A3 {"run": 314, "stage": "table_cells", "event": "started", "page": 1}
+2026-11-28 04:52:32,073 INFO A3 {"run": 314, "stage": "table_cells", "event": "completed", "elapsed_s": 5.26, "page": 1, "status": "cell_aware", "rows": 2, "columns": 4, "cache_hit": false}
+2026-11-28 04:52:32,073 INFO A3 {"run": 314, "stage": "table_cells", "event": "started", "page": 1}
+2026-11-28 04:52:47,086 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 1}
+2026-11-28 04:52:54,022 INFO A3 {"run": 314, "stage": "table_cells", "event": "completed", "elapsed_s": 21.95, "page": 1, "status": "cell_aware", "rows": 8, "columns": 6, "cache_hit": false}
+2026-11-28 04:52:54,075 INFO A3 {"run": 314, "stage": "structure", "event": "started", "page": 1, "total_pages": 5}
+2026-11-28 04:52:54,078 INFO A3 {"run": 314, "stage": "structure", "event": "completed", "elapsed_s": 0.0, "page": 1, "total_pages": 5, "status": "structured", "chunks": 19}
+2026-11-28 04:52:54,092 INFO A3 {"run": 314, "stage": "wait_colpali", "event": "started", "page": 1}
+2026-11-28 04:52:54,093 INFO A3 {"run": 314, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 1}
+2026-11-28 04:52:54,109 INFO A3 {"run": 314, "stage": "page", "event": "completed", "page": 1, "total_pages": 5, "blocks": 19, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 04:52:54,700 INFO A3 {"run": 314, "stage": "render", "event": "completed", "page": 2, "total_pages": 5, "width": 1275, "height": 1650}
+2026-11-28 04:52:54,716 INFO A3 {"run": 314, "stage": "surya", "event": "started", "page": 2, "total_pages": 5}
+2026-11-28 04:53:09,725 INFO A3 {"run": 314, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 2, "total_pages": 5}
+2026-11-28 04:53:24,733 INFO A3 {"run": 314, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 2, "total_pages": 5}
+2026-11-28 04:53:39,748 INFO A3 {"run": 314, "stage": "surya", "event": "waiting", "elapsed_s": 45.0, "page": 2, "total_pages": 5}
+2026-11-28 04:53:40,084 INFO A3 {"run": 314, "stage": "surya", "event": "completed", "elapsed_s": 45.37, "page": 2, "total_pages": 5, "blocks": 11, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 1, "model_elapsed_s": 44.521, "generation_calls": 12, "crop_retries": 0, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 11}}
+2026-11-28 04:53:40,092 INFO A3 {"run": 314, "stage": "chunking", "event": "started", "page": 2}
+2026-11-28 04:53:40,092 INFO A3 {"run": 314, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 2, "blocks": 11}
+2026-11-28 04:53:40,099 INFO A3 {"run": 314, "stage": "table_cells", "event": "started", "page": 2}
+2026-11-28 04:53:55,107 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 2}
+2026-11-28 04:54:10,111 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 2}
+2026-11-28 04:54:25,119 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 2}
+2026-11-28 04:54:40,129 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 2}
+2026-11-28 04:54:55,136 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 75.0, "page": 2}
+2026-11-28 04:55:10,137 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 90.0, "page": 2}
+2026-11-28 04:55:12,214 INFO A3 {"run": 314, "stage": "table_cells", "event": "completed", "elapsed_s": 92.12, "page": 2, "status": "cell_aware", "rows": 23, "columns": 8, "cache_hit": false}
+2026-11-28 04:55:12,298 INFO A3 {"run": 314, "stage": "structure", "event": "started", "page": 2, "total_pages": 5}
+2026-11-28 04:55:12,311 INFO A3 {"run": 314, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 2, "total_pages": 5, "status": "structured", "chunks": 30}
+2026-11-28 04:55:12,337 INFO A3 {"run": 314, "stage": "wait_colpali", "event": "started", "page": 2}
+2026-11-28 04:55:12,338 INFO A3 {"run": 314, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 2}
+2026-11-28 04:55:12,362 INFO A3 {"run": 314, "stage": "page", "event": "completed", "page": 2, "total_pages": 5, "blocks": 11, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 04:55:13,432 INFO A3 {"run": 314, "stage": "render", "event": "completed", "page": 3, "total_pages": 5, "width": 1275, "height": 1650}
+2026-11-28 04:55:13,457 INFO A3 {"run": 314, "stage": "surya", "event": "started", "page": 3, "total_pages": 5}
+2026-11-28 04:55:28,466 INFO A3 {"run": 314, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 3, "total_pages": 5}
+2026-11-28 04:55:43,479 INFO A3 {"run": 314, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 3, "total_pages": 5}
+2026-11-28 04:55:51,638 INFO A3 {"run": 314, "stage": "surya", "event": "completed", "elapsed_s": 38.18, "page": 3, "total_pages": 5, "blocks": 14, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 1, "model_elapsed_s": 37.223, "generation_calls": 15, "crop_retries": 0, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 14}}
+2026-11-28 04:55:51,646 INFO A3 {"run": 314, "stage": "chunking", "event": "started", "page": 3}
+2026-11-28 04:55:51,646 INFO A3 {"run": 314, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 3, "blocks": 14}
+2026-11-28 04:55:51,657 INFO A3 {"run": 314, "stage": "table_cells", "event": "started", "page": 3}
+2026-11-28 04:56:06,667 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 3}
+2026-11-28 04:56:21,668 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 3}
+2026-11-28 04:56:36,668 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 3}
+2026-11-28 04:56:51,669 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 3}
+2026-11-28 04:57:06,672 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 75.0, "page": 3}
+2026-11-28 04:57:21,673 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 90.0, "page": 3}
+2026-11-28 04:57:36,675 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 105.0, "page": 3}
+2026-11-28 04:57:51,688 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 120.0, "page": 3}
+2026-11-28 04:58:06,699 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 135.0, "page": 3}
+2026-11-28 04:58:21,708 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 150.1, "page": 3}
+2026-11-28 04:58:36,717 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 165.1, "page": 3}
+2026-11-28 04:58:51,726 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 180.1, "page": 3}
+2026-11-28 04:59:06,735 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 195.1, "page": 3}
+2026-11-28 04:59:12,944 INFO A3 {"run": 314, "stage": "table_cells", "event": "completed", "elapsed_s": 201.29, "page": 3, "status": "cell_aware", "rows": 14, "columns": 10, "cache_hit": false}
+2026-11-28 04:59:13,206 INFO A3 {"run": 314, "stage": "structure", "event": "started", "page": 3, "total_pages": 5}
+2026-11-28 04:59:13,241 INFO A3 {"run": 314, "stage": "structure", "event": "completed", "elapsed_s": 0.04, "page": 3, "total_pages": 5, "status": "structured", "chunks": 44}
+2026-11-28 04:59:13,279 INFO A3 {"run": 314, "stage": "wait_colpali", "event": "started", "page": 3}
+2026-11-28 04:59:13,280 INFO A3 {"run": 314, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 3}
+2026-11-28 04:59:13,312 INFO A3 {"run": 314, "stage": "page", "event": "completed", "page": 3, "total_pages": 5, "blocks": 14, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 04:59:14,362 INFO A3 {"run": 314, "stage": "render", "event": "completed", "page": 4, "total_pages": 5, "width": 1275, "height": 1650}
+2026-11-28 04:59:14,390 INFO A3 {"run": 314, "stage": "surya", "event": "started", "page": 4, "total_pages": 5}
+2026-11-28 04:59:29,400 INFO A3 {"run": 314, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 4, "total_pages": 5}
+2026-11-28 04:59:44,413 INFO A3 {"run": 314, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 4, "total_pages": 5}
+2026-11-28 04:59:54,282 INFO A3 {"run": 314, "stage": "surya", "event": "completed", "elapsed_s": 39.89, "page": 4, "total_pages": 5, "blocks": 12, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 38.994, "generation_calls": 13, "crop_retries": 0, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 12}}
+2026-11-28 04:59:54,290 INFO A3 {"run": 314, "stage": "chunking", "event": "started", "page": 4}
+2026-11-28 04:59:54,292 INFO A3 {"run": 314, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 4, "blocks": 12}
+2026-11-28 04:59:54,304 INFO A3 {"run": 314, "stage": "table_cells", "event": "started", "page": 4}
+2026-11-28 05:00:09,314 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 4}
+2026-11-28 05:00:24,320 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 4}
+2026-11-28 05:00:39,333 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 4}
+2026-11-28 05:00:54,345 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 4}
+2026-11-28 05:01:09,350 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 75.0, "page": 4}
+2026-11-28 05:01:24,358 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 90.1, "page": 4}
+2026-11-28 05:01:39,359 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 105.1, "page": 4}
+2026-11-28 05:01:54,371 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 120.1, "page": 4}
+2026-11-28 05:02:02,583 INFO A3 {"run": 314, "stage": "table_cells", "event": "completed", "elapsed_s": 128.28, "page": 4, "status": "cell_aware", "rows": 24, "columns": 9, "cache_hit": false}
+2026-11-28 05:02:02,772 INFO A3 {"run": 314, "stage": "structure", "event": "started", "page": 4, "total_pages": 5}
+2026-11-28 05:02:02,790 INFO A3 {"run": 314, "stage": "structure", "event": "completed", "elapsed_s": 0.02, "page": 4, "total_pages": 5, "status": "structured", "chunks": 56}
+2026-11-28 05:02:02,827 INFO A3 {"run": 314, "stage": "wait_colpali", "event": "started", "page": 4}
+2026-11-28 05:02:02,828 INFO A3 {"run": 314, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 4}
+2026-11-28 05:02:02,870 INFO A3 {"run": 314, "stage": "page", "event": "completed", "page": 4, "total_pages": 5, "blocks": 12, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:02:03,726 INFO A3 {"run": 314, "stage": "render", "event": "completed", "page": 5, "total_pages": 5, "width": 1275, "height": 1650}
+2026-11-28 05:02:03,763 INFO A3 {"run": 314, "stage": "surya", "event": "started", "page": 5, "total_pages": 5}
+2026-11-28 05:02:18,763 INFO A3 {"run": 314, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 5, "total_pages": 5}
+2026-11-28 05:02:33,772 INFO A3 {"run": 314, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 5, "total_pages": 5}
+2026-11-28 05:02:42,075 INFO A3 {"run": 314, "stage": "surya", "event": "completed", "elapsed_s": 38.31, "page": 5, "total_pages": 5, "blocks": 13, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 37.384, "generation_calls": 14, "crop_retries": 0, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 13}}
+2026-11-28 05:02:42,082 INFO A3 {"run": 314, "stage": "chunking", "event": "started", "page": 5}
+2026-11-28 05:02:42,083 INFO A3 {"run": 314, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 5, "blocks": 13}
+2026-11-28 05:02:42,090 INFO A3 {"run": 314, "stage": "table_cells", "event": "started", "page": 5}
+2026-11-28 05:02:57,095 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 5}
+2026-11-28 05:03:12,109 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 5}
+2026-11-28 05:03:27,112 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 5}
+2026-11-28 05:03:42,125 INFO A3 {"run": 314, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 5}
+2026-11-28 05:03:56,449 INFO A3 {"run": 314, "stage": "table_cells", "event": "completed", "elapsed_s": 74.36, "page": 5, "status": "cell_aware", "rows": 13, "columns": 9, "cache_hit": false}
+2026-11-28 05:03:56,517 INFO A3 {"run": 314, "stage": "structure", "event": "started", "page": 5, "total_pages": 5}
+2026-11-28 05:03:56,527 INFO A3 {"run": 314, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 5, "total_pages": 5, "status": "structured", "chunks": 69}
+2026-11-28 05:03:56,568 INFO A3 {"run": 314, "stage": "wait_colpali", "event": "started", "page": 5}
+2026-11-28 05:03:56,569 INFO A3 {"run": 314, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 5}
+2026-11-28 05:03:56,609 INFO A3 {"run": 314, "stage": "page", "event": "completed", "page": 5, "total_pages": 5, "blocks": 13, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:03:57,913 INFO A3 {"run": 314, "stage": "pregraph_source_reading", "event": "started", "pages": 5}
+2026-11-28 05:03:57,954 INFO A3 {"run": 314, "stage": "pregraph_source_reading", "event": "completed", "elapsed_s": 0.04, "pages": 5, "status": "complete", "sources": 69, "source_order_preserved": true, "new_reading_edges": 0, "provider": "surya_source", "semantic_review": "disabled"}
+2026-11-28 05:03:57,954 INFO A3 {"run": 314, "stage": "document_reference_relations", "event": "started", "pages": 5, "model": "gliner2"}
+2026-11-28 05:04:04,334 INFO A3 {"run": 314, "stage": "document_reference_relations", "event": "completed", "elapsed_s": 6.38, "pages": 5, "model": "gliner2", "status": "complete", "references": 2, "pairs": 2}
+2026-11-28 05:04:04,524 INFO A3 {"run": 314, "stage": "dense_index", "event": "started", "pages": 5, "chunks": 69}
+2026-11-28 05:04:04,547 INFO A3 {"run": 314, "stage": "bge_batch", "event": "started", "batch": 1, "total_batches": 5, "chunks": 16, "chunks_total": 66}
+2026-11-28 05:04:10,860 INFO A3 {"run": 314, "stage": "bge_batch", "event": "completed", "elapsed_s": 6.31, "batch": 1, "total_batches": 5, "chunks": 16, "chunks_total": 66}
+2026-11-28 05:04:10,860 INFO A3 {"run": 314, "stage": "bge_batch", "event": "started", "batch": 2, "total_batches": 5, "chunks": 16, "chunks_total": 66}
+2026-11-28 05:04:11,703 INFO A3 {"run": 314, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.84, "batch": 2, "total_batches": 5, "chunks": 16, "chunks_total": 66}
+2026-11-28 05:04:11,703 INFO A3 {"run": 314, "stage": "bge_batch", "event": "started", "batch": 3, "total_batches": 5, "chunks": 16, "chunks_total": 66}
+2026-11-28 05:04:12,320 INFO A3 {"run": 314, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.62, "batch": 3, "total_batches": 5, "chunks": 16, "chunks_total": 66}
+2026-11-28 05:04:12,321 INFO A3 {"run": 314, "stage": "bge_batch", "event": "started", "batch": 4, "total_batches": 5, "chunks": 16, "chunks_total": 66}
+2026-11-28 05:04:12,787 INFO A3 {"run": 314, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.47, "batch": 4, "total_batches": 5, "chunks": 16, "chunks_total": 66}
+2026-11-28 05:04:12,787 INFO A3 {"run": 314, "stage": "bge_batch", "event": "started", "batch": 5, "total_batches": 5, "chunks": 2, "chunks_total": 66}
+2026-11-28 05:04:12,827 INFO A3 {"run": 314, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.04, "batch": 5, "total_batches": 5, "chunks": 2, "chunks_total": 66}
+2026-11-28 05:04:17,028 INFO A3 {"run": 314, "stage": "qdrant_dense_write", "event": "started", "points": 66}
+2026-11-28 05:04:19,262 INFO A3 {"run": 314, "stage": "qdrant_dense_write", "event": "completed", "elapsed_s": 2.23, "points": 66}
+2026-11-28 05:04:19,264 INFO A3 {"run": 314, "stage": "dense_index", "event": "completed", "elapsed_s": 14.74, "pages": 5, "chunks": 69, "status": "COMPLETED", "points": 66}
+2026-11-28 05:04:19,264 INFO A3 {"run": 314, "stage": "related_passages", "event": "started", "pages": 5, "provider": "bge"}
+2026-11-28 05:04:34,264 INFO A3 {"run": 314, "stage": "related_passages", "event": "waiting", "elapsed_s": 15.0, "pages": 5, "provider": "bge"}
+2026-11-28 05:04:38,376 INFO A3 {"run": 314, "stage": "related_passages", "event": "completed", "elapsed_s": 19.11, "pages": 5, "provider": "bge", "status": "complete", "links": 27}
+2026-11-28 05:04:38,430 INFO A3 {"run": 314, "stage": "neo4j_final", "event": "started", "pages": 5, "chunks": 69}
+2026-11-28 05:04:40,681 INFO A3 {"run": 314, "stage": "neo4j_final", "event": "completed", "elapsed_s": 2.25, "pages": 5, "chunks": 69, "structure_review": {}, "status": "ready"}
+2026-11-28 05:04:40,804 INFO A3 {"run": 314, "stage": "neo4j_cleanup", "event": "started"}
+2026-11-28 05:04:40,862 INFO A3 {"run": 314, "stage": "neo4j_cleanup", "event": "completed", "elapsed_s": 0.06, "status": "completed", "deleted_snapshots": 0}
+2026-11-28 05:04:40,862 INFO A3 {"run": 314, "stage": "artifact_cleanup", "event": "started"}
+2026-11-28 05:04:48,111 INFO A3 {"run": 314, "stage": "artifact_cleanup", "event": "completed", "elapsed_s": 7.25, "page_contexts_deleted": 0, "vectors": {"dense": "completed", "colpali": "not_created"}, "status": "completed"}
+2026-11-28 05:04:48,111 INFO A3 {"run": 314, "stage": "retrieval_index", "event": "started"}
+2026-11-28 05:04:48,370 INFO A3 {"run": 314, "stage": "retrieval_index", "event": "completed", "elapsed_s": 0.26}
+2026-11-28 05:04:48,370 WARNING A3 {"run": 314, "stage": "pipeline", "event": "completed_with_source_warnings", "pages": 5, "blocks": 69, "indexes_ready": true, "dense": "COMPLETED", "colpali": "SKIPPED", "graph": "ready"}
+[8/11] E5T2-TI-LM2596-P {"document_id": "E5T2-TI-LM2596-P", "file": "ti_lm2596.pdf", "pages": 5, "sha256": "b6b50ea77c5d", "page_subset": true, "original_pages": [5, 7, 21, 25, 26], "status": "COMPLETED", "run_id": 314, "version_id": 242, "leaves": 69, "tables": 8, "graph": "ready", "seconds": 832.2}
+2026-11-28 05:04:53,585 INFO A3 {"run": 315, "stage": "pipeline", "event": "started", "version_id": 243, "contract_id": 243}
+2026-11-28 05:04:54,272 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 1, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:04:54,279 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 1, "total_pages": 18}
+2026-11-28 05:05:09,289 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 1, "total_pages": 18}
+2026-11-28 05:05:24,290 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 1, "total_pages": 18}
+2026-11-28 05:05:32,785 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 38.51, "page": 1, "total_pages": 18, "blocks": 11, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 37.529, "generation_calls": 12, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 2, "child_regions": 0, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 0, "elapsed_s": 3.38, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 11}}
+2026-11-28 05:05:32,791 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 1}
+2026-11-28 05:05:32,791 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 1, "blocks": 11}
+2026-11-28 05:05:32,800 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 1}
+2026-11-28 05:05:47,800 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 1}
+2026-11-28 05:06:02,804 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 1}
+2026-11-28 05:06:17,812 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 1}
+2026-11-28 05:06:32,814 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 1}
+2026-11-28 05:06:33,527 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 60.73, "page": 1, "status": "cell_aware", "rows": 13, "columns": 10, "cache_hit": false}
+2026-11-28 05:06:33,567 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 1, "total_pages": 18}
+2026-11-28 05:06:33,569 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.0, "page": 1, "total_pages": 18, "status": "structured", "chunks": 11}
+2026-11-28 05:06:33,583 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 1}
+2026-11-28 05:06:33,583 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 1}
+2026-11-28 05:06:33,596 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 1, "total_pages": 18, "blocks": 11, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:06:34,110 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 2, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:06:34,122 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 2, "total_pages": 18}
+2026-11-28 05:06:49,129 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 2, "total_pages": 18}
+2026-11-28 05:07:04,134 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 2, "total_pages": 18}
+2026-11-28 05:07:07,743 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 33.62, "page": 2, "total_pages": 18, "blocks": 18, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 32.698, "generation_calls": 19, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 1, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 1, "elapsed_s": 2.19, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 17}}
+2026-11-28 05:07:07,750 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 2}
+2026-11-28 05:07:07,751 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 2, "blocks": 18}
+2026-11-28 05:07:07,761 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 2}
+2026-11-28 05:07:22,771 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 2}
+2026-11-28 05:07:37,775 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 2}
+2026-11-28 05:07:47,506 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 39.75, "page": 2, "status": "cell_aware", "rows": 15, "columns": 9, "cache_hit": false}
+2026-11-28 05:07:47,506 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 2}
+2026-11-28 05:07:50,111 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 2.61, "page": 2, "status": "unresolved", "error_type": "ValueError"}
+2026-11-28 05:07:50,112 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 2}
+2026-11-28 05:08:05,123 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 2}
+2026-11-28 05:08:20,137 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 2}
+2026-11-28 05:08:31,035 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 40.92, "page": 2, "status": "cell_aware", "rows": 5, "columns": 8, "cache_hit": false}
+2026-11-28 05:08:31,097 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 2, "total_pages": 18}
+2026-11-28 05:08:31,102 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 2, "total_pages": 18, "status": "structured", "chunks": 29}
+2026-11-28 05:08:31,126 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 2}
+2026-11-28 05:08:31,126 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 2}
+2026-11-28 05:08:31,147 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 2, "total_pages": 18, "blocks": 18, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:08:31,738 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 3, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:08:31,758 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 3, "total_pages": 18}
+2026-11-28 05:08:46,769 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 3, "total_pages": 18}
+2026-11-28 05:09:01,771 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 3, "total_pages": 18}
+2026-11-28 05:09:14,576 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 42.82, "page": 3, "total_pages": 18, "blocks": 19, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 41.862, "generation_calls": 20, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 3, "child_regions": 4, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 0, "elapsed_s": 7.393, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 15}}
+2026-11-28 05:09:14,584 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 3}
+2026-11-28 05:09:14,585 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 3, "blocks": 19}
+2026-11-28 05:09:14,599 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 3}
+2026-11-28 05:09:29,612 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 3}
+2026-11-28 05:09:44,627 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 3}
+2026-11-28 05:09:59,636 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 3}
+2026-11-28 05:10:14,635 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 3}
+2026-11-28 05:10:23,350 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 68.75, "page": 3, "status": "cell_aware", "rows": 31, "columns": 3, "cache_hit": false}
+2026-11-28 05:10:24,788 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 3, "total_pages": 18}
+2026-11-28 05:10:24,922 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.13, "page": 3, "total_pages": 18, "status": "structured", "chunks": 48}
+2026-11-28 05:10:25,291 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 3}
+2026-11-28 05:10:25,292 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 3}
+2026-11-28 05:10:25,324 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 3, "total_pages": 18, "blocks": 19, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:10:26,125 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 4, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:10:26,153 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 4, "total_pages": 18}
+2026-11-28 05:10:41,168 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 4, "total_pages": 18}
+2026-11-28 05:10:44,067 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 17.91, "page": 4, "total_pages": 18, "blocks": 9, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 17.164, "generation_calls": 10, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 1, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 1, "elapsed_s": 1.837, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 8}}
+2026-11-28 05:10:44,072 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 4}
+2026-11-28 05:10:44,072 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 4, "blocks": 9}
+2026-11-28 05:10:44,080 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 4}
+2026-11-28 05:10:59,093 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 4}
+2026-11-28 05:11:14,096 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 4}
+2026-11-28 05:11:25,092 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 41.01, "page": 4, "status": "cell_aware", "rows": 9, "columns": 7, "cache_hit": false}
+2026-11-28 05:11:25,093 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 4}
+2026-11-28 05:11:40,124 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 4}
+2026-11-28 05:11:55,130 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 4}
+2026-11-28 05:12:10,132 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 4}
+2026-11-28 05:12:25,144 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.1, "page": 4}
+2026-11-28 05:12:34,903 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 69.81, "page": 4, "status": "cell_aware", "rows": 8, "columns": 8, "cache_hit": false}
+2026-11-28 05:12:34,943 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 4, "total_pages": 18}
+2026-11-28 05:12:34,950 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 4, "total_pages": 18, "status": "structured", "chunks": 57}
+2026-11-28 05:12:34,997 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 4}
+2026-11-28 05:12:34,998 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 4}
+2026-11-28 05:12:35,028 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 4, "total_pages": 18, "blocks": 9, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:12:35,532 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 5, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:12:35,563 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 5, "total_pages": 18}
+2026-11-28 05:12:50,575 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 5, "total_pages": 18}
+2026-11-28 05:12:55,288 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 19.73, "page": 5, "total_pages": 18, "blocks": 9, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 19.011, "generation_calls": 10, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 1, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 1, "elapsed_s": 1.014, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 8}}
+2026-11-28 05:12:55,294 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 5}
+2026-11-28 05:12:55,295 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 5, "blocks": 9}
+2026-11-28 05:12:55,303 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 5}
+2026-11-28 05:13:10,313 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 5}
+2026-11-28 05:13:25,315 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 5}
+2026-11-28 05:13:40,325 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 5}
+2026-11-28 05:13:55,328 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 5}
+2026-11-28 05:13:56,786 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 61.48, "page": 5, "status": "cell_aware", "rows": 12, "columns": 15, "cache_hit": false}
+2026-11-28 05:13:56,837 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 5, "total_pages": 18}
+2026-11-28 05:13:56,849 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 5, "total_pages": 18, "status": "structured", "chunks": 66}
+2026-11-28 05:13:56,894 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 5}
+2026-11-28 05:13:56,895 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 5}
+2026-11-28 05:13:56,936 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 5, "total_pages": 18, "blocks": 9, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:13:57,744 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 6, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:13:58,653 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 6, "total_pages": 18}
+2026-11-28 05:14:13,657 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 6, "total_pages": 18}
+2026-11-28 05:14:28,658 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 6, "total_pages": 18}
+2026-11-28 05:14:43,673 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 45.0, "page": 6, "total_pages": 18}
+2026-11-28 05:14:57,340 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 58.69, "page": 6, "total_pages": 18, "blocks": 11, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 55.929, "generation_calls": 12, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 2, "child_regions": 1, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 1, "elapsed_s": 2.564, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 10}}
+2026-11-28 05:14:57,346 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 6}
+2026-11-28 05:14:57,347 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 6, "blocks": 11}
+2026-11-28 05:14:57,355 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 6}
+2026-11-28 05:15:12,364 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 6}
+2026-11-28 05:15:27,378 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 6}
+2026-11-28 05:15:42,382 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 6}
+2026-11-28 05:15:57,382 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 6}
+2026-11-28 05:16:12,382 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 75.0, "page": 6}
+2026-11-28 05:16:27,394 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 90.0, "page": 6}
+2026-11-28 05:16:42,407 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 105.1, "page": 6}
+2026-11-28 05:16:57,408 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 120.1, "page": 6}
+2026-11-28 05:17:12,413 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 135.1, "page": 6}
+2026-11-28 05:17:27,418 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 150.1, "page": 6}
+2026-11-28 05:17:38,282 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 160.93, "page": 6, "status": "cell_aware", "rows": 40, "columns": 6, "cache_hit": false}
+2026-11-28 05:17:38,471 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 6, "total_pages": 18}
+2026-11-28 05:17:38,500 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.03, "page": 6, "total_pages": 18, "status": "structured", "chunks": 77}
+2026-11-28 05:17:38,619 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 6}
+2026-11-28 05:17:38,620 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 6}
+2026-11-28 05:17:38,671 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 6, "total_pages": 18, "blocks": 11, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:17:39,736 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 7, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:17:39,781 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 7, "total_pages": 18}
+2026-11-28 05:17:54,792 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 7, "total_pages": 18}
+2026-11-28 05:18:09,805 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 7, "total_pages": 18}
+2026-11-28 05:18:24,817 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 45.0, "page": 7, "total_pages": 18}
+2026-11-28 05:18:35,522 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 55.74, "page": 7, "total_pages": 18, "blocks": 11, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 54.817, "generation_calls": 12, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 0, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 0, "elapsed_s": 1.169, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 11}}
+2026-11-28 05:18:35,528 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 7}
+2026-11-28 05:18:35,529 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 7, "blocks": 11}
+2026-11-28 05:18:35,539 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 7}
+2026-11-28 05:18:50,548 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 7}
+2026-11-28 05:19:05,557 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 7}
+2026-11-28 05:19:20,567 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 7}
+2026-11-28 05:19:35,575 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 7}
+2026-11-28 05:19:50,576 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 75.0, "page": 7}
+2026-11-28 05:20:05,578 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 90.0, "page": 7}
+2026-11-28 05:20:20,609 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 105.1, "page": 7}
+2026-11-28 05:20:35,639 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 120.1, "page": 7}
+2026-11-28 05:20:50,639 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 135.1, "page": 7}
+2026-11-28 05:20:51,748 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 136.21, "page": 7, "status": "cell_aware", "rows": 34, "columns": 6, "cache_hit": false}
+2026-11-28 05:20:52,033 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 7, "total_pages": 18}
+2026-11-28 05:20:52,112 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.08, "page": 7, "total_pages": 18, "status": "structured", "chunks": 88}
+2026-11-28 05:20:52,184 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 7}
+2026-11-28 05:20:52,185 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 7}
+2026-11-28 05:20:52,348 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 7, "total_pages": 18, "blocks": 11, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:20:54,698 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 8, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:20:54,815 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 8, "total_pages": 18}
+2026-11-28 05:21:09,818 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 8, "total_pages": 18}
+2026-11-28 05:21:24,830 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 8, "total_pages": 18}
+2026-11-28 05:21:32,452 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 37.64, "page": 8, "total_pages": 18, "blocks": 11, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 36.669, "generation_calls": 12, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 0, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 0, "elapsed_s": 1.596, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 11}}
+2026-11-28 05:21:32,458 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 8}
+2026-11-28 05:21:32,459 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 8, "blocks": 11}
+2026-11-28 05:21:32,469 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 8}
+2026-11-28 05:21:47,484 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 8}
+2026-11-28 05:22:02,487 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 8}
+2026-11-28 05:22:17,493 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 8}
+2026-11-28 05:22:32,495 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 8}
+2026-11-28 05:22:44,397 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 71.93, "page": 8, "status": "cell_aware", "rows": 17, "columns": 6, "cache_hit": false}
+2026-11-28 05:22:44,439 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 8, "total_pages": 18}
+2026-11-28 05:22:44,451 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 8, "total_pages": 18, "status": "structured", "chunks": 99}
+2026-11-28 05:22:44,528 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 8}
+2026-11-28 05:22:44,528 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 8}
+2026-11-28 05:22:44,570 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 8, "total_pages": 18, "blocks": 11, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:22:45,137 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 9, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:22:45,192 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 9, "total_pages": 18}
+2026-11-28 05:23:00,199 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 9, "total_pages": 18}
+2026-11-28 05:23:15,199 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 9, "total_pages": 18}
+2026-11-28 05:23:22,614 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 37.42, "page": 9, "total_pages": 18, "blocks": 18, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 36.499, "generation_calls": 19, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 2, "child_regions": 1, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 1, "elapsed_s": 3.941, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 17}}
+2026-11-28 05:23:22,622 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 9}
+2026-11-28 05:23:22,623 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 9, "blocks": 18}
+2026-11-28 05:23:22,630 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 9}
+2026-11-28 05:23:37,639 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 9}
+2026-11-28 05:23:52,641 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 9}
+2026-11-28 05:24:07,652 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 9}
+2026-11-28 05:24:22,659 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 9}
+2026-11-28 05:24:37,664 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 75.0, "page": 9}
+2026-11-28 05:24:52,678 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 90.0, "page": 9}
+2026-11-28 05:25:07,690 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 105.1, "page": 9}
+2026-11-28 05:25:10,533 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 107.9, "page": 9, "status": "cell_aware", "rows": 11, "columns": 13, "cache_hit": false}
+2026-11-28 05:25:10,533 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 9}
+2026-11-28 05:25:25,560 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 9}
+2026-11-28 05:25:40,561 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 9}
+2026-11-28 05:25:55,563 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 9}
+2026-11-28 05:26:10,569 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 9}
+2026-11-28 05:26:25,571 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 75.04, "page": 9, "status": "cell_aware", "rows": 9, "columns": 9, "cache_hit": false}
+2026-11-28 05:26:25,789 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 9, "total_pages": 18}
+2026-11-28 05:26:25,825 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.04, "page": 9, "total_pages": 18, "status": "structured", "chunks": 117}
+2026-11-28 05:26:25,905 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 9}
+2026-11-28 05:26:25,905 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 9}
+2026-11-28 05:26:25,967 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 9, "total_pages": 18, "blocks": 18, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:26:26,687 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 10, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:26:26,747 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 10, "total_pages": 18}
+2026-11-28 05:26:41,748 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 10, "total_pages": 18}
+2026-11-28 05:26:56,758 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 10, "total_pages": 18}
+2026-11-28 05:27:03,136 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 36.39, "page": 10, "total_pages": 18, "blocks": 22, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 35.397, "generation_calls": 23, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 2, "child_regions": 1, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 1, "elapsed_s": 3.678, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 21}}
+2026-11-28 05:27:03,146 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 10}
+2026-11-28 05:27:03,147 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 10, "blocks": 22}
+2026-11-28 05:27:03,163 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 10}
+2026-11-28 05:27:08,374 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 5.21, "page": 10, "status": "unresolved", "error_type": "ValueError"}
+2026-11-28 05:27:08,374 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 10}
+2026-11-28 05:27:23,374 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 10}
+2026-11-28 05:27:38,381 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 10}
+2026-11-28 05:27:53,386 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 10}
+2026-11-28 05:28:03,030 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 54.66, "page": 10, "status": "cell_aware", "rows": 8, "columns": 9, "cache_hit": false}
+2026-11-28 05:28:03,073 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 10, "total_pages": 18}
+2026-11-28 05:28:03,094 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.02, "page": 10, "total_pages": 18, "status": "structured", "chunks": 139}
+2026-11-28 05:28:03,153 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 10}
+2026-11-28 05:28:03,154 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 10}
+2026-11-28 05:28:03,216 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 10, "total_pages": 18, "blocks": 22, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:28:03,759 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 11, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:28:03,827 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 11, "total_pages": 18}
+2026-11-28 05:28:18,836 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 11, "total_pages": 18}
+2026-11-28 05:28:33,849 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 11, "total_pages": 18}
+2026-11-28 05:28:40,784 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 36.96, "page": 11, "total_pages": 18, "blocks": 22, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 36.129, "generation_calls": 23, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 2, "child_regions": 0, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 0, "elapsed_s": 2.182, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 22}}
+2026-11-28 05:28:40,794 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 11}
+2026-11-28 05:28:40,795 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 11, "blocks": 22}
+2026-11-28 05:28:40,807 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 11}
+2026-11-28 05:28:55,807 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 11}
+2026-11-28 05:29:10,808 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 11}
+2026-11-28 05:29:25,809 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 11}
+2026-11-28 05:29:40,816 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 11}
+2026-11-28 05:29:52,249 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 71.44, "page": 11, "status": "cell_aware", "rows": 9, "columns": 10, "cache_hit": false}
+2026-11-28 05:29:52,249 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 11}
+2026-11-28 05:30:07,255 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 11}
+2026-11-28 05:30:22,255 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 11}
+2026-11-28 05:30:37,269 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 11}
+2026-11-28 05:30:52,284 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 11}
+2026-11-28 05:30:56,966 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 64.72, "page": 11, "status": "cell_aware", "rows": 9, "columns": 7, "cache_hit": false}
+2026-11-28 05:30:58,575 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 11, "total_pages": 18}
+2026-11-28 05:30:58,670 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.09, "page": 11, "total_pages": 18, "status": "structured", "chunks": 161}
+2026-11-28 05:30:58,829 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 11}
+2026-11-28 05:30:58,833 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 11}
+2026-11-28 05:30:58,966 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 11, "total_pages": 18, "blocks": 22, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:31:01,032 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 12, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:31:01,136 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 12, "total_pages": 18}
+2026-11-28 05:31:16,143 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 12, "total_pages": 18}
+2026-11-28 05:31:26,219 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 25.08, "page": 12, "total_pages": 18, "blocks": 13, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 24.235, "generation_calls": 14, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 2, "child_regions": 1, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 1, "elapsed_s": 3.473, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 12}}
+2026-11-28 05:31:26,226 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 12}
+2026-11-28 05:31:26,227 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 12, "blocks": 13}
+2026-11-28 05:31:26,238 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 12}
+2026-11-28 05:31:31,423 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 5.19, "page": 12, "status": "unresolved", "error_type": "ValueError"}
+2026-11-28 05:31:31,454 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 12, "total_pages": 18}
+2026-11-28 05:31:31,477 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.02, "page": 12, "total_pages": 18, "status": "structured", "chunks": 174}
+2026-11-28 05:31:31,630 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 12}
+2026-11-28 05:31:31,631 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 12}
+2026-11-28 05:31:31,698 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 12, "total_pages": 18, "blocks": 13, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:31:32,246 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 13, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:31:32,314 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 13, "total_pages": 18}
+2026-11-28 05:31:47,315 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 13, "total_pages": 18}
+2026-11-28 05:32:02,319 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 13, "total_pages": 18}
+2026-11-28 05:32:09,775 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 37.46, "page": 13, "total_pages": 18, "blocks": 10, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 36.531, "generation_calls": 11, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 1, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 1, "elapsed_s": 1.96, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 9}}
+2026-11-28 05:32:09,779 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 13}
+2026-11-28 05:32:09,780 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 13, "blocks": 10}
+2026-11-28 05:32:09,789 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 13}
+2026-11-28 05:32:24,803 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 13}
+2026-11-28 05:32:39,806 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 13}
+2026-11-28 05:32:54,815 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 13}
+2026-11-28 05:33:09,820 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 13}
+2026-11-28 05:33:24,831 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 75.0, "page": 13}
+2026-11-28 05:33:39,842 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 90.1, "page": 13}
+2026-11-28 05:33:54,844 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 105.1, "page": 13}
+2026-11-28 05:34:00,097 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 110.31, "page": 13, "status": "cell_aware", "rows": 26, "columns": 8, "cache_hit": false}
+2026-11-28 05:34:00,097 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 13}
+2026-11-28 05:34:15,104 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 13}
+2026-11-28 05:34:21,688 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 21.59, "page": 13, "status": "cell_aware", "rows": 10, "columns": 4, "cache_hit": false}
+2026-11-28 05:34:21,886 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 13, "total_pages": 18}
+2026-11-28 05:34:21,961 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.07, "page": 13, "total_pages": 18, "status": "structured", "chunks": 184}
+2026-11-28 05:34:22,056 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 13}
+2026-11-28 05:34:22,057 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 13}
+2026-11-28 05:34:22,165 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 13, "total_pages": 18, "blocks": 10, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:34:23,061 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 14, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:34:23,143 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 14, "total_pages": 18}
+2026-11-28 05:34:38,156 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 14, "total_pages": 18}
+2026-11-28 05:34:53,162 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 14, "total_pages": 18}
+2026-11-28 05:35:08,176 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 45.0, "page": 14, "total_pages": 18}
+2026-11-28 05:35:23,178 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 60.0, "page": 14, "total_pages": 18}
+2026-11-28 05:35:33,934 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 70.79, "page": 14, "total_pages": 18, "blocks": 16, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 1, "model_elapsed_s": 69.862, "generation_calls": 18, "crop_retries": 1, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 2, "child_regions": 0, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 0, "elapsed_s": 1.681, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 16}}
+2026-11-28 05:35:33,945 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 14}
+2026-11-28 05:35:33,946 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 14, "blocks": 16}
+2026-11-28 05:35:33,961 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 14}
+2026-11-28 05:35:48,968 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 14}
+2026-11-28 05:36:03,039 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 29.08, "page": 14, "status": "cell_aware", "rows": 9, "columns": 8, "cache_hit": false}
+2026-11-28 05:36:03,039 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 14}
+2026-11-28 05:36:18,075 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 14}
+2026-11-28 05:36:22,191 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 19.15, "page": 14, "status": "cell_aware", "rows": 8, "columns": 3, "cache_hit": false}
+2026-11-28 05:36:22,191 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 14}
+2026-11-28 05:36:37,194 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 14}
+2026-11-28 05:36:52,198 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 14}
+2026-11-28 05:37:07,197 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 14}
+2026-11-28 05:37:22,208 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 14}
+2026-11-28 05:37:37,220 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 75.0, "page": 14}
+2026-11-28 05:37:51,342 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 89.15, "page": 14, "status": "cell_aware", "rows": 11, "columns": 7, "cache_hit": false}
+2026-11-28 05:37:51,801 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 14, "total_pages": 18}
+2026-11-28 05:37:51,872 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.07, "page": 14, "total_pages": 18, "status": "structured", "chunks": 200}
+2026-11-28 05:37:51,982 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 14}
+2026-11-28 05:37:51,983 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 14}
+2026-11-28 05:37:52,183 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 14, "total_pages": 18, "blocks": 16, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:37:52,932 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 15, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:37:53,085 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 15, "total_pages": 18}
+2026-11-28 05:38:08,087 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 15, "total_pages": 18}
+2026-11-28 05:38:22,003 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 28.92, "page": 15, "total_pages": 18, "blocks": 14, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 27.973, "generation_calls": 15, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 0, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 0, "elapsed_s": 1.432, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 14}}
+2026-11-28 05:38:22,012 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 15}
+2026-11-28 05:38:22,013 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 15, "blocks": 14}
+2026-11-28 05:38:22,024 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 15}
+2026-11-28 05:38:37,024 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 15}
+2026-11-28 05:38:52,036 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 15}
+2026-11-28 05:39:07,042 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 15}
+2026-11-28 05:39:22,045 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 15}
+2026-11-28 05:39:24,389 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 62.37, "page": 15, "status": "cell_aware", "rows": 12, "columns": 15, "cache_hit": false}
+2026-11-28 05:39:24,389 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 15}
+2026-11-28 05:39:39,394 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 15}
+2026-11-28 05:39:54,394 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 15}
+2026-11-28 05:40:09,396 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 15}
+2026-11-28 05:40:24,401 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 60.0, "page": 15}
+2026-11-28 05:40:26,781 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 62.39, "page": 15, "status": "cell_aware", "rows": 12, "columns": 15, "cache_hit": false}
+2026-11-28 05:40:26,781 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 15}
+2026-11-28 05:40:41,797 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 15}
+2026-11-28 05:40:56,811 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 15}
+2026-11-28 05:41:11,813 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 15}
+2026-11-28 05:41:15,827 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 49.05, "page": 15, "status": "cell_aware", "rows": 12, "columns": 15, "cache_hit": false}
+2026-11-28 05:41:17,315 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 15, "total_pages": 18}
+2026-11-28 05:41:17,436 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.12, "page": 15, "total_pages": 18, "status": "structured", "chunks": 214}
+2026-11-28 05:41:17,812 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 15}
+2026-11-28 05:41:17,813 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 15}
+2026-11-28 05:41:18,225 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 15, "total_pages": 18, "blocks": 14, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:41:19,586 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 16, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:41:19,680 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 16, "total_pages": 18}
+2026-11-28 05:41:34,692 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 16, "total_pages": 18}
+2026-11-28 05:41:49,695 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 16, "total_pages": 18}
+2026-11-28 05:41:54,908 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 35.23, "page": 16, "total_pages": 18, "blocks": 18, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 1, "model_elapsed_s": 32.728, "generation_calls": 19, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 2, "child_regions": 0, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 0, "elapsed_s": 2.751, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 18}}
+2026-11-28 05:41:54,922 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 16}
+2026-11-28 05:41:54,926 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 16, "blocks": 18}
+2026-11-28 05:41:54,967 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 16}
+2026-11-28 05:42:03,021 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 8.05, "page": 16, "status": "cell_aware", "rows": 4, "columns": 3, "cache_hit": false}
+2026-11-28 05:42:03,022 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 16}
+2026-11-28 05:42:18,035 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 16}
+2026-11-28 05:42:33,037 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 16}
+2026-11-28 05:42:38,785 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 35.76, "page": 16, "status": "cell_aware", "rows": 10, "columns": 7, "cache_hit": false}
+2026-11-28 05:42:38,785 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 16}
+2026-11-28 05:42:53,786 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 16}
+2026-11-28 05:42:59,430 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 20.65, "page": 16, "status": "cell_aware", "rows": 8, "columns": 5, "cache_hit": false}
+2026-11-28 05:42:59,474 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 16, "total_pages": 18}
+2026-11-28 05:42:59,498 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.02, "page": 16, "total_pages": 18, "status": "structured", "chunks": 232}
+2026-11-28 05:42:59,642 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 16}
+2026-11-28 05:42:59,643 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 16}
+2026-11-28 05:42:59,733 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 16, "total_pages": 18, "blocks": 18, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:43:00,336 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 17, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:43:00,438 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 17, "total_pages": 18}
+2026-11-28 05:43:15,439 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 17, "total_pages": 18}
+2026-11-28 05:43:30,442 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 17, "total_pages": 18}
+2026-11-28 05:43:33,115 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 32.68, "page": 17, "total_pages": 18, "blocks": 12, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 31.392, "generation_calls": 13, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 1, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 1, "elapsed_s": 2.294, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 11}}
+2026-11-28 05:43:33,121 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 17}
+2026-11-28 05:43:33,122 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 17, "blocks": 12}
+2026-11-28 05:43:33,131 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 17}
+2026-11-28 05:43:48,138 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 17}
+2026-11-28 05:44:03,142 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 17}
+2026-11-28 05:44:06,725 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 33.59, "page": 17, "status": "cell_aware", "rows": 10, "columns": 7, "cache_hit": false}
+2026-11-28 05:44:06,726 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 17}
+2026-11-28 05:44:21,731 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 17}
+2026-11-28 05:44:36,732 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 17}
+2026-11-28 05:44:37,268 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 30.54, "page": 17, "status": "cell_aware", "rows": 9, "columns": 7, "cache_hit": false}
+2026-11-28 05:44:37,268 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 17}
+2026-11-28 05:44:52,281 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 17}
+2026-11-28 05:45:04,027 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 26.76, "page": 17, "status": "cell_aware", "rows": 8, "columns": 9, "cache_hit": false}
+2026-11-28 05:45:04,027 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 17}
+2026-11-28 05:45:18,607 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 14.58, "page": 17, "status": "cell_aware", "rows": 2, "columns": 5, "cache_hit": false}
+2026-11-28 05:45:18,607 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 17}
+2026-11-28 05:45:33,610 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 17}
+2026-11-28 05:45:48,618 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 17}
+2026-11-28 05:45:52,557 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 33.95, "page": 17, "status": "cell_aware", "rows": 10, "columns": 6, "cache_hit": false}
+2026-11-28 05:45:52,608 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 17, "total_pages": 18}
+2026-11-28 05:45:52,636 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.03, "page": 17, "total_pages": 18, "status": "structured", "chunks": 244}
+2026-11-28 05:45:52,739 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 17}
+2026-11-28 05:45:52,740 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 17}
+2026-11-28 05:45:52,846 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 17, "total_pages": 18, "blocks": 12, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:45:53,461 INFO A3 {"run": 315, "stage": "render", "event": "completed", "page": 18, "total_pages": 18, "width": 1241, "height": 1754}
+2026-11-28 05:45:53,610 INFO A3 {"run": 315, "stage": "surya", "event": "started", "page": 18, "total_pages": 18}
+2026-11-28 05:46:08,621 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 18, "total_pages": 18}
+2026-11-28 05:46:23,631 INFO A3 {"run": 315, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 18, "total_pages": 18}
+2026-11-28 05:46:30,323 INFO A3 {"run": 315, "stage": "surya", "event": "completed", "elapsed_s": 36.71, "page": 18, "total_pages": 18, "blocks": 15, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 1, "model_elapsed_s": 35.779, "generation_calls": 16, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 1, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 1, "elapsed_s": 2.206, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 14}}
+2026-11-28 05:46:30,330 INFO A3 {"run": 315, "stage": "chunking", "event": "started", "page": 18}
+2026-11-28 05:46:30,331 INFO A3 {"run": 315, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 18, "blocks": 15}
+2026-11-28 05:46:30,340 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 18}
+2026-11-28 05:46:45,354 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 18}
+2026-11-28 05:47:00,365 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 18}
+2026-11-28 05:47:15,369 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 18}
+2026-11-28 05:47:25,648 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 55.31, "page": 18, "status": "cell_aware", "rows": 14, "columns": 10, "cache_hit": false}
+2026-11-28 05:47:25,648 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 18}
+2026-11-28 05:47:40,648 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 18}
+2026-11-28 05:47:52,537 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 26.89, "page": 18, "status": "cell_aware", "rows": 8, "columns": 6, "cache_hit": false}
+2026-11-28 05:47:52,537 INFO A3 {"run": 315, "stage": "table_cells", "event": "started", "page": 18}
+2026-11-28 05:48:07,537 INFO A3 {"run": 315, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 18}
+2026-11-28 05:48:16,666 INFO A3 {"run": 315, "stage": "table_cells", "event": "completed", "elapsed_s": 24.13, "page": 18, "status": "cell_aware", "rows": 7, "columns": 5, "cache_hit": false}
+2026-11-28 05:48:16,706 INFO A3 {"run": 315, "stage": "structure", "event": "started", "page": 18, "total_pages": 18}
+2026-11-28 05:48:16,733 INFO A3 {"run": 315, "stage": "structure", "event": "completed", "elapsed_s": 0.03, "page": 18, "total_pages": 18, "status": "structured", "chunks": 259}
+2026-11-28 05:48:16,858 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "started", "page": 18}
+2026-11-28 05:48:16,858 INFO A3 {"run": 315, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 18}
+2026-11-28 05:48:16,974 INFO A3 {"run": 315, "stage": "page", "event": "completed", "page": 18, "total_pages": 18, "blocks": 15, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:48:18,486 INFO A3 {"run": 315, "stage": "pregraph_source_reading", "event": "started", "pages": 18}
+2026-11-28 05:48:18,606 INFO A3 {"run": 315, "stage": "pregraph_source_reading", "event": "completed", "elapsed_s": 0.12, "pages": 18, "status": "complete", "sources": 259, "source_order_preserved": true, "new_reading_edges": 0, "provider": "surya_source", "semantic_review": "disabled"}
+2026-11-28 05:48:18,606 INFO A3 {"run": 315, "stage": "document_reference_relations", "event": "started", "pages": 18, "model": "gliner2"}
+2026-11-28 05:48:33,613 INFO A3 {"run": 315, "stage": "document_reference_relations", "event": "waiting", "elapsed_s": 15.0, "pages": 18, "model": "gliner2"}
+2026-11-28 05:48:39,069 INFO A3 {"run": 315, "stage": "document_reference_relations", "event": "completed", "elapsed_s": 20.46, "pages": 18, "model": "gliner2", "status": "complete", "references": 1, "pairs": 1}
+2026-11-28 05:48:39,291 INFO A3 {"run": 315, "stage": "dense_index", "event": "started", "pages": 18, "chunks": 259}
+2026-11-28 05:48:39,376 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 1, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:39,916 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.54, "batch": 1, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:39,916 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 2, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:40,048 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.13, "batch": 2, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:40,048 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 3, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:40,424 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.38, "batch": 3, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:40,424 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 4, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:41,048 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.62, "batch": 4, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:41,048 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 5, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:42,041 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.99, "batch": 5, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:42,041 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 6, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:42,281 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.24, "batch": 6, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:42,281 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 7, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:42,516 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.23, "batch": 7, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:42,516 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 8, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:42,644 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.13, "batch": 8, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:42,645 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 9, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:42,928 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.28, "batch": 9, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:42,928 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 10, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:43,356 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.43, "batch": 10, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:43,356 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 11, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:43,705 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.35, "batch": 11, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:43,705 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 12, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:43,964 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.26, "batch": 12, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:43,964 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 13, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:44,356 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.39, "batch": 13, "total_batches": 14, "chunks": 16, "chunks_total": 221}
+2026-11-28 05:48:44,356 INFO A3 {"run": 315, "stage": "bge_batch", "event": "started", "batch": 14, "total_batches": 14, "chunks": 13, "chunks_total": 221}
+2026-11-28 05:48:44,773 INFO A3 {"run": 315, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.42, "batch": 14, "total_batches": 14, "chunks": 13, "chunks_total": 221}
+2026-11-28 05:48:48,984 INFO A3 {"run": 315, "stage": "qdrant_dense_write", "event": "started", "points": 221}
+2026-11-28 05:48:51,398 INFO A3 {"run": 315, "stage": "qdrant_dense_write", "event": "completed", "elapsed_s": 2.41, "points": 221}
+2026-11-28 05:48:51,402 INFO A3 {"run": 315, "stage": "dense_index", "event": "completed", "elapsed_s": 12.11, "pages": 18, "chunks": 259, "status": "COMPLETED", "points": 221}
+2026-11-28 05:48:51,402 INFO A3 {"run": 315, "stage": "related_passages", "event": "started", "pages": 18, "provider": "bge"}
+2026-11-28 05:49:06,405 INFO A3 {"run": 315, "stage": "related_passages", "event": "waiting", "elapsed_s": 15.0, "pages": 18, "provider": "bge"}
+2026-11-28 05:49:21,409 INFO A3 {"run": 315, "stage": "related_passages", "event": "waiting", "elapsed_s": 30.0, "pages": 18, "provider": "bge"}
+2026-11-28 05:49:24,310 INFO A3 {"run": 315, "stage": "related_passages", "event": "completed", "elapsed_s": 32.91, "pages": 18, "provider": "bge", "status": "complete", "links": 69}
+2026-11-28 05:49:24,445 INFO A3 {"run": 315, "stage": "neo4j_final", "event": "started", "pages": 18, "chunks": 259}
+2026-11-28 05:49:31,408 INFO A3 {"run": 315, "stage": "neo4j_final", "event": "completed", "elapsed_s": 6.96, "pages": 18, "chunks": 259, "structure_review": {}, "status": "ready"}
+2026-11-28 05:49:31,687 INFO A3 {"run": 315, "stage": "neo4j_cleanup", "event": "started"}
+2026-11-28 05:49:31,718 INFO A3 {"run": 315, "stage": "neo4j_cleanup", "event": "completed", "elapsed_s": 0.03, "status": "completed", "deleted_snapshots": 0}
+2026-11-28 05:49:31,719 INFO A3 {"run": 315, "stage": "artifact_cleanup", "event": "started"}
+2026-11-28 05:49:39,108 INFO A3 {"run": 315, "stage": "artifact_cleanup", "event": "completed", "elapsed_s": 7.39, "page_contexts_deleted": 0, "vectors": {"dense": "completed", "colpali": "skipped"}, "status": "completed"}
+2026-11-28 05:49:39,108 INFO A3 {"run": 315, "stage": "retrieval_index", "event": "started"}
+2026-11-28 05:49:39,670 INFO A3 {"run": 315, "stage": "retrieval_index", "event": "completed", "elapsed_s": 0.56}
+2026-11-28 05:49:39,671 WARNING A3 {"run": 315, "stage": "pipeline", "event": "completed_with_source_warnings", "pages": 18, "blocks": 259, "indexes_ready": true, "dense": "COMPLETED", "colpali": "SKIPPED", "graph": "ready"}
+[9/11] E5T2-FESTO-DSBC-P {"document_id": "E5T2-FESTO-DSBC-P", "file": "festo_dsbc.pdf", "pages": 18, "sha256": "eb31bd8a116f", "page_subset": true, "original_pages": [10, 13, 17, 21, 25, 27, 34, 36, 37, 38, 43, 44, 46, 48, 50, 53, 57, 58], "status": "COMPLETED", "run_id": 315, "version_id": 243, "leaves": 259, "tables": 34, "graph": "ready", "seconds": 2691.3}
+2026-11-28 05:49:44,907 INFO A3 {"run": 316, "stage": "pipeline", "event": "started", "version_id": 244, "contract_id": 244}
+2026-11-28 05:49:45,445 INFO A3 {"run": 316, "stage": "render", "event": "completed", "page": 1, "total_pages": 1, "width": 1241, "height": 1754}
+2026-11-28 05:49:45,452 INFO A3 {"run": 316, "stage": "surya", "event": "started", "page": 1, "total_pages": 1}
+2026-11-28 05:50:00,458 INFO A3 {"run": 316, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 1, "total_pages": 1}
+2026-11-28 05:50:15,468 INFO A3 {"run": 316, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 1, "total_pages": 1}
+2026-11-28 05:50:22,100 INFO A3 {"run": 316, "stage": "surya", "event": "completed", "elapsed_s": 36.65, "page": 1, "total_pages": 1, "blocks": 21, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 35.877, "generation_calls": 22, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 2, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 2, "elapsed_s": 5.579, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 19}}
+2026-11-28 05:50:22,109 INFO A3 {"run": 316, "stage": "chunking", "event": "started", "page": 1}
+2026-11-28 05:50:22,110 INFO A3 {"run": 316, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 1, "blocks": 21}
+2026-11-28 05:50:22,119 INFO A3 {"run": 316, "stage": "table_cells", "event": "started", "page": 1}
+2026-11-28 05:50:36,962 INFO A3 {"run": 316, "stage": "table_cells", "event": "completed", "elapsed_s": 14.84, "page": 1, "status": "cell_aware", "rows": 4, "columns": 4, "cache_hit": false}
+2026-11-28 05:50:36,992 INFO A3 {"run": 316, "stage": "structure", "event": "started", "page": 1, "total_pages": 1}
+2026-11-28 05:50:36,993 INFO A3 {"run": 316, "stage": "structure", "event": "completed", "elapsed_s": 0.0, "page": 1, "total_pages": 1, "status": "structured", "chunks": 21}
+2026-11-28 05:50:37,007 INFO A3 {"run": 316, "stage": "wait_colpali", "event": "started", "page": 1}
+2026-11-28 05:50:37,008 INFO A3 {"run": 316, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 1}
+2026-11-28 05:50:37,019 INFO A3 {"run": 316, "stage": "page", "event": "completed", "page": 1, "total_pages": 1, "blocks": 21, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:50:37,135 INFO A3 {"run": 316, "stage": "pregraph_source_reading", "event": "started", "pages": 1}
+2026-11-28 05:50:37,146 INFO A3 {"run": 316, "stage": "pregraph_source_reading", "event": "completed", "elapsed_s": 0.01, "pages": 1, "status": "complete", "sources": 21, "source_order_preserved": true, "new_reading_edges": 0, "provider": "surya_source", "semantic_review": "disabled"}
+2026-11-28 05:50:37,146 INFO A3 {"run": 316, "stage": "document_reference_relations", "event": "started", "pages": 1, "model": "gliner2"}
+2026-11-28 05:50:38,321 INFO A3 {"run": 316, "stage": "document_reference_relations", "event": "completed", "elapsed_s": 1.17, "pages": 1, "model": "gliner2", "status": "complete", "references": 0, "pairs": 0}
+2026-11-28 05:50:38,439 INFO A3 {"run": 316, "stage": "dense_index", "event": "started", "pages": 1, "chunks": 21}
+2026-11-28 05:50:38,446 INFO A3 {"run": 316, "stage": "bge_batch", "event": "started", "batch": 1, "total_batches": 2, "chunks": 16, "chunks_total": 20}
+2026-11-28 05:50:43,180 INFO A3 {"run": 316, "stage": "bge_batch", "event": "completed", "elapsed_s": 4.73, "batch": 1, "total_batches": 2, "chunks": 16, "chunks_total": 20}
+2026-11-28 05:50:43,180 INFO A3 {"run": 316, "stage": "bge_batch", "event": "started", "batch": 2, "total_batches": 2, "chunks": 4, "chunks_total": 20}
+2026-11-28 05:50:43,230 INFO A3 {"run": 316, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.05, "batch": 2, "total_batches": 2, "chunks": 4, "chunks_total": 20}
+2026-11-28 05:50:47,334 INFO A3 {"run": 316, "stage": "qdrant_dense_write", "event": "started", "points": 20}
+2026-11-28 05:50:49,435 INFO A3 {"run": 316, "stage": "qdrant_dense_write", "event": "completed", "elapsed_s": 2.1, "points": 20}
+2026-11-28 05:50:49,436 INFO A3 {"run": 316, "stage": "dense_index", "event": "completed", "elapsed_s": 11.0, "pages": 1, "chunks": 21, "status": "COMPLETED", "points": 20}
+2026-11-28 05:50:49,436 INFO A3 {"run": 316, "stage": "related_passages", "event": "started", "pages": 1, "provider": "bge"}
+2026-11-28 05:50:55,897 INFO A3 {"run": 316, "stage": "related_passages", "event": "completed", "elapsed_s": 6.46, "pages": 1, "provider": "bge", "status": "complete", "links": 7}
+2026-11-28 05:50:55,909 INFO A3 {"run": 316, "stage": "neo4j_final", "event": "started", "pages": 1, "chunks": 21}
+2026-11-28 05:50:56,384 INFO A3 {"run": 316, "stage": "neo4j_final", "event": "completed", "elapsed_s": 0.48, "pages": 1, "chunks": 21, "structure_review": {}, "status": "ready"}
+2026-11-28 05:50:56,410 INFO A3 {"run": 316, "stage": "neo4j_cleanup", "event": "started"}
+2026-11-28 05:50:56,428 INFO A3 {"run": 316, "stage": "neo4j_cleanup", "event": "completed", "elapsed_s": 0.02, "status": "completed", "deleted_snapshots": 0}
+2026-11-28 05:50:56,428 INFO A3 {"run": 316, "stage": "artifact_cleanup", "event": "started"}
+2026-11-28 05:51:03,377 INFO A3 {"run": 316, "stage": "artifact_cleanup", "event": "completed", "elapsed_s": 6.95, "page_contexts_deleted": 0, "vectors": {"dense": "completed", "colpali": "skipped"}, "status": "completed"}
+2026-11-28 05:51:03,377 INFO A3 {"run": 316, "stage": "retrieval_index", "event": "started"}
+2026-11-28 05:51:03,432 INFO A3 {"run": 316, "stage": "retrieval_index", "event": "completed", "elapsed_s": 0.05}
+2026-11-28 05:51:03,432 INFO A3 {"run": 316, "stage": "pipeline", "event": "completed", "pages": 1, "blocks": 21, "indexes_ready": true, "dense": "COMPLETED", "colpali": "SKIPPED", "graph": "ready"}
+[10/11] E5T2-ABB-IRB1100-SPEC-P {"document_id": "E5T2-ABB-IRB1100-SPEC-P", "file": "abb_irb1100_spec.pdf", "pages": 1, "sha256": "0874d0f71477", "page_subset": true, "original_pages": [50], "status": "COMPLETED", "run_id": 316, "version_id": 244, "leaves": 21, "tables": 1, "graph": "ready", "seconds": 83.7}
+2026-11-28 05:51:08,573 INFO A3 {"run": 317, "stage": "pipeline", "event": "started", "version_id": 245, "contract_id": 245}
+2026-11-28 05:51:09,156 INFO A3 {"run": 317, "stage": "render", "event": "completed", "page": 1, "total_pages": 7, "width": 1241, "height": 1754}
+2026-11-28 05:51:09,164 INFO A3 {"run": 317, "stage": "surya", "event": "started", "page": 1, "total_pages": 7}
+2026-11-28 05:51:24,173 INFO A3 {"run": 317, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 1, "total_pages": 7}
+2026-11-28 05:51:39,185 INFO A3 {"run": 317, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 1, "total_pages": 7}
+2026-11-28 05:51:50,478 INFO A3 {"run": 317, "stage": "surya", "event": "completed", "elapsed_s": 41.31, "page": 1, "total_pages": 7, "blocks": 16, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 40.408, "generation_calls": 17, "crop_retries": 0, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 16}}
+2026-11-28 05:51:50,484 INFO A3 {"run": 317, "stage": "chunking", "event": "started", "page": 1}
+2026-11-28 05:51:50,485 INFO A3 {"run": 317, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 1, "blocks": 16}
+2026-11-28 05:51:50,493 INFO A3 {"run": 317, "stage": "table_cells", "event": "started", "page": 1}
+2026-11-28 05:52:04,673 INFO A3 {"run": 317, "stage": "table_cells", "event": "completed", "elapsed_s": 14.18, "page": 1, "status": "cell_aware", "rows": 5, "columns": 3, "cache_hit": false}
+2026-11-28 05:52:04,673 INFO A3 {"run": 317, "stage": "table_cells", "event": "started", "page": 1}
+2026-11-28 05:52:18,959 INFO A3 {"run": 317, "stage": "table_cells", "event": "completed", "elapsed_s": 14.29, "page": 1, "status": "cell_aware", "rows": 5, "columns": 3, "cache_hit": false}
+2026-11-28 05:52:18,959 INFO A3 {"run": 317, "stage": "table_cells", "event": "started", "page": 1}
+2026-11-28 05:52:33,961 INFO A3 {"run": 317, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 1}
+2026-11-28 05:52:48,965 INFO A3 {"run": 317, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 1}
+2026-11-28 05:52:50,604 INFO A3 {"run": 317, "stage": "table_cells", "event": "completed", "elapsed_s": 31.65, "page": 1, "status": "cell_aware", "rows": 8, "columns": 3, "cache_hit": false}
+2026-11-28 05:52:50,639 INFO A3 {"run": 317, "stage": "structure", "event": "started", "page": 1, "total_pages": 7}
+2026-11-28 05:52:50,641 INFO A3 {"run": 317, "stage": "structure", "event": "completed", "elapsed_s": 0.0, "page": 1, "total_pages": 7, "status": "structured", "chunks": 16}
+2026-11-28 05:52:50,654 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "started", "page": 1}
+2026-11-28 05:52:50,654 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 1}
+2026-11-28 05:52:50,666 INFO A3 {"run": 317, "stage": "page", "event": "completed", "page": 1, "total_pages": 7, "blocks": 16, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:52:51,183 INFO A3 {"run": 317, "stage": "render", "event": "completed", "page": 2, "total_pages": 7, "width": 1241, "height": 1754}
+2026-11-28 05:52:51,196 INFO A3 {"run": 317, "stage": "surya", "event": "started", "page": 2, "total_pages": 7}
+2026-11-28 05:53:06,206 INFO A3 {"run": 317, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 2, "total_pages": 7}
+2026-11-28 05:53:12,403 INFO A3 {"run": 317, "stage": "surya", "event": "completed", "elapsed_s": 21.21, "page": 2, "total_pages": 7, "blocks": 15, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 20.434, "generation_calls": 16, "crop_retries": 0, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 15}}
+2026-11-28 05:53:12,409 INFO A3 {"run": 317, "stage": "chunking", "event": "started", "page": 2}
+2026-11-28 05:53:12,410 INFO A3 {"run": 317, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 2, "blocks": 15}
+2026-11-28 05:53:12,418 INFO A3 {"run": 317, "stage": "table_cells", "event": "started", "page": 2}
+2026-11-28 05:53:26,652 INFO A3 {"run": 317, "stage": "table_cells", "event": "completed", "elapsed_s": 14.23, "page": 2, "status": "cell_aware", "rows": 5, "columns": 3, "cache_hit": false}
+2026-11-28 05:53:26,652 INFO A3 {"run": 317, "stage": "table_cells", "event": "started", "page": 2}
+2026-11-28 05:53:41,056 INFO A3 {"run": 317, "stage": "table_cells", "event": "completed", "elapsed_s": 14.4, "page": 2, "status": "cell_aware", "rows": 5, "columns": 3, "cache_hit": false}
+2026-11-28 05:53:41,056 INFO A3 {"run": 317, "stage": "table_cells", "event": "started", "page": 2}
+2026-11-28 05:53:55,866 INFO A3 {"run": 317, "stage": "table_cells", "event": "completed", "elapsed_s": 14.81, "page": 2, "status": "cell_aware", "rows": 5, "columns": 3, "cache_hit": false}
+2026-11-28 05:53:55,913 INFO A3 {"run": 317, "stage": "structure", "event": "started", "page": 2, "total_pages": 7}
+2026-11-28 05:53:55,916 INFO A3 {"run": 317, "stage": "structure", "event": "completed", "elapsed_s": 0.0, "page": 2, "total_pages": 7, "status": "structured", "chunks": 31}
+2026-11-28 05:53:55,935 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "started", "page": 2}
+2026-11-28 05:53:55,936 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 2}
+2026-11-28 05:53:55,955 INFO A3 {"run": 317, "stage": "page", "event": "completed", "page": 2, "total_pages": 7, "blocks": 15, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:53:56,495 INFO A3 {"run": 317, "stage": "render", "event": "completed", "page": 3, "total_pages": 7, "width": 1241, "height": 1754}
+2026-11-28 05:53:56,511 INFO A3 {"run": 317, "stage": "surya", "event": "started", "page": 3, "total_pages": 7}
+2026-11-28 05:54:11,518 INFO A3 {"run": 317, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 3, "total_pages": 7}
+2026-11-28 05:54:19,168 INFO A3 {"run": 317, "stage": "surya", "event": "completed", "elapsed_s": 22.66, "page": 3, "total_pages": 7, "blocks": 15, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 21.848, "generation_calls": 16, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 0, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 0, "elapsed_s": 1.32, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 15}}
+2026-11-28 05:54:19,178 INFO A3 {"run": 317, "stage": "chunking", "event": "started", "page": 3}
+2026-11-28 05:54:19,179 INFO A3 {"run": 317, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 3, "blocks": 15}
+2026-11-28 05:54:19,189 INFO A3 {"run": 317, "stage": "table_cells", "event": "started", "page": 3}
+2026-11-28 05:54:30,353 INFO A3 {"run": 317, "stage": "table_cells", "event": "completed", "elapsed_s": 11.16, "page": 3, "status": "cell_aware", "rows": 5, "columns": 3, "cache_hit": false}
+2026-11-28 05:54:30,353 INFO A3 {"run": 317, "stage": "table_cells", "event": "started", "page": 3}
+2026-11-28 05:54:43,462 INFO A3 {"run": 317, "stage": "table_cells", "event": "completed", "elapsed_s": 13.11, "page": 3, "status": "cell_aware", "rows": 6, "columns": 3, "cache_hit": false}
+2026-11-28 05:54:43,497 INFO A3 {"run": 317, "stage": "structure", "event": "started", "page": 3, "total_pages": 7}
+2026-11-28 05:54:43,503 INFO A3 {"run": 317, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 3, "total_pages": 7, "status": "structured", "chunks": 46}
+2026-11-28 05:54:43,525 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "started", "page": 3}
+2026-11-28 05:54:43,526 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 3}
+2026-11-28 05:54:43,544 INFO A3 {"run": 317, "stage": "page", "event": "completed", "page": 3, "total_pages": 7, "blocks": 15, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:54:44,187 INFO A3 {"run": 317, "stage": "render", "event": "completed", "page": 4, "total_pages": 7, "width": 1241, "height": 1754}
+2026-11-28 05:54:44,211 INFO A3 {"run": 317, "stage": "surya", "event": "started", "page": 4, "total_pages": 7}
+2026-11-28 05:54:59,212 INFO A3 {"run": 317, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 4, "total_pages": 7}
+2026-11-28 05:55:04,729 INFO A3 {"run": 317, "stage": "surya", "event": "completed", "elapsed_s": 20.52, "page": 4, "total_pages": 7, "blocks": 12, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 18.858, "generation_calls": 13, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 1, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 1, "elapsed_s": 2.735, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 11}}
+2026-11-28 05:55:04,734 INFO A3 {"run": 317, "stage": "chunking", "event": "started", "page": 4}
+2026-11-28 05:55:04,735 INFO A3 {"run": 317, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 4, "blocks": 12}
+2026-11-28 05:55:04,835 INFO A3 {"run": 317, "stage": "table_cells", "event": "started", "page": 4}
+2026-11-28 05:55:19,838 INFO A3 {"run": 317, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 4}
+2026-11-28 05:55:34,844 INFO A3 {"run": 317, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 4}
+2026-11-28 05:55:49,850 INFO A3 {"run": 317, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 4}
+2026-11-28 05:55:52,201 INFO A3 {"run": 317, "stage": "table_cells", "event": "completed", "elapsed_s": 47.37, "page": 4, "status": "cell_aware", "rows": 12, "columns": 5, "cache_hit": false}
+2026-11-28 05:55:52,237 INFO A3 {"run": 317, "stage": "structure", "event": "started", "page": 4, "total_pages": 7}
+2026-11-28 05:55:52,246 INFO A3 {"run": 317, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 4, "total_pages": 7, "status": "structured", "chunks": 58}
+2026-11-28 05:55:52,272 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "started", "page": 4}
+2026-11-28 05:55:52,272 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 4}
+2026-11-28 05:55:52,296 INFO A3 {"run": 317, "stage": "page", "event": "completed", "page": 4, "total_pages": 7, "blocks": 12, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:55:52,939 INFO A3 {"run": 317, "stage": "render", "event": "completed", "page": 5, "total_pages": 7, "width": 1241, "height": 1754}
+2026-11-28 05:55:52,965 INFO A3 {"run": 317, "stage": "surya", "event": "started", "page": 5, "total_pages": 7}
+2026-11-28 05:56:07,969 INFO A3 {"run": 317, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 5, "total_pages": 7}
+2026-11-28 05:56:22,983 INFO A3 {"run": 317, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 5, "total_pages": 7}
+2026-11-28 05:56:30,984 INFO A3 {"run": 317, "stage": "surya", "event": "completed", "elapsed_s": 38.02, "page": 5, "total_pages": 7, "blocks": 27, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 37.131, "generation_calls": 29, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 14, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 1, "unreadable_regions": 1, "candidate_failures": 1, "candidate_rejections": 0, "text_regions": 14, "elapsed_s": 17.571, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 13}}
+2026-11-28 05:56:30,997 INFO A3 {"run": 317, "stage": "chunking", "event": "started", "page": 5}
+2026-11-28 05:56:30,998 INFO A3 {"run": 317, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 5, "blocks": 27}
+2026-11-28 05:56:31,014 INFO A3 {"run": 317, "stage": "table_cells", "event": "started", "page": 5}
+2026-11-28 05:56:46,027 INFO A3 {"run": 317, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 5}
+2026-11-28 05:57:01,041 INFO A3 {"run": 317, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 5}
+2026-11-28 05:57:16,042 INFO A3 {"run": 317, "stage": "table_cells", "event": "waiting", "elapsed_s": 45.0, "page": 5}
+2026-11-28 05:57:19,200 INFO A3 {"run": 317, "stage": "table_cells", "event": "completed", "elapsed_s": 48.19, "page": 5, "status": "cell_aware", "rows": 12, "columns": 5, "cache_hit": false}
+2026-11-28 05:57:19,246 INFO A3 {"run": 317, "stage": "structure", "event": "started", "page": 5, "total_pages": 7}
+2026-11-28 05:57:19,254 INFO A3 {"run": 317, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 5, "total_pages": 7, "status": "structured", "chunks": 85}
+2026-11-28 05:57:19,287 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "started", "page": 5}
+2026-11-28 05:57:19,288 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 5}
+2026-11-28 05:57:19,317 INFO A3 {"run": 317, "stage": "page", "event": "completed", "page": 5, "total_pages": 7, "blocks": 27, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:57:20,029 INFO A3 {"run": 317, "stage": "render", "event": "completed", "page": 6, "total_pages": 7, "width": 1241, "height": 1754}
+2026-11-28 05:57:20,069 INFO A3 {"run": 317, "stage": "surya", "event": "started", "page": 6, "total_pages": 7}
+2026-11-28 05:57:35,082 INFO A3 {"run": 317, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 6, "total_pages": 7}
+2026-11-28 05:57:50,095 INFO A3 {"run": 317, "stage": "surya", "event": "waiting", "elapsed_s": 30.0, "page": 6, "total_pages": 7}
+2026-11-28 05:57:54,767 INFO A3 {"run": 317, "stage": "surya", "event": "completed", "elapsed_s": 34.7, "page": 6, "total_pages": 7, "blocks": 25, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 33.8, "generation_calls": 26, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 16, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 16, "elapsed_s": 16.879, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 9}}
+2026-11-28 05:57:54,778 INFO A3 {"run": 317, "stage": "chunking", "event": "started", "page": 6}
+2026-11-28 05:57:54,778 INFO A3 {"run": 317, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 6, "blocks": 25}
+2026-11-28 05:57:54,791 INFO A3 {"run": 317, "stage": "table_cells", "event": "started", "page": 6}
+2026-11-28 05:58:09,796 INFO A3 {"run": 317, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 6}
+2026-11-28 05:58:24,804 INFO A3 {"run": 317, "stage": "table_cells", "event": "waiting", "elapsed_s": 30.0, "page": 6}
+2026-11-28 05:58:39,764 INFO A3 {"run": 317, "stage": "table_cells", "event": "completed", "elapsed_s": 44.97, "page": 6, "status": "cell_aware", "rows": 12, "columns": 5, "cache_hit": false}
+2026-11-28 05:58:39,804 INFO A3 {"run": 317, "stage": "structure", "event": "started", "page": 6, "total_pages": 7}
+2026-11-28 05:58:39,819 INFO A3 {"run": 317, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 6, "total_pages": 7, "status": "structured", "chunks": 110}
+2026-11-28 05:58:39,851 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "started", "page": 6}
+2026-11-28 05:58:39,853 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 6}
+2026-11-28 05:58:39,886 INFO A3 {"run": 317, "stage": "page", "event": "completed", "page": 6, "total_pages": 7, "blocks": 25, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:58:40,432 INFO A3 {"run": 317, "stage": "render", "event": "completed", "page": 7, "total_pages": 7, "width": 1241, "height": 1754}
+2026-11-28 05:58:40,472 INFO A3 {"run": 317, "stage": "surya", "event": "started", "page": 7, "total_pages": 7}
+2026-11-28 05:58:55,480 INFO A3 {"run": 317, "stage": "surya", "event": "waiting", "elapsed_s": 15.0, "page": 7, "total_pages": 7}
+2026-11-28 05:59:05,012 INFO A3 {"run": 317, "stage": "surya", "event": "completed", "elapsed_s": 24.54, "page": 7, "total_pages": 7, "blocks": 13, "cache_hit": false, "ocr_mode": "blocks", "failed_regions": 0, "model_elapsed_s": 23.627, "generation_calls": 14, "crop_retries": 0, "visual_ocr": {"policy": "surya-image-text-only-v22-single-pass", "regions": 1, "child_regions": 0, "excluded_page_text_regions": 0, "ignored_tiny_text_regions": 0, "failed": 0, "unreadable_regions": 0, "candidate_failures": 0, "candidate_rejections": 0, "text_regions": 0, "elapsed_s": 1.562, "duplicate_text_regions": 0}, "body_cache_hit": false, "reading_order": {"source": "surya_layout_model", "scope": "page", "status": "model_predicted", "regions": 13}}
+2026-11-28 05:59:05,020 INFO A3 {"run": 317, "stage": "chunking", "event": "started", "page": 7}
+2026-11-28 05:59:05,021 INFO A3 {"run": 317, "stage": "chunking", "event": "completed", "elapsed_s": 0.0, "page": 7, "blocks": 13}
+2026-11-28 05:59:05,029 INFO A3 {"run": 317, "stage": "table_cells", "event": "started", "page": 7}
+2026-11-28 05:59:20,033 INFO A3 {"run": 317, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 7}
+2026-11-28 05:59:30,317 INFO A3 {"run": 317, "stage": "table_cells", "event": "completed", "elapsed_s": 25.29, "page": 7, "status": "cell_aware", "rows": 5, "columns": 4, "cache_hit": false}
+2026-11-28 05:59:30,317 INFO A3 {"run": 317, "stage": "table_cells", "event": "started", "page": 7}
+2026-11-28 05:59:45,320 INFO A3 {"run": 317, "stage": "table_cells", "event": "waiting", "elapsed_s": 15.0, "page": 7}
+2026-11-28 05:59:50,756 INFO A3 {"run": 317, "stage": "table_cells", "event": "completed", "elapsed_s": 20.44, "page": 7, "status": "cell_aware", "rows": 7, "columns": 4, "cache_hit": false}
+2026-11-28 05:59:50,940 INFO A3 {"run": 317, "stage": "structure", "event": "started", "page": 7, "total_pages": 7}
+2026-11-28 05:59:50,954 INFO A3 {"run": 317, "stage": "structure", "event": "completed", "elapsed_s": 0.01, "page": 7, "total_pages": 7, "status": "structured", "chunks": 123}
+2026-11-28 05:59:50,994 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "started", "page": 7}
+2026-11-28 05:59:50,994 INFO A3 {"run": 317, "stage": "wait_colpali", "event": "completed", "elapsed_s": 0.0, "page": 7}
+2026-11-28 05:59:51,027 INFO A3 {"run": 317, "stage": "page", "event": "completed", "page": 7, "total_pages": 7, "blocks": 13, "graph": "DEFERRED_UNTIL_ANALYSIS", "colpali": "SKIPPED", "dense": "DEFERRED"}
+2026-11-28 05:59:52,509 INFO A3 {"run": 317, "stage": "pregraph_source_reading", "event": "started", "pages": 7}
+2026-11-28 05:59:52,560 INFO A3 {"run": 317, "stage": "pregraph_source_reading", "event": "completed", "elapsed_s": 0.05, "pages": 7, "status": "complete", "sources": 123, "source_order_preserved": true, "new_reading_edges": 0, "provider": "surya_source", "semantic_review": "disabled"}
+2026-11-28 05:59:52,560 INFO A3 {"run": 317, "stage": "document_reference_relations", "event": "started", "pages": 7, "model": "gliner2"}
+2026-11-28 06:00:06,067 INFO A3 {"run": 317, "stage": "document_reference_relations", "event": "completed", "elapsed_s": 13.51, "pages": 7, "model": "gliner2", "status": "complete", "references": 5, "pairs": 5}
+2026-11-28 06:00:06,145 INFO A3 {"run": 317, "stage": "dense_index", "event": "started", "pages": 7, "chunks": 123}
+2026-11-28 06:00:06,170 INFO A3 {"run": 317, "stage": "bge_batch", "event": "started", "batch": 1, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:06,481 INFO A3 {"run": 317, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.31, "batch": 1, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:06,482 INFO A3 {"run": 317, "stage": "bge_batch", "event": "started", "batch": 2, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:06,721 INFO A3 {"run": 317, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.24, "batch": 2, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:06,721 INFO A3 {"run": 317, "stage": "bge_batch", "event": "started", "batch": 3, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:06,891 INFO A3 {"run": 317, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.17, "batch": 3, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:06,891 INFO A3 {"run": 317, "stage": "bge_batch", "event": "started", "batch": 4, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:07,118 INFO A3 {"run": 317, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.23, "batch": 4, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:07,118 INFO A3 {"run": 317, "stage": "bge_batch", "event": "started", "batch": 5, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:07,330 INFO A3 {"run": 317, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.21, "batch": 5, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:07,330 INFO A3 {"run": 317, "stage": "bge_batch", "event": "started", "batch": 6, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:07,438 INFO A3 {"run": 317, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.11, "batch": 6, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:07,438 INFO A3 {"run": 317, "stage": "bge_batch", "event": "started", "batch": 7, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:07,687 INFO A3 {"run": 317, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.25, "batch": 7, "total_batches": 8, "chunks": 16, "chunks_total": 118}
+2026-11-28 06:00:07,687 INFO A3 {"run": 317, "stage": "bge_batch", "event": "started", "batch": 8, "total_batches": 8, "chunks": 6, "chunks_total": 118}
+2026-11-28 06:00:07,786 INFO A3 {"run": 317, "stage": "bge_batch", "event": "completed", "elapsed_s": 0.1, "batch": 8, "total_batches": 8, "chunks": 6, "chunks_total": 118}
+2026-11-28 06:00:12,005 INFO A3 {"run": 317, "stage": "qdrant_dense_write", "event": "started", "points": 118}
+2026-11-28 06:00:14,331 INFO A3 {"run": 317, "stage": "qdrant_dense_write", "event": "completed", "elapsed_s": 2.33, "points": 118}
+2026-11-28 06:00:14,334 INFO A3 {"run": 317, "stage": "dense_index", "event": "completed", "elapsed_s": 8.19, "pages": 7, "chunks": 123, "status": "COMPLETED", "points": 118}
+2026-11-28 06:00:14,334 INFO A3 {"run": 317, "stage": "related_passages", "event": "started", "pages": 7, "provider": "bge"}
+2026-11-28 06:00:26,278 INFO A3 {"run": 317, "stage": "related_passages", "event": "completed", "elapsed_s": 11.94, "pages": 7, "provider": "bge", "status": "complete", "links": 43}
+2026-11-28 06:00:26,403 INFO A3 {"run": 317, "stage": "neo4j_final", "event": "started", "pages": 7, "chunks": 123}
+2026-11-28 06:00:30,778 INFO A3 {"run": 317, "stage": "neo4j_final", "event": "completed", "elapsed_s": 4.38, "pages": 7, "chunks": 123, "structure_review": {}, "status": "ready"}
+2026-11-28 06:00:30,886 INFO A3 {"run": 317, "stage": "neo4j_cleanup", "event": "started"}
+2026-11-28 06:00:31,078 INFO A3 {"run": 317, "stage": "neo4j_cleanup", "event": "completed", "elapsed_s": 0.19, "status": "completed", "deleted_snapshots": 0}
+2026-11-28 06:00:31,078 INFO A3 {"run": 317, "stage": "artifact_cleanup", "event": "started"}
+2026-11-28 06:00:38,370 INFO A3 {"run": 317, "stage": "artifact_cleanup", "event": "completed", "elapsed_s": 7.29, "page_contexts_deleted": 0, "vectors": {"dense": "completed", "colpali": "skipped"}, "status": "completed"}
+2026-11-28 06:00:38,370 INFO A3 {"run": 317, "stage": "retrieval_index", "event": "started"}
+2026-11-28 06:00:38,721 INFO A3 {"run": 317, "stage": "retrieval_index", "event": "completed", "elapsed_s": 0.35}
+2026-11-28 06:00:38,721 WARNING A3 {"run": 317, "stage": "pipeline", "event": "completed_with_source_warnings", "pages": 7, "blocks": 123, "indexes_ready": true, "dense": "COMPLETED", "colpali": "SKIPPED", "graph": "ready"}
+[11/11] E5T2-ABB-IRB1200-SPEC-P {"document_id": "E5T2-ABB-IRB1200-SPEC-P", "file": "abb_irb1200_spec.pdf", "pages": 7, "sha256": "4025c0a68fcd", "page_subset": true, "original_pages": [21, 31, 44, 61, 62, 63, 64], "status": "COMPLETED", "run_id": 317, "version_id": 245, "leaves": 123, "tables": 13, "graph": "ready", "seconds": 575.3}
+E5T2 INGEST COMPLETE: 11/11 COMPLETED

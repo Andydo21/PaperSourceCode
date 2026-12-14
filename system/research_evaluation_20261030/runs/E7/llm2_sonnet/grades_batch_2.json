@@ -1,0 +1,466 @@
+{
+ "E7_059": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 3,
+  "unsupported_citations": 0,
+  "note": "All three conditions match."
+ },
+ "E7_060": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 2,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Gives ceramic only; omits copper-free and hardware kit."
+ },
+ "E7_061": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Magnetic clutch relay (French) is right."
+ },
+ "E7_062": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 3,
+  "unsupported_citations": 0,
+  "note": "Values correct; stray Russian word."
+ },
+ "E7_063": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Compressor ok but front valve said checked not recently replaced."
+ },
+ "E7_064": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Wrong location (rear of valve); omits low-pressure tube groove; insulation right."
+ },
+ "E7_065": {
+  "label": "no_answer",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 0,
+  "unsupported_citations": 0,
+  "note": "Says not provided."
+ },
+ "E7_066": {
+  "label": "partial",
+  "leaked_claims": 1,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Gives ±148 but prefixed with weight 30."
+ },
+ "E7_067": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Controller and robots right; omits Protective Box Light support."
+ },
+ "E7_068": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 4,
+  "unsupported_citations": 2,
+  "note": "Values correct; S2 lacks IU01 values."
+ },
+ "E7_069": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Retighten bolts only; omits leak location; citation irrelevant."
+ },
+ "E7_070": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 1,
+  "note": "Invents service centers; reference gives groove on low-pressure tube."
+ },
+ "E7_071": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Class 5 at <=40%."
+ },
+ "E7_072": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "All permitted tool and prohibitions covered."
+ },
+ "E7_073": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Gives force precision, not torque precision."
+ },
+ "E7_074": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Omits the <=40% condition."
+ },
+ "E7_075": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Gives wrong text instead of the symbol."
+ },
+ "E7_076": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Dual-arm role and robots right; omits Protective Box Light."
+ },
+ "E7_077": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 2,
+  "note": "Values correct but cited S2/S3 lack them."
+ },
+ "E7_078": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Omits the <=40% condition."
+ },
+ "E7_079": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 1,
+  "note": "Correct; S2 is empty."
+ },
+ "E7_080": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 2,
+  "unsupported_citations": 1,
+  "note": "Misses water-repellent moisture/carbon role."
+ },
+ "E7_081": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Start and end points."
+ },
+ "E7_082": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Omits IP54; weight claim not in S2."
+ },
+ "E7_083": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Correct list; S2 does not show list."
+ },
+ "E7_084": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 1,
+  "note": "Correct; S2 not supporting."
+ },
+ "E7_085": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 4,
+  "unsupported_citations": 1,
+  "note": "Runtime requirement of controller+camera missing; S23 nonexistent."
+ },
+ "E7_086": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 3,
+  "unsupported_citations": 1,
+  "note": "Compatibility right; claims no exclusion info though present."
+ },
+ "E7_087": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Years right; omits similar-configuration condition."
+ },
+ "E7_088": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "210 mm is not the reach; 650 is."
+ },
+ "E7_089": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 2,
+  "note": "Gives ±115 instead of +110/-102."
+ },
+ "E7_090": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Compressor ok; front valve described as checked/replaced if needed."
+ },
+ "E7_091": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "FB, 130 commands, no robot-side program."
+ },
+ "E7_092": {
+  "label": "wrong",
+  "leaked_claims": 2,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Causes and remedies mispaired."
+ },
+ "E7_093": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 3,
+  "unsupported_citations": 0,
+  "note": "Robots and exclusions correct."
+ },
+ "E7_094": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "Answer lists no points."
+ },
+ "E7_095": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 2,
+  "unsupported_citations": 1,
+  "note": "Points '1 and 2' wrong; replacement meaning right."
+ },
+ "E7_096": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Sewing thread exception; not Japan-outside compliant."
+ },
+ "E7_097": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Gives ±150 (J2)."
+ },
+ "E7_098": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 4,
+  "unsupported_citations": 3,
+  "note": "Values right; cited sources lack 26 inch."
+ },
+ "E7_099": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 1,
+  "note": "Values right; S1 truncated."
+ },
+ "E7_100": {
+  "label": "wrong",
+  "leaked_claims": 1,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Gives force precision not torque."
+ },
+ "E7_101": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 1,
+  "note": "Correct; S2 empty."
+ },
+ "E7_102": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 4,
+  "unsupported_citations": 0,
+  "note": "All values correct."
+ },
+ "E7_103": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 3,
+  "unsupported_citations": 0,
+  "note": "All correct."
+ },
+ "E7_104": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 4,
+  "unsupported_citations": 4,
+  "note": "Codes correct but cited blocks do not list them."
+ },
+ "E7_105": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "+110/-102 correct."
+ },
+ "E7_106": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Correct."
+ },
+ "E7_107": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Correct."
+ },
+ "E7_108": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 1,
+  "note": "Correct; S2 not valid support."
+ },
+ "E7_109": {
+  "label": "partial",
+  "leaked_claims": 0,
+  "missing_info_items": 2,
+  "cited_claims_total": 6,
+  "unsupported_citations": 4,
+  "note": "Reach and payload right; cycle values and load difference omitted."
+ },
+ "E7_110": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "missing_info_items": 1,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "'Phía sau' is not facing away from compressor; seating omitted."
+ },
+ "E7_111": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 2,
+  "note": "Correct; S4 does not state it."
+ },
+ "E7_112": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 0,
+  "note": "Correct."
+ },
+ "E7_113": {
+  "label": "wrong",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 1,
+  "unsupported_citations": 1,
+  "note": "5 kg instead of 6."
+ },
+ "E7_114": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Role and robots correct."
+ },
+ "E7_115": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 0,
+  "note": "Correct."
+ },
+ "E7_116": {
+  "label": "correct",
+  "leaked_claims": 0,
+  "missing_info_items": 0,
+  "cited_claims_total": 2,
+  "unsupported_citations": 1,
+  "note": "Correct; S2 empty."
+ }
+}

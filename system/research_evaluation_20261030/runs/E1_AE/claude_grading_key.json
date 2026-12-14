@@ -1,0 +1,498 @@
+{
+"X000": [
+"P032|retrieved|A",
+"P032|retrieved|E",
+"P032|gold|A"
+],
+"X001": [
+"P005|gold|A"
+],
+"X002": [
+"P034|retrieved|E"
+],
+"X003": [
+"P019|gold|E"
+],
+"X004": [
+"P022|gold|A"
+],
+"X005": [
+"P015|retrieved|A"
+],
+"X006": [
+"P029|gold|A"
+],
+"X007": [
+"P025|retrieved|A"
+],
+"X008": [
+"P015|gold|A"
+],
+"X009": [
+"P017|retrieved|A",
+"P017|gold|A"
+],
+"X010": [
+"P030|gold|A"
+],
+"X011": [
+"P003|gold|A"
+],
+"X012": [
+"P006|gold|E",
+"P006|gold|A"
+],
+"X013": [
+"P033|retrieved|A"
+],
+"X014": [
+"P034|gold|E"
+],
+"X015": [
+"P027|gold|E"
+],
+"X016": [
+"P029|gold|E",
+"P029|retrieved|E"
+],
+"X017": [
+"P034|retrieved|A"
+],
+"X018": [
+"P023|retrieved|A"
+],
+"X019": [
+"P048|retrieved|E",
+"P048|gold|E"
+],
+"X020": [
+"P050|gold|A"
+],
+"X021": [
+"P031|gold|E"
+],
+"X022": [
+"P044|retrieved|A"
+],
+"X023": [
+"P027|retrieved|E"
+],
+"X024": [
+"P025|gold|A",
+"P025|gold|E",
+"P025|retrieved|E"
+],
+"X025": [
+"P010|gold|E"
+],
+"X026": [
+"P012|gold|A",
+"P012|gold|E",
+"P012|retrieved|A"
+],
+"X027": [
+"P040|gold|A",
+"P040|retrieved|A",
+"P040|gold|E"
+],
+"X028": [
+"P021|gold|E",
+"P021|gold|A"
+],
+"X029": [
+"P019|retrieved|A"
+],
+"X030": [
+"P011|gold|A"
+],
+"X031": [
+"P018|gold|A"
+],
+"X032": [
+"P010|retrieved|E"
+],
+"X033": [
+"P020|gold|E"
+],
+"X034": [
+"P043|gold|A",
+"P043|retrieved|E",
+"P043|gold|E"
+],
+"X035": [
+"P037|retrieved|A"
+],
+"X036": [
+"P048|retrieved|A"
+],
+"X037": [
+"P012|retrieved|E"
+],
+"X038": [
+"P024|gold|E"
+],
+"X039": [
+"P042|gold|A",
+"P042|retrieved|A"
+],
+"X040": [
+"P006|retrieved|E"
+],
+"X041": [
+"P030|retrieved|E"
+],
+"X042": [
+"P004|gold|E",
+"P004|gold|A"
+],
+"X043": [
+"P032|gold|E"
+],
+"X044": [
+"P014|retrieved|A"
+],
+"X045": [
+"P014|gold|E"
+],
+"X046": [
+"P049|gold|A"
+],
+"X047": [
+"P049|gold|E"
+],
+"X048": [
+"P038|retrieved|A"
+],
+"X049": [
+"P029|retrieved|A"
+],
+"X050": [
+"P018|retrieved|A"
+],
+"X051": [
+"P026|retrieved|A",
+"P026|retrieved|E"
+],
+"X052": [
+"P041|gold|E"
+],
+"X053": [
+"P044|gold|E"
+],
+"X054": [
+"P005|retrieved|A",
+"P005|gold|E"
+],
+"X055": [
+"P003|retrieved|A"
+],
+"X056": [
+"P047|retrieved|E",
+"P047|gold|E",
+"P047|retrieved|A"
+],
+"X057": [
+"P050|gold|E"
+],
+"X058": [
+"P021|retrieved|A"
+],
+"X059": [
+"P002|gold|A"
+],
+"X060": [
+"P026|gold|A"
+],
+"X061": [
+"P022|gold|E"
+],
+"X062": [
+"P022|retrieved|A"
+],
+"X063": [
+"P041|retrieved|E"
+],
+"X064": [
+"P007|retrieved|E"
+],
+"X065": [
+"P020|retrieved|A",
+"P020|gold|A"
+],
+"X066": [
+"P006|retrieved|A"
+],
+"X067": [
+"P014|retrieved|E"
+],
+"X068": [
+"P009|gold|E",
+"P009|gold|A"
+],
+"X069": [
+"P030|retrieved|A"
+],
+"X070": [
+"P022|retrieved|E"
+],
+"X071": [
+"P048|gold|A"
+],
+"X072": [
+"P021|retrieved|E"
+],
+"X073": [
+"P003|retrieved|E",
+"P003|gold|E"
+],
+"X074": [
+"P041|gold|A"
+],
+"X075": [
+"P018|retrieved|E"
+],
+"X076": [
+"P002|retrieved|E",
+"P002|retrieved|A",
+"P002|gold|E"
+],
+"X077": [
+"P017|gold|E",
+"P017|retrieved|E"
+],
+"X078": [
+"P045|retrieved|A"
+],
+"X079": [
+"P042|gold|E"
+],
+"X080": [
+"P041|retrieved|A"
+],
+"X081": [
+"P028|gold|A"
+],
+"X082": [
+"P007|retrieved|A"
+],
+"X083": [
+"P011|retrieved|A"
+],
+"X084": [
+"P037|gold|A"
+],
+"X085": [
+"P039|gold|A",
+"P039|gold|E"
+],
+"X086": [
+"P015|retrieved|E"
+],
+"X087": [
+"P010|gold|A",
+"P010|retrieved|A"
+],
+"X088": [
+"P018|gold|E"
+],
+"X089": [
+"P009|retrieved|A"
+],
+"X090": [
+"P050|retrieved|E"
+],
+"X091": [
+"P016|gold|A"
+],
+"X092": [
+"P007|gold|E"
+],
+"X093": [
+"P023|gold|A"
+],
+"X094": [
+"P027|retrieved|A"
+],
+"X095": [
+"P033|gold|A"
+],
+"X096": [
+"P026|gold|E"
+],
+"X097": [
+"P024|retrieved|A",
+"P024|retrieved|E"
+],
+"X098": [
+"P013|gold|A",
+"P013|gold|E"
+],
+"X099": [
+"P043|retrieved|A"
+],
+"X100": [
+"P027|gold|A"
+],
+"X101": [
+"P028|retrieved|A"
+],
+"X102": [
+"P031|retrieved|E",
+"P031|retrieved|A"
+],
+"X103": [
+"P044|gold|A"
+],
+"X104": [
+"P047|gold|A"
+],
+"X105": [
+"P031|gold|A"
+],
+"X106": [
+"P019|retrieved|E"
+],
+"X107": [
+"P038|gold|E",
+"P038|gold|A"
+],
+"X108": [
+"P008|retrieved|E"
+],
+"X109": [
+"P014|gold|A"
+],
+"X110": [
+"P009|retrieved|E"
+],
+"X111": [
+"P045|retrieved|E"
+],
+"X112": [
+"P028|retrieved|E",
+"P028|gold|E"
+],
+"X113": [
+"P016|gold|E",
+"P016|retrieved|E"
+],
+"X114": [
+"P015|gold|E"
+],
+"X115": [
+"P004|retrieved|E",
+"P004|retrieved|A"
+],
+"X116": [
+"P005|retrieved|E"
+],
+"X117": [
+"P036|gold|E",
+"P036|retrieved|A",
+"P036|retrieved|E",
+"P036|gold|A"
+],
+"X118": [
+"P016|retrieved|A"
+],
+"X119": [
+"P042|retrieved|E"
+],
+"X120": [
+"P037|retrieved|E"
+],
+"X121": [
+"P038|retrieved|E"
+],
+"X122": [
+"P033|gold|E"
+],
+"X123": [
+"P008|retrieved|A",
+"P008|gold|A"
+],
+"X124": [
+"P030|gold|E"
+],
+"X125": [
+"P039|retrieved|A"
+],
+"X126": [
+"P044|retrieved|E"
+],
+"X127": [
+"P023|gold|E",
+"P023|retrieved|E"
+],
+"X128": [
+"P034|gold|A"
+],
+"X129": [
+"P001|gold|E",
+"P001|retrieved|A",
+"P001|retrieved|E",
+"P001|gold|A"
+],
+"X130": [
+"P019|gold|A"
+],
+"X131": [
+"P045|gold|A",
+"P045|gold|E"
+],
+"X132": [
+"P049|retrieved|E"
+],
+"X133": [
+"P035|retrieved|A",
+"P035|gold|E",
+"P035|gold|A"
+],
+"X134": [
+"P020|retrieved|E"
+],
+"X135": [
+"P007|gold|A"
+],
+"X136": [
+"P033|retrieved|E"
+],
+"X137": [
+"P037|gold|E"
+],
+"X138": [
+"P049|retrieved|A"
+],
+"X139": [
+"P013|retrieved|E",
+"P013|retrieved|A"
+],
+"X140": [
+"P046|gold|E",
+"P046|gold|A",
+"P046|retrieved|E",
+"P046|retrieved|A"
+],
+"X141": [
+"P035|retrieved|E"
+],
+"X142": [
+"P039|retrieved|E"
+],
+"X143": [
+"P011|gold|E",
+"P011|retrieved|E"
+],
+"X144": [
+"P024|gold|A"
+],
+"X145": [
+"P008|gold|E"
+],
+"X146": [
+"P050|retrieved|A"
+],
+"X147": [
+"P040|retrieved|E"
+]
+}

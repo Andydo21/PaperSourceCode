@@ -1,0 +1,63 @@
+{
+ "source": "E7_annotator_1_An.csv",
+ "labels_changed": 0,
+ "other_columns_changed": 0,
+ "changes": [
+  {
+   "blind_id": "E7_034",
+   "rule": "unsupported>cited invalid -> blanked, excluded from citation faithfulness",
+   "before": {
+    "unsupported_citations": "4",
+    "cited_claims_total": "3"
+   }
+  },
+  {
+   "blind_id": "E7_036",
+   "rule": "no_answer has no cited claims -> unsupported/cited = 0",
+   "before": {
+    "unsupported_citations": "2",
+    "cited_claims_total": "0"
+   }
+  },
+  {
+   "blind_id": "E7_094",
+   "rule": "no_answer has no cited claims -> unsupported/cited = 0",
+   "before": {
+    "unsupported_citations": "1",
+    "cited_claims_total": "0"
+   }
+  },
+  {
+   "blind_id": "E7_138",
+   "rule": "unsupported>cited invalid -> blanked, excluded from citation faithfulness",
+   "before": {
+    "unsupported_citations": "4",
+    "cited_claims_total": "1"
+   }
+  },
+  {
+   "blind_id": "E7_200",
+   "rule": "unsupported>cited invalid -> blanked, excluded from citation faithfulness",
+   "before": {
+    "unsupported_citations": "2",
+    "cited_claims_total": "1"
+   }
+  },
+  {
+   "blind_id": "E7_207",
+   "rule": "unsupported>cited invalid -> blanked, excluded from citation faithfulness",
+   "before": {
+    "unsupported_citations": "2",
+    "cited_claims_total": "1"
+   }
+  },
+  {
+   "blind_id": "E7_222",
+   "rule": "unsupported>cited invalid -> blanked, excluded from citation faithfulness",
+   "before": {
+    "unsupported_citations": "2",
+    "cited_claims_total": "1"
+   }
+  }
+ ]
+}

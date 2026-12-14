@@ -1,0 +1,21 @@
+qwen: 97 calls (403 cached)
+  20/97 ok=True
+  40/97 ok=True
+  60/97 ok=True
+  80/97 ok=True
+  97/97 ok=True
+grading 150 unique answers (0 cached)
+  graded 20/150
+  graded 40/150
+  graded 60/150
+  graded 80/150
+  graded 100/150
+  graded 120/150
+  graded 140/150
+  graded 150/150
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-C', 'd_correct': 35, 'base_correct': 32, 'd_only': 4, 'base_only': 1, 'p': 0.375, 'primary': True, 'p_holm': 0.375}
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-B', 'd_correct': 35, 'base_correct': 26, 'd_only': 11, 'base_only': 2, 'p': 0.0225, 'primary': True, 'p_holm': 0.045}
+{'mode': 'gold', 'subset': 'all', 'n': 75, 'comparison': 'E5-D vs E5-A', 'd_correct': 35, 'base_correct': 28, 'd_only': 8, 'base_only': 1, 'p': 0.0391, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-C', 'd_correct': 35, 'base_correct': 32, 'd_only': 4, 'base_only': 1, 'p': 0.375, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-B', 'd_correct': 35, 'base_correct': 26, 'd_only': 11, 'base_only': 2, 'p': 0.0225, 'primary': False}
+{'mode': 'gold', 'subset': 'no_extraction_failed', 'n': 65, 'comparison': 'E5-D vs E5-A', 'd_correct': 35, 'base_correct': 28, 'd_only': 8, 'base_only': 1, 'p': 0.0391, 'primary': False}

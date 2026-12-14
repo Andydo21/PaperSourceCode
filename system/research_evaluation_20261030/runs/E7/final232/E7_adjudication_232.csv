@@ -1,0 +1,233 @@
+﻿blind_id,grading_round,question_id,annotator_1_label,annotator_2_label,final_label,adjudication_reason,adjudicator
+E7_001,rest132,P005,correct,correct,correct,,
+E7_002,sample60,P006,partial,correct,partial,Nêu đúng cận trên nhiệt độ và độ ẩm nhưng bỏ sót hoàn toàn cận dưới nhiệt độ (0°C và -10°C) của dải giới hạn.,An + reviewer2 (joint discussion)
+E7_003,E5_grading:G039,E5_023,wrong,wrong,wrong,,
+E7_004,sample60,P009,no_answer,no_answer,no_answer,,
+E7_005,rest132,P014,partial,correct,correct,"Nêu đủ nguyên nhân (khí lọt vào chu trình) và xử lý (xả, hút chân không, nạp lại) đúng đáp án.",Claude (AI) - not human
+E7_006,rest132,P014,partial,partial,partial,,
+E7_007,sample60,P034,correct,correct,correct,,
+E7_008,E5_grading:G085,E5_041,wrong,wrong,wrong,,
+E7_009,sample60,P012,correct,correct,correct,,
+E7_010,rest132,P020,correct,correct,correct,,
+E7_011,sample60,P046,correct,correct,correct,,
+E7_012,rest132,P041,correct,correct,correct,,
+E7_013,rest132,P022,partial,partial,partial,,
+E7_014,E5_grading:G041,E5_057,partial,correct,partial,Đúng giá trị Class 5 nhưng thiếu điều kiện đi kèm (at ≤ 40% velocity and payload) → nhãn partial.,user (E5 adjudication; equals Claude suggestion 14/14)
+E7_015,rest132,P028,partial,no_answer,no_answer,"Chỉ lặp lại tên ""Camera Built-in Set"", không nêu thành phần nào (quy tắc: chỉ lặp từ câu hỏi → no_answer).",Claude (AI) - not human
+E7_016,E5_grading:G087,E5_024,correct,correct,correct,,
+E7_017,rest132,P024,correct,correct,correct,,
+E7_018,rest132,P011,partial,partial,partial,,
+E7_019,sample60,P050,partial,partial,partial,,
+E7_020,E5_grading:G006,E5_044,wrong,no_answer,no_answer,Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer.,user (E5 adjudication; equals Claude suggestion 14/14)
+E7_021,rest132,P049,partial,partial,partial,,
+E7_022,rest132,P032,correct,correct,correct,,
+E7_023,rest132,P038,correct,correct,correct,,
+E7_024,rest132,P045,correct,correct,correct,,
+E7_025,rest132,P005,correct,partial,partial,Đủ 3 trường hợp đúng nhưng thêm RC8A là trường hợp phải dùng bản gốc — sai (RC8A là controller tương thích).,Claude (AI) - not human
+E7_026,rest132,P039,partial,partial,partial,,
+E7_027,rest132,P043,partial,wrong,no_answer,"Chỉ lặp lại câu hỏi, không có ISO Class 5 / IP67 / IP65 (quy tắc lặp câu hỏi → no_answer).",Claude (AI) - not human
+E7_028,rest132,P044,correct,partial,partial,Giá trị mới +110/−102 đúng nhưng không nêu mức tiêu chuẩn ±115° mà câu hỏi yêu cầu so sánh.,Claude (AI) - not human
+E7_029,rest132,P041,correct,correct,correct,,
+E7_030,sample60,P033,correct,correct,correct,,
+E7_031,rest132,P037,wrong,partial,wrong,"Tải 3 kg và độ cao 150 mm sai (đúng: 2 kg, 25 mm); chỉ 300 mm đúng.",Claude (AI) - not human
+E7_032,sample60,P024,correct,correct,correct,,
+E7_033,sample60,P046,partial,partial,partial,,
+E7_034,sample60,P038,correct,correct,correct,,
+E7_035,rest132,P042,correct,correct,correct,,
+E7_036,sample60,P005,no_answer,wrong,wrong,Câu trả lời bị cắt cụt giữa chừng và đảo ngược logic yêu cầu của câu hỏi (nêu điều kiện không cần dùng bản nguyên bản thay vì liệt kê các trường hợp bắt buộc dùng).,An + reviewer2 (joint discussion)
+E7_037,rest132,P018,correct,correct,correct,,
+E7_038,rest132,P011,partial,partial,partial,,
+E7_039,sample60,P036,partial,partial,partial,,
+E7_040,rest132,P025,correct,wrong,no_answer,"Chỉ lặp tên xe từ câu hỏi, không có đời 2003–2004 hay điều kiện (quy tắc lặp câu hỏi → no_answer).",Claude (AI) - not human
+E7_041,sample60,E5_041,correct,correct,correct,,
+E7_042,E5_grading:G035,E5_056,wrong,wrong,wrong,,
+E7_043,rest132,P018,partial,correct,correct,"Đủ 2 ý: máy nén ok, van trước vừa thay. Thêm ""van trước đã kiểm tra không vấn đề"" không có trong nguồn → tính leaked, không đổi nhãn.",Claude (AI) - not human
+E7_044,rest132,P050,correct,correct,correct,,
+E7_045,rest132,P023,partial,correct,correct,Nêu đúng bộ phận (magnetic clutch relay) mà câu hỏi hỏi.,Claude (AI) - not human
+E7_046,E5_grading:G081,E5_031,correct,no_answer,wrong,"- là ký hiệu của ô bên cạnh (not available) trong bảng chú giải, không phải ký hiệu ● của standard → nhãn wrong và dính leaked claim (leaked = 1).",user (E5 adjudication; equals Claude suggestion 14/14)
+E7_047,sample60,P004,partial,partial,partial,,
+E7_048,rest132,P013,correct,correct,correct,,
+E7_049,rest132,P022,partial,partial,partial,,
+E7_050,E5_grading:G076,E5_023,correct,correct,correct,,
+E7_051,E5_grading:G019,E5_042,wrong,wrong,wrong,,
+E7_052,E5_grading:G025,E5_044,wrong,wrong,wrong,,
+E7_053,sample60,P037,no_answer,wrong,no_answer,"Hệ thống từ chối trả lời rõ ràng do không tìm thấy thông tin trong ngữ cảnh cung cấp, khớp đúng quy tắc gán nhãn No Answer.",An + reviewer2 (joint discussion)
+E7_054,rest132,P022,partial,partial,partial,,
+E7_055,rest132,P040,wrong,wrong,wrong,,
+E7_056,rest132,P032,no_answer,no_answer,no_answer,,
+E7_057,rest132,P002,correct,correct,correct,,
+E7_058,rest132,P029,wrong,wrong,wrong,,
+E7_059,rest132,P037,correct,correct,correct,,
+E7_060,rest132,P045,partial,partial,partial,,
+E7_061,sample60,P023,partial,partial,partial,,
+E7_062,rest132,P042,correct,correct,correct,,
+E7_063,sample60,P018,partial,partial,partial,,
+E7_064,sample60,P020,partial,partial,partial,,
+E7_065,E5_grading:G050,E5_043,wrong,no_answer,no_answer,Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer.,user (E5 adjudication; equals Claude suggestion 14/14)
+E7_066,sample60,E5_044,partial,wrong,partial,Trích xuất đúng giá trị góc quay ±148 của trục J1 từ bảng nhiễu OCR nhưng dính thêm thông số trọng lượng 30 từ cột kế bên.,An + reviewer2 (joint discussion)
+E7_067,rest132,P050,partial,partial,partial,,
+E7_068,rest132,P013,correct,correct,correct,,
+E7_069,rest132,P015,correct,partial,partial,"Có biện pháp siết lại bu-lông, thiếu vị trí rò (phần bắt bu-lông).",Claude (AI) - not human
+E7_070,rest132,P020,partial,partial,partial,,
+E7_071,E5_grading:G036,E5_057,correct,correct,correct,,
+E7_072,rest132,P027,correct,correct,correct,,
+E7_073,E5_grading:G007,E5_022,wrong,wrong,wrong,,
+E7_074,E5_grading:G041,E5_057,partial,correct,partial,Đúng giá trị Class 5 nhưng thiếu điều kiện đi kèm (at ≤ 40% velocity and payload) → nhãn partial.,user (E5 adjudication; equals Claude suggestion 14/14)
+E7_075,sample60,E5_031,wrong,wrong,wrong,,
+E7_076,sample60,P050,partial,partial,partial,,
+E7_077,rest132,P006,correct,correct,correct,,
+E7_078,E5_grading:G041,E5_057,partial,correct,partial,Đúng giá trị Class 5 nhưng thiếu điều kiện đi kèm (at ≤ 40% velocity and payload) → nhãn partial.,user (E5 adjudication; equals Claude suggestion 14/14)
+E7_079,E5_grading:G070,E5_056,correct,correct,correct,,
+E7_080,rest132,P011,partial,partial,partial,,
+E7_081,rest132,P032,correct,correct,correct,,
+E7_082,rest132,P004,partial,partial,partial,,
+E7_083,rest132,P031,correct,correct,correct,,
+E7_084,rest132,P032,correct,correct,correct,,
+E7_085,sample60,P030,partial,partial,partial,,
+E7_086,sample60,P039,partial,partial,partial,,
+E7_087,rest132,P025,partial,partial,partial,,
+E7_088,E5_grading:G019,E5_042,wrong,wrong,wrong,,
+E7_089,rest132,P044,wrong,wrong,wrong,,
+E7_090,rest132,P018,partial,partial,partial,,
+E7_091,rest132,P038,correct,correct,correct,,
+E7_092,sample60,P017,wrong,partial,partial,Trình bày chính xác và đầy đủ 2 nguyên nhân cùng biện pháp xử lý tương ứng theo bảng chẩn đoán; hạ xuống Partial do lỗi trích dẫn nguồn.,An + reviewer2 (joint discussion)
+E7_093,sample60,P039,partial,partial,partial,,
+E7_094,sample60,P032,no_answer,no_answer,no_answer,,
+E7_095,rest132,P026,partial,partial,partial,,
+E7_096,rest132,P041,correct,correct,correct,,
+E7_097,E5_grading:G030,E5_044,wrong,wrong,wrong,,
+E7_098,rest132,P047,correct,partial,correct,Cả hai giá trị 355 mm và 650 mm đúng.,Claude (AI) - not human
+E7_099,rest132,P047,correct,correct,correct,,
+E7_100,sample60,E5_022,wrong,wrong,wrong,,
+E7_101,E5_grading:G070,E5_056,correct,correct,correct,,
+E7_102,sample60,P013,correct,correct,correct,,
+E7_103,rest132,P034,correct,correct,correct,,
+E7_104,rest132,P048,correct,correct,correct,,
+E7_105,rest132,P044,correct,partial,partial,"Như E7_028: giá trị mới đúng, thiếu mức tiêu chuẩn ±115°.",Claude (AI) - not human
+E7_106,E5_grading:G070,E5_056,correct,correct,correct,,
+E7_107,sample60,P043,correct,correct,correct,,
+E7_108,sample60,P035,partial,correct,correct,"Trả lời chính xác và đầy đủ cả chức năng chống va chạm (Exclusive control, virtual fence) lẫn chức năng xử lý vật dài/nặng (Coordinated control).",An + reviewer2 (joint discussion)
+E7_109,rest132,P049,partial,partial,partial,,
+E7_110,rest132,P022,partial,wrong,wrong,"""Phía sau"" không phải ""quay ra xa máy nén""; thiếu luôn điều kiện ngồi chặt/giữ stator-rotor.",Claude (AI) - not human
+E7_111,sample60,P033,partial,correct,correct,Nêu chính xác cả giả định về đường chạy tự động an toàn không vật cản và yêu cầu trang bị thêm một IPC chuyên dụng riêng khi dùng RC8.,An + reviewer2 (joint discussion)
+E7_112,sample60,E5_056,correct,correct,correct,,
+E7_113,E5_grading:G069,E5_041,wrong,wrong,wrong,,
+E7_114,sample60,P050,partial,correct,correct,Xác định đúng vai trò controller của RC8A và liệt kê chính xác dòng robot tương thích với Dual-arm Control là HSR Series / HS-A1 Series.,An + reviewer2 (joint discussion)
+E7_115,sample60,P006,correct,correct,correct,,
+E7_116,E5_grading:G076,E5_023,correct,correct,correct,,
+E7_117,rest132,P003,partial,partial,partial,,
+E7_118,rest132,P027,no_answer,no_answer,no_answer,,
+E7_119,sample60,P041,correct,correct,correct,,
+E7_120,rest132,P012,partial,,partial,"I = Iridium đúng; thiếu U = 10 mm, XU = 12 mm. (reviewer2 để trống nhãn — cần reviewer2 xác nhận.)",Claude (AI) - not human
+E7_121,E5_grading:G039,E5_023,wrong,wrong,wrong,,
+E7_122,rest132,P013,correct,wrong,wrong,Đường kính ren đúng nhưng chiều cao 19 mm sai (đó là chiều dài ren; đúng 50/51 mm).,Claude (AI) - not human
+E7_123,rest132,P050,wrong,wrong,wrong,,
+E7_124,rest132,P016,correct,correct,correct,,
+E7_125,rest132,P049,partial,wrong,wrong,"Tầm với, tải, chu kỳ đúng nhưng khẳng định chu kỳ đo cùng tải — sai, đây là ý chính của câu hỏi.",Claude (AI) - not human
+E7_126,rest132,P032,correct,correct,correct,,
+E7_127,rest132,P031,correct,correct,correct,,
+E7_128,rest132,P021,correct,correct,correct,,
+E7_129,E5_grading:G089,E5_041,wrong,no_answer,no_answer,Câu trả lời từ chối/báo không có thông tin trong dữ liệu được cung cấp → nhãn no_answer.,user (E5 adjudication; equals Claude suggestion 14/14)
+E7_130,rest132,P001,partial,partial,partial,,
+E7_131,rest132,P015,wrong,partial,partial,"Như E7_069: có siết lại bu-lông, thiếu vị trí rò.",Claude (AI) - not human
+E7_132,rest132,P046,partial,correct,correct,Đủ chức năng (giảm NVH) và nghĩa NVH.,Claude (AI) - not human
+E7_133,sample60,P037,wrong,wrong,wrong,,
+E7_134,rest132,P022,partial,wrong,partial,"Điều kiện ngồi chặt/giữ stator-rotor đúng; hướng ""phía sau"" sai so với ""ra xa máy nén"".",Claude (AI) - not human
+E7_135,sample60,E5_023,partial,correct,correct,"Trích xuất chính xác tuyệt đối thông số tốc độ tối đa của trục Shoulder là ±120°/s, không sai lệch hay thiếu sót.",An + reviewer2 (joint discussion)
+E7_136,E5_grading:G081,E5_031,correct,no_answer,wrong,"- là ký hiệu của ô bên cạnh (not available) trong bảng chú giải, không phải ký hiệu ● của standard → nhãn wrong và dính leaked claim (leaked = 1).",user (E5 adjudication; equals Claude suggestion 14/14)
+E7_137,E5_grading:G076,E5_023,correct,correct,correct,,
+E7_138,sample60,P050,partial,partial,partial,,
+E7_139,sample60,P017,partial,partial,partial,,
+E7_140,rest132,P044,partial,partial,partial,,
+E7_141,rest132,P008,partial,partial,partial,,
+E7_142,sample60,P030,correct,correct,correct,,
+E7_143,rest132,P019,partial,partial,partial,,
+E7_144,rest132,P020,wrong,no_answer,no_answer,Chỉ lặp lại câu hỏi (quy tắc lặp câu hỏi → no_answer).,Claude (AI) - not human
+E7_145,E5_grading:G093,E5_022,correct,correct,correct,,
+E7_146,rest132,P002,correct,partial,correct,"Đủ TwinCAT, OPC UA, PLC, software wiring — đúng phần câu hỏi hỏi; thư viện asset không được hỏi.",Claude (AI) - not human
+E7_147,rest132,P006,partial,correct,partial,Chỉ có giới hạn trên; thiếu cận dưới 0 °C và −10 °C.,Claude (AI) - not human
+E7_148,E5_grading:G087,E5_024,correct,correct,correct,,
+E7_149,rest132,P030,correct,correct,correct,,
+E7_150,E5_grading:G090,E5_043,wrong,partial,partial,Có chứa giá trị đúng 30 nhưng bị dính thêm ±148 (giá trị của J1 motion range ở cùng ô gộp) → nhãn partial và dính leaked claim (leaked = 1).,user (E5 adjudication; equals Claude suggestion 14/14)
+E7_151,rest132,P006,correct,correct,correct,,
+E7_152,rest132,P036,correct,correct,correct,,
+E7_153,sample60,P048,partial,partial,partial,,
+E7_154,rest132,P047,correct,correct,correct,,
+E7_155,rest132,P016,correct,correct,correct,,
+E7_156,rest132,P036,correct,correct,correct,,
+E7_157,rest132,P005,correct,correct,correct,,
+E7_158,rest132,P033,partial,partial,partial,,
+E7_159,rest132,P008,correct,correct,correct,,
+E7_160,E5_grading:G015,E5_024,correct,correct,correct,,
+E7_161,rest132,P004,partial,partial,partial,,
+E7_162,rest132,P018,partial,wrong,wrong,"Van trước ""đã kiểm tra bình thường"" thay vì ""vừa thay""; bịa thêm việc thay van sau.",Claude (AI) - not human
+E7_163,rest132,P049,no_answer,wrong,wrong,"Có trả lời nhưng sai: cả hai chu kỳ 0,35 s, và nói không có thông tin tầm với/tải (có trong nguồn). Không phải từ chối.",Claude (AI) - not human
+E7_164,rest132,P036,correct,correct,correct,,
+E7_165,rest132,P049,partial,wrong,wrong,Như E7_125: khẳng định VS-050S2 đo cùng tải 2 kg — sai (1 kg).,Claude (AI) - not human
+E7_166,E5_grading:G078,E5_056,correct,correct,correct,,
+E7_167,rest132,P039,partial,partial,partial,,
+E7_168,sample60,E5_056,correct,correct,correct,,
+E7_169,rest132,P005,no_answer,no_answer,no_answer,,
+E7_170,rest132,P008,correct,partial,correct,Cả hai giá trị đúng; điều kiện bugi mới/ren khô đã nằm trong câu hỏi.,Claude (AI) - not human
+E7_171,sample60,P021,correct,correct,correct,,
+E7_172,rest132,P007,correct,correct,correct,,
+E7_173,E5_grading:G041,E5_057,partial,correct,partial,Đúng giá trị Class 5 nhưng thiếu điều kiện đi kèm (at ≤ 40% velocity and payload) → nhãn partial.,user (E5 adjudication; equals Claude suggestion 14/14)
+E7_174,rest132,P012,partial,partial,partial,,
+E7_175,rest132,P034,correct,correct,correct,,
+E7_176,sample60,E5_057,correct,correct,correct,,
+E7_177,rest132,P047,correct,correct,correct,,
+E7_178,rest132,P039,wrong,wrong,wrong,,
+E7_179,rest132,P047,correct,correct,correct,,
+E7_180,rest132,P010,partial,wrong,wrong,"Trả lời ""14mm"", không liên quan vật liệu/đường kính điện cực.",Claude (AI) - not human
+E7_181,rest132,P030,correct,correct,correct,,
+E7_182,rest132,P027,no_answer,no_answer,no_answer,,
+E7_183,E5_grading:G007,E5_022,wrong,wrong,wrong,,
+E7_184,rest132,P020,partial,partial,partial,,
+E7_185,rest132,P039,correct,partial,partial,Có controller RC8A/RC8; thiếu robot VS068/VS087 và các cấu hình bị loại trừ.,Claude (AI) - not human
+E7_186,rest132,P012,correct,correct,correct,,
+E7_187,E5_grading:G087,E5_024,correct,correct,correct,,
+E7_188,E5_grading:G002,E5_042,correct,correct,correct,,
+E7_189,sample60,E5_043,partial,partial,partial,,
+E7_190,rest132,P046,correct,correct,correct,,
+E7_191,rest132,P012,correct,correct,correct,,
+E7_192,sample60,P027,correct,correct,correct,,
+E7_193,E5_grading:G041,E5_057,partial,correct,partial,Đúng giá trị Class 5 nhưng thiếu điều kiện đi kèm (at ≤ 40% velocity and payload) → nhãn partial.,user (E5 adjudication; equals Claude suggestion 14/14)
+E7_194,rest132,P009,partial,partial,partial,,
+E7_195,rest132,P039,correct,correct,correct,,
+E7_196,rest132,P029,correct,correct,correct,,
+E7_197,rest132,P030,correct,correct,correct,,
+E7_198,rest132,P004,correct,correct,correct,,
+E7_199,sample60,E5_023,correct,correct,correct,,
+E7_200,sample60,P040,wrong,wrong,wrong,,
+E7_201,rest132,P033,partial,partial,partial,,
+E7_202,rest132,P026,wrong,wrong,wrong,,
+E7_203,rest132,P035,wrong,partial,wrong,Thiếu virtual fence và gán sai exclusive control cho vật dài/nặng (đúng: coordinated control).,Claude (AI) - not human
+E7_204,rest132,P003,partial,partial,partial,,
+E7_205,rest132,P015,correct,correct,correct,,
+E7_206,E5_grading:G036,E5_057,correct,correct,correct,,
+E7_207,sample60,P010,wrong,partial,wrong,"Gộp nhầm cả điện cực A và G đều là Iridium 0,4 mm, làm sai lệch hoàn toàn thông số của nhãn A (điện cực mass bằng 100% platinum, đường kính 0,8 mm).",An + reviewer2 (joint discussion)
+E7_208,rest132,P001,correct,correct,correct,,
+E7_209,rest132,P007,partial,partial,partial,,
+E7_210,rest132,P008,partial,wrong,wrong,Nắp nhôm 20–27 N·m sai (đúng 20–30).,Claude (AI) - not human
+E7_211,sample60,E5_056,wrong,wrong,wrong,,
+E7_212,rest132,P019,wrong,wrong,wrong,,
+E7_213,E5_grading:G004,E5_031,correct,wrong,wrong,Câu hỏi yêu cầu ký hiệu (●) nhưng câu trả lời lại đưa ra từ diễn giải ý nghĩa (standard).,user (E5 adjudication; equals Claude suggestion 14/14)
+E7_214,rest132,P008,correct,partial,wrong,"Nắp nhôm 26–30 là giá trị lb-ft của nắp gang, sai (đúng 20–30 N·m). Khác cả hai người chấm — cần người phân xử quyết.",Claude (AI) - not human
+E7_215,rest132,P011,partial,partial,partial,,
+E7_216,sample60,P038,no_answer,no_answer,no_answer,,
+E7_217,sample60,P004,correct,correct,correct,,
+E7_218,rest132,P010,correct,correct,correct,,
+E7_219,rest132,P032,correct,correct,correct,,
+E7_220,rest132,P010,correct,correct,correct,,
+E7_221,sample60,P015,partial,partial,partial,,
+E7_222,sample60,P010,partial,partial,partial,,
+E7_223,sample60,P011,partial,partial,partial,,
+E7_224,E5_grading:G091,E5_043,wrong,wrong,wrong,,
+E7_225,sample60,P004,correct,correct,correct,,
+E7_226,rest132,P038,no_answer,no_answer,no_answer,,
+E7_227,rest132,P034,partial,partial,partial,,
+E7_228,sample60,P028,correct,correct,correct,,
+E7_229,sample60,P004,partial,correct,partial,Nội dung trả lời đúng nhưng bỏ sót hoàn toàn nguồn S1 (nguồn duy nhất chứa thông số 17.5 kg) và trích dẫn sai sang các đoạn không liên quan.,An + reviewer2 (joint discussion)
+E7_230,E5_grading:G037,E5_023,correct,correct,correct,,
+E7_231,sample60,P015,partial,partial,partial,,
+E7_232,sample60,E5_042,wrong,wrong,wrong,,

@@ -1,0 +1,10 @@
+{
+ "_grader": "Claude Opus 5.5, GRADING_RUBRIC.md, reference answer + gold facts; only the 7 G answers whose text differs from E (19 of 26 are identical to E and inherit E's grade); 2026-11-22",
+ "P006|retrieved|G": ["partial", "only upper limits"],
+ "P008|gold|G": ["correct", ""],
+ "P014|gold|G": ["correct", ""],
+ "P015|gold|G": ["correct", "location (bolted parts) and remedy given; E was truncated (wrong)"],
+ "P020|retrieved|G": ["partial", "insulation reference missing; E was correct"],
+ "P037|retrieved|G": ["correct", ""],
+ "P049|gold|G": ["partial", "cycles and 'not same load' only; reach, payload and test loads missing"]
+}

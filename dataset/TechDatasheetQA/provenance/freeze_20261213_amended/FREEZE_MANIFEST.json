@@ -1,0 +1,86 @@
+{
+  "frozen_at": "2026-12-13",
+  "n_questions": 75,
+  "strata": {
+    "MLH": 32,
+    "FN": 24,
+    "MC": 14,
+    "heading_scope": 5
+  },
+  "selection": "reviewer 1 (Do Dang An, author) labels; reviewer 2 labels used for agreement only",
+  "gold": "auto-mapped (e5t2_gold.py v3), confirmed in bulk by reviewer 1",
+  "human_labels_provenance": "user_supplied_csv (see FINDINGS_2026-11-28)",
+  "files": {
+    "E5_questions.csv": "99d42a6d54c0b19f44ed957681387cabbe4c85fa7b7ff7eabc3cc357f31ae273",
+    "E5_gold_evidence.jsonl": "84c0b8bdfa68666636ed0ea02c12af057b42a27622022ebdcf085f28eff89ac5"
+  },
+  "code": {
+    "runners/e5_unseen_tables.py": "6e1a2baa30465bf4d5d0e712a83af304d3ec61fb4134328317b41393f1b81e3f",
+    "ablation_adapters.py": "dde7ad3be93ce3bd3768c35a9d81a5d79823ae84a1c0558efa4e11fda45076d6",
+    "runners/e5t2_gold.py": "520fd96eca13a5d7354e9034f615e87e6d2f3a96621fbc08764761e9099018e3"
+  },
+  "inputs": {
+    "E5T2_kept_R1.csv": "e283e8c8e4d426eeedbd2089ba29a579a53e6604b9bd2ae4f979005df3c92d82",
+    "E5T2_gold_mapping.csv": "e7c5587c07f9bafeeedaa896ef23e9e055935542eb90c5a9f9fe22ae7751242c"
+  },
+  "amendments": [
+    "E5T2_096: empty subject (draft had no table_title) set to \"(no printed table title)\" so the E5 validator passes; before any run",
+    "OCR-text fix (user decision 2026-12-13): 9 tables whose cell grid was unresolved had their text emptied by the pipeline; they now keep the Surya page OCR (layout_service.refine_page_tables). Same questions, gold regions and evidence ids; gold items re-read, retrieved evidence re-run (retrieve_hybrid top 12) on the fixed graph, which also carries the footnote-mark links of 2026-12-12 (symbol marks on words, number-parenthesis marks)."
+  ],
+  "supersedes": "frozen_20261128",
+  "changed_pairs": {
+    "gold": [
+      "E5T2_007",
+      "E5T2_008",
+      "E5T2_009",
+      "E5T2_014",
+      "E5T2_028",
+      "E5T2_029",
+      "E5T2_030",
+      "E5T2_070",
+      "E5T2_071",
+      "E5T2_103"
+    ],
+    "retrieved": [
+      "E5T2_004",
+      "E5T2_005",
+      "E5T2_006",
+      "E5T2_007",
+      "E5T2_008",
+      "E5T2_009",
+      "E5T2_010",
+      "E5T2_013",
+      "E5T2_014",
+      "E5T2_015",
+      "E5T2_016",
+      "E5T2_017",
+      "E5T2_018",
+      "E5T2_026",
+      "E5T2_027",
+      "E5T2_028",
+      "E5T2_029",
+      "E5T2_030",
+      "E5T2_033",
+      "E5T2_036",
+      "E5T2_037",
+      "E5T2_040",
+      "E5T2_045",
+      "E5T2_048",
+      "E5T2_063",
+      "E5T2_064",
+      "E5T2_066",
+      "E5T2_067",
+      "E5T2_068",
+      "E5T2_070",
+      "E5T2_071",
+      "E5T2_082",
+      "E5T2_090",
+      "E5T2_092",
+      "E5T2_096",
+      "E5T2_100",
+      "E5T2_101",
+      "E5T2_102",
+      "E5T2_103"
+    ]
+  }
+}

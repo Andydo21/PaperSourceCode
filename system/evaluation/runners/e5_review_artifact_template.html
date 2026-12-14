@@ -1,0 +1,200 @@
+<title>Duyệt E5 · người __SLOT__</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: sticky toolbar; datasheet page on the left, checklist on the right; stacks at phone width */
+:root{
+  --bg:#f3f5f4; --surface:#ffffff; --fg:#1b201e; --muted:#5d6762; --line:#dce2df;
+  --accent:#0d6b68; --accent-soft:#e2f0ee; --answer:#fff4cf; --ok:#17733a; --warn:#a2490c;
+  --font-body:"Inter",system-ui,"Segoe UI",sans-serif; --font-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121615; --surface:#1b201f; --fg:#e6ebe8; --muted:#9aa5a0; --line:#2c3432;
+  --accent:#5cc4bd; --accent-soft:#183331; --answer:#3a3216; --ok:#6fd394; --warn:#f0a36b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121615; --surface:#1b201f; --fg:#e6ebe8; --muted:#9aa5a0; --line:#2c3432;
+  --accent:#5cc4bd; --accent-soft:#183331; --answer:#3a3216; --ok:#6fd394; --warn:#f0a36b; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:15px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-bottom:1px solid var(--line);
+  padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+header h1{font-size:16px;margin:0;font-weight:600;text-wrap:balance}
+.nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;max-width:1500px;margin:0 auto;
+  padding-block:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.page{background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:auto;max-height:calc(100vh - 110px);min-width:0}
+.page img{display:block;width:100%;max-width:none;cursor:zoom-in}
+.page.zoom img{width:200%;cursor:zoom-out}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px;align-self:start;min-width:0;display:flex;flex-direction:column;gap:12px}
+.src{font-family:var(--font-mono);font-size:12px;color:var(--muted);letter-spacing:.02em}
+.q{font-size:17px;font-weight:600;margin:0;text-wrap:balance}
+.a{background:var(--answer);padding:8px 10px;border-radius:4px;font-size:16px;font-variant-numeric:tabular-nums}
+table.tuple{border-collapse:collapse;font-size:14px}
+table.tuple td{padding:2px 10px 2px 0;vertical-align:top}
+table.tuple td:first-child{color:var(--muted);font-family:var(--font-mono);font-size:12px;padding-top:4px}
+fieldset{border:1px solid var(--line);border-radius:4px;margin:0;padding:8px 12px 10px;display:flex;flex-direction:column;gap:6px}
+legend{font-weight:600;font-size:14px;padding:0 4px}
+.help{font-size:13px;color:var(--muted)}
+.opts{display:flex;flex-wrap:wrap;gap:4px 16px}
+.row{display:grid;grid-template-columns:7.5em 1fr;align-items:center}
+.row span{font-family:var(--font-mono);font-size:12px;color:var(--muted)}
+label{cursor:pointer}
+input[type=text],textarea,select{width:100%;box-sizing:border-box;font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--fg)}
+button{font:inherit;padding:6px 12px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--fg);cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.prog{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.status{font-size:13px}
+.status.ok{color:var(--ok)} .status.warn{color:var(--warn)}
+.done-pill{font-size:12px;padding:1px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
+@media (max-width:900px){main{grid-template-columns:1fr}.page{max-height:none}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+
+<header>
+  <h1>Duyệt E5 · người __SLOT__</h1>
+  <input id="who" type="text" placeholder="Tên người duyệt" style="width:180px" aria-label="Tên người duyệt">
+  <div class="nav">
+    <button id="prev" type="button">◀ Trước</button>
+    <span id="pos" class="prog"></span>
+    <button id="next" type="button" class="primary">Sau ▶</button>
+    <select id="jump" aria-label="Chọn câu" style="width:auto"></select>
+    <span id="prog" class="prog"></span>
+  </div>
+  <button id="export" type="button">Lấy kết quả</button>
+  <span id="save" class="status"></span>
+</header>
+
+<main>
+  <div class="page" id="pagebox" title="Bấm vào ảnh để phóng to/thu nhỏ"><img id="img" alt="Trang PDF có khung đỏ quanh vùng đáp án"></div>
+  <form class="panel" id="form" onsubmit="return false">
+    <div class="src" id="src"></div>
+    <p class="q" id="q"></p>
+    <div>
+      <div class="help">Đáp án cần kiểm tra</div>
+      <div class="a" id="a"></div>
+    </div>
+    <table class="tuple" id="tuple"></table>
+
+    <fieldset><legend>1. Đáp án so với trang PDF</legend>
+      <div class="help">Correct = khớp đủ giá trị, đơn vị, dấu ±, điều kiện · Partial = đúng nhưng thiếu một phần hoặc điều kiện · Wrong = sai giá trị hoặc sai đối tượng · No Answer = trang không có đáp án cho câu hỏi.</div>
+      <div class="opts">
+        <label><input type="radio" name="answer_correct" value="correct"> Correct</label>
+        <label><input type="radio" name="answer_correct" value="partial"> Partial</label>
+        <label><input type="radio" name="answer_correct" value="wrong"> Wrong</label>
+        <label><input type="radio" name="answer_correct" value="no_answer"> No Answer</label>
+      </div>
+    </fieldset>
+
+    <fieldset><legend>2. Từng trường có khớp trang PDF không?</legend>
+      <div class="help">Sai thì ghi giá trị đúng vào Ghi chú.</div>
+      <div id="fields"></div>
+    </fieldset>
+
+    <fieldset><legend>3. Khung đỏ có chứa đáp án không?</legend>
+      <div class="opts">
+        <label><input type="radio" name="region_ok" value="yes"> Có</label>
+        <label><input type="radio" name="region_ok" value="no"> Không</label>
+      </div>
+    </fieldset>
+
+    <fieldset><legend>4. Đáp án cần cấu trúc bảng nào?</legend>
+      <div class="help">Chọn tất cả cái cần. Đọc thẳng một dòng là đủ thì chọn "Không cần".</div>
+      <div class="opts">
+        <label><input type="checkbox" name="needs_mc" value="yes"> Ô gộp (nhãn nhóm dòng)</label>
+        <label><input type="checkbox" name="needs_mlh" value="yes"> Tiêu đề 2 tầng</label>
+        <label><input type="checkbox" name="needs_fn" value="yes"> Chú thích</label>
+        <label><input type="checkbox" name="needs_none" value="yes"> Không cần</label>
+      </div>
+    </fieldset>
+
+    <div>
+      <label for="corrected_answer" class="help">Đáp án đúng (nếu câu 1 khác Correct)</label>
+      <input id="corrected_answer" name="corrected_answer" type="text">
+    </div>
+    <div>
+      <label for="note" class="help">Ghi chú (chỗ phân vân, giá trị đúng của trường sai)</label>
+      <textarea id="note" name="note" rows="3"></textarea>
+    </div>
+    <div id="state" class="status"></div>
+  </form>
+</main>
+<section id="outbox" hidden style="max-width:1500px;margin:0 auto;padding-block:0 24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))">
+  <p class="help">Kết quả dạng CSV. Bấm "Chép" rồi dán vào tin nhắn hoặc file .csv gửi lại. Nếu nút không chép được, bôi đen ô bên dưới và Ctrl+C.</p>
+  <div style="display:flex;gap:8px;margin-bottom:8px"><button id="copy" type="button" class="primary">Chép</button><span id="copied" class="status"></span></div>
+  <textarea id="out" rows="10" readonly aria-label="Kết quả CSV"></textarea>
+</section>
+
+<script>
+const D = __DATA__;
+const SLOT = '__SLOT__', LKEY = 'e5_review_' + SLOT;
+const FIELDS = ['subject','attribute','value','unit','condition'];
+const REQ = ['answer_correct','subject_ok','attribute_ok','value_ok','unit_ok','condition_ok','region_ok'];
+const NEEDS = ['needs_mc','needs_mlh','needs_fn','needs_none'];
+const $ = id => document.getElementById(id);
+const form = $('form');
+let S = {who:'', ans:{}};
+try { S = JSON.parse(localStorage.getItem(LKEY)) || S; } catch (e) {}
+let i = 0;
+
+$('fields').innerHTML = FIELDS.map(k =>
+  `<div class="row"><span>${k}</span><div class="opts"><label><input type="radio" name="${k}_ok" value="yes"> Đúng</label><label><input type="radio" name="${k}_ok" value="no"> Sai</label></div></div>`).join('');
+D.forEach((d, k) => { const o = document.createElement('option'); o.value = k; o.textContent = d.id; $('jump').appendChild(o); });
+
+const complete = r => r && REQ.every(k => r[k]) && NEEDS.some(k => r[k] === 'yes');
+function progress() {
+  const n = D.filter(d => complete(S.ans[d.id])).length;
+  $('prog').textContent = `đã xong ${n}/${D.length}`;
+  const r = S.ans[D[i].id];
+  $('state').innerHTML = complete(r) ? '<span class="done-pill">đã điền đủ câu này</span>' : '';
+}
+function render() {
+  const d = D[i], r = S.ans[d.id] || {};
+  const img = $('img'); img.removeAttribute('src'); img.src = d.img;
+  $('pagebox').classList.remove('zoom');
+  $('src').textContent = `${d.id} · ${d.file} · trang ${d.page} · ${d.split}`;
+  $('q').textContent = d.q;
+  $('a').textContent = d.a;
+  const tb = $('tuple'); tb.textContent = '';
+  FIELDS.forEach(k => { const tr = tb.insertRow(); tr.insertCell().textContent = k; tr.insertCell().textContent = d.t[k] || '—'; });
+  $('pos').textContent = `${i + 1}/${D.length}`; $('jump').value = i;
+  form.querySelectorAll('input,textarea').forEach(el => {
+    if (el.type === 'radio') el.checked = r[el.name] === el.value;
+    else if (el.type === 'checkbox') el.checked = r[el.name] === 'yes';
+    else el.value = r[el.name] || '';
+  });
+  progress(); window.scrollTo(0, 0);
+}
+function saveLocal() { try { localStorage.setItem(LKEY, JSON.stringify(S)); } catch (e) {} }
+function changed() { saveLocal(); $('save').className = 'status ok'; $('save').textContent = 'Đã lưu trong trình duyệt'; }
+
+form.addEventListener('input', e => {
+  const t = e.target, d = D[i]; if (!t.name) return;
+  const r = S.ans[d.id] || (S.ans[d.id] = {});
+  r[t.name] = t.type === 'checkbox' ? (t.checked ? 'yes' : '') : t.value;
+  progress(); changed();
+});
+$('who').value = S.who || '';
+$('who').addEventListener('input', e => { S.who = e.target.value; changed(); });
+$('prev').onclick = () => { if (i > 0) { i--; render(); } };
+$('next').onclick = () => { if (i < D.length - 1) { i++; render(); } };
+$('jump').onchange = e => { i = +e.target.value; render(); };
+$('img').onclick = () => $('pagebox').classList.toggle('zoom');
+document.addEventListener('keydown', e => {
+  if (['TEXTAREA','INPUT','SELECT'].includes(e.target.tagName) && e.target.type !== 'radio' && e.target.type !== 'checkbox') return;
+  if (e.key === 'ArrowRight') $('next').click(); if (e.key === 'ArrowLeft') $('prev').click();
+});
+render();
+function csv() {
+  const cols = ['question_id', 'answer_correct', ...FIELDS.map(k => k + '_ok'), 'region_ok', ...NEEDS, 'corrected_answer', 'note', 'reviewer'];
+  const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  return [cols.join(',')].concat(D.map(d => { const r = S.ans[d.id] || {}; return [d.id, ...cols.slice(1, -1).map(k => r[k]), S.who].map(q).join(','); })).join(String.fromCharCode(10));
+}
+$('export').onclick = () => { $('out').value = csv(); $('outbox').hidden = false; $('outbox').scrollIntoView(); };
+$('copy').onclick = () => {
+  const t = $('out').value;
+  navigator.clipboard.writeText(t).then(() => { $('copied').className = 'status ok'; $('copied').textContent = 'Đã chép'; })
+    .catch(() => { $('out').select(); $('copied').className = 'status warn'; $('copied').textContent = 'Không chép tự động được, bấm Ctrl+C'; });
+};
+</script>

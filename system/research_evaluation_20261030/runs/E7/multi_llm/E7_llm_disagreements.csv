@@ -1,0 +1,33 @@
+﻿blind_id,config_id,llm1_gemini,llm2_sonnet,num_recall,unit_recall,det_pass,final_label,final_source,human_label,llm2_note
+E7_018,E3_qwen7b:F,correct,partial,1.0,1.0,1,correct,rule_det_pass,partial,Carbon/bridging starting problems mentioned but moisture and water repellency omitted; stray Chinese text.
+E7_025,G3,wrong,partial,1.0,1.0,1,partial,rule_det_pass,partial,"Three correct cases but adds RC8A as unsuitable, which is wrong."
+E7_027,E3_qwen7b:B,wrong,partial,0.0,1.0,0,wrong,rule_det_fail,no_answer,"Gives no values (ISO Class 5, IP67, IP65)."
+E7_028,E3_gemini35:B,partial,correct,0.75,1.0,0,partial,rule_det_fail,partial,"+110, -102 correct."
+E7_038,G4,correct,partial,1.0,1.0,1,correct,rule_det_pass,partial,Garbled carbon/bridging statement; omits moisture and water repellency.
+E7_040,E3_qwen7b:F,wrong,partial,0.0,1.0,0,wrong,rule_det_fail,no_answer,Names models only; omits years 2003-2004 and similar-configuration condition.
+E7_063,G3,wrong,partial,1.0,1.0,1,partial,rule_det_pass,partial,Compressor ok but front valve said checked not recently replaced.
+E7_064,E3_qwen7b:B,wrong,partial,1.0,1.0,1,partial,rule_det_pass,partial,Wrong location (rear of valve); omits low-pressure tube groove; insulation right.
+E7_066,E5_gold:E5-C,wrong,partial,1.0,1.0,1,partial,rule_det_pass,partial,Gives ±148 but prefixed with weight 30.
+E7_074,E5_gold:E5-A,correct,partial,0.5,1.0,0,partial,rule_det_fail,partial,Omits the <=40% condition.
+E7_078,E5_gold:E5-C,correct,partial,0.5,1.0,0,partial,rule_det_fail,partial,Omits the <=40% condition.
+E7_090,E3_qwen7b:B,wrong,partial,1.0,1.0,1,partial,rule_det_pass,partial,Compressor ok; front valve described as checked/replaced if needed.
+E7_093,G2,partial,correct,0.667,1.0,0,partial,rule_det_fail,partial,Robots and exclusions correct.
+E7_095,E3_qwen7b:B,wrong,partial,1.0,1.0,1,partial,rule_det_pass,partial,Points '1 and 2' wrong; replacement meaning right.
+E7_105,E3_gemini35:F,partial,correct,0.75,1.0,0,partial,rule_det_fail,partial,+110/-102 correct.
+E7_118,E3_qwen7b:B,wrong,no_answer,1.0,1.0,1,wrong,rule_det_pass,no_answer,Restates the question only.
+E7_122,E3_qwen7b:B,wrong,partial,0.6,1.0,0,wrong,rule_det_fail,wrong,Diameters right; heights wrong (thread length 19 mm given).
+E7_130,E3_qwen7b:B,correct,partial,1.0,1.0,1,correct,rule_det_pass,partial,Platforms right; 'before purchase' layout verification only loosely stated.
+E7_134,G2,wrong,partial,1.0,1.0,1,partial,rule_det_pass,partial,Direction wrong ('rear' vs away from compressor); seating right.
+E7_140,E3_qwen7b:B,partial,correct,0.75,1.0,0,partial,rule_det_fail,partial,+110/-102 right.
+E7_141,G2,wrong,partial,0.75,1.0,0,wrong,rule_det_fail,partial,Cast iron right; aluminum given as 26-30 lb-ft (cast iron lb-ft).
+E7_144,G2,wrong,no_answer,1.0,1.0,1,wrong,rule_det_pass,no_answer,Restates the question only.
+E7_150,E5_gold:E5-D,wrong,partial,1.0,1.0,1,partial,rule_det_pass,partial,30 present but extra '±148' appended.
+E7_169,E3_qwen7b:F,wrong,no_answer,0.25,0.0,0,no_answer,rule_det_fail,no_answer,No cases listed.
+E7_181,E3_qwen7b:B,correct,partial,1.0,1.0,1,correct,rule_det_pass,correct,Core right but adds unsupported claim that Runtime is built into robot vision.
+E7_189,E5_gold:E5-C,wrong,partial,1.0,1.0,1,partial,rule_det_pass,partial,30 correct but appends J1 motion range value.
+E7_193,E5_retrieved:E5-B,correct,partial,0.5,1.0,0,partial,rule_det_fail,partial,Class 5 right but omits the <=40% condition.
+E7_208,E3_qwen7b:F,correct,partial,1.0,1.0,1,correct,rule_det_pass,correct,Platforms right; adds unsupported 'programming' task and cites nonexistent sources.
+E7_210,E3_qwen7b:B,wrong,partial,0.75,0.0,0,wrong,rule_det_fail,wrong,Cast iron right; aluminum 20-27 instead of 20-30.
+E7_213,E5_retrieved:E5-C,wrong,partial,1.0,1.0,1,partial,rule_det_pass,wrong,Gives meaning 'standard' but not the symbol.
+E7_214,E3_qwen7b:F,wrong,partial,0.75,1.0,0,wrong,rule_det_fail,wrong,Cast iron right; aluminum value is lb-ft of cast iron.
+E7_215,G2,correct,partial,1.0,1.0,1,correct,rule_det_pass,partial,"Garbled; mentions carbon/bridging starting problems, omits water repellent moisture function."

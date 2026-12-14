@@ -1,0 +1,200 @@
+<title>Duyệt E5 · người 1</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: sticky toolbar; datasheet page on the left, checklist on the right; stacks at phone width */
+:root{
+  --bg:#f3f5f4; --surface:#ffffff; --fg:#1b201e; --muted:#5d6762; --line:#dce2df;
+  --accent:#0d6b68; --accent-soft:#e2f0ee; --answer:#fff4cf; --ok:#17733a; --warn:#a2490c;
+  --font-body:"Inter",system-ui,"Segoe UI",sans-serif; --font-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121615; --surface:#1b201f; --fg:#e6ebe8; --muted:#9aa5a0; --line:#2c3432;
+  --accent:#5cc4bd; --accent-soft:#183331; --answer:#3a3216; --ok:#6fd394; --warn:#f0a36b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121615; --surface:#1b201f; --fg:#e6ebe8; --muted:#9aa5a0; --line:#2c3432;
+  --accent:#5cc4bd; --accent-soft:#183331; --answer:#3a3216; --ok:#6fd394; --warn:#f0a36b; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:15px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-bottom:1px solid var(--line);
+  padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+header h1{font-size:16px;margin:0;font-weight:600;text-wrap:balance}
+.nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;max-width:1500px;margin:0 auto;
+  padding-block:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.page{background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:auto;max-height:calc(100vh - 110px);min-width:0}
+.page img{display:block;width:100%;max-width:none;cursor:zoom-in}
+.page.zoom img{width:200%;cursor:zoom-out}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px;align-self:start;min-width:0;display:flex;flex-direction:column;gap:12px}
+.src{font-family:var(--font-mono);font-size:12px;color:var(--muted);letter-spacing:.02em}
+.q{font-size:17px;font-weight:600;margin:0;text-wrap:balance}
+.a{background:var(--answer);padding:8px 10px;border-radius:4px;font-size:16px;font-variant-numeric:tabular-nums}
+table.tuple{border-collapse:collapse;font-size:14px}
+table.tuple td{padding:2px 10px 2px 0;vertical-align:top}
+table.tuple td:first-child{color:var(--muted);font-family:var(--font-mono);font-size:12px;padding-top:4px}
+fieldset{border:1px solid var(--line);border-radius:4px;margin:0;padding:8px 12px 10px;display:flex;flex-direction:column;gap:6px}
+legend{font-weight:600;font-size:14px;padding:0 4px}
+.help{font-size:13px;color:var(--muted)}
+.opts{display:flex;flex-wrap:wrap;gap:4px 16px}
+.row{display:grid;grid-template-columns:7.5em 1fr;align-items:center}
+.row span{font-family:var(--font-mono);font-size:12px;color:var(--muted)}
+label{cursor:pointer}
+input[type=text],textarea,select{width:100%;box-sizing:border-box;font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--fg)}
+button{font:inherit;padding:6px 12px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--fg);cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.prog{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.status{font-size:13px}
+.status.ok{color:var(--ok)} .status.warn{color:var(--warn)}
+.done-pill{font-size:12px;padding:1px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
+@media (max-width:900px){main{grid-template-columns:1fr}.page{max-height:none}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+
+<header>
+  <h1>Duyệt E5 · người 1</h1>
+  <input id="who" type="text" placeholder="Tên người duyệt" style="width:180px" aria-label="Tên người duyệt">
+  <div class="nav">
+    <button id="prev" type="button">◀ Trước</button>
+    <span id="pos" class="prog"></span>
+    <button id="next" type="button" class="primary">Sau ▶</button>
+    <select id="jump" aria-label="Chọn câu" style="width:auto"></select>
+    <span id="prog" class="prog"></span>
+  </div>
+  <button id="export" type="button">Lấy kết quả</button>
+  <span id="save" class="status"></span>
+</header>
+
+<main>
+  <div class="page" id="pagebox" title="Bấm vào ảnh để phóng to/thu nhỏ"><img id="img" alt="Trang PDF có khung đỏ quanh vùng đáp án"></div>
+  <form class="panel" id="form" onsubmit="return false">
+    <div class="src" id="src"></div>
+    <p class="q" id="q"></p>
+    <div>
+      <div class="help">Đáp án cần kiểm tra</div>
+      <div class="a" id="a"></div>
+    </div>
+    <table class="tuple" id="tuple"></table>
+
+    <fieldset><legend>1. Đáp án so với trang PDF</legend>
+      <div class="help">Correct = khớp đủ giá trị, đơn vị, dấu ±, điều kiện · Partial = đúng nhưng thiếu một phần hoặc điều kiện · Wrong = sai giá trị hoặc sai đối tượng · No Answer = trang không có đáp án cho câu hỏi.</div>
+      <div class="opts">
+        <label><input type="radio" name="answer_correct" value="correct"> Correct</label>
+        <label><input type="radio" name="answer_correct" value="partial"> Partial</label>
+        <label><input type="radio" name="answer_correct" value="wrong"> Wrong</label>
+        <label><input type="radio" name="answer_correct" value="no_answer"> No Answer</label>
+      </div>
+    </fieldset>
+
+    <fieldset><legend>2. Từng trường có khớp trang PDF không?</legend>
+      <div class="help">Sai thì ghi giá trị đúng vào Ghi chú.</div>
+      <div id="fields"></div>
+    </fieldset>
+
+    <fieldset><legend>3. Khung đỏ có chứa đáp án không?</legend>
+      <div class="opts">
+        <label><input type="radio" name="region_ok" value="yes"> Có</label>
+        <label><input type="radio" name="region_ok" value="no"> Không</label>
+      </div>
+    </fieldset>
+
+    <fieldset><legend>4. Đáp án cần cấu trúc bảng nào?</legend>
+      <div class="help">Chọn tất cả cái cần. Đọc thẳng một dòng là đủ thì chọn "Không cần".</div>
+      <div class="opts">
+        <label><input type="checkbox" name="needs_mc" value="yes"> Ô gộp (nhãn nhóm dòng)</label>
+        <label><input type="checkbox" name="needs_mlh" value="yes"> Tiêu đề 2 tầng</label>
+        <label><input type="checkbox" name="needs_fn" value="yes"> Chú thích</label>
+        <label><input type="checkbox" name="needs_none" value="yes"> Không cần</label>
+      </div>
+    </fieldset>
+
+    <div>
+      <label for="corrected_answer" class="help">Đáp án đúng (nếu câu 1 khác Correct)</label>
+      <input id="corrected_answer" name="corrected_answer" type="text">
+    </div>
+    <div>
+      <label for="note" class="help">Ghi chú (chỗ phân vân, giá trị đúng của trường sai)</label>
+      <textarea id="note" name="note" rows="3"></textarea>
+    </div>
+    <div id="state" class="status"></div>
+  </form>
+</main>
+<section id="outbox" hidden style="max-width:1500px;margin:0 auto;padding-block:0 24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))">
+  <p class="help">Kết quả dạng CSV. Bấm "Chép" rồi dán vào tin nhắn hoặc file .csv gửi lại. Nếu nút không chép được, bôi đen ô bên dưới và Ctrl+C.</p>
+  <div style="display:flex;gap:8px;margin-bottom:8px"><button id="copy" type="button" class="primary">Chép</button><span id="copied" class="status"></span></div>
+  <textarea id="out" rows="10" readonly aria-label="Kết quả CSV"></textarea>
+</section>
+
+<script>
+const D = [{"id": "E5_001", "file": "ur_ur5e_spec.pdf", "page": 1, "split": "dev", "q": "What is the maximum power consumption for the Universal Robots UR5e under moderate operating settings?", "a": "200 W", "t": {"subject": "Universal Robots UR5e", "attribute": "Moderate operating settings power", "value": "200 W", "unit": "W", "condition": "Moderate operating settings"}, "img": "review_pages/E5_001.jpg"}, {"id": "E5_002", "file": "ur_ur5e_spec.pdf", "page": 1, "split": "dev", "q": "What is the force precision range for the x-y-z axes of the Universal Robots UR5e tool flange/torque sensor?", "a": "± 3.5 N", "t": {"subject": "Universal Robots UR5e tool flange/torque sensor", "attribute": "Precision", "value": "± 3.5", "unit": "N", "condition": "Force, x-y-z"}, "img": "review_pages/E5_002.jpg"}, {"id": "E5_003", "file": "ur_ur5e_spec.pdf", "page": 1, "split": "dev", "q": "What is the maximum speed of the Shoulder axis on the Universal Robots UR5e?", "a": "±180°/s", "t": {"subject": "Universal Robots UR5e Shoulder axis", "attribute": "Maximum speed", "value": "±180", "unit": "°/s", "condition": "Axis movement"}, "img": "review_pages/E5_003.jpg"}, {"id": "E5_004", "file": "ur_ur5e_spec.pdf", "page": 1, "split": "dev", "q": "What is the cleanroom classification of the Universal Robots UR5e at velocity and payload condition of 20%?", "a": "Class 4 at 20%", "t": {"subject": "Universal Robots UR5e Cleanroom classification", "attribute": "ISO 14644-1", "value": "Class 4", "unit": "", "condition": "at 20%"}, "img": "review_pages/E5_004.jpg"}, {"id": "E5_005", "file": "ur_ur5e_spec.pdf", "page": 1, "split": "dev", "q": "What is the total weight including cable for the Universal Robots UR5e robot arm?", "a": "20,6 kg (45.4 lbs)", "t": {"subject": "Universal Robots UR5e robot arm", "attribute": "Weight including cable", "value": "20,6", "unit": "kg", "condition": "including cable"}, "img": "review_pages/E5_005.jpg"}, {"id": "E5_006", "file": "fanuc_lrmate200id.pdf", "page": 2, "split": "dev", "q": "What is the controlled axes count for the FANUC LR Mate 200iD/7H model?", "a": "5 axes", "t": {"subject": "FANUC LR Mate 200iD/7H", "attribute": "Controlled axes", "value": "5", "unit": "axes", "condition": "None"}, "img": "review_pages/E5_006.jpg"}, {"id": "E5_007", "file": "fanuc_lrmate200id.pdf", "page": 2, "split": "dev", "q": "What is the reach of the FANUC LR Mate 200iD model?", "a": "717 mm", "t": {"subject": "FANUC LR Mate 200iD", "attribute": "Reach", "value": "717", "unit": "mm", "condition": "None"}, "img": "review_pages/E5_007.jpg"}, {"id": "E5_008", "file": "fanuc_lrmate200id.pdf", "page": 2, "split": "dev", "q": "What is the reach of the FANUC LR Mate 200iD/4S model?", "a": "550 mm", "t": {"subject": "FANUC LR Mate 200iD/4S", "attribute": "Reach", "value": "550", "unit": "mm", "condition": "None"}, "img": "review_pages/E5_008.jpg"}, {"id": "E5_009", "file": "fanuc_lrmate200id.pdf", "page": 2, "split": "dev", "q": "What is the installation condition note reference specified for the FANUC LR Mate 200iD series?", "a": "Note 2", "t": {"subject": "FANUC LR Mate 200iD series", "attribute": "Installation", "value": "Note 2", "unit": "None", "condition": "None"}, "img": "review_pages/E5_009.jpg"}, {"id": "E5_010", "file": "infineon_ff600r12me4.pdf", "page": 3, "split": "dev", "q": "What is the RMS insulation test voltage (VISOL) for the Infineon FF600R12ME4 at f = 50 Hz and t = 1 min?", "a": "2.5", "t": {"subject": "Isolations-Prüfspannung", "attribute": "VISOL", "value": "2.5", "unit": "kV", "condition": "RMS, f = 50 Hz, t = 1 min"}, "img": "review_pages/E5_010.jpg"}, {"id": "E5_011", "file": "infineon_ff600r12me4.pdf", "page": 3, "split": "dev", "q": "What is the nominal creepage distance (dCreep nom) between contact and baseplate for the Infineon FF600R12ME4?", "a": "> 15", "t": {"subject": "Kriechstrecke", "attribute": "dCreep nom", "value": "> 15", "unit": "mm", "condition": "Kontakt - Bodenplatte, nom."}, "img": "review_pages/E5_011.jpg"}, {"id": "E5_012", "file": "infineon_ff600r12me4.pdf", "page": 3, "split": "dev", "q": "What is the module stray inductance (LsCE) typical value for the Infineon FF600R12ME4?", "a": "20", "t": {"subject": "Modulstreuinduktivität", "attribute": "LsCE", "value": "20", "unit": "nH", "condition": "Typ"}, "img": "review_pages/E5_012.jpg"}, {"id": "E5_013", "file": "infineon_ff600r12me4.pdf", "page": 4, "split": "dev", "q": "What is the collector-emitter saturation voltage (VCE sat) maximum value at Tvj = 25 °C for IC = 600 A and VGE = 15 V?", "a": "2.10", "t": {"subject": "Kollektor-Emitter- Sättigungsspannung", "attribute": "VCE sat", "value": "2.10", "unit": "V", "condition": "I_C = 600 A, V_GE = 15 V, T_vj = 25°C"}, "img": "review_pages/E5_013.jpg"}, {"id": "E5_014", "file": "infineon_ff600r12me4.pdf", "page": 5, "split": "dev", "q": "What is the turn-on energy loss per pulse (Eon) typical value at Tvj = 125 °C for the Infineon FF600R12ME4?", "a": "83", "t": {"subject": "Einschaltverlustenergie pro Puls", "attribute": "Eon", "value": "83", "unit": "mJ", "condition": "T_vj = 125 °C"}, "img": "review_pages/E5_014.jpg"}, {"id": "E5_015", "file": "infineon_ff600r12me4.pdf", "page": 6, "split": "dev", "q": "What is the peak reverse recovery current (/RM) typical value at Tvj = 125 °C for the diode of the Infineon FF600R12ME4?", "a": "420", "t": {"subject": "Rückstromspitze", "attribute": "/RM", "value": "420", "unit": "A", "condition": "V_cc = 600 V, I_F = 600 A, V_GE = -15 V, -di_F/dt = 5100 A/μs (T_vj = 150°C), T_vj = 125 °C"}, "img": "review_pages/E5_015.jpg"}, {"id": "E5_016", "file": "infineon_ff600r12me4.pdf", "page": 6, "split": "dev", "q": "What is the NTC nominal resistance (R25) typical value at TNTC = 25 °C for the Infineon FF600R12ME4?", "a": "5", "t": {"subject": "Nennwiderstand", "attribute": "R_25", "value": "5", "unit": "kΩ", "condition": "T_NTC = 25 °C"}, "img": "review_pages/E5_016.jpg"}, {"id": "E5_017", "file": "yaskawa_hc10.pdf", "page": 2, "split": "dev", "q": "What is the maximum payload of the Yaskawa MOTOMAN HC10 model?", "a": "10", "t": {"subject": "HC10", "attribute": "Maximum payload", "value": "10", "unit": "kg", "condition": "none"}, "img": "review_pages/E5_017.jpg"}, {"id": "E5_018", "file": "yaskawa_hc10.pdf", "page": 2, "split": "dev", "q": "What is the repeatability of the Yaskawa MOTOMAN HC10 model?", "a": "\\pm 0.1", "t": {"subject": "HC10", "attribute": "Repeatability", "value": "\\pm 0.1", "unit": "mm", "condition": "none"}, "img": "review_pages/E5_018.jpg"}, {"id": "E5_019", "file": "yaskawa_hc10.pdf", "page": 2, "split": "dev", "q": "What is the maximum reach of the Yaskawa MOTOMAN HC10 model?", "a": "1,200", "t": {"subject": "HC10", "attribute": "Maximum reach", "value": "1,200", "unit": "mm", "condition": "none"}, "img": "review_pages/E5_019.jpg"}, {"id": "E5_020", "file": "yaskawa_hc10.pdf", "page": 2, "split": "dev", "q": "What is the power rating of the Yaskawa MOTOMAN HC10 model?", "a": "1.0", "t": {"subject": "HC10", "attribute": "Power rating", "value": "1.0", "unit": "kVA", "condition": "none"}, "img": "review_pages/E5_020.jpg"}, {"id": "E5_021", "file": "ur_ur10e_spec.pdf", "page": 1, "split": "test", "q": "What is the maximum power consumption specification for the Universal Robots UR10e?", "a": "615 W", "t": {"subject": "Universal Robots UR10e", "attribute": "Maximum power", "value": "615", "unit": "W", "condition": "standard"}, "img": "review_pages/E5_021.jpg"}, {"id": "E5_022", "file": "ur_ur10e_spec.pdf", "page": 1, "split": "test", "q": "What is the precision of the force sensing tool flange for the x-y-z torque on the UR10e?", "a": "± 0.2 Nm", "t": {"subject": "Universal Robots UR10e", "attribute": "Precision", "value": "± 0.2", "unit": "Nm", "condition": "Torque, x-y-z"}, "img": "review_pages/E5_022.jpg"}, {"id": "E5_023", "file": "ur_ur10e_spec.pdf", "page": 1, "split": "test", "q": "What is the maximum speed for the Shoulder axis of the Universal Robots UR10e?", "a": "±120°/s", "t": {"subject": "Universal Robots UR10e Shoulder axis", "attribute": "Maximum speed", "value": "±120°", "unit": "/s", "condition": "standard"}, "img": "review_pages/E5_023.jpg"}, {"id": "E5_024", "file": "ur_ur10e_spec.pdf", "page": 1, "split": "test", "q": "What is the weight including cable for the robot arm of the Universal Robots UR10e?", "a": "33,5 kg (73.9 lbs)", "t": {"subject": "Universal Robots UR10e robot arm", "attribute": "Weight including cable", "value": "33,5", "unit": "kg (73.9 lbs)", "condition": "standard"}, "img": "review_pages/E5_024.jpg"}, {"id": "E5_025", "file": "ur_ur10e_spec.pdf", "page": 1, "split": "test", "q": "What is the Control Box Size (W x H x D) of the Universal Robots UR10e?", "a": "460 mm x 449 mm x 254 mm (18.2 in x 17.6 in x 10 in)", "t": {"subject": "Universal Robots UR10e Control Box", "attribute": "Size (W x H x D)", "value": "460 mm x 449 mm x 254 mm", "unit": "mm", "condition": "standard"}, "img": "review_pages/E5_025.jpg"}, {"id": "E5_026", "file": "yaskawa_gp7_gp8.pdf", "page": 2, "split": "test", "q": "What is the repeatability of the Yaskawa MOTOMAN GP8 robot?", "a": "±0.01 ★", "t": {"subject": "GP8", "attribute": "Repeatability", "value": "±0.01", "unit": "mm", "condition": "none"}, "img": "review_pages/E5_026.jpg"}, {"id": "E5_027", "file": "yaskawa_gp7_gp8.pdf", "page": 2, "split": "test", "q": "What is the max working range R of the Yaskawa MOTOMAN GP8 robot?", "a": "727", "t": {"subject": "GP8", "attribute": "Max. working range R", "value": "727", "unit": "mm", "condition": "none"}, "img": "review_pages/E5_027.jpg"}, {"id": "E5_028", "file": "yaskawa_gp7_gp8.pdf", "page": 2, "split": "test", "q": "What is the weight of the Yaskawa MOTOMAN GP8 robot?", "a": "35", "t": {"subject": "GP8", "attribute": "Weight", "value": "35", "unit": "kg", "condition": "none"}, "img": "review_pages/E5_028.jpg"}, {"id": "E5_029", "file": "yaskawa_gp7_gp8.pdf", "page": 2, "split": "test", "q": "What is the operating temperature range for the Yaskawa MOTOMAN GP8 robot?", "a": "0 to +45", "t": {"subject": "GP8", "attribute": "Temperature", "value": "0 to +45", "unit": "°C", "condition": "none"}, "img": "review_pages/E5_029.jpg"}, {"id": "E5_030", "file": "yaskawa_gp7_gp8.pdf", "page": 2, "split": "test", "q": "What is the S-axis operating range for the Cleanroom class 5 option when the robot installation angle theta is between 30 and 35 degrees (30 < theta <= 35)?", "a": "±60 max.", "t": {"subject": "GP Series Cleanroom class 5", "attribute": "S-axis operating range", "value": "±60 max.", "unit": "deg.", "condition": "30 < \theta ≤ 35"}, "img": "review_pages/E5_030.jpg"}, {"id": "E5_031", "file": "fanuc_m10id_10l.pdf", "page": 1, "split": "test", "q": "What symbol represents standard features in the FANUC M-10iD/10L Datasheet?", "a": "●", "t": {"subject": "FANUC M-10iD/10L", "attribute": "legend symbol for standard", "value": "●", "unit": "", "condition": "none"}, "img": "review_pages/E5_031.jpg"}, {"id": "E5_032", "file": "fanuc_m10id_10l.pdf", "page": 1, "split": "test", "q": "What standard is the basis for the specifications in the FANUC M-10iD/10L Datasheet?", "a": "ISO9283", "t": {"subject": "FANUC M-10iD/10L", "attribute": "specification standard", "value": "ISO9283", "unit": "", "condition": "Based on"}, "img": "review_pages/E5_032.jpg"}, {"id": "E5_033", "file": "epson_t3b_spec.pdf", "page": 2, "split": "test", "q": "What is the Model Number for the Epson T3-B SCARA Robot?", "a": "T3-B401SS", "t": {"subject": "T3-B SCARA Robot", "attribute": "Model Number", "value": "T3-B401SS", "unit": "", "condition": "standard"}, "img": "review_pages/E5_033.jpg"}, {"id": "E5_034", "file": "epson_t3b_spec.pdf", "page": 2, "split": "test", "q": "What is the Arm Length (Joint #1 plus Joint #2) of the T3-B401SS robot?", "a": "400", "t": {"subject": "T3-B401SS", "attribute": "Arm Length", "value": "400", "unit": "mm", "condition": "Joint #1 plus Joint #2"}, "img": "review_pages/E5_034.jpg"}, {"id": "E5_035", "file": "epson_t3b_spec.pdf", "page": 2, "split": "test", "q": "What is the Max Payload for the T3-B401SS robot?", "a": "3", "t": {"subject": "T3-B401SS", "attribute": "Payload", "value": "3", "unit": "kg", "condition": "Max."}, "img": "review_pages/E5_035.jpg"}, {"id": "E5_036", "file": "epson_t3b_spec.pdf", "page": 2, "split": "test", "q": "What is the Repeatability for Joint #3 on the T3-B401SS robot?", "a": "± 0.020", "t": {"subject": "T3-B401SS", "attribute": "Repeatability", "value": "± 0.020", "unit": "mm", "condition": "Joint #3"}, "img": "review_pages/E5_036.jpg"}, {"id": "E5_037", "file": "kuka_kr6_r700.pdf", "page": 1, "split": "test", "q": "What is the maximum reach of the KUKA KR 6 R700-2?", "a": "726 mm", "t": {"subject": "KUKA KR 6 R700-2", "attribute": "Maximum reach", "value": "726", "unit": "mm", "condition": "standard"}, "img": "review_pages/E5_037.jpg"}, {"id": "E5_038", "file": "kuka_kr6_r700.pdf", "page": 1, "split": "test", "q": "What is the approximate weight of the KUKA KR 6 R700-2?", "a": "approx. 53 kg", "t": {"subject": "KUKA KR 6 R700-2", "attribute": "Weight", "value": "approx. 53", "unit": "kg", "condition": "standard"}, "img": "review_pages/E5_038.jpg"}, {"id": "E5_039", "file": "kuka_kr6_r700.pdf", "page": 1, "split": "test", "q": "What is the protection rating for the robot wrist (IEC 60529) of the KUKA KR 6 R700-2?", "a": "IP65 / IP67", "t": {"subject": "KUKA KR 6 R700-2", "attribute": "Protection rating, robot wrist (IEC 60529)", "value": "IP65 / IP67", "unit": "", "condition": "standard"}, "img": "review_pages/E5_039.jpg"}, {"id": "E5_040", "file": "kuka_kr6_r700.pdf", "page": 1, "split": "test", "q": "Which controllers are compatible with the KUKA KR 6 R700-2?", "a": "KR C5 micro; KR C4 compact", "t": {"subject": "KUKA KR 6 R700-2", "attribute": "Controller", "value": "KR C5 micro; KR C4 compact", "unit": "", "condition": "standard"}, "img": "review_pages/E5_040.jpg"}, {"id": "E5_041", "file": "fanuc_sr6ia.pdf", "page": 1, "split": "test", "q": "What is the maximum load capacity for the FANUC SR-6iA SCARA Robot according to the datasheet?", "a": "6", "t": {"subject": "FANUC SR-6iA", "attribute": "Max.load capacity", "value": "6", "unit": "kg", "condition": "None"}, "img": "review_pages/E5_041.jpg"}, {"id": "E5_042", "file": "fanuc_sr6ia.pdf", "page": 1, "split": "test", "q": "What is the reach (mm) for the FANUC SR-6iA SCARA Robot?", "a": "650", "t": {"subject": "FANUC SR-6iA", "attribute": "Reach", "value": "650", "unit": "mm", "condition": "None"}, "img": "review_pages/E5_042.jpg"}, {"id": "E5_043", "file": "fanuc_sr6ia.pdf", "page": 1, "split": "test", "q": "What is the mechanical weight (kg) for the FANUC SR-6iA SCARA Robot?", "a": "30", "t": {"subject": "FANUC SR-6iA", "attribute": "Mechanical weight", "value": "30", "unit": "kg", "condition": "None"}, "img": "review_pages/E5_043.jpg"}, {"id": "E5_044", "file": "fanuc_sr6ia.pdf", "page": 1, "split": "test", "q": "What is the motion range for J1 (º) of the FANUC SR-6iA SCARA Robot?", "a": "±148", "t": {"subject": "FANUC SR-6iA", "attribute": "Motion range J1", "value": "±148", "unit": "º", "condition": "None"}, "img": "review_pages/E5_044.jpg"}, {"id": "E5_045", "file": "yaskawa_gp12.pdf", "page": 2, "split": "test", "q": "What is the controlled axes count for the Yaskawa MOTOMAN GP12 robot?", "a": "6", "t": {"subject": "GP12", "attribute": "Controlled axes", "value": "6", "unit": "", "condition": "standard"}, "img": "review_pages/E5_045.jpg"}, {"id": "E5_046", "file": "yaskawa_gp12.pdf", "page": 2, "split": "test", "q": "What is the maximum payload in kg for the Yaskawa MOTOMAN GP12 robot?", "a": "12", "t": {"subject": "GP12", "attribute": "Maximum payload", "value": "12", "unit": "kg", "condition": "standard"}, "img": "review_pages/E5_046.jpg"}, {"id": "E5_047", "file": "yaskawa_gp12.pdf", "page": 2, "split": "test", "q": "What is the repeatability in mm for the Yaskawa MOTOMAN GP12 robot?", "a": "\\pm 0.08", "t": {"subject": "GP12", "attribute": "Repeatability", "value": "\\pm 0.08", "unit": "mm", "condition": "standard"}, "img": "review_pages/E5_047.jpg"}, {"id": "E5_048", "file": "yaskawa_gp12.pdf", "page": 2, "split": "test", "q": "What is the horizontal reach in mm for the Yaskawa MOTOMAN GP12 robot?", "a": "1,440", "t": {"subject": "GP12", "attribute": "Horizontal reach", "value": "1,440", "unit": "mm", "condition": "standard"}, "img": "review_pages/E5_048.jpg"}, {"id": "E5_049", "file": "yaskawa_gp12.pdf", "page": 2, "split": "test", "q": "What is the power rating in kVA for the Yaskawa MOTOMAN GP12 robot?", "a": "1.5", "t": {"subject": "GP12", "attribute": "Power rating", "value": "1.5", "unit": "kVA", "condition": "standard"}, "img": "review_pages/E5_049.jpg"}, {"id": "E5_050", "file": "kuka_kr10_r1100.pdf", "page": 1, "split": "test", "q": "What is the maximum reach of the KUKA KR 10 R1100-2?", "a": "1101 mm", "t": {"subject": "KUKA KR 10 R1100-2", "attribute": "Maximum reach", "value": "1101", "unit": "mm", "condition": "standard"}, "img": "review_pages/E5_050.jpg"}, {"id": "E5_051", "file": "kuka_kr10_r1100.pdf", "page": 1, "split": "test", "q": "What is the maximum payload of the KUKA KR 10 R1100-2?", "a": "10.9 kg", "t": {"subject": "KUKA KR 10 R1100-2", "attribute": "Maximum payload", "value": "10.9", "unit": "kg", "condition": "standard"}, "img": "review_pages/E5_051.jpg"}, {"id": "E5_052", "file": "kuka_kr10_r1100.pdf", "page": 1, "split": "test", "q": "What is the approximate weight of the KUKA KR 10 R1100-2?", "a": "approx. 56.5 kg", "t": {"subject": "KUKA KR 10 R1100-2", "attribute": "Weight", "value": "approx. 56.5", "unit": "kg", "condition": "standard"}, "img": "review_pages/E5_052.jpg"}, {"id": "E5_053", "file": "kuka_kr10_r1100.pdf", "page": 1, "split": "test", "q": "What is the protection rating (IEC 60529) for the KUKA KR 10 R1100-2?", "a": "IP65 / IP67", "t": {"subject": "KUKA KR 10 R1100-2", "attribute": "Protection rating (IEC 60529)", "value": "IP65 / IP67", "unit": "", "condition": "standard"}, "img": "review_pages/E5_053.jpg"}, {"id": "E5_054", "file": "ur_ur16e.pdf", "page": 1, "split": "test", "q": "What is the maximum power consumption specification for the Universal Robots UR16e?", "a": "585 W", "t": {"subject": "Universal Robots UR16e", "attribute": "Maximum power", "value": "585", "unit": "W", "condition": "none"}, "img": "review_pages/E5_054.jpg"}, {"id": "E5_055", "file": "ur_ur16e.pdf", "page": 1, "split": "test", "q": "What is the force accuracy specification for x-y-z axes on the Universal Robots UR16e tool flange/torque sensor?", "a": "± 5.5 N", "t": {"subject": "Universal Robots UR16e tool flange/torque sensor", "attribute": "Accuracy", "value": "± 5.5", "unit": "N", "condition": "Force, x-y-z"}, "img": "review_pages/E5_055.jpg"}, {"id": "E5_056", "file": "ur_ur16e.pdf", "page": 1, "split": "test", "q": "What is the maximum speed of the Elbow axis movement on the Universal Robots UR16e?", "a": "±180°/s", "t": {"subject": "Universal Robots UR16e", "attribute": "Maximum speed", "value": "±180", "unit": "°/s", "condition": "Elbow axis movement"}, "img": "review_pages/E5_056.jpg"}, {"id": "E5_057", "file": "ur_ur16e.pdf", "page": 1, "split": "test", "q": "What is the Cleanroom classification for ISO 14644-1 at <= 40% velocity and payload for the Universal Robots UR16e?", "a": "Class 5 at \\leq 40\\%", "t": {"subject": "Universal Robots UR16e", "attribute": "Cleanroom classification ISO 14644-1", "value": "Class 5", "unit": "none", "condition": "\\leq 40\\% velocity and payload"}, "img": "review_pages/E5_057.jpg"}, {"id": "E5_058", "file": "ur_ur16e.pdf", "page": 1, "split": "test", "q": "What is the control box size (W x H x D) for the Universal Robots UR16e?", "a": "460 mm x 449 mm x 254 mm (18.2 in x 17.6 in x 10 in)", "t": {"subject": "Universal Robots UR16e Control Box", "attribute": "Size (W x H x D)", "value": "460 mm x 449 mm x 254 mm", "unit": "mm", "condition": "none"}, "img": "review_pages/E5_058.jpg"}, {"id": "E5_059", "file": "epson_t6.pdf", "page": 1, "split": "test", "q": "What is the reach of the Epson Synthis T6 All-in-One SCARA Robot arm design?", "a": "600 mm", "t": {"subject": "Epson Synthis T6 All-in-One SCARA Robot", "attribute": "reach", "value": "600", "unit": "mm", "condition": "arm design"}, "img": "review_pages/E5_059.jpg"}, {"id": "E5_060", "file": "epson_t6.pdf", "page": 1, "split": "test", "q": "What is the maximum payload capacity of the Epson Synthis T6 All-in-One SCARA Robot?", "a": "6 kg", "t": {"subject": "Epson Synthis T6 All-in-One SCARA Robot", "attribute": "payload", "value": "6", "unit": "kg", "condition": "arm design"}, "img": "review_pages/E5_060.jpg"}];
+const SLOT = '1', LKEY = 'e5_review_' + SLOT;
+const FIELDS = ['subject','attribute','value','unit','condition'];
+const REQ = ['answer_correct','subject_ok','attribute_ok','value_ok','unit_ok','condition_ok','region_ok'];
+const NEEDS = ['needs_mc','needs_mlh','needs_fn','needs_none'];
+const $ = id => document.getElementById(id);
+const form = $('form');
+let S = {who:'', ans:{}};
+try { S = JSON.parse(localStorage.getItem(LKEY)) || S; } catch (e) {}
+let i = 0;
+
+$('fields').innerHTML = FIELDS.map(k =>
+  `<div class="row"><span>${k}</span><div class="opts"><label><input type="radio" name="${k}_ok" value="yes"> Đúng</label><label><input type="radio" name="${k}_ok" value="no"> Sai</label></div></div>`).join('');
+D.forEach((d, k) => { const o = document.createElement('option'); o.value = k; o.textContent = d.id; $('jump').appendChild(o); });
+
+const complete = r => r && REQ.every(k => r[k]) && NEEDS.some(k => r[k] === 'yes');
+function progress() {
+  const n = D.filter(d => complete(S.ans[d.id])).length;
+  $('prog').textContent = `đã xong ${n}/${D.length}`;
+  const r = S.ans[D[i].id];
+  $('state').innerHTML = complete(r) ? '<span class="done-pill">đã điền đủ câu này</span>' : '';
+}
+function render() {
+  const d = D[i], r = S.ans[d.id] || {};
+  const img = $('img'); img.removeAttribute('src'); img.src = d.img;
+  $('pagebox').classList.remove('zoom');
+  $('src').textContent = `${d.id} · ${d.file} · trang ${d.page} · ${d.split}`;
+  $('q').textContent = d.q;
+  $('a').textContent = d.a;
+  const tb = $('tuple'); tb.textContent = '';
+  FIELDS.forEach(k => { const tr = tb.insertRow(); tr.insertCell().textContent = k; tr.insertCell().textContent = d.t[k] || '—'; });
+  $('pos').textContent = `${i + 1}/${D.length}`; $('jump').value = i;
+  form.querySelectorAll('input,textarea').forEach(el => {
+    if (el.type === 'radio') el.checked = r[el.name] === el.value;
+    else if (el.type === 'checkbox') el.checked = r[el.name] === 'yes';
+    else el.value = r[el.name] || '';
+  });
+  progress(); window.scrollTo(0, 0);
+}
+function saveLocal() { try { localStorage.setItem(LKEY, JSON.stringify(S)); } catch (e) {} }
+function changed() { saveLocal(); $('save').className = 'status ok'; $('save').textContent = 'Đã lưu trong trình duyệt'; }
+
+form.addEventListener('input', e => {
+  const t = e.target, d = D[i]; if (!t.name) return;
+  const r = S.ans[d.id] || (S.ans[d.id] = {});
+  r[t.name] = t.type === 'checkbox' ? (t.checked ? 'yes' : '') : t.value;
+  progress(); changed();
+});
+$('who').value = S.who || '';
+$('who').addEventListener('input', e => { S.who = e.target.value; changed(); });
+$('prev').onclick = () => { if (i > 0) { i--; render(); } };
+$('next').onclick = () => { if (i < D.length - 1) { i++; render(); } };
+$('jump').onchange = e => { i = +e.target.value; render(); };
+$('img').onclick = () => $('pagebox').classList.toggle('zoom');
+document.addEventListener('keydown', e => {
+  if (['TEXTAREA','INPUT','SELECT'].includes(e.target.tagName) && e.target.type !== 'radio' && e.target.type !== 'checkbox') return;
+  if (e.key === 'ArrowRight') $('next').click(); if (e.key === 'ArrowLeft') $('prev').click();
+});
+render();
+function csv() {
+  const cols = ['question_id', 'answer_correct', ...FIELDS.map(k => k + '_ok'), 'region_ok', ...NEEDS, 'corrected_answer', 'note', 'reviewer'];
+  const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  return [cols.join(',')].concat(D.map(d => { const r = S.ans[d.id] || {}; return [d.id, ...cols.slice(1, -1).map(k => r[k]), S.who].map(q).join(','); })).join(String.fromCharCode(10));
+}
+$('export').onclick = () => { $('out').value = csv(); $('outbox').hidden = false; $('outbox').scrollIntoView(); };
+$('copy').onclick = () => {
+  const t = $('out').value;
+  navigator.clipboard.writeText(t).then(() => { $('copied').className = 'status ok'; $('copied').textContent = 'Đã chép'; })
+    .catch(() => { $('out').select(); $('copied').className = 'status warn'; $('copied').textContent = 'Không chép tự động được, bấm Ctrl+C'; });
+};
+</script>

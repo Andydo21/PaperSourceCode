@@ -1,0 +1,31 @@
+{
+ "source": "E7_annotator_2_reviewer2.csv",
+ "note": "header row moved to top from as_received paste; no other change",
+ "labels_changed": 0,
+ "changes": [
+  {
+   "blind_id": "E7_033",
+   "rule": "unsupported>cited invalid -> blanked, excluded from citation faithfulness",
+   "before": {
+    "unsupported_citations": "1",
+    "cited_claims_total": "0"
+   }
+  },
+  {
+   "blind_id": "E7_036",
+   "rule": "unsupported>cited invalid -> blanked, excluded from citation faithfulness",
+   "before": {
+    "unsupported_citations": "2",
+    "cited_claims_total": "0"
+   }
+  },
+  {
+   "blind_id": "E7_039",
+   "rule": "unsupported>cited invalid -> blanked, excluded from citation faithfulness",
+   "before": {
+    "unsupported_citations": "1",
+    "cited_claims_total": "0"
+   }
+  }
+ ]
+}

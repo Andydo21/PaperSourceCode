@@ -1,0 +1,17 @@
+TechDatasheetQA v1.2.0
+
+1. Annotations and code: Creative Commons Attribution 4.0 International (CC BY 4.0),
+   https://creativecommons.org/licenses/by/4.0/
+   Covers the questions, reference answers and their parts, structure labels, review labels, page and box
+   coordinates, metadata, provenance records written by the authors or produced by the drafting models, and the
+   scripts.
+
+2. Datasheet content: NOT covered by the licence above.
+   The datasheets are the property of their vendors and are not redistributed, nor is the text of their evidence
+   regions; documents.csv links to the vendor copies. Short items naming the evidence (table titles, header labels,
+   footnote conditions and quoted values) appear in questions.csv and provenance/. They are included only to identify the evidence for each question, for
+   research use, and remain the property of the vendors. Re-users are responsible for complying with the vendors'
+   terms for any other use.
+
+3. Removal: a rights holder who objects to an excerpt can contact the corresponding author; the excerpt will be
+   removed in a new version.

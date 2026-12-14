@@ -1,0 +1,28 @@
+EVAL-1000023	34	identifier	p2	paragraph	-time, running asynchronous, message-triggered ROS 2 nodes (Sec. 2).	p2	title	2 System Architecture
+EVAL-1000034	46	identifier	p1	paragraph	ng the two failures that surface only after that migration (Section 2), plus corrected sensor parsing (Sectio	p1	title	2 Diagnosing Numerical Failures
+EVAL-1000034	46	identifier	p1	paragraph	 that migration (Section 2), plus corrected sensor parsing (Section 3) and YAML-configurable QoS/TF/output pa	p2	title	3 Sensor Support
+EVAL-1000034	46	identifier	p1	paragraph	sing (Section 3) and YAML-configurable QoS/TF/output paths (Section 4). The estimator and its performance cla	p2	title	4 Usability and Validation
+EVAL-1000034	46	identifier	p2	paragraph	st(10) for the LiDAR – reliability is now a YAML parameter (Section 4) – plus a guard rejecting non-physical 	p2	title	4 Usability and Validation
+EVAL-1000034	46	identifier	p2	paragraph	cating that the migration and numerical-robustness fixes of Section 2 preserve the estimator's behavior	p1	title	2 Diagnosing Numerical Failures
+EVAL-1000045	57	section_name	p2	paragraph	nomaly respectively. Note that the incident field is easily given in the simulation; in the case of real measurement, the m	p2	title	2.2 Simulation
+EVAL-1000067	75	section_name	p2	paragraph	nto the topic may conduct their research from the textbooks listed in the references.	p3	title	References
+EVAL-1000071	79	identifier	p2	paragraph	pansions for most of terms in the first formula recalled in Section 2	p1	title	2 Definition of \theta_s and (\theta_s)_1
+EVAL-1000083	92	identifier	p1	paragraph	xt{O} sublimation models derived with Find_Orb software. In Section 2, we outline the methodology for setting	p1	title	2. METHODOLOGY
+EVAL-1000083	92	identifier	p1	paragraph	tline the methodology for setting up the simulation, and in Section 3, we present the results and compare the	p2	title	3. RESULTS
+EVAL-1000114	123	identifier	p1	paragraph	nce, as well as data sparsely representing its absence (see section 2.1). However, this is not the case for sig	p1	title	2.1 One-hot Encoding
+EVAL-1000114	123	identifier	p1	paragraph	 not the case for signed boundary distance predictions (see section 2.2). As a result, datasets labeling the pr	p2	title	2.2 Signed boundary distances
+EVAL-1000117	126	section_name	p1	paragraph	ly on the ontologies developed by Model Organism Databases (see Introduction). For the remaining 27 species integrat	p1	title	1 INTRODUCTION
+EVAL-1000117	126	section_name	p1	paragraph	rated with fine-grained details, and the 5 model organisms (see Introduction). For instance, the human bridge file s	p1	title	1 INTRODUCTION
+EVAL-1000117	126	section_name	p2	paragraph	le to compare data between precise species-specific stages (see Introduction), propagating these data along the grap	p1	title	1 INTRODUCTION
+EVAL-1000127	135	section_name	p1	paragraph	d plasma metabolomics) [12]. After the pre-processing steps described in Appendix A, the PPMI dataset contained 14,548 ge	p3	title	APPENDIX
+EVAL-1000171	177	identifier	p1	paragraph	search showed that N = 3 was optimal for the banknote data (section 3.2). This was used in all examples.	p2	title	3.2 Banknote Authentication data
+EVAL-1000176	182	identifier	p1	paragraph	For each feature f (described in Section 2.1), we use the Wasserstein metric (Rüsche	p1	title	2.1. Features
+EVAL-1000179	185	identifier	p1	paragraph	explanations of the model's predictions. Our experiments in Section 4 demonstrate that this framework can det	p2	title	4 EXPERIMENTS AND RESULTS
+MMLB-01	224	identifier	p4	paragraph	he comprehensive landscape of self-correction strategies in Section 3.	p5	title	3 Methodologies
+MMLB-01	224	identifier	p5	paragraph	view of these initial approaches to automated correction in Section 4.1.	p10	title	4.1 Prior Research on Automated Correction
+MMLB-01	224	identifier	p5	paragraph	are categorized based on the three strategies introduced in Section 2.4. We also summarize key features of each	p4	title	2.4 When to Correct the Model?
+MMLB-03	227	identifier	p54	paragraph	fferent experiences with gender discrimination (as shown in Chapter 3), there are no statistically significan	p55	title	3. Women in STEM see more gender disparities at work, especially those in comput
+MMLB-03	227	identifier	p99	paragraph	than their non-STEM counterparts ($54,745 vs. $40,505). See Chapter 1.	p24	title	1. Diversity in the STEM workforce varies widely across jobs
+MMLB-03	227	section_name	p9	paragraph	orking in science, technology, engineering and math fields. See Methodology for details.	p102	title	Methodology
+MMLB-03	227	page_number	p26	paragraph	s based on the Standard Occupational Classification system. See the sidebar on page 33 for more on the characteristics of soci	p33	title	Social sciences are a popular college major but comprise a small occupational gr
+MMLB-03	227	page_number	p28	paragraph	ctitioners and technicians, computer workers and engineers. See the sidebar on page 99 for survey findings on “middle-skills” 	p99	paragraph	“Middle-skills” STEM workers are particularly likely to have had additional trai

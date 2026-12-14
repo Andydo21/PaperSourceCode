@@ -1,0 +1,3397 @@
+{
+ "seed": 20261211,
+ "claude": {
+  "T2C_001": {
+   "question_id": "E5T2_037",
+   "answer": "I am sorry, but the provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input B.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_002": {
+   "question_id": "E5T2_094",
+   "answer": "The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 3 m, with a value in parentheses of 100 mm which indicates the minimum required distance between the sensor and reflector.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_003": {
+   "question_id": "E5T2_048",
+   "answer": "Evidence is insufficient to determine the production test status condition for the Thermal Shutdown (1) parameter.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_004": {
+   "question_id": "E5T2_059",
+   "answer": "For the IRB 1200-7/0.9 robot at Pos3, the value for Positions at wrist center (mm) X is 901.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_005": {
+   "question_id": "E5T2_068",
+   "answer": "The SA dimension for DSBC-...-C with piston diameter 32 mm is 187 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_006": {
+   "question_id": "E5T2_100",
+   "answer": "At TJ = 25°C, the typical oscillator frequency of the LM2596 is 150 kHz [a3:v242:r314:block:36531:1:0]. The switching frequency is reduced when the second stage current limit is activated [a3:v242:r314:block:36532:1:0].",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_007": {
+   "question_id": "E5T2_016",
+   "answer": "For the Swivel flange SNCS (SNCS-50) with a diameter of 50 mm, the XC dimension under DSBC-...-C is 235.8 mm.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_008": {
+   "question_id": "E5T2_015",
+   "answer": "The weight of the High corrosion protection design for a piston diameter of 50 mm is — 341 — g.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_009": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot in high speed mode is 2000 mm/s [a3:v234:r306:block:35749:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_010": {
+   "question_id": "E5T2_093",
+   "answer": "Evidence is insufficient to determine the sensing distance for E3Z-B62 / E3Z-B82 and what footnote *4 adds.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_011": {
+   "question_id": "E5T2_089",
+   "answer": "The Part No. for Clevis foot LBG-32 is 31761, and it is ATEX-compliant.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash|D_full",
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_012": {
+   "question_id": "E5T2_040",
+   "answer": "The PNP transistor output models, such as NX1P2-1140DT1, have a condition marked as '*1'.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_013": {
+   "question_id": "E5T2_052",
+   "answer": "For the floor mounted configuration of the ABB IRB 1200, the endurance load (in operation) for Force z is -550 ±980 N [a3:v245:r317:block:36878:1:0].",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_014": {
+   "question_id": "E5T2_067",
+   "answer": "The Part No. for the DSBC cylinder with Piston Ø 80 mm, stroke 50 mm, and With PPV cushioning is 3656335 (or type DSBC-80-50-D3-PPVA-N3).",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_015": {
+   "question_id": "E5T2_047",
+   "answer": "The recommended surface-mount Schottky diodes under the 4-A to 6-A diodes category for 50 V or more are SB550, 50SQ080, and 50WQ05.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_016": {
+   "question_id": "E5T2_061",
+   "answer": "For the Standard cylinders DSBC to ISO 15552 with a bore size of 80 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 70.4 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_017": {
+   "question_id": "E5T2_088",
+   "answer": "No, the trunnion flange ZNCF/CRZNG cannot be mounted on all specified variants. It cannot be mounted in combination with E1, can only be mounted on the end cap in combination with E2, and can only be mounted on the bearing cap in combination with E3.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_018": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 2000 mm/s in high speed mode.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_019": {
+   "question_id": "E5T2_029",
+   "answer": "The supplied evidence is insufficient to determine the specific model for the Sensor I/O Connector with M12 size, standard cable, straight shape, and 2 m cable length.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_020": {
+   "question_id": "E5T2_061",
+   "answer": "For the Festo DSBC standard cylinder with a bore size of 80 mm and a stroke range of 10 to 50 mm, the value for WH+A2 is 70.4 mm.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_021": {
+   "question_id": "E5T2_069",
+   "answer": "The XA dimension for DSBC-... with a piston diameter of 50 mm is 173.8 mm (and 240.8 mm for DSBC-...-C).",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_022": {
+   "question_id": "E5T2_030",
+   "answer": "The PNP output model for the Diffuse-reflective wide-beam sensor is E3Z-D81/D86.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_023": {
+   "question_id": "E5T2_004",
+   "answer": "The maximum operating speed for Joint #3 of the LS3-B401S/C model is 1100 mm/sec.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_024": {
+   "question_id": "E5T2_088",
+   "answer": "No, the trunnion flange ZNCF/CRZNG cannot be mounted in combination with the DSBC-...-E1 variant. It can only be mounted on the end cap in combination with the DSBC-...-E2 variant, and it can only be mounted on the bearing cap in combination with the DSBC-...-E3 variant.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_025": {
+   "question_id": "E5T2_005",
+   "answer": "For the LS3-B401S/C model, the rated Joint #4 allowable moment of inertia is 0.005 kg • m2 when the center of gravity is at the center of each arm [a3:v236:r308:block:35855:1:0], [a3:v236:r308:block:35858:1:0].",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_026": {
+   "question_id": "E5T2_094",
+   "answer": "The sensing distance of the E3Z-R61/R66 when using the E39-R1 reflector is 3 m (100 mm). The value in parentheses indicates the minimum required distance between the sensor and the reflector.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_027": {
+   "question_id": "E5T2_067",
+   "answer": "For the DSBC cylinder with a piston diameter of 80 mm, a stroke of 50 mm, and PPV cushioning (DSBC-...-D3 version), the Part No. is 3656335 (Type: DSBC-80-50-D3-PPVA-N3).",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_028": {
+   "question_id": "E5T2_016",
+   "answer": "The dimension for XC under DSBC-...-C for the Swivel flange SNCS with Ø 50 mm is 235.8 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_029": {
+   "question_id": "E5T2_014",
+   "answer": "I am sorry, but the evidence is insufficient to provide the ZF dimension for DSBC-... with piston diameter 32 mm under the -C variant.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_030": {
+   "question_id": "E5T2_097",
+   "answer": "The output points specification for the NX1P2-1140DT1 model is 16 points, PNP transistor, under condition *1.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_031": {
+   "question_id": "E5T2_051",
+   "answer": "The Endurance load (in operation) for Force xy when the manipulator is Wall mounted is ± 1210 N.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_032": {
+   "question_id": "E5T2_040",
+   "answer": "In the NX1P series CPU units table, PNP transistor output models such as NX1P2-1140DT1 are designated with footnote *1, which specifies that they come with load short-circuit protection.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_033": {
+   "question_id": "E5T2_100",
+   "answer": "At TJ = 25°C, the typical oscillator frequency of the LM2596 is 150 kHz. The switching frequency is reduced when the second stage current limit is activated during current overload.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_034": {
+   "question_id": "E5T2_082",
+   "answer": "I am sorry, but the provided evidence does not contain information regarding a \"Debugging and Forced refreshing\" row-group or the maximum number of forced variables for CJ-series for the NX1P2-[] CPU Unit.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_035": {
+   "question_id": "E5T2_097",
+   "answer": "The NX1P2-1140DT1 model features 16 output points (PNP transistor). This specification applies under the condition that it has load short-circuit protection.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_036": {
+   "question_id": "E5T2_057",
+   "answer": "At Pos5 of the ABB IRB 1200-7/0.7 working range, the angle for Axis 3 is -200°.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_037": {
+   "question_id": "E5T2_102",
+   "answer": "The provided evidence is insufficient to determine the thermal shutdown hiccup time for the TPS54302 or the conditions that apply to it, as hiccup time is not listed in the provided datasheet excerpt.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_038": {
+   "question_id": "E5T2_045",
+   "answer": "The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245 °C.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_039": {
+   "question_id": "E5T2_012",
+   "answer": "For the DSBC standard cylinder with a diameter of 50 mm, the maximum A1 value is 70 mm.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_040": {
+   "question_id": "E5T2_033",
+   "answer": "The communications cycle for the NX1P2-9B24DT model's built-in EtherCAT port is 4,000 Δs to 8,000 Δs in 250-Δs increments.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_041": {
+   "question_id": "E5T2_014",
+   "answer": "The supplied evidence is insufficient to provide the ZF dimension for the DSBC-... cylinder with a 32 mm piston diameter under the -C variant.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_042": {
+   "question_id": "E5T2_090",
+   "answer": "The ambient temperature for the protective bellows kit DADB-V6 is -10 to +80 °C [a3:v243:r315:block:36765:1:0]. The evidence references footnote 2) regarding the ambient temperature, but the specific text for footnote 2) is not provided in the supplied evidence [a3:v243:r315:block:36765:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_043": {
+   "question_id": "E5T2_070",
+   "answer": "I am sorry, but the evidence is insufficient to answer the question about the swivel flange SNCL, as the provided data only contains information for SNCS.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_044": {
+   "question_id": "E5T2_012",
+   "answer": "The maximum A1 value for the Festo DSBC standard cylinder with a diameter of 50 mm is 70 mm.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_045": {
+   "question_id": "E5T2_007",
+   "answer": "I am sorry, but the provided evidence is insufficient to determine the maximum speed for the J1 axis of the CRX-10iA/L robot.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_046": {
+   "question_id": "E5T2_056",
+   "answer": "For the IRB 1200-7/0.7, the position at the wrist center along the Z coordinate for Pos1 is 1102 mm.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_047": {
+   "question_id": "E5T2_063",
+   "answer": "The Part No. for the standard cylinder DSBC with a 50 mm piston diameter and a 20 mm stroke under 'With PPV cushioning' is 2098969 [a3:v243:r315:block:36646:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_048": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm) when using the E39-R1S, or 3 m (100 mm) when using the E39-R1, and the footnote specifies the minimum required distance between the sensor and reflector in parentheses.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_049": {
+   "question_id": "E5T2_066",
+   "answer": "For the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 50 mm, the Part No. under 'With PPS cushioning' is 138634.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_050": {
+   "question_id": "E5T2_010",
+   "answer": "For DSBC-... with a piston diameter of 32, the maximum impact energy in the end positions is 0.4 J, and in combination with the trunnion mounting kit DAMT, it is 0.1 J.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_051": {
+   "question_id": "E5T2_052",
+   "answer": "For the Floor mounted configuration, the Endurance load (in operation) for Force z is -550 ±980 N.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed",
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_052": {
+   "question_id": "E5T2_046",
+   "answer": "The junction-to-ambient thermal resistance (RθJA) for the LM2596 in the KTW (TO-263) 5-pin package under condition See (5) is 50 °C/W.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_053": {
+   "question_id": "E5T2_004",
+   "answer": "The maximum operating speed for Joint #3 of the LS3-B401S/C model is 1100 mm/sec [a3:v236:r308:block:35855:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_054": {
+   "question_id": "E5T2_099",
+   "answer": "The SD/SS pin input voltage for the LM2596 has a maximum rating of 6 V. If the clamp voltage is exceeded, the current must be limited to a maximum of 1 mA.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_055": {
+   "question_id": "E5T2_002",
+   "answer": "For the Suspended robot configuration, the Torque z Endurance load (in operation) is ±280 Nm.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_056": {
+   "question_id": "E5T2_103",
+   "answer": "Evidence is insufficient to determine the minimum on time (tMIN_ON) and its qualification for the TPS54302.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_057": {
+   "question_id": "E5T2_012",
+   "answer": "The A1 maximum value for the DSBC standard cylinder with a diameter of 50 mm is 70 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_058": {
+   "question_id": "E5T2_061",
+   "answer": "For the Standard cylinders DSBC, to ISO 15552 with a bore size of 80 and a stroke range of 10 to 50 mm, the value for WH+A2 is 70.4.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_059": {
+   "question_id": "E5T2_027",
+   "answer": "The NPN output model for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) with a sensing distance of 500 mm [800 mm] using Pre-wired models (2 m) is E3Z-B61.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_060": {
+   "question_id": "E5T2_013",
+   "answer": "The Part No. for a cylinder with a piston diameter of 40 mm, a stroke of 50 mm, and PPV cushioning is 3660619 (for DSBC-40-50-D3-PPVA-N3).",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_061": {
+   "question_id": "E5T2_068",
+   "answer": "The SA dimension for DSBC-...-C with a piston diameter of 32 mm is 187 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_062": {
+   "question_id": "E5T2_086",
+   "answer": "The part number for the L34 inductor from manufacturer SCHOTT for surface-mount installation is 67148790.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_063": {
+   "question_id": "E5T2_015",
+   "answer": "For a piston diameter of 50 mm, the weight of the High corrosion protection design is 341 g.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_064": {
+   "question_id": "E5T2_045",
+   "answer": "The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245 °C [a3:v242:r314:block:36512:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_065": {
+   "question_id": "E5T2_058",
+   "answer": "The angle for Axis 2 at Pos3 for the IRB 1200-5/0.9 is +90°.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_066": {
+   "question_id": "E5T2_048",
+   "answer": "The production test status condition for the Thermal Shutdown (1) parameter is not provided in the Electrical Characteristics table.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_067": {
+   "question_id": "E5T2_082",
+   "answer": "The provided evidence is insufficient to determine the maximum number of forced variables for CJ-series under the Debugging and Forced refreshing specifications for the NX1P2-[] CPU Unit.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_068": {
+   "question_id": "E5T2_097",
+   "answer": "For the NX1P2-1140DT1 model, the output points specification is 16 points, and the condition that applies to it is PNP transistor*1.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_069": {
+   "question_id": "E5T2_071",
+   "answer": "The provided evidence is insufficient to determine the XC dimension for the swivel flange SNCL with a piston diameter of 32, as the supplied datasheet only includes dimensions for the swivel flange SNCS.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_070": {
+   "question_id": "E5T2_019",
+   "answer": "The maximum rated DC collector current, limited by Tvjmax for IKW40N120H3 when Tc = 100 °C is 40 A.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_071": {
+   "question_id": "E5T2_097",
+   "answer": "The output points specification for the NX1P2-1140DT1 model is 16 points PNP transistor, and the condition that applies to it is with the load short-circuit protection.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_072": {
+   "question_id": "E5T2_053",
+   "answer": "For the Wall mounted configuration, the Max. load (emergency stop) for Torque xy is \u00171650 Nm.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_073": {
+   "question_id": "E5T2_049",
+   "answer": "The Average Positioning accuracy for the robot IRB 1100-4/0.475 is 0.08 mm based on typical production calibration data.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_074": {
+   "question_id": "E5T2_008",
+   "answer": "Evidence is insufficient to determine the motion range for the J1 axis of the CRX-10iA/L robot.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_075": {
+   "question_id": "E5T2_089",
+   "answer": "The Part No. for Clevis foot LBG-32 is 31761, and evidence is insufficient regarding its compliance.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_076": {
+   "question_id": "E5T2_011",
+   "answer": "The material for the Spring of the DSBC-...-E1/E2/E3 variant is high-alloy stainless steel [a3:v243:r315:block:36620:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_077": {
+   "question_id": "E5T2_040",
+   "answer": "The condition that applies to PNP transistor output models such as NX1P2-1140DT1 is that they feature load short-circuit protection.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_078": {
+   "question_id": "E5T2_072",
+   "answer": "The D1 max. dimension for a cylinder with piston diameter size 32 and stroke range 10 ... 50 is 38 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_079": {
+   "question_id": "E5T2_072",
+   "answer": "The D1 max. dimension for a cylinder with a piston diameter size of 32 and a stroke range of 10 ... 50 is 38.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_080": {
+   "question_id": "E5T2_033",
+   "answer": "For the NX1P2-9B24DT model, the built-in EtherCAT port communications cycle is 4,000 μs to 8,000 μs in 250-μs increments.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_081": {
+   "question_id": "E5T2_028",
+   "answer": "Evidence is insufficient to determine the model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_082": {
+   "question_id": "E5T2_102",
+   "answer": "Evidence is insufficient to determine the thermal shutdown hiccup time for the TPS54302.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_083": {
+   "question_id": "E5T2_001",
+   "answer": "The Force xy Max. load (emergency stop) for the Wall mounted robot configuration is \u0017± 1940 N.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_084": {
+   "question_id": "E5T2_001",
+   "answer": "For the Wall mounted robot configuration, the Force xy Max. load (emergency stop) is \\pm 1940 \\text{ N}.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_085": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm minimum required distance) when using the E39-R1S, and 3 m (100 mm minimum required distance) when using the E39-R1. The footnote specifies that values in parentheses indicate the minimum required distance between the sensor and reflector.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_086": {
+   "question_id": "E5T2_019",
+   "answer": "For the IKW40N120H3, the maximum rated DC collector current limited by Tvjmax is 40 A at Tc = 100 °C [a3:v237:r309:block:35933:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_087": {
+   "question_id": "E5T2_061",
+   "answer": "For the Standard cylinder DSBC with a bore size of 80 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 70.4.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_088": {
+   "question_id": "E5T2_094",
+   "answer": "The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 3 m (100 mm), and the value in parentheses means the minimum required distance between the sensor and reflector.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_089": {
+   "question_id": "E5T2_034",
+   "answer": "The NX1W-CIF12 features an isolated RS-422A/485 communications port.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_090": {
+   "question_id": "E5T2_065",
+   "answer": "For the standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm under 'With PPS cushioning', the Type is DSBC-50-20-PPSA-N3.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_091": {
+   "question_id": "E5T2_056",
+   "answer": "The position at wrist center along the Z coordinate for Pos1 of IRB 1200-7/0.7 is 1102 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_092": {
+   "question_id": "E5T2_037",
+   "answer": "The supplied evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input B.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_093": {
+   "question_id": "E5T2_100",
+   "answer": "The typical oscillator frequency of the LM2596 at T_J = 25\\u00b0C is 150 kHz, and it is reduced when the second stage current limit is activated.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_094": {
+   "question_id": "E5T2_093",
+   "answer": "The evidence is insufficient to state what footnote *4 adds. However, the sensing distances for the Transparent PET bottle type Retro-reflective models E3Z-B62 / E3Z-B82 (wide-beam) are 2 m (100 mm) when using the E39-R1S reflector.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_095": {
+   "question_id": "E5T2_067",
+   "answer": "For the DSBC cylinder version with sensor slots on 3 sides (DSBC-...-D3), with a piston diameter of 80 mm, a stroke of 50 mm, and PPV cushioning, the Part No. is 3656335 (Type: DSBC-80-50-D3-PPVA-N3).",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_096": {
+   "question_id": "E5T2_051",
+   "answer": "When the manipulator is wall mounted, the endurance load in operation for Force xy is ±1210 N.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_097": {
+   "question_id": "E5T2_007",
+   "answer": "I am sorry, but the provided evidence does not contain information regarding the maximum speed for the J1 axis of the CRX-10iA/L robot.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_098": {
+   "question_id": "E5T2_014",
+   "answer": "The supplied evidence is insufficient to determine the ZF dimension for the DSBC-... cylinder with a 32 mm piston diameter under the -C variant, as the ZF dimension is not mentioned in the provided text.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_099": {
+   "question_id": "E5T2_051",
+   "answer": "When the manipulator is wall mounted, the Endurance load (in operation) for Force xy is \\pm 1210 N (± 1210 N).",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_100": {
+   "question_id": "E5T2_057",
+   "answer": "The angle for Axis 3 at Pos5 of IRB 1200-7/0.7 is -200°.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_101": {
+   "question_id": "E5T2_010",
+   "answer": "For DSBC-... with a piston diameter of 32, the maximum impact energy in the end positions is 0.4 J. In combination with the trunnion mounting kit DAMT, the maximum energy is 0.1 J.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_102": {
+   "question_id": "E5T2_018",
+   "answer": "The Part No. for the Double solenoid valve with For [mm] size 32, 40 under the Recommended solenoid valves CPE table is 196939.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_103": {
+   "question_id": "E5T2_091",
+   "answer": "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is insertable in slot length-wise. It carries the restriction that it can only be used in combination with DSBC-...-D3.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_104": {
+   "question_id": "E5T2_082",
+   "answer": "I am sorry, but the provided evidence is insufficient to determine the maximum number of forced variables for CJ-series under the Debugging and Forced refreshing row-group for the NX1P2-[] CPU Unit.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_105": {
+   "question_id": "E5T2_010",
+   "answer": "For DSBC-... with a piston diameter of 32, the maximum impact energy in the end positions is 0.4 J. In combination with the trunnion mounting kit DAMT, the maximum impact energy is 0.1 J.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_106": {
+   "question_id": "E5T2_063",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm under 'With PPV cushioning' is 2098969 [a3:v243:r315:block:36646:1:0].",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_107": {
+   "question_id": "E5T2_057",
+   "answer": "For the IRB 1200-7/0.7, the angle for Axis 3 at Pos5 is -200°.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_108": {
+   "question_id": "E5T2_072",
+   "answer": "For a cylinder with a piston diameter size of 32 mm and a stroke range of 10 ... 50 mm, the D1 max. dimension is 38.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_109": {
+   "question_id": "E5T2_002",
+   "answer": "The Torque z Endurance load (in operation) for the Suspended robot configuration is ±280 Nm.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_110": {
+   "question_id": "E5T2_030",
+   "answer": "The PNP output model for the Diffuse-reflective wide-beam sensor type is E3Z-D81/D86.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed",
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_111": {
+   "question_id": "E5T2_090",
+   "answer": "The ambient temperature for the protective bellows kit DADB-V6 is -10 ... +80 °C, under the condition noting the operating range of proximity sensors and cylinder.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_112": {
+   "question_id": "E5T2_011",
+   "answer": "The material for the Spring of the DSBC-...-E1/E2/E3 variant is high-alloy stainless steel.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed",
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_113": {
+   "question_id": "E5T2_091",
+   "answer": "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is insertable in slot lengthwise. The table indicates a footnote restriction (1)) on this mounting type, but the specific text and details of footnote 1 are not provided in the supplied evidence.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_114": {
+   "question_id": "E5T2_090",
+   "answer": "The ambient temperature for the protective bellows kit DADB-V6 is -10 ... +80 °C, provided that the operating range of proximity sensors and the cylinder is noted.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_115": {
+   "question_id": "E5T2_096",
+   "answer": "The evidence is insufficient to provide the ON/OFF response time for General-purpose input A of the NX1P2 CPU unit specifically or what is added to it.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_116": {
+   "question_id": "E5T2_060",
+   "answer": "For the IRB 1200-7/0.9 model at Pos1, the Angle for Axis 3 is -85°.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_117": {
+   "question_id": "E5T2_063",
+   "answer": "The Part No. for the Standard cylinder DSBC with a Piston diameter of 50 mm and a Stroke of 20 mm under 'With PPV cushioning' is 2098969.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_118": {
+   "question_id": "E5T2_059",
+   "answer": "For IRB 1200-7/0.9 at Pos3, the value for Positions at wrist center (mm) X is 901 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_119": {
+   "question_id": "E5T2_006",
+   "answer": "The Standard cycle time for the LS3-B401S/C model is 0.42 sec. This cycle time is measured based on round-trip arch motion (300 mm norizontal, 25 mm vertical) with Accel 120% arid 2 Rg payload, with path coordinates optimized for maximum gravity.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_120": {
+   "question_id": "E5T2_009",
+   "answer": "According to the FANUC CRX-10iA Collaborative Robot Datasheet, the maximum speed in high speed mode is 2000 mm/s, though during short distance motions the speed may not reach this stated maximum value.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_121": {
+   "question_id": "E5T2_101",
+   "answer": "The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA, and it applies under the condition that T_J = -40°C to +125°C and V_IN = 4.5V to 28V.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_122": {
+   "question_id": "E5T2_002",
+   "answer": "For the Suspended robot configuration, the Torque z Endurance load in operation is ±280 Nm.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_123": {
+   "question_id": "E5T2_010",
+   "answer": "For DSBC-... with a piston diameter of 32 mm, the maximum impact energy in the end positions is 0.4 J. In combination with the trunnion mounting kit DAMT, the maximum impact energy is 0.1 J.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_124": {
+   "question_id": "E5T2_047",
+   "answer": "Under the 4-A to 6-A diodes category, the recommended surface-mount Schottky diode for 50 V or more is 50WQ05 [a3:v242:r314:block:36568:1:0].",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_125": {
+   "question_id": "E5T2_068",
+   "answer": "The SA dimension for the DSBC-...-C cylinder with a piston diameter of 32 mm is 187 mm.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_126": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 2000mm/s in high speed mode.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_127": {
+   "question_id": "E5T2_006",
+   "answer": "The Standard cycle time for the LS3-B401S/C model is 0.42 sec. The condition for this measurement is indicated with a footnote (*2), but the specific condition details are not provided in the text.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_128": {
+   "question_id": "E5T2_090",
+   "answer": "The ambient temperature for the protective bellows kit DADB-V6 is — 10 ... + 80 °C, and the condition is referenced by footnote 2.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_129": {
+   "question_id": "E5T2_037",
+   "answer": "The provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input B.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_130": {
+   "question_id": "E5T2_091",
+   "answer": "The position transmitter SMAT-8E-S50-IU-M8 is insertable in slot length-wise with restriction 1.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_131": {
+   "question_id": "E5T2_011",
+   "answer": "The material for the spring of the DSBC-...-E1/E2/E3 variant is high-alloy stainless steel.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_132": {
+   "question_id": "E5T2_067",
+   "answer": "The Part No. for the DSBC cylinder with Piston  80 mm, stroke 50 mm, and with PPV cushioning (DSBC-...-D3 version) is 3656335.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_133": {
+   "question_id": "E5T2_062",
+   "answer": "For the DSBC standard cylinders with a bore size of 100 mm and a stroke range of 10 to 50 mm, the value for WH+A2 is 74.3.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_134": {
+   "question_id": "E5T2_029",
+   "answer": "The provided evidence is insufficient to specify the model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_135": {
+   "question_id": "E5T2_041",
+   "answer": "The ON/OFF delay for AC input in Digital I/O units is 10 ms/40 ms.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_136": {
+   "question_id": "E5T2_004",
+   "answer": "The Maximum operating speed for Joint #3 of the LS3-B401S/C model is 1100 mm/sec.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_137": {
+   "question_id": "E5T2_008",
+   "answer": "Evidence is insufficient to determine the Motion range for J1 axis of the CRX-10iA/L robot.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_138": {
+   "question_id": "E5T2_093",
+   "answer": "{\"answer\":\"The sensing distance for the Retro-reflective PET bottle wide-beam model without M.S.R. function (E3Z-B62 / E3Z-B82) is 2 m (100 mm) when using the E39-R1S reflector. The provided evidence does not contain a footnote specifically labeled '*4'; however, the asterisk (*) footnote specifies that values in parentheses indicate the minimum required distance between the sensor and reflector.\",\"claims\":[{\"subject\":\"E3Z-B62 / E3",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_139": {
+   "question_id": "E5T2_096",
+   "answer": "The provided evidence does not contain the specific ON/OFF response time of General-purpose input A of the NX1P2 CPU unit. However, a value from 0 to 32 ms (default: 1 ms) set on the Support Software is added to the fixed hardware response time.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_140": {
+   "question_id": "E5T2_058",
+   "answer": "For the IRB 1200-5/0.9, the Angle (degrees) for Axis 2 at Pos3 is +90°.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_141": {
+   "question_id": "E5T2_062",
+   "answer": "For the Standard cylinder DSBC with a bore size of 100 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 74.3 mm [a3:v243:r315:block:36785:1:0][a3:v243:r315:block:36637:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_142": {
+   "question_id": "E5T2_098",
+   "answer": "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 %u s [a3:v238:r310:block:36385:1:0]. The provided evidence is insufficient to state what it depends on.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_143": {
+   "question_id": "E5T2_066",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 50 mm under 'With PPS cushioning' is 138634.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed",
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_144": {
+   "question_id": "E5T2_047",
+   "answer": "The recommended surface-mount Schottky diodes under the 4-A to 6-A diodes category for 50 V or more are SB550 and 50SQ080.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_145": {
+   "question_id": "E5T2_036",
+   "answer": "I am sorry, but the provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input A.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_146": {
+   "question_id": "E5T2_006",
+   "answer": "The standard cycle time for the LS3-B401S/C model is 0.42 sec. The provided evidence does not contain the details or footnote specifying the condition under which it is measured.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_147": {
+   "question_id": "E5T2_071",
+   "answer": "Evidence is insufficient to determine the XC dimension for swivel flange SNCL under the DSBC-... column for piston diameter 32, as the provided evidence only details the swivel flange SNCS.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_148": {
+   "question_id": "E5T2_026",
+   "answer": "{\n  \"answer\": \"The NPN output model for the 'Retroreflective model (with M.S.R. function)' is listed as E3Z-R61/R66 [a3:v240:r312:block:36474:1:0]. However, the provided evidence is insufficient to determine which specific model code corresponds to the Connector type connection method.\",\n  \"claims\": [\n    {\n      \"subject\": \"Retroreflective model (with M.S.R. function)\",\n      \"attribute\": \"NPN output model\",\n      \"value\": \"E3Z-R61/R66\",\n      \"condition\": \"general rating/performance specification\",\n      \"evidence_ids\": [\n        \"a3:v240:r312:block:36474:1:0\"\n      ]\n    },\n    {\n      \"subject\": \"Retroreflective model (with M.S.R. function)\",\n      \"attribute\": \"NPN output model\",\n      \"value\": \"insufficient evidence to distinguish the specific model code for Connector type\",\n      \"condition\": \"Connector type connection method\",\n      \"evidence_ids\": [\n        \"a3:v240:r312:block:36474:1:0\"",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_149": {
+   "question_id": "E5T2_053",
+   "answer": "For the Wall mounted configuration, the Max. load (emergency stop) for Torque xy is ±1650 Nm.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_150": {
+   "question_id": "E5T2_017",
+   "answer": "The Part No. for the single solenoid valve with size 32, 40 under the Recommended solenoid valves CPE table is 196941.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_151": {
+   "question_id": "E5T2_001",
+   "answer": "For the Wall mounted robot configuration, the Force xy Max. load (emergency stop) is ±1940 N [a3:v245:r317:block:36860:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_152": {
+   "question_id": "E5T2_030",
+   "answer": "The PNP output models for the Diffuse-reflective wide-beam sensor type are E3Z-D81 and E3Z-D86.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_153": {
+   "question_id": "E5T2_017",
+   "answer": "The Part No. for the Single solenoid valve with size 32, 40 mm under the Recommended solenoid valves CPE table is 196941.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_154": {
+   "question_id": "E5T2_015",
+   "answer": "The weight of the High corrosion protection design for piston diameter 50 mm is 341 g.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_155": {
+   "question_id": "E5T2_058",
+   "answer": "For the IRB 1200-5/0.9, the angle for Axis 2 at Pos3 is +90°.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_156": {
+   "question_id": "E5T2_069",
+   "answer": "The XA dimension for DSBC-... with a piston diameter of 50 mm is 173.8 mm, and for DSBC-...-C it is 240.8 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_157": {
+   "question_id": "E5T2_099",
+   "answer": "The maximum SD/SS pin input voltage for the LM2596 is 6 V. If the internal clamp voltage is exceeded, the current must be limited to a maximum of 1 mA.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_158": {
+   "question_id": "E5T2_053",
+   "answer": "For the Wall mounted configuration, the Max. load (emergency stop) for Torque xy is \\pm 1650 \\text{ Nm} (±1650 Nm).",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_159": {
+   "question_id": "E5T2_064",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_160": {
+   "question_id": "E5T2_002",
+   "answer": "The Torque z endurance load (in operation) for the Suspended robot configuration is ±280 Nm.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_161": {
+   "question_id": "E5T2_053",
+   "answer": "For the Wall mounted configuration, the Max. load (emergency stop) for Torque xy is ± 1650 Nm.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_162": {
+   "question_id": "E5T2_086",
+   "answer": "The part number for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT is 67148790.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_163": {
+   "question_id": "E5T2_006",
+   "answer": "The standard cycle time for the LS3-B401S/C model is 0.42 sec, measured based on round-trip arch motion (300 mm horizontal, 25 mm vertical) with Accel 120% and 2 kg payload (path coordinates optimized for maximum gravity).",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_164": {
+   "question_id": "E5T2_019",
+   "answer": "For the IKW40N120H3 IGBT, the maximum rated DC collector current (Ic) limited by T_vjmax at a case temperature (Tc) of 100 °C is 40 A [a3:v237:r309:block:35933:1:0].",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_165": {
+   "question_id": "E5T2_101",
+   "answer": "The typical pulse skip mode peak inductor current threshold (I(SKIP)) for the TPS54302 is 500 mA. Unless otherwise noted, the specifications in the Electrical Characteristics section apply under the qualification of T_J = -40°C to +125°C and V_IN = 4.5V to 28V.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_166": {
+   "question_id": "E5T2_017",
+   "answer": "Under the Recommended solenoid valves CPE table, the Part No. for the Single solenoid valve for sizes 32 and 40 mm is 196941.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_167": {
+   "question_id": "E5T2_048",
+   "answer": "The supplied evidence is insufficient to determine the production test status condition for the Thermal Shutdown (1) parameter because footnote (1) text and details regarding production testing are not included in the provided text.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_168": {
+   "question_id": "E5T2_085",
+   "answer": "The part number for the inductor L33 under the RENCO manufacturer for THROUGH-HOLE mounting is RL-1283-22-43.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_169": {
+   "question_id": "E5T2_085",
+   "answer": "The part number for the inductor L33 under the RENCO manufacturer for through-hole mounting is RL-1283-22-43 [a3:v242:r314:block:36540:1:0].",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_170": {
+   "question_id": "E5T2_027",
+   "answer": "The NPN output models for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) with a sensing distance of 500 mm [800 mm] are E3Z-B61 and E3Z-B66.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_171": {
+   "question_id": "E5T2_008",
+   "answer": "The provided evidence is insufficient to determine the motion range for the J1 axis of the CRX-10iA/L robot.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_172": {
+   "question_id": "E5T2_064",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm, a stroke of 20 mm, and PPV cushioning is 2125490.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_173": {
+   "question_id": "E5T2_064",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490 (a3:v243:r315:block:36646:1:0).",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_174": {
+   "question_id": "E5T2_013",
+   "answer": "Under 'With PPV cushioning', the Part No. for a cylinder with a piston diameter of 40 mm and a stroke of 50 mm is 3660619.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_175": {
+   "question_id": "E5T2_099",
+   "answer": "The maximum SD/SS pin input voltage for the LM2596 is 6 V [a3:v242:r314:block:36512:1:0]. If the clamp voltage is exceeded, the input current must be limited to a maximum of 1 mA [a3:v242:r314:block:36513:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_176": {
+   "question_id": "E5T2_102",
+   "answer": "I am sorry, but the provided evidence does not contain information about the thermal shutdown hiccup time for the TPS54302 or the conditions that apply to it.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_177": {
+   "question_id": "E5T2_059",
+   "answer": "For the IRB 1200-7/0.9 at Pos3, the value for Positions at wrist center (mm) X is 901 mm.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_178": {
+   "question_id": "E5T2_101",
+   "answer": "The typical pulse skip mode peak inductor current threshold (I(SKIP)) for the TPS54302 is 500 mA [a3:v241:r313:block:36499:1:0]. In the datasheet table, this parameter is qualified by footnote marker (1), though the text explaining footnote (1) is not included in the provided evidence [a3:v241:r313:block:36499:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_179": {
+   "question_id": "E5T2_013",
+   "answer": "The Part No. for a cylinder with a Piston diameter of 40 mm and a Stroke of 50 mm under 'With PPV cushioning' is 3660619.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_180": {
+   "question_id": "E5T2_047",
+   "answer": "Under the 4-A to 6-A diodes category, the recommended surface-mount Schottky diode for 50 V or more is 50WQ05.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_181": {
+   "question_id": "E5T2_015",
+   "answer": "The weight of the High corrosion protection design for a piston diameter of 50 mm is 341 g.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_182": {
+   "question_id": "E5T2_065",
+   "answer": "The Type for the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm under 'With PPS cushioning' is DSBC-50-20-PPSA-N3.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_183": {
+   "question_id": "E5T2_042",
+   "answer": "The ON/OFF delay for Relay output in Digital I/O units is 15 ms/15 ms.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed",
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_184": {
+   "question_id": "E5T2_099",
+   "answer": "The maximum SD/SS pin input voltage for the LM2596 is 6 V. If the clamp voltage is exceeded, the current must be limited to a maximum of 1 mA.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_185": {
+   "question_id": "E5T2_041",
+   "answer": "In Digital I/O units, the ON/OFF delay for AC input is 10 ms/40 ms.",
+   "uses": [
+    "gemini-3.5-flash|D_full",
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_186": {
+   "question_id": "E5T2_029",
+   "answer": "I am sorry, but the provided evidence is insufficient to determine the model for the Sensor I/O Connector with M12 size, standard cable, straight shape, and 2 m cable length.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_187": {
+   "question_id": "E5T2_048",
+   "answer": "The provided evidence is insufficient to determine the production test status condition for the Thermal Shutdown (1) parameter.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_188": {
+   "question_id": "E5T2_062",
+   "answer": "For the Standard cylinders DSBC, to ISO 15552 with a bore size of 100 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 74.3.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_189": {
+   "question_id": "E5T2_060",
+   "answer": "For IRB 1200-7/0.9 at Pos1, the Angle (degrees) for Axis 3 is -85°.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_190": {
+   "question_id": "E5T2_017",
+   "answer": "The Part No. for the Single solenoid valve with size 32, 40 under the Recommended solenoid valves CPE table is 196941.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_191": {
+   "question_id": "E5T2_001",
+   "answer": "The Force xy Max. load (emergency stop) for the Wall mounted robot configuration is \u0010\u0011 1940 N.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_192": {
+   "question_id": "E5T2_092",
+   "answer": "For the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86, the sensing distance is 4 m (100 mm) when using the E39-R1S reflector, and 3 m (100 mm) when using the E39-R1 reflector. The footnote specifies the reflector used for each distance: (When using the E39-R1S) for 4 m (100 mm) and (When using the E39-R1) for 3 m (100 mm).",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_193": {
+   "question_id": "E5T2_095",
+   "answer": "The I/O power supply to NX units is not provided on the NX1P2-[] CPU Unit. When using the I/O power supply from the NX bus, an additional I/O power supply unit is required, which has a maximum I/O power supply current of 4 A.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_194": {
+   "question_id": "E5T2_027",
+   "answer": "{\"answer\":\"According to the provided datasheet, the NPN output model for the standard-beam Retro-reflective model for PET bottles (without M.S.R. function) with a sensing distance of 500 mm (80 mm) is listed as E3Z-B61/",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_195": {
+   "question_id": "E5T2_008",
+   "answer": "The provided evidence is insufficient to state the motion range for the J1 axis of the CRX-10iA/L robot.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_196": {
+   "question_id": "E5T2_027",
+   "answer": "According to the supplied evidence, the NPN output model listed for the 'Retro-reflective for PET bottles (without MSR function)' standard-beam type with a sensing distance of 500 mm (80 mm) when using the E39-R1S is E3Z-B61/66.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_197": {
+   "question_id": "E5T2_093",
+   "answer": "{\"answer\": \"The sensing distance for the Retro-reflective model for PET bottles (without M.S.R. function) E3Z-B62 / E3Z-B82 is 2 m (100 mm) when using the E39-R1S reflector [a3:v240:r312:block:36481:1:0]. The provided evidence is insufficient to state what footnote *4 adds.\", \"claims\": [{\"subject\": \"E3Z-B62 / E3Z-B82 (Retro-reflective model for PET bottles without M.S.R. function)\", \"attribute\": \"sensing distance\", \"value\": \"2",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_198": {
+   "question_id": "E5T2_095",
+   "answer": "When the type of the I/O power supply to NX units is the supply from the NX bus, an additional I/O power supply unit is required, and the maximum I/O power supply current from that additional unit is 4 A.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_199": {
+   "question_id": "E5T2_018",
+   "answer": "Under the Recommended solenoid valves CPE table, the Part No. for the Double solenoid valve with size 32, 40 mm is 196939.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_200": {
+   "question_id": "E5T2_069",
+   "answer": "For DSBC-... with a 50 mm piston diameter, the XA dimension is 173.8 mm for the standard variant (DSBC-...) and 240.8 mm for the DSBC-...-C variant [a3:v243:r315:block:36687:1:0].",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_201": {
+   "question_id": "E5T2_018",
+   "answer": "Under the Recommended solenoid valves CPE table, the Part No. for the Double solenoid valve with For [mm] size 32, 40 is 196939.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_202": {
+   "question_id": "E5T2_050",
+   "answer": "The Max Positioning accuracy for the robot IRB 1100-4/0.58 is 0.25 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed",
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_203": {
+   "question_id": "E5T2_082",
+   "answer": "The provided evidence is insufficient to determine the maximum number of forced variables for CJ-series under the Debugging and Forced refreshing row-group for the NX1P2-[] CPU Unit.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_204": {
+   "question_id": "E5T2_028",
+   "answer": "The supplied evidence is insufficient to determine the model for the Sensor I/O Connector with M8 size, standard cable, L-shaped shape, and 5 m cable length.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_205": {
+   "question_id": "E5T2_056",
+   "answer": "For Pos1 of the IRB 1200, the position at the wrist center along the Z coordinate is 1102 mm.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_206": {
+   "question_id": "E5T2_096",
+   "answer": "The provided evidence is insufficient to state the ON/OFF response time of General-purpose input A of the NX1P2 CPU unit, and what is added to it.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_207": {
+   "question_id": "E5T2_063",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm under 'With PPV cushioning' is 2098969.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_208": {
+   "question_id": "E5T2_033",
+   "answer": "For the NX1P2-9B24DT, the built-in EtherCAT port communications cycle is 4,000 μs to 8,000 μs in 250-μs increments [a3:v238:r310:block:36259:1:0].",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_209": {
+   "question_id": "E5T2_042",
+   "answer": "The ON/OFF delay for Relay output in Digital I/O units is 15 ms/15 ms [a3:v238:r310:block:36398:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_210": {
+   "question_id": "E5T2_103",
+   "answer": "Evidence is insufficient to determine the minimum on time (tMIN_ON) for the TPS54302 and the qualification that applies to it.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_211": {
+   "question_id": "E5T2_049",
+   "answer": "The average positioning accuracy for the robot IRB 1100-4/0.475 is 0.08 mm.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_212": {
+   "question_id": "E5T2_040",
+   "answer": "In the NX1P series CPU units table, PNP transistor output models such as NX1P2-1140DT1 are designated with a footnote reference \"*1\" (labeled as \"PNP transistor*1\"). Additionally, the output terminal block specifications for these PNP models describe the output terminals as PNP (sourcing) type outputs equipped with a load short-circuit protection function. Note that the full text corresponding to footnote \"*1\" is not provided in the supplied evidence.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_213": {
+   "question_id": "E5T2_046",
+   "answer": "The junction-to-ambient thermal resistance for the LM2596 under KTW (TO-263) 5 pins with See (5) is 50 °C/W.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_214": {
+   "question_id": "E5T2_036",
+   "answer": "The provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input A.",
+   "uses": [
+    "gemini-3.5-flash|D_full",
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_215": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL (SNCS-32) and piston diameter 32 under the DSBC-... column, the XC dimension is 141.1 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_216": {
+   "question_id": "E5T2_049",
+   "answer": "The Average Positioning accuracy for the robot IRB 1100-4/0.475 is 0.08 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_217": {
+   "question_id": "E5T2_050",
+   "answer": "The Max positioning accuracy for the robot IRB 1100-4/0.58 is 0.25 mm [a3:v244:r316:block:36851:1:0].",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_218": {
+   "question_id": "E5T2_103",
+   "answer": "The provided evidence is insufficient to determine the minimum on time (tMIN_ON) for the TPS54302 or the qualification that applies to it.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_219": {
+   "question_id": "E5T2_013",
+   "answer": "Under 'With PPV cushioning', the Part No. for a cylinder with a piston diameter of 40 mm and a stroke of 50 mm (for the DSBC-...-D3 version) is 3660619.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_220": {
+   "question_id": "E5T2_062",
+   "answer": "For the Standard cylinders DSBC with a bore size of 100 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 74.3.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_221": {
+   "question_id": "E5T2_064",
+   "answer": "The Part No. for the DSBC standard cylinder with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_222": {
+   "question_id": "E5T2_016",
+   "answer": "For the Swivel flange SNCS (SNCS-50) with Ø 50 mm, the XC dimension under DSBC-...-C is 235.8.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_223": {
+   "question_id": "E5T2_098",
+   "answer": "For the NX-ECC203 communication coupler, the communications cycle in DC mode is 125 to 10,000 \\mus. This cycle depends on the specifications of the EtherCAT master and the unit configuration.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_224": {
+   "question_id": "E5T2_068",
+   "answer": "me The SA dimension for DSBC-...-C with a piston diameter of 32 mm is 187 mm.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_225": {
+   "question_id": "E5T2_014",
+   "answer": "I am sorry, but the provided evidence is insufficient to determine the ZF dimension for DSBC-... with a piston diameter of 32 mm under the -C variant.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_226": {
+   "question_id": "E5T2_070",
+   "answer": "The evidence is insufficient to provide the XC dimension for the swivel flange SNCL, as the provided evidence only contains data for SNCS.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_227": {
+   "question_id": "E5T2_094",
+   "answer": "When using the E39-R1 reflector, the sensing distance for the E3Z-R61/R66 photoelectric sensor is 3 m (100 mm). The value in parentheses indicates the minimum required distance between the sensor and the reflector.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_228": {
+   "question_id": "E5T2_100",
+   "answer": "At TJ = 25°C, the typical oscillator frequency of the LM2596 is 150 kHz, and it is reduced when the second stage current limit is activated.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_229": {
+   "question_id": "E5T2_072",
+   "answer": "For a cylinder with a piston diameter size of 32 and a stroke range of 10 ... 50 mm, the D1 max. dimension is 38.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_230": {
+   "question_id": "E5T2_026",
+   "answer": "For the 'Retroreflective model (with M.S.R. function)', the NPN output model is listed as E3Z-R61/R66. However, the provided evidence is insufficient to determine which specific model designation (E3Z-R61 or E3Z-R66) corresponds to the Connector type connection method.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_231": {
+   "question_id": "E5T2_034",
+   "answer": "The isolation method for NX1W-CIF12 applies to its RS-422A/485 port.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_232": {
+   "question_id": "E5T2_005",
+   "answer": "The Rated Joint #4 allowable moment of inertia for the LS3-B401S/C model is 0.005 kg • m2.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed",
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_233": {
+   "question_id": "E5T2_028",
+   "answer": "I am sorry, but the provided evidence is insufficient to determine the model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_234": {
+   "question_id": "E5T2_088",
+   "answer": "For the DSBC cylinder variants, the trunnion flange ZNCF/CRZNG cannot be mounted in combination with E1, can only be mounted on the end cap in combination with E2, and can only be mounted on the bearing cap in combination with E3.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_235": {
+   "question_id": "E5T2_034",
+   "answer": "The provided evidence specifies that the NX1W-CIF12 option board features an isolated 1 x RS-422A/485 communications port, but the evidence is insufficient to determine any specific conditions or details regarding its isolation method.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_236": {
+   "question_id": "E5T2_085",
+   "answer": "The RENCO part number for the L33 inductor with through-hole mounting is RL-1283-22-43 [a3:v242:r314:block:36540:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_237": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm)* when using the E39-R1S reflector, and 3 m (100 mm)* when using the E39-R1 reflector. The footnote (*) specifies that values in parentheses indicate the minimum required distance between the sensor and reflector.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_238": {
+   "question_id": "E5T2_026",
+   "answer": "The NPN output model for the Retroreflective model (with M.S.R. function) having a Connector type connection method is E3Z-R66.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_239": {
+   "question_id": "E5T2_029",
+   "answer": "I am sorry, but the provided evidence is insufficient to determine the model for the Sensor I/O Connector with M12 size, Standard cable, Straight shape, and 2 m cable length.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_240": {
+   "question_id": "E5T2_007",
+   "answer": "The provided evidence is insufficient to determine the maximum speed for the J1 axis of the CRX-10iA/L robot.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full",
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_241": {
+   "question_id": "E5T2_071",
+   "answer": "The supplied evidence is insufficient to answer the question because it does not contain data or dimensions for the swivel flange SNCL (it only includes data for SNCS).",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_242": {
+   "question_id": "E5T2_101",
+   "answer": "The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA, and the qualification is that it is a pulse skip mode peak inductor current threshold.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_243": {
+   "question_id": "E5T2_065",
+   "answer": "The Type for the Standard cylinder DSBC with a piston diameter of 50 mm, a stroke of 20 mm, and PPS cushioning is DSBC-50-20-PPSA-N3.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_244": {
+   "question_id": "E5T2_065",
+   "answer": "For the DSBC standard cylinder with a piston diameter of 50 mm and a stroke of 20 mm, the Type under 'With PPS cushioning' is DSBC-50-20-PPSA-N3 [a3:v243:r315:block:36646:1:0].",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_245": {
+   "question_id": "E5T2_095",
+   "answer": "When the type of the I/O power supply to NX units is the supply from the NX bus, an additional I/O power supply unit is required.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_246": {
+   "question_id": "E5T2_098",
+   "answer": "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 ̕s, and it depends on the specifications of the EtherCAT master and the unit configuration.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_247": {
+   "question_id": "E5T2_034",
+   "answer": "The supplied evidence is insufficient to specify any condition for the isolation method of NX1W-CIF12, other than noting that its 1 x RS-422A/485 communications port is isolated.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_248": {
+   "question_id": "E5T2_051",
+   "answer": "When the manipulator is Wall mounted, the Endurance load (in operation) for Force xy is ± 1210 N [a3:v245:r317:block:36860:1:0][a3:v245:r317:block:36880:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_249": {
+   "question_id": "E5T2_012",
+   "answer": "The A1 max. value for the DSBC standard cylinder with a diameter of 50 mm is 70 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_250": {
+   "question_id": "E5T2_096",
+   "answer": "{\n  \"answer\": \"The supplied evidence is insufficient to determine the specific ON/OFF response time for General-purpose input A of the NX1P2 CPU unit. However, a value from 0 to 32 ms (with a default of 1 ms) set on the Support Software is added to",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_251": {
+   "question_id": "E5T2_070",
+   "answer": "The provided evidence is insufficient to determine the XC dimension for the swivel flange SNCL. The provided data only includes dimensions for the swivel flange SNCS, which has an XC dimension of 186.1 mm for piston diameter 32 under the DSBC-...-C column [a3:v243:r315:block:36731:1:0].",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_252": {
+   "question_id": "E5T2_033",
+   "answer": "The communications cycle for the NX1P2-9B24DT model is 4,000 ̀̕ Ὶ́s to 8,000 ̀́̕s in 250-̀́̕s increments.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_253": {
+   "question_id": "E5T2_069",
+   "answer": "For DSBC-... with a piston diameter of 50 mm, the XA dimension is 173.8 mm (and 240.8 mm for the DSBC-...-C variant).",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_254": {
+   "question_id": "E5T2_070",
+   "answer": "The supplied evidence is insufficient to provide the XC dimension for the swivel flange SNCL, as the evidence only contains data for type SNCS-32 (which has an XC dimension of 186.1 mm for piston diameter 32 under the DSBC-...-C column).",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_255": {
+   "question_id": "E5T2_095",
+   "answer": "The I/O power supply to NX units is not provided by the NX1P2-[] CPU Unit [a3:v238:r310:block:36247:1:0]. When using the I/O power supply from the NX bus, an additional I/O power supply unit is required, with a maximum I/O power supply current of 4 A from the additional unit [a3:v238:r310:block:36250:1:0].",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_256": {
+   "question_id": "E5T2_046",
+   "answer": "The junction-to-ambient thermal resistance for the LM2596 under KTW (TO-263) 5 PINS with See(5) is 50 °C/W.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_257": {
+   "question_id": "E5T2_103",
+   "answer": "The provided evidence is insufficient to state the minimum on time (tMIN_ON) for the TPS54302 or any qualifications that apply to it.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_258": {
+   "question_id": "E5T2_045",
+   "answer": "For the KTW package, the maximum lead temperature under Infrared (10 s) soldering is 245 °C.",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_259": {
+   "question_id": "E5T2_091",
+   "answer": "The position transmitter SMAT-8E-S50-IU-M8 is insertable in slot length-wise, and it can only be used in combination with DSBC-...-D3.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_260": {
+   "question_id": "E5T2_046",
+   "answer": "For the LM2596 in the KTW (TO-263) 5-pin package, the junction-to-ambient thermal resistance (RθJA) under condition See (5) is 50 °C/W [a3:v242:r314:block:36520:1:0]. This condition corresponds to the package tab being soldered to a single-sided printed circuit board with 0.5 in² of 1-oz copper area [a3:v242:r314:block:36521:1:0].",
+   "uses": [
+    "gemini-3.5-flash|D_full"
+   ]
+  },
+  "T2C_261": {
+   "question_id": "E5T2_019",
+   "answer": "The maximum rated DC collector current limited by Tvjmax for IKW40N120H3 when Tc = 100 °C is 40 A.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_262": {
+   "question_id": "E5T2_088",
+   "answer": "No, the trunnion flange ZNCF/CRZNG cannot be mounted on all three variants: it cannot be mounted in combination with E1, can only be mounted on the end cap in combination with E2, and can only be mounted on the bearing cap in combination with E3.",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_263": {
+   "question_id": "E5T2_086",
+   "answer": "The part number for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT is 67148790 [a3:v242:r314:block:36540:1:0].",
+   "uses": [
+    "gemini-3.5-flash-lite|C_seed"
+   ]
+  },
+  "T2C_264": {
+   "question_id": "E5T2_060",
+   "answer": "For the IRB 1200-7/0.9 at Pos1, the angle for Axis 3 is -85°.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_265": {
+   "question_id": "E5T2_060",
+   "answer": "For IRB 1200-7/0.9 at Pos1, the angle for Axis 3 is -85.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_266": {
+   "question_id": "E5T2_016",
+   "answer": "The dimension for XC under DSBC-...-C for the Swivel flange SNCS with For Ø 50 mm is 235.8 mm.",
+   "uses": [
+    "gemini-3.5-flash-lite|D_full"
+   ]
+  },
+  "T2C_267": {
+   "question_id": "E5T2_028",
+   "answer": "The supplied evidence is insufficient to determine the model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  },
+  "T2C_268": {
+   "question_id": "E5T2_098",
+   "answer": "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 \\mus. The provided evidence does not specify what this cycle depends on.",
+   "uses": [
+    "gemini-3.5-flash|C_seed"
+   ]
+  }
+ },
+ "human": {
+  "H01": {
+   "question_id": "E5T2_033",
+   "answer": "The communications cycle for the NX1P2-9B24DT model's built-in EtherCAT port is 4,000 Δs to 8,000 Δs in 250-Δs increments."
+  },
+  "H02": {
+   "question_id": "E5T2_097",
+   "answer": "The NX1P2-1140DT1 model features 16 output points (PNP transistor). This specification applies under the condition that it has load short-circuit protection."
+  },
+  "H03": {
+   "question_id": "E5T2_069",
+   "answer": "For DSBC-... with a piston diameter of 50 mm, the XA dimension is 173.8 mm (and 240.8 mm for the DSBC-...-C variant)."
+  },
+  "H04": {
+   "question_id": "E5T2_027",
+   "answer": "The NPN output model for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) with a sensing distance of 500 mm [800 mm] using Pre-wired models (2 m) is E3Z-B61."
+  },
+  "H05": {
+   "question_id": "E5T2_071",
+   "answer": "The provided evidence is insufficient to determine the XC dimension for the swivel flange SNCL with a piston diameter of 32, as the supplied datasheet only includes dimensions for the swivel flange SNCS."
+  },
+  "H06": {
+   "question_id": "E5T2_090",
+   "answer": "The ambient temperature for the protective bellows kit DADB-V6 is — 10 ... + 80 °C, and the condition is referenced by footnote 2."
+  },
+  "H07": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL (SNCS-32) and piston diameter 32 under the DSBC-... column, the XC dimension is 141.1 mm."
+  },
+  "H08": {
+   "question_id": "E5T2_015",
+   "answer": "For a piston diameter of 50 mm, the weight of the High corrosion protection design is 341 g."
+  },
+  "H09": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm)* when using the E39-R1S reflector, and 3 m (100 mm)* when using the E39-R1 reflector. The footnote (*) specifies that values in parentheses indicate the minimum required distance between the sensor and reflector."
+  },
+  "H10": {
+   "question_id": "E5T2_101",
+   "answer": "The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA, and the qualification is that it is a pulse skip mode peak inductor current threshold."
+  },
+  "H11": {
+   "question_id": "E5T2_070",
+   "answer": "The provided evidence is insufficient to determine the XC dimension for the swivel flange SNCL. The provided data only includes dimensions for the swivel flange SNCS, which has an XC dimension of 186.1 mm for piston diameter 32 under the DSBC-...-C column [a3:v243:r315:block:36731:1:0]."
+  },
+  "H12": {
+   "question_id": "E5T2_015",
+   "answer": "The weight of the High corrosion protection design for a piston diameter of 50 mm is 341 g."
+  },
+  "H13": {
+   "question_id": "E5T2_097",
+   "answer": "For the NX1P2-1140DT1 model, the output points specification is 16 points, and the condition that applies to it is PNP transistor*1."
+  },
+  "H14": {
+   "question_id": "E5T2_026",
+   "answer": "The NPN output model for the Retroreflective model (with M.S.R. function) having a Connector type connection method is E3Z-R66."
+  },
+  "H15": {
+   "question_id": "E5T2_040",
+   "answer": "The PNP transistor output models, such as NX1P2-1140DT1, have a condition marked as '*1'."
+  },
+  "H16": {
+   "question_id": "E5T2_097",
+   "answer": "The output points specification for the NX1P2-1140DT1 model is 16 points PNP transistor, and the condition that applies to it is with the load short-circuit protection."
+  },
+  "H17": {
+   "question_id": "E5T2_027",
+   "answer": "According to the supplied evidence, the NPN output model listed for the 'Retro-reflective for PET bottles (without MSR function)' standard-beam type with a sensing distance of 500 mm (80 mm) when using the E39-R1S is E3Z-B61/66."
+  },
+  "H18": {
+   "question_id": "E5T2_069",
+   "answer": "The XA dimension for DSBC-... with a piston diameter of 50 mm is 173.8 mm (and 240.8 mm for DSBC-...-C)."
+  },
+  "H19": {
+   "question_id": "E5T2_089",
+   "answer": "The Part No. for Clevis foot LBG-32 is 31761, and it is ATEX-compliant."
+  },
+  "H20": {
+   "question_id": "E5T2_090",
+   "answer": "The ambient temperature for the protective bellows kit DADB-V6 is -10 to +80 °C [a3:v243:r315:block:36765:1:0]. The evidence references footnote 2) regarding the ambient temperature, but the specific text for footnote 2) is not provided in the supplied evidence [a3:v243:r315:block:36765:1:0]."
+  },
+  "H21": {
+   "question_id": "E5T2_015",
+   "answer": "The weight of the High corrosion protection design for a piston diameter of 50 mm is — 341 — g."
+  },
+  "H22": {
+   "question_id": "E5T2_053",
+   "answer": "For the Wall mounted configuration, the Max. load (emergency stop) for Torque xy is \\pm 1650 \\text{ Nm} (±1650 Nm)."
+  },
+  "H23": {
+   "question_id": "E5T2_071",
+   "answer": "The supplied evidence is insufficient to answer the question because it does not contain data or dimensions for the swivel flange SNCL (it only includes data for SNCS)."
+  },
+  "H24": {
+   "question_id": "E5T2_069",
+   "answer": "The XA dimension for DSBC-... with a piston diameter of 50 mm is 173.8 mm, and for DSBC-...-C it is 240.8 mm."
+  },
+  "H25": {
+   "question_id": "E5T2_026",
+   "answer": "{\n  \"answer\": \"The NPN output model for the 'Retroreflective model (with M.S.R. function)' is listed as E3Z-R61/R66 [a3:v240:r312:block:36474:1:0]. However, the provided evidence is insufficient to determine which specific model code corresponds to the Connector type connection method.\",\n  \"claims\": [\n    {\n      \"subject\": \"Retroreflective model (with M.S.R. function)\",\n      \"attribute\": \"NPN output model\",\n      \"value\": \"E3Z-R61/R66\",\n      \"condition\": \"general rating/performance specification\",\n      \"evidence_ids\": [\n        \"a3:v240:r312:block:36474:1:0\"\n      ]\n    },\n    {\n      \"subject\": \"Retroreflective model (with M.S.R. function)\",\n      \"attribute\": \"NPN output model\",\n      \"value\": \"insufficient evidence to distinguish the specific model code for Connector type\",\n      \"condition\": \"Connector type connection method\",\n      \"evidence_ids\": [\n        \"a3:v240:r312:block:36474:1:0\""
+  },
+  "H26": {
+   "question_id": "E5T2_040",
+   "answer": "In the NX1P series CPU units table, PNP transistor output models such as NX1P2-1140DT1 are designated with a footnote reference \"*1\" (labeled as \"PNP transistor*1\"). Additionally, the output terminal block specifications for these PNP models describe the output terminals as PNP (sourcing) type outputs equipped with a load short-circuit protection function. Note that the full text corresponding to footnote \"*1\" is not provided in the supplied evidence."
+  },
+  "H27": {
+   "question_id": "E5T2_033",
+   "answer": "For the NX1P2-9B24DT, the built-in EtherCAT port communications cycle is 4,000 μs to 8,000 μs in 250-μs increments [a3:v238:r310:block:36259:1:0]."
+  },
+  "H28": {
+   "question_id": "E5T2_089",
+   "answer": "The Part No. for Clevis foot LBG-32 is 31761, and evidence is insufficient regarding its compliance."
+  },
+  "H29": {
+   "question_id": "E5T2_090",
+   "answer": "The ambient temperature for the protective bellows kit DADB-V6 is -10 ... +80 °C, provided that the operating range of proximity sensors and the cylinder is noted."
+  },
+  "H30": {
+   "question_id": "E5T2_069",
+   "answer": "For DSBC-... with a 50 mm piston diameter, the XA dimension is 173.8 mm for the standard variant (DSBC-...) and 240.8 mm for the DSBC-...-C variant [a3:v243:r315:block:36687:1:0]."
+  },
+  "H31": {
+   "question_id": "E5T2_070",
+   "answer": "The evidence is insufficient to provide the XC dimension for the swivel flange SNCL, as the provided evidence only contains data for SNCS."
+  },
+  "H32": {
+   "question_id": "E5T2_098",
+   "answer": "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 %u s [a3:v238:r310:block:36385:1:0]. The provided evidence is insufficient to state what it depends on."
+  },
+  "H33": {
+   "question_id": "E5T2_098",
+   "answer": "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 ̕s, and it depends on the specifications of the EtherCAT master and the unit configuration."
+  },
+  "H34": {
+   "question_id": "E5T2_101",
+   "answer": "The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA, and it applies under the condition that T_J = -40°C to +125°C and V_IN = 4.5V to 28V."
+  },
+  "H35": {
+   "question_id": "E5T2_027",
+   "answer": "{\"answer\":\"According to the provided datasheet, the NPN output model for the standard-beam Retro-reflective model for PET bottles (without M.S.R. function) with a sensing distance of 500 mm (80 mm) is listed as E3Z-B61/"
+  },
+  "H36": {
+   "question_id": "E5T2_098",
+   "answer": "For the NX-ECC203 communication coupler, the communications cycle in DC mode is 125 to 10,000 \\mus. This cycle depends on the specifications of the EtherCAT master and the unit configuration."
+  },
+  "H37": {
+   "question_id": "E5T2_095",
+   "answer": "The I/O power supply to NX units is not provided by the NX1P2-[] CPU Unit [a3:v238:r310:block:36247:1:0]. When using the I/O power supply from the NX bus, an additional I/O power supply unit is required, with a maximum I/O power supply current of 4 A from the additional unit [a3:v238:r310:block:36250:1:0]."
+  },
+  "H38": {
+   "question_id": "E5T2_033",
+   "answer": "For the NX1P2-9B24DT model, the built-in EtherCAT port communications cycle is 4,000 μs to 8,000 μs in 250-μs increments."
+  },
+  "H39": {
+   "question_id": "E5T2_097",
+   "answer": "The output points specification for the NX1P2-1140DT1 model is 16 points, PNP transistor, under condition *1."
+  },
+  "H40": {
+   "question_id": "E5T2_091",
+   "answer": "The position transmitter SMAT-8E-S50-IU-M8 is insertable in slot length-wise, and it can only be used in combination with DSBC-...-D3."
+  },
+  "H41": {
+   "question_id": "E5T2_091",
+   "answer": "The position transmitter SMAT-8E-S50-IU-M8 is insertable in slot length-wise with restriction 1."
+  },
+  "H42": {
+   "question_id": "E5T2_015",
+   "answer": "The weight of the High corrosion protection design for piston diameter 50 mm is 341 g."
+  },
+  "H43": {
+   "question_id": "E5T2_040",
+   "answer": "The condition that applies to PNP transistor output models such as NX1P2-1140DT1 is that they feature load short-circuit protection."
+  },
+  "H44": {
+   "question_id": "E5T2_095",
+   "answer": "The I/O power supply to NX units is not provided on the NX1P2-[] CPU Unit. When using the I/O power supply from the NX bus, an additional I/O power supply unit is required, which has a maximum I/O power supply current of 4 A."
+  },
+  "H45": {
+   "question_id": "E5T2_101",
+   "answer": "The typical pulse skip mode peak inductor current threshold (I(SKIP)) for the TPS54302 is 500 mA. Unless otherwise noted, the specifications in the Electrical Characteristics section apply under the qualification of T_J = -40°C to +125°C and V_IN = 4.5V to 28V."
+  },
+  "H46": {
+   "question_id": "E5T2_053",
+   "answer": "For the Wall mounted configuration, the Max. load (emergency stop) for Torque xy is \u00171650 Nm."
+  },
+  "H47": {
+   "question_id": "E5T2_026",
+   "answer": "For the 'Retroreflective model (with M.S.R. function)', the NPN output model is listed as E3Z-R61/R66. However, the provided evidence is insufficient to determine which specific model designation (E3Z-R61 or E3Z-R66) corresponds to the Connector type connection method."
+  },
+  "H48": {
+   "question_id": "E5T2_091",
+   "answer": "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is insertable in slot lengthwise. The table indicates a footnote restriction (1)) on this mounting type, but the specific text and details of footnote 1 are not provided in the supplied evidence."
+  },
+  "H49": {
+   "question_id": "E5T2_091",
+   "answer": "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is insertable in slot length-wise. It carries the restriction that it can only be used in combination with DSBC-...-D3."
+  },
+  "H50": {
+   "question_id": "E5T2_095",
+   "answer": "When the type of the I/O power supply to NX units is the supply from the NX bus, an additional I/O power supply unit is required."
+  },
+  "H51": {
+   "question_id": "E5T2_053",
+   "answer": "For the Wall mounted configuration, the Max. load (emergency stop) for Torque xy is ±1650 Nm."
+  },
+  "H52": {
+   "question_id": "E5T2_071",
+   "answer": "Evidence is insufficient to determine the XC dimension for swivel flange SNCL under the DSBC-... column for piston diameter 32, as the provided evidence only details the swivel flange SNCS."
+  },
+  "H53": {
+   "question_id": "E5T2_027",
+   "answer": "The NPN output models for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) with a sensing distance of 500 mm [800 mm] are E3Z-B61 and E3Z-B66."
+  },
+  "H54": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm minimum required distance) when using the E39-R1S, and 3 m (100 mm minimum required distance) when using the E39-R1. The footnote specifies that values in parentheses indicate the minimum required distance between the sensor and reflector."
+  },
+  "H55": {
+   "question_id": "E5T2_053",
+   "answer": "For the Wall mounted configuration, the Max. load (emergency stop) for Torque xy is ± 1650 Nm."
+  },
+  "H56": {
+   "question_id": "E5T2_092",
+   "answer": "For the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86, the sensing distance is 4 m (100 mm) when using the E39-R1S reflector, and 3 m (100 mm) when using the E39-R1 reflector. The footnote specifies the reflector used for each distance: (When using the E39-R1S) for 4 m (100 mm) and (When using the E39-R1) for 3 m (100 mm)."
+  },
+  "H57": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm) when using the E39-R1S, or 3 m (100 mm) when using the E39-R1, and the footnote specifies the minimum required distance between the sensor and reflector in parentheses."
+  },
+  "H58": {
+   "question_id": "E5T2_098",
+   "answer": "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 \\mus. The provided evidence does not specify what this cycle depends on."
+  },
+  "H59": {
+   "question_id": "E5T2_070",
+   "answer": "The supplied evidence is insufficient to provide the XC dimension for the swivel flange SNCL, as the evidence only contains data for type SNCS-32 (which has an XC dimension of 186.1 mm for piston diameter 32 under the DSBC-...-C column)."
+  },
+  "H60": {
+   "question_id": "E5T2_033",
+   "answer": "The communications cycle for the NX1P2-9B24DT model is 4,000 ̀̕ Ὶ́s to 8,000 ̀́̕s in 250-̀́̕s increments."
+  },
+  "H61": {
+   "question_id": "E5T2_095",
+   "answer": "When the type of the I/O power supply to NX units is the supply from the NX bus, an additional I/O power supply unit is required, and the maximum I/O power supply current from that additional unit is 4 A."
+  },
+  "H62": {
+   "question_id": "E5T2_090",
+   "answer": "The ambient temperature for the protective bellows kit DADB-V6 is -10 ... +80 °C, under the condition noting the operating range of proximity sensors and cylinder."
+  },
+  "H63": {
+   "question_id": "E5T2_101",
+   "answer": "The typical pulse skip mode peak inductor current threshold (I(SKIP)) for the TPS54302 is 500 mA [a3:v241:r313:block:36499:1:0]. In the datasheet table, this parameter is qualified by footnote marker (1), though the text explaining footnote (1) is not included in the provided evidence [a3:v241:r313:block:36499:1:0]."
+  },
+  "H64": {
+   "question_id": "E5T2_070",
+   "answer": "I am sorry, but the evidence is insufficient to answer the question about the swivel flange SNCL, as the provided data only contains information for SNCS."
+  },
+  "H65": {
+   "question_id": "E5T2_040",
+   "answer": "In the NX1P series CPU units table, PNP transistor output models such as NX1P2-1140DT1 are designated with footnote *1, which specifies that they come with load short-circuit protection."
+  }
+ },
+ "human_questions": [
+  "E5T2_015",
+  "E5T2_026",
+  "E5T2_027",
+  "E5T2_033",
+  "E5T2_040",
+  "E5T2_053",
+  "E5T2_069",
+  "E5T2_070",
+  "E5T2_071",
+  "E5T2_089",
+  "E5T2_090",
+  "E5T2_091",
+  "E5T2_092",
+  "E5T2_095",
+  "E5T2_097",
+  "E5T2_098",
+  "E5T2_101"
+ ],
+ "empty_answers": [],
+ "answers": {
+  "gemini-3.5-flash-lite|D_full|E5T2_001": [
+   "The Force xy Max. load (emergency stop) for the Wall mounted robot configuration is \u0017± 1940 N.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_002": [
+   "The Torque z endurance load (in operation) for the Suspended robot configuration is ±280 Nm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_004": [
+   "The maximum operating speed for Joint #3 of the LS3-B401S/C model is 1100 mm/sec.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_005": [
+   "The Rated Joint #4 allowable moment of inertia for the LS3-B401S/C model is 0.005 kg • m2.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_006": [
+   "The standard cycle time for the LS3-B401S/C model is 0.42 sec, measured based on round-trip arch motion (300 mm horizontal, 25 mm vertical) with Accel 120% and 2 kg payload (path coordinates optimized for maximum gravity).",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_007": [
+   "The provided evidence is insufficient to determine the maximum speed for the J1 axis of the CRX-10iA/L robot.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_008": [
+   "Evidence is insufficient to determine the motion range for the J1 axis of the CRX-10iA/L robot.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_009": [
+   "The maximum linear speed for the CRX-10iA/L robot is 2000 mm/s in high speed mode.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_010": [
+   "For DSBC-... with a piston diameter of 32, the maximum impact energy in the end positions is 0.4 J, and in combination with the trunnion mounting kit DAMT, it is 0.1 J.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_011": [
+   "The material for the spring of the DSBC-...-E1/E2/E3 variant is high-alloy stainless steel.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_012": [
+   "The A1 maximum value for the DSBC standard cylinder with a diameter of 50 mm is 70 mm.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_013": [
+   "The Part No. for a cylinder with a Piston diameter of 40 mm and a Stroke of 50 mm under 'With PPV cushioning' is 3660619.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_014": [
+   "I am sorry, but the provided evidence is insufficient to determine the ZF dimension for DSBC-... with a piston diameter of 32 mm under the -C variant.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_015": [
+   "The weight of the High corrosion protection design for a piston diameter of 50 mm is — 341 — g.",
+   "wrong"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_016": [
+   "The dimension for XC under DSBC-...-C for the Swivel flange SNCS with For Ø 50 mm is 235.8 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_017": [
+   "The Part No. for the single solenoid valve with size 32, 40 under the Recommended solenoid valves CPE table is 196941.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_018": [
+   "The Part No. for the Double solenoid valve with For [mm] size 32, 40 under the Recommended solenoid valves CPE table is 196939.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_019": [
+   "The maximum rated DC collector current limited by Tvjmax for IKW40N120H3 when Tc = 100 °C is 40 A.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_026": [
+   "The NPN output model for the Retroreflective model (with M.S.R. function) having a Connector type connection method is E3Z-R66.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_027": [
+   "The NPN output models for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) with a sensing distance of 500 mm [800 mm] are E3Z-B61 and E3Z-B66.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_028": [
+   "Evidence is insufficient to determine the model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_029": [
+   "I am sorry, but the provided evidence is insufficient to determine the model for the Sensor I/O Connector with M12 size, Standard cable, Straight shape, and 2 m cable length.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_030": [
+   "The PNP output models for the Diffuse-reflective wide-beam sensor type are E3Z-D81 and E3Z-D86.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_033": [
+   "The communications cycle for the NX1P2-9B24DT model is 4,000 ̀̕ Ὶ́s to 8,000 ̀́̕s in 250-̀́̕s increments.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_034": [
+   "The isolation method for NX1W-CIF12 applies to its RS-422A/485 port.",
+   "wrong"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_036": [
+   "I am sorry, but the provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input A.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_037": [
+   "I am sorry, but the provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input B.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_040": [
+   "The condition that applies to PNP transistor output models such as NX1P2-1140DT1 is that they feature load short-circuit protection.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_041": [
+   "The ON/OFF delay for AC input in Digital I/O units is 10 ms/40 ms.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_042": [
+   "The ON/OFF delay for Relay output in Digital I/O units is 15 ms/15 ms.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_045": [
+   "The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245 °C.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_046": [
+   "The junction-to-ambient thermal resistance for the LM2596 under KTW (TO-263) 5 pins with See (5) is 50 °C/W.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_047": [
+   "The recommended surface-mount Schottky diodes under the 4-A to 6-A diodes category for 50 V or more are SB550 and 50SQ080.",
+   "wrong"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_048": [
+   "The production test status condition for the Thermal Shutdown (1) parameter is not provided in the Electrical Characteristics table.",
+   "wrong"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_049": [
+   "The Average Positioning accuracy for the robot IRB 1100-4/0.475 is 0.08 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_050": [
+   "The Max Positioning accuracy for the robot IRB 1100-4/0.58 is 0.25 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_051": [
+   "When the manipulator is wall mounted, the endurance load in operation for Force xy is ±1210 N.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_052": [
+   "For the Floor mounted configuration, the Endurance load (in operation) for Force z is -550 ±980 N.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_053": [
+   "For the Wall mounted configuration, the Max. load (emergency stop) for Torque xy is ± 1650 Nm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_056": [
+   "The position at wrist center along the Z coordinate for Pos1 of IRB 1200-7/0.7 is 1102 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_057": [
+   "The angle for Axis 3 at Pos5 of IRB 1200-7/0.7 is -200°.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_058": [
+   "The angle for Axis 2 at Pos3 for the IRB 1200-5/0.9 is +90°.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_059": [
+   "For IRB 1200-7/0.9 at Pos3, the value for Positions at wrist center (mm) X is 901 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_060": [
+   "For IRB 1200-7/0.9 at Pos1, the angle for Axis 3 is -85.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_061": [
+   "For the Standard cylinders DSBC to ISO 15552 with a bore size of 80 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 70.4 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_062": [
+   "For the Standard cylinders DSBC with a bore size of 100 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 74.3.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_063": [
+   "The Part No. for the Standard cylinder DSBC with a Piston diameter of 50 mm and a Stroke of 20 mm under 'With PPV cushioning' is 2098969.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_064": [
+   "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_065": [
+   "The Type for the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm under 'With PPS cushioning' is DSBC-50-20-PPSA-N3.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_066": [
+   "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 50 mm under 'With PPS cushioning' is 138634.",
+   "wrong"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_067": [
+   "The Part No. for the DSBC cylinder with Piston Ø 80 mm, stroke 50 mm, and With PPV cushioning is 3656335 (or type DSBC-80-50-D3-PPVA-N3).",
+   "wrong"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_068": [
+   "The SA dimension for DSBC-...-C with piston diameter 32 mm is 187 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_069": [
+   "The XA dimension for DSBC-... with a piston diameter of 50 mm is 173.8 mm, and for DSBC-...-C it is 240.8 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_070": [
+   "The evidence is insufficient to provide the XC dimension for the swivel flange SNCL, as the provided evidence only contains data for SNCS.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_071": [
+   "For the swivel flange SNCL (SNCS-32) and piston diameter 32 under the DSBC-... column, the XC dimension is 141.1 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_072": [
+   "The D1 max. dimension for a cylinder with piston diameter size 32 and stroke range 10 ... 50 is 38 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_082": [
+   "The provided evidence is insufficient to determine the maximum number of forced variables for CJ-series under the Debugging and Forced refreshing row-group for the NX1P2-[] CPU Unit.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_085": [
+   "The part number for the inductor L33 under the RENCO manufacturer for THROUGH-HOLE mounting is RL-1283-22-43.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_086": [
+   "The part number for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT is 67148790.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_088": [
+   "No, the trunnion flange ZNCF/CRZNG cannot be mounted on all specified variants. It cannot be mounted in combination with E1, can only be mounted on the end cap in combination with E2, and can only be mounted on the bearing cap in combination with E3.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_089": [
+   "The Part No. for Clevis foot LBG-32 is 31761, and it is ATEX-compliant.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_090": [
+   "The ambient temperature for the protective bellows kit DADB-V6 is -10 ... +80 °C, under the condition noting the operating range of proximity sensors and cylinder.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_091": [
+   "The position transmitter SMAT-8E-S50-IU-M8 is insertable in slot length-wise, and it can only be used in combination with DSBC-...-D3.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_092": [
+   "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm minimum required distance) when using the E39-R1S, and 3 m (100 mm minimum required distance) when using the E39-R1. The footnote specifies that values in parentheses indicate the minimum required distance between the sensor and reflector.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_093": [
+   "The evidence is insufficient to state what footnote *4 adds. However, the sensing distances for the Transparent PET bottle type Retro-reflective models E3Z-B62 / E3Z-B82 (wide-beam) are 2 m (100 mm) when using the E39-R1S reflector.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_094": [
+   "The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 3 m (100 mm), and the value in parentheses means the minimum required distance between the sensor and reflector.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_095": [
+   "When the type of the I/O power supply to NX units is the supply from the NX bus, an additional I/O power supply unit is required, and the maximum I/O power supply current from that additional unit is 4 A.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_096": [
+   "The evidence is insufficient to provide the ON/OFF response time for General-purpose input A of the NX1P2 CPU unit specifically or what is added to it.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_097": [
+   "The output points specification for the NX1P2-1140DT1 model is 16 points PNP transistor, and the condition that applies to it is with the load short-circuit protection.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_098": [
+   "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 ̕s, and it depends on the specifications of the EtherCAT master and the unit configuration.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_099": [
+   "The maximum SD/SS pin input voltage for the LM2596 is 6 V. If the internal clamp voltage is exceeded, the current must be limited to a maximum of 1 mA.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_100": [
+   "At TJ = 25°C, the typical oscillator frequency of the LM2596 is 150 kHz, and it is reduced when the second stage current limit is activated.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_101": [
+   "The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA, and it applies under the condition that T_J = -40°C to +125°C and V_IN = 4.5V to 28V.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_102": [
+   "Evidence is insufficient to determine the thermal shutdown hiccup time for the TPS54302.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|D_full|E5T2_103": [
+   "Evidence is insufficient to determine the minimum on time (tMIN_ON) for the TPS54302 and the qualification that applies to it.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_001": [
+   "The Force xy Max. load (emergency stop) for the Wall mounted robot configuration is \u0010\u0011 1940 N.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_002": [
+   "The Torque z Endurance load (in operation) for the Suspended robot configuration is ±280 Nm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_004": [
+   "The Maximum operating speed for Joint #3 of the LS3-B401S/C model is 1100 mm/sec.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_005": [
+   "The Rated Joint #4 allowable moment of inertia for the LS3-B401S/C model is 0.005 kg • m2.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_006": [
+   "The Standard cycle time for the LS3-B401S/C model is 0.42 sec. The condition for this measurement is indicated with a footnote (*2), but the specific condition details are not provided in the text.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_007": [
+   "I am sorry, but the provided evidence is insufficient to determine the maximum speed for the J1 axis of the CRX-10iA/L robot.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_008": [
+   "Evidence is insufficient to determine the Motion range for J1 axis of the CRX-10iA/L robot.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_009": [
+   "The maximum linear speed for the CRX-10iA/L robot is 2000mm/s in high speed mode.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_010": [
+   "For DSBC-... with a piston diameter of 32, the maximum impact energy in the end positions is 0.4 J. In combination with the trunnion mounting kit DAMT, the maximum energy is 0.1 J.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_011": [
+   "The material for the Spring of the DSBC-...-E1/E2/E3 variant is high-alloy stainless steel.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_012": [
+   "The A1 max. value for the DSBC standard cylinder with a diameter of 50 mm is 70 mm.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_013": [
+   "The Part No. for a cylinder with a piston diameter of 40 mm, a stroke of 50 mm, and PPV cushioning is 3660619 (for DSBC-40-50-D3-PPVA-N3).",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_014": [
+   "I am sorry, but the evidence is insufficient to provide the ZF dimension for DSBC-... with piston diameter 32 mm under the -C variant.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_015": [
+   "The weight of the High corrosion protection design for piston diameter 50 mm is 341 g.",
+   "wrong"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_016": [
+   "The dimension for XC under DSBC-...-C for the Swivel flange SNCS with Ø 50 mm is 235.8 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_017": [
+   "The Part No. for the Single solenoid valve with size 32, 40 under the Recommended solenoid valves CPE table is 196941.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_018": [
+   "The Part No. for the Double solenoid valve with For [mm] size 32, 40 under the Recommended solenoid valves CPE table is 196939.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_019": [
+   "The maximum rated DC collector current, limited by Tvjmax for IKW40N120H3 when Tc = 100 °C is 40 A.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_026": [
+   "The NPN output model for the Retroreflective model (with M.S.R. function) having a Connector type connection method is E3Z-R66.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_027": [
+   "The NPN output model for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) with a sensing distance of 500 mm [800 mm] using Pre-wired models (2 m) is E3Z-B61.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_028": [
+   "I am sorry, but the provided evidence is insufficient to determine the model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_029": [
+   "I am sorry, but the provided evidence is insufficient to determine the model for the Sensor I/O Connector with M12 size, standard cable, straight shape, and 2 m cable length.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_030": [
+   "The PNP output model for the Diffuse-reflective wide-beam sensor type is E3Z-D81/D86.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_033": [
+   "The communications cycle for the NX1P2-9B24DT model's built-in EtherCAT port is 4,000 Δs to 8,000 Δs in 250-Δs increments.",
+   "wrong"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_034": [
+   "The NX1W-CIF12 features an isolated RS-422A/485 communications port.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_036": [
+   "I am sorry, but the provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input A.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_037": [
+   "I am sorry, but the provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input B.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_040": [
+   "The PNP transistor output models, such as NX1P2-1140DT1, have a condition marked as '*1'.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_041": [
+   "The ON/OFF delay for AC input in Digital I/O units is 10 ms/40 ms.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_042": [
+   "The ON/OFF delay for Relay output in Digital I/O units is 15 ms/15 ms.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_045": [
+   "The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245 °C.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_046": [
+   "The junction-to-ambient thermal resistance for the LM2596 under KTW (TO-263) 5 PINS with See(5) is 50 °C/W.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_047": [
+   "The recommended surface-mount Schottky diodes under the 4-A to 6-A diodes category for 50 V or more are SB550, 50SQ080, and 50WQ05.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_048": [
+   "Evidence is insufficient to determine the production test status condition for the Thermal Shutdown (1) parameter.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_049": [
+   "The Average Positioning accuracy for the robot IRB 1100-4/0.475 is 0.08 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_050": [
+   "The Max Positioning accuracy for the robot IRB 1100-4/0.58 is 0.25 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_051": [
+   "The Endurance load (in operation) for Force xy when the manipulator is Wall mounted is ± 1210 N.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_052": [
+   "For the Floor mounted configuration, the Endurance load (in operation) for Force z is -550 ±980 N.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_053": [
+   "For the Wall mounted configuration, the Max. load (emergency stop) for Torque xy is \u00171650 Nm.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_056": [
+   "The position at wrist center along the Z coordinate for Pos1 of IRB 1200-7/0.7 is 1102 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_057": [
+   "The angle for Axis 3 at Pos5 of IRB 1200-7/0.7 is -200°.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_058": [
+   "The angle for Axis 2 at Pos3 for the IRB 1200-5/0.9 is +90°.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_059": [
+   "For IRB 1200-7/0.9 at Pos3, the value for Positions at wrist center (mm) X is 901 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_060": [
+   "For IRB 1200-7/0.9 at Pos1, the Angle (degrees) for Axis 3 is -85°.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_061": [
+   "For the Standard cylinders DSBC, to ISO 15552 with a bore size of 80 and a stroke range of 10 to 50 mm, the value for WH+A2 is 70.4.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_062": [
+   "For the Standard cylinders DSBC, to ISO 15552 with a bore size of 100 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 74.3.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_063": [
+   "The Part No. for the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm under 'With PPV cushioning' is 2098969.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_064": [
+   "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm, a stroke of 20 mm, and PPV cushioning is 2125490.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_065": [
+   "The Type for the Standard cylinder DSBC with a piston diameter of 50 mm, a stroke of 20 mm, and PPS cushioning is DSBC-50-20-PPSA-N3.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_066": [
+   "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 50 mm under 'With PPS cushioning' is 138634.",
+   "wrong"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_067": [
+   "The Part No. for the DSBC cylinder with Piston  80 mm, stroke 50 mm, and with PPV cushioning (DSBC-...-D3 version) is 3656335.",
+   "wrong"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_068": [
+   "The SA dimension for DSBC-...-C with a piston diameter of 32 mm is 187 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_069": [
+   "The XA dimension for DSBC-... with a piston diameter of 50 mm is 173.8 mm (and 240.8 mm for DSBC-...-C).",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_070": [
+   "I am sorry, but the evidence is insufficient to answer the question about the swivel flange SNCL, as the provided data only contains information for SNCS.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_071": [
+   "Evidence is insufficient to determine the XC dimension for swivel flange SNCL under the DSBC-... column for piston diameter 32, as the provided evidence only details the swivel flange SNCS.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_072": [
+   "The D1 max. dimension for a cylinder with a piston diameter size of 32 and a stroke range of 10 ... 50 is 38.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_082": [
+   "I am sorry, but the provided evidence is insufficient to determine the maximum number of forced variables for CJ-series under the Debugging and Forced refreshing row-group for the NX1P2-[] CPU Unit.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_085": [
+   "The part number for the inductor L33 under the RENCO manufacturer for THROUGH-HOLE mounting is RL-1283-22-43.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_086": [
+   "The part number for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT is 67148790 [a3:v242:r314:block:36540:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_088": [
+   "No, the trunnion flange ZNCF/CRZNG cannot be mounted on all three variants: it cannot be mounted in combination with E1, can only be mounted on the end cap in combination with E2, and can only be mounted on the bearing cap in combination with E3.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_089": [
+   "The Part No. for Clevis foot LBG-32 is 31761, and evidence is insufficient regarding its compliance.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_090": [
+   "The ambient temperature for the protective bellows kit DADB-V6 is — 10 ... + 80 °C, and the condition is referenced by footnote 2.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_091": [
+   "The position transmitter SMAT-8E-S50-IU-M8 is insertable in slot length-wise with restriction 1.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_092": [
+   "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm) when using the E39-R1S, or 3 m (100 mm) when using the E39-R1, and the footnote specifies the minimum required distance between the sensor and reflector in parentheses.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_093": [
+   "Evidence is insufficient to determine the sensing distance for E3Z-B62 / E3Z-B82 and what footnote *4 adds.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_094": [
+   "The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 3 m, with a value in parentheses of 100 mm which indicates the minimum required distance between the sensor and reflector.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_095": [
+   "When the type of the I/O power supply to NX units is the supply from the NX bus, an additional I/O power supply unit is required.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_096": [
+   "The provided evidence is insufficient to state the ON/OFF response time of General-purpose input A of the NX1P2 CPU unit, and what is added to it.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_097": [
+   "For the NX1P2-1140DT1 model, the output points specification is 16 points, and the condition that applies to it is PNP transistor*1.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_098": [
+   "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 %u s [a3:v238:r310:block:36385:1:0]. The provided evidence is insufficient to state what it depends on.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_099": [
+   "The SD/SS pin input voltage for the LM2596 has a maximum rating of 6 V. If the clamp voltage is exceeded, the current must be limited to a maximum of 1 mA.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_100": [
+   "The typical oscillator frequency of the LM2596 at T_J = 25\\u00b0C is 150 kHz, and it is reduced when the second stage current limit is activated.",
+   "correct"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_101": [
+   "The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA, and the qualification is that it is a pulse skip mode peak inductor current threshold.",
+   "partial"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_102": [
+   "Evidence is insufficient to determine the thermal shutdown hiccup time for the TPS54302.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash-lite|C_seed|E5T2_103": [
+   "Evidence is insufficient to determine the minimum on time (tMIN_ON) and its qualification for the TPS54302.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_001": [
+   "For the Wall mounted robot configuration, the Force xy Max. load (emergency stop) is \\pm 1940 \\text{ N}.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_002": [
+   "For the Suspended robot configuration, the Torque z Endurance load in operation is ±280 Nm.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_004": [
+   "The maximum operating speed for Joint #3 of the LS3-B401S/C model is 1100 mm/sec.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_005": [
+   "For the LS3-B401S/C model, the rated Joint #4 allowable moment of inertia is 0.005 kg • m2 when the center of gravity is at the center of each arm [a3:v236:r308:block:35855:1:0], [a3:v236:r308:block:35858:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_006": [
+   "The Standard cycle time for the LS3-B401S/C model is 0.42 sec. This cycle time is measured based on round-trip arch motion (300 mm norizontal, 25 mm vertical) with Accel 120% arid 2 Rg payload, with path coordinates optimized for maximum gravity.",
+   "partial"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_007": [
+   "I am sorry, but the provided evidence does not contain information regarding the maximum speed for the J1 axis of the CRX-10iA/L robot.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_008": [
+   "The provided evidence is insufficient to state the motion range for the J1 axis of the CRX-10iA/L robot.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_009": [
+   "According to the FANUC CRX-10iA Collaborative Robot Datasheet, the maximum speed in high speed mode is 2000 mm/s, though during short distance motions the speed may not reach this stated maximum value.",
+   "partial"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_010": [
+   "For DSBC-... with a piston diameter of 32 mm, the maximum impact energy in the end positions is 0.4 J. In combination with the trunnion mounting kit DAMT, the maximum impact energy is 0.1 J.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_011": [
+   "The material for the Spring of the DSBC-...-E1/E2/E3 variant is high-alloy stainless steel.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_012": [
+   "For the DSBC standard cylinder with a diameter of 50 mm, the maximum A1 value is 70 mm.",
+   "partial"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_013": [
+   "Under 'With PPV cushioning', the Part No. for a cylinder with a piston diameter of 40 mm and a stroke of 50 mm is 3660619.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_014": [
+   "The supplied evidence is insufficient to determine the ZF dimension for the DSBC-... cylinder with a 32 mm piston diameter under the -C variant, as the ZF dimension is not mentioned in the provided text.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_015": [
+   "The weight of the High corrosion protection design for a piston diameter of 50 mm is 341 g.",
+   "wrong"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_016": [
+   "For the Swivel flange SNCS (SNCS-50) with Ø 50 mm, the XC dimension under DSBC-...-C is 235.8.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_017": [
+   "Under the Recommended solenoid valves CPE table, the Part No. for the Single solenoid valve for sizes 32 and 40 mm is 196941.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_018": [
+   "Under the Recommended solenoid valves CPE table, the Part No. for the Double solenoid valve with size 32, 40 mm is 196939.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_019": [
+   "For the IKW40N120H3 IGBT, the maximum rated DC collector current (Ic) limited by T_vjmax at a case temperature (Tc) of 100 °C is 40 A [a3:v237:r309:block:35933:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_026": [
+   "{\n  \"answer\": \"The NPN output model for the 'Retroreflective model (with M.S.R. function)' is listed as E3Z-R61/R66 [a3:v240:r312:block:36474:1:0]. However, the provided evidence is insufficient to determine which specific model code corresponds to the Connector type connection method.\",\n  \"claims\": [\n    {\n      \"subject\": \"Retroreflective model (with M.S.R. function)\",\n      \"attribute\": \"NPN output model\",\n      \"value\": \"E3Z-R61/R66\",\n      \"condition\": \"general rating/performance specification\",\n      \"evidence_ids\": [\n        \"a3:v240:r312:block:36474:1:0\"\n      ]\n    },\n    {\n      \"subject\": \"Retroreflective model (with M.S.R. function)\",\n      \"attribute\": \"NPN output model\",\n      \"value\": \"insufficient evidence to distinguish the specific model code for Connector type\",\n      \"condition\": \"Connector type connection method\",\n      \"evidence_ids\": [\n        \"a3:v240:r312:block:36474:1:0\"",
+   "partial"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_027": [
+   "{\"answer\":\"According to the provided datasheet, the NPN output model for the standard-beam Retro-reflective model for PET bottles (without M.S.R. function) with a sensing distance of 500 mm (80 mm) is listed as E3Z-B61/",
+   "wrong"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_028": [
+   "The supplied evidence is insufficient to determine the model for the Sensor I/O Connector with M8 size, standard cable, L-shaped shape, and 5 m cable length.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_029": [
+   "The provided evidence is insufficient to specify the model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_030": [
+   "The PNP output model for the Diffuse-reflective wide-beam sensor is E3Z-D81/D86.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_033": [
+   "For the NX1P2-9B24DT, the built-in EtherCAT port communications cycle is 4,000 μs to 8,000 μs in 250-μs increments [a3:v238:r310:block:36259:1:0].",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_034": [
+   "The provided evidence specifies that the NX1W-CIF12 option board features an isolated 1 x RS-422A/485 communications port, but the evidence is insufficient to determine any specific conditions or details regarding its isolation method.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_036": [
+   "The provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input A.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_037": [
+   "The provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input B.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_040": [
+   "In the NX1P series CPU units table, PNP transistor output models such as NX1P2-1140DT1 are designated with footnote *1, which specifies that they come with load short-circuit protection.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_041": [
+   "In Digital I/O units, the ON/OFF delay for AC input is 10 ms/40 ms.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_042": [
+   "The ON/OFF delay for Relay output in Digital I/O units is 15 ms/15 ms.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_045": [
+   "For the KTW package, the maximum lead temperature under Infrared (10 s) soldering is 245 °C.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_046": [
+   "For the LM2596 in the KTW (TO-263) 5-pin package, the junction-to-ambient thermal resistance (RθJA) under condition See (5) is 50 °C/W [a3:v242:r314:block:36520:1:0]. This condition corresponds to the package tab being soldered to a single-sided printed circuit board with 0.5 in² of 1-oz copper area [a3:v242:r314:block:36521:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_047": [
+   "Under the 4-A to 6-A diodes category, the recommended surface-mount Schottky diode for 50 V or more is 50WQ05 [a3:v242:r314:block:36568:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_048": [
+   "The supplied evidence is insufficient to determine the production test status condition for the Thermal Shutdown (1) parameter because footnote (1) text and details regarding production testing are not included in the provided text.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_049": [
+   "The average positioning accuracy for the robot IRB 1100-4/0.475 is 0.08 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_050": [
+   "The Max positioning accuracy for the robot IRB 1100-4/0.58 is 0.25 mm [a3:v244:r316:block:36851:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_051": [
+   "When the manipulator is wall mounted, the Endurance load (in operation) for Force xy is \\pm 1210 N (± 1210 N).",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_052": [
+   "For the floor mounted configuration of the ABB IRB 1200, the endurance load (in operation) for Force z is -550 ±980 N [a3:v245:r317:block:36878:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_053": [
+   "For the Wall mounted configuration, the Max. load (emergency stop) for Torque xy is ±1650 Nm.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_056": [
+   "For the IRB 1200-7/0.7, the position at the wrist center along the Z coordinate for Pos1 is 1102 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_057": [
+   "For the IRB 1200-7/0.7, the angle for Axis 3 at Pos5 is -200°.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_058": [
+   "For the IRB 1200-5/0.9, the angle for Axis 2 at Pos3 is +90°.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_059": [
+   "For the IRB 1200-7/0.9 robot at Pos3, the value for Positions at wrist center (mm) X is 901.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_060": [
+   "For the IRB 1200-7/0.9 model at Pos1, the Angle for Axis 3 is -85°.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_061": [
+   "For the Festo DSBC standard cylinder with a bore size of 80 mm and a stroke range of 10 to 50 mm, the value for WH+A2 is 70.4 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_062": [
+   "For the DSBC standard cylinders with a bore size of 100 mm and a stroke range of 10 to 50 mm, the value for WH+A2 is 74.3.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_063": [
+   "The Part No. for the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm under 'With PPV cushioning' is 2098969 [a3:v243:r315:block:36646:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_064": [
+   "The Part No. for the DSBC standard cylinder with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_065": [
+   "For the DSBC standard cylinder with a piston diameter of 50 mm and a stroke of 20 mm, the Type under 'With PPS cushioning' is DSBC-50-20-PPSA-N3 [a3:v243:r315:block:36646:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_066": [
+   "For the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 50 mm, the Part No. under 'With PPS cushioning' is 138634.",
+   "wrong"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_067": [
+   "For the DSBC cylinder with a piston diameter of 80 mm, a stroke of 50 mm, and PPV cushioning (DSBC-...-D3 version), the Part No. is 3656335 (Type: DSBC-80-50-D3-PPVA-N3).",
+   "wrong"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_068": [
+   "The SA dimension for the DSBC-...-C cylinder with a piston diameter of 32 mm is 187 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_069": [
+   "For DSBC-... with a 50 mm piston diameter, the XA dimension is 173.8 mm for the standard variant (DSBC-...) and 240.8 mm for the DSBC-...-C variant [a3:v243:r315:block:36687:1:0].",
+   "partial"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_070": [
+   "The provided evidence is insufficient to determine the XC dimension for the swivel flange SNCL. The provided data only includes dimensions for the swivel flange SNCS, which has an XC dimension of 186.1 mm for piston diameter 32 under the DSBC-...-C column [a3:v243:r315:block:36731:1:0].",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_071": [
+   "The supplied evidence is insufficient to answer the question because it does not contain data or dimensions for the swivel flange SNCL (it only includes data for SNCS).",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_072": [
+   "For a cylinder with a piston diameter size of 32 and a stroke range of 10 ... 50 mm, the D1 max. dimension is 38.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_082": [
+   "I am sorry, but the provided evidence does not contain information regarding a \"Debugging and Forced refreshing\" row-group or the maximum number of forced variables for CJ-series for the NX1P2-[] CPU Unit.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_085": [
+   "The part number for the inductor L33 under the RENCO manufacturer for through-hole mounting is RL-1283-22-43 [a3:v242:r314:block:36540:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_086": [
+   "The part number for the L34 inductor from manufacturer SCHOTT for surface-mount installation is 67148790.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_088": [
+   "No, the trunnion flange ZNCF/CRZNG cannot be mounted in combination with the DSBC-...-E1 variant. It can only be mounted on the end cap in combination with the DSBC-...-E2 variant, and it can only be mounted on the bearing cap in combination with the DSBC-...-E3 variant.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_089": [
+   "The Part No. for Clevis foot LBG-32 is 31761, and it is ATEX-compliant.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_090": [
+   "The ambient temperature for the protective bellows kit DADB-V6 is -10 ... +80 °C, provided that the operating range of proximity sensors and the cylinder is noted.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_091": [
+   "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is insertable in slot length-wise. It carries the restriction that it can only be used in combination with DSBC-...-D3.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_092": [
+   "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm)* when using the E39-R1S reflector, and 3 m (100 mm)* when using the E39-R1 reflector. The footnote (*) specifies that values in parentheses indicate the minimum required distance between the sensor and reflector.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_093": [
+   "{\"answer\":\"The sensing distance for the Retro-reflective PET bottle wide-beam model without M.S.R. function (E3Z-B62 / E3Z-B82) is 2 m (100 mm) when using the E39-R1S reflector. The provided evidence does not contain a footnote specifically labeled '*4'; however, the asterisk (*) footnote specifies that values in parentheses indicate the minimum required distance between the sensor and reflector.\",\"claims\":[{\"subject\":\"E3Z-B62 / E3",
+   "partial"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_094": [
+   "When using the E39-R1 reflector, the sensing distance for the E3Z-R61/R66 photoelectric sensor is 3 m (100 mm). The value in parentheses indicates the minimum required distance between the sensor and the reflector.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_095": [
+   "The I/O power supply to NX units is not provided on the NX1P2-[] CPU Unit. When using the I/O power supply from the NX bus, an additional I/O power supply unit is required, which has a maximum I/O power supply current of 4 A.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_096": [
+   "{\n  \"answer\": \"The supplied evidence is insufficient to determine the specific ON/OFF response time for General-purpose input A of the NX1P2 CPU unit. However, a value from 0 to 32 ms (with a default of 1 ms) set on the Support Software is added to",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_097": [
+   "The NX1P2-1140DT1 model features 16 output points (PNP transistor). This specification applies under the condition that it has load short-circuit protection.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_098": [
+   "For the NX-ECC203 communication coupler, the communications cycle in DC mode is 125 to 10,000 \\mus. This cycle depends on the specifications of the EtherCAT master and the unit configuration.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_099": [
+   "The maximum SD/SS pin input voltage for the LM2596 is 6 V. If the clamp voltage is exceeded, the current must be limited to a maximum of 1 mA.",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_100": [
+   "At TJ = 25°C, the typical oscillator frequency of the LM2596 is 150 kHz [a3:v242:r314:block:36531:1:0]. The switching frequency is reduced when the second stage current limit is activated [a3:v242:r314:block:36532:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_101": [
+   "The typical pulse skip mode peak inductor current threshold (I(SKIP)) for the TPS54302 is 500 mA. Unless otherwise noted, the specifications in the Electrical Characteristics section apply under the qualification of T_J = -40°C to +125°C and V_IN = 4.5V to 28V.",
+   "partial"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_102": [
+   "The provided evidence is insufficient to determine the thermal shutdown hiccup time for the TPS54302 or the conditions that apply to it, as hiccup time is not listed in the provided datasheet excerpt.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|D_full|E5T2_103": [
+   "The provided evidence is insufficient to state the minimum on time (tMIN_ON) for the TPS54302 or any qualifications that apply to it.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_001": [
+   "For the Wall mounted robot configuration, the Force xy Max. load (emergency stop) is ±1940 N [a3:v245:r317:block:36860:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_002": [
+   "For the Suspended robot configuration, the Torque z Endurance load (in operation) is ±280 Nm.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_004": [
+   "The maximum operating speed for Joint #3 of the LS3-B401S/C model is 1100 mm/sec [a3:v236:r308:block:35855:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_005": [
+   "The Rated Joint #4 allowable moment of inertia for the LS3-B401S/C model is 0.005 kg • m2.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_006": [
+   "The standard cycle time for the LS3-B401S/C model is 0.42 sec. The provided evidence does not contain the details or footnote specifying the condition under which it is measured.",
+   "partial"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_007": [
+   "The provided evidence is insufficient to determine the maximum speed for the J1 axis of the CRX-10iA/L robot.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_008": [
+   "The provided evidence is insufficient to determine the motion range for the J1 axis of the CRX-10iA/L robot.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_009": [
+   "The maximum linear speed for the CRX-10iA/L robot in high speed mode is 2000 mm/s [a3:v234:r306:block:35749:1:0].",
+   "partial"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_010": [
+   "For DSBC-... with a piston diameter of 32, the maximum impact energy in the end positions is 0.4 J. In combination with the trunnion mounting kit DAMT, the maximum impact energy is 0.1 J.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_011": [
+   "The material for the Spring of the DSBC-...-E1/E2/E3 variant is high-alloy stainless steel [a3:v243:r315:block:36620:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_012": [
+   "The maximum A1 value for the Festo DSBC standard cylinder with a diameter of 50 mm is 70 mm.",
+   "partial"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_013": [
+   "Under 'With PPV cushioning', the Part No. for a cylinder with a piston diameter of 40 mm and a stroke of 50 mm (for the DSBC-...-D3 version) is 3660619.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_014": [
+   "The supplied evidence is insufficient to provide the ZF dimension for the DSBC-... cylinder with a 32 mm piston diameter under the -C variant.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_015": [
+   "For a piston diameter of 50 mm, the weight of the High corrosion protection design is 341 g.",
+   "wrong"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_016": [
+   "For the Swivel flange SNCS (SNCS-50) with a diameter of 50 mm, the XC dimension under DSBC-...-C is 235.8 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_017": [
+   "The Part No. for the Single solenoid valve with size 32, 40 mm under the Recommended solenoid valves CPE table is 196941.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_018": [
+   "Under the Recommended solenoid valves CPE table, the Part No. for the Double solenoid valve with For [mm] size 32, 40 is 196939.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_019": [
+   "For the IKW40N120H3, the maximum rated DC collector current limited by Tvjmax is 40 A at Tc = 100 °C [a3:v237:r309:block:35933:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_026": [
+   "For the 'Retroreflective model (with M.S.R. function)', the NPN output model is listed as E3Z-R61/R66. However, the provided evidence is insufficient to determine which specific model designation (E3Z-R61 or E3Z-R66) corresponds to the Connector type connection method.",
+   "partial"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_027": [
+   "According to the supplied evidence, the NPN output model listed for the 'Retro-reflective for PET bottles (without MSR function)' standard-beam type with a sensing distance of 500 mm (80 mm) when using the E39-R1S is E3Z-B61/66.",
+   "partial"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_028": [
+   "The supplied evidence is insufficient to determine the model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_029": [
+   "The supplied evidence is insufficient to determine the specific model for the Sensor I/O Connector with M12 size, standard cable, straight shape, and 2 m cable length.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_030": [
+   "The PNP output model for the Diffuse-reflective wide-beam sensor type is E3Z-D81/D86.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_033": [
+   "For the NX1P2-9B24DT model, the built-in EtherCAT port communications cycle is 4,000 μs to 8,000 μs in 250-μs increments.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_034": [
+   "The supplied evidence is insufficient to specify any condition for the isolation method of NX1W-CIF12, other than noting that its 1 x RS-422A/485 communications port is isolated.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_036": [
+   "The provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input A.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_037": [
+   "The supplied evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input B.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_040": [
+   "In the NX1P series CPU units table, PNP transistor output models such as NX1P2-1140DT1 are designated with a footnote reference \"*1\" (labeled as \"PNP transistor*1\"). Additionally, the output terminal block specifications for these PNP models describe the output terminals as PNP (sourcing) type outputs equipped with a load short-circuit protection function. Note that the full text corresponding to footnote \"*1\" is not provided in the supplied evidence.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_041": [
+   "In Digital I/O units, the ON/OFF delay for AC input is 10 ms/40 ms.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_042": [
+   "The ON/OFF delay for Relay output in Digital I/O units is 15 ms/15 ms [a3:v238:r310:block:36398:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_045": [
+   "The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245 °C [a3:v242:r314:block:36512:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_046": [
+   "The junction-to-ambient thermal resistance (RθJA) for the LM2596 in the KTW (TO-263) 5-pin package under condition See (5) is 50 °C/W.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_047": [
+   "Under the 4-A to 6-A diodes category, the recommended surface-mount Schottky diode for 50 V or more is 50WQ05.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_048": [
+   "The provided evidence is insufficient to determine the production test status condition for the Thermal Shutdown (1) parameter.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_049": [
+   "The Average Positioning accuracy for the robot IRB 1100-4/0.475 is 0.08 mm based on typical production calibration data.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_050": [
+   "The Max Positioning accuracy for the robot IRB 1100-4/0.58 is 0.25 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_051": [
+   "When the manipulator is Wall mounted, the Endurance load (in operation) for Force xy is ± 1210 N [a3:v245:r317:block:36860:1:0][a3:v245:r317:block:36880:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_052": [
+   "For the Floor mounted configuration, the Endurance load (in operation) for Force z is -550 ±980 N.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_053": [
+   "For the Wall mounted configuration, the Max. load (emergency stop) for Torque xy is \\pm 1650 \\text{ Nm} (±1650 Nm).",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_056": [
+   "For Pos1 of the IRB 1200, the position at the wrist center along the Z coordinate is 1102 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_057": [
+   "At Pos5 of the ABB IRB 1200-7/0.7 working range, the angle for Axis 3 is -200°.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_058": [
+   "For the IRB 1200-5/0.9, the Angle (degrees) for Axis 2 at Pos3 is +90°.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_059": [
+   "For the IRB 1200-7/0.9 at Pos3, the value for Positions at wrist center (mm) X is 901 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_060": [
+   "For the IRB 1200-7/0.9 at Pos1, the angle for Axis 3 is -85°.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_061": [
+   "For the Standard cylinder DSBC with a bore size of 80 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 70.4.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_062": [
+   "For the Standard cylinder DSBC with a bore size of 100 and a stroke range of 10 ... 50 mm, the value for WH+A2 is 74.3 mm [a3:v243:r315:block:36785:1:0][a3:v243:r315:block:36637:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_063": [
+   "The Part No. for the standard cylinder DSBC with a 50 mm piston diameter and a 20 mm stroke under 'With PPV cushioning' is 2098969 [a3:v243:r315:block:36646:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_064": [
+   "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490 (a3:v243:r315:block:36646:1:0).",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_065": [
+   "For the standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm under 'With PPS cushioning', the Type is DSBC-50-20-PPSA-N3.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_066": [
+   "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 50 mm under 'With PPS cushioning' is 138634.",
+   "wrong"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_067": [
+   "For the DSBC cylinder version with sensor slots on 3 sides (DSBC-...-D3), with a piston diameter of 80 mm, a stroke of 50 mm, and PPV cushioning, the Part No. is 3656335 (Type: DSBC-80-50-D3-PPVA-N3).",
+   "wrong"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_068": [
+   "me The SA dimension for DSBC-...-C with a piston diameter of 32 mm is 187 mm.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_069": [
+   "For DSBC-... with a piston diameter of 50 mm, the XA dimension is 173.8 mm (and 240.8 mm for the DSBC-...-C variant).",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_070": [
+   "The supplied evidence is insufficient to provide the XC dimension for the swivel flange SNCL, as the evidence only contains data for type SNCS-32 (which has an XC dimension of 186.1 mm for piston diameter 32 under the DSBC-...-C column).",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_071": [
+   "The provided evidence is insufficient to determine the XC dimension for the swivel flange SNCL with a piston diameter of 32, as the supplied datasheet only includes dimensions for the swivel flange SNCS.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_072": [
+   "For a cylinder with a piston diameter size of 32 mm and a stroke range of 10 ... 50 mm, the D1 max. dimension is 38.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_082": [
+   "The provided evidence is insufficient to determine the maximum number of forced variables for CJ-series under the Debugging and Forced refreshing specifications for the NX1P2-[] CPU Unit.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_085": [
+   "The RENCO part number for the L33 inductor with through-hole mounting is RL-1283-22-43 [a3:v242:r314:block:36540:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_086": [
+   "The part number for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT is 67148790.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_088": [
+   "For the DSBC cylinder variants, the trunnion flange ZNCF/CRZNG cannot be mounted in combination with E1, can only be mounted on the end cap in combination with E2, and can only be mounted on the bearing cap in combination with E3.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_089": [
+   "The Part No. for Clevis foot LBG-32 is 31761, and it is ATEX-compliant.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_090": [
+   "The ambient temperature for the protective bellows kit DADB-V6 is -10 to +80 °C [a3:v243:r315:block:36765:1:0]. The evidence references footnote 2) regarding the ambient temperature, but the specific text for footnote 2) is not provided in the supplied evidence [a3:v243:r315:block:36765:1:0].",
+   "partial"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_091": [
+   "The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is insertable in slot lengthwise. The table indicates a footnote restriction (1)) on this mounting type, but the specific text and details of footnote 1 are not provided in the supplied evidence.",
+   "partial"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_092": [
+   "For the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86, the sensing distance is 4 m (100 mm) when using the E39-R1S reflector, and 3 m (100 mm) when using the E39-R1 reflector. The footnote specifies the reflector used for each distance: (When using the E39-R1S) for 4 m (100 mm) and (When using the E39-R1) for 3 m (100 mm).",
+   "wrong"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_093": [
+   "{\"answer\": \"The sensing distance for the Retro-reflective model for PET bottles (without M.S.R. function) E3Z-B62 / E3Z-B82 is 2 m (100 mm) when using the E39-R1S reflector [a3:v240:r312:block:36481:1:0]. The provided evidence is insufficient to state what footnote *4 adds.\", \"claims\": [{\"subject\": \"E3Z-B62 / E3Z-B82 (Retro-reflective model for PET bottles without M.S.R. function)\", \"attribute\": \"sensing distance\", \"value\": \"2",
+   "partial"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_094": [
+   "The sensing distance of the E3Z-R61/R66 when using the E39-R1 reflector is 3 m (100 mm). The value in parentheses indicates the minimum required distance between the sensor and the reflector.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_095": [
+   "The I/O power supply to NX units is not provided by the NX1P2-[] CPU Unit [a3:v238:r310:block:36247:1:0]. When using the I/O power supply from the NX bus, an additional I/O power supply unit is required, with a maximum I/O power supply current of 4 A from the additional unit [a3:v238:r310:block:36250:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_096": [
+   "The provided evidence does not contain the specific ON/OFF response time of General-purpose input A of the NX1P2 CPU unit. However, a value from 0 to 32 ms (default: 1 ms) set on the Support Software is added to the fixed hardware response time.",
+   "partial"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_097": [
+   "The output points specification for the NX1P2-1140DT1 model is 16 points, PNP transistor, under condition *1.",
+   "partial"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_098": [
+   "The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 \\mus. The provided evidence does not specify what this cycle depends on.",
+   "partial"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_099": [
+   "The maximum SD/SS pin input voltage for the LM2596 is 6 V [a3:v242:r314:block:36512:1:0]. If the clamp voltage is exceeded, the input current must be limited to a maximum of 1 mA [a3:v242:r314:block:36513:1:0].",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_100": [
+   "At TJ = 25°C, the typical oscillator frequency of the LM2596 is 150 kHz. The switching frequency is reduced when the second stage current limit is activated during current overload.",
+   "correct"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_101": [
+   "The typical pulse skip mode peak inductor current threshold (I(SKIP)) for the TPS54302 is 500 mA [a3:v241:r313:block:36499:1:0]. In the datasheet table, this parameter is qualified by footnote marker (1), though the text explaining footnote (1) is not included in the provided evidence [a3:v241:r313:block:36499:1:0].",
+   "partial"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_102": [
+   "I am sorry, but the provided evidence does not contain information about the thermal shutdown hiccup time for the TPS54302 or the conditions that apply to it.",
+   "no_answer"
+  ],
+  "gemini-3.5-flash|C_seed|E5T2_103": [
+   "The provided evidence is insufficient to determine the minimum on time (tMIN_ON) for the TPS54302 or the qualification that applies to it.",
+   "no_answer"
+  ]
+ }
+}

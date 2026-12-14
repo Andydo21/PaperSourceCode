@@ -1,0 +1,104 @@
+draft_id,answer_correct,depends_on_structure,unambiguous,stratum_correct,corrected_stratum,corrected_answer,note,seconds,saved_at,reviewer
+T2D_002,yes,yes,yes,yes,,,,93,2026-11-28T06:42:39.170Z,reviewer2
+T2D_003,yes,yes,yes,yes,,,,16,2026-11-28T06:42:55.776Z,reviewer2
+T2D_004,yes,no,yes,no,none,,"Tiêu đề cha ""Values"" chỉ là nhãn chung, không cần để phân biệt cột vì 3 tiêu đề con (IRB 1200-5/0.9, 7/0.7, 7/0.9) đã khác nhau hoàn toàn.",54,2026-11-28T06:43:50.861Z,reviewer2
+T2D_005,yes,yes,yes,yes,,,,42,2026-11-28T06:44:33.640Z,reviewer2
+T2D_006,yes,yes,yes,yes,,,"Nhãn gộp ""Joint #4 allowable moment of inertia"" căn lề trên cùng dòng đầu (""Rated""), nhưng vẫn cần nhãn nhóm gộp bên trái để phân biệt với ""Payload > Rated"".",34,2026-11-28T06:45:08.581Z,reviewer2
+T2D_007,yes,yes,yes,yes,,,,31,2026-11-28T06:45:40.988Z,reviewer2
+T2D_008,yes,yes,yes,yes,,,,21,2026-11-28T06:46:02.462Z,reviewer2
+T2D_009,yes,yes,yes,yes,,,,19,2026-11-28T06:46:22.924Z,reviewer2
+T2D_010,yes,yes,yes,yes,,,,25,2026-11-28T06:46:49.001Z,reviewer2
+T2D_012,yes,yes,yes,yes,,,,45,2026-11-28T06:47:35.281Z,reviewer2
+T2D_014,yes,yes,yes,yes,,,,44,2026-11-28T06:48:20.011Z,reviewer2
+T2D_015,yes,yes,yes,yes,,,,50,2026-11-28T06:49:11.338Z,reviewer2
+T2D_021,yes,yes,yes,yes,,,,56,2026-11-28T06:50:08.856Z,reviewer2
+T2D_022,yes,yes,yes,yes,,,,31,2026-11-28T06:50:40.952Z,reviewer2
+T2D_023,yes,yes,yes,yes,,,,57,2026-11-28T06:51:38.847Z,reviewer2
+T2D_024,yes,yes,yes,yes,,,,84,2026-11-28T06:53:04.154Z,reviewer2
+T2D_026,yes,yes,yes,yes,,,,29,2026-11-28T06:53:34.606Z,reviewer2
+T2D_027,yes,yes,yes,yes,,,,31,2026-11-28T06:54:06.768Z,reviewer2
+T2D_029,yes,yes,yes,yes,,,"Khung đỏ khoanh nhầm Table 1, đáp án thực tế nằm ở Table 2 ngay bên dưới trên cùng trang.",82,2026-11-28T06:55:30.590Z,reviewer2
+T2D_030,yes,yes,yes,no,MC,,"Tiêu đề cha ""Values"" chỉ là nhãn chung (Min./Typ./Max. đã phân biệt sẵn) nên không cần MLH; dòng Tvj = 25 °C thuộc nhóm gộp 3 dòng ""Collector-emitter saturation voltage"" (dù là dòng đầu) nên thuộc nhóm MC.",80,2026-11-28T06:56:51.946Z,reviewer2
+T2D_031,yes,yes,yes,no,MC,,"Tiêu đề cha ""Values"" chỉ là nhãn chung (Min./Typ./Max. đã phân biệt sẵn) nên không cần MLH; dòng Tvj = 25 °C thuộc nhóm gộp 3 dòng ""Collector-emitter saturation voltage"" (dù là dòng đầu) nên thuộc nhóm MC.",54,2026-11-28T06:57:46.761Z,reviewer2
+T2D_032,yes,yes,yes,yes,,,"Nhãn gộp ""Diode forward voltage"" và ""IF = 20 A"" căn lề trên cùng dòng đầu (Tvj = 25 °C), nhưng vẫn cần nhãn nhóm gộp bên trái để phân biệt với IF = 40 A và Reverse leakage current.",74,2026-11-28T06:59:02.813Z,reviewer2
+T2D_033,yes,yes,yes,yes,,,"Nhãn gộp ""Reverse leakage current"" và ""VR = 1200 V"" căn lề trên cùng dòng đầu (Tvj = 25 °C), nhưng vẫn là nhãn nhóm gộp bên trái để phân biệt với các dòng Tvj = 25 °C khác trong bảng.",22,2026-11-28T06:59:26.265Z,reviewer2
+T2D_034,yes,yes,yes,yes,,,"Nhãn gộp ""Diode reverse recovery time"" căn lề trên cùng dòng đầu (Tvj = 25 °C), nhưng vẫn là nhãn nhóm gộp bên trái để phân biệt với các thông số khác có cùng điều kiện Tvj = 25 °C.",40,2026-11-28T07:00:07.128Z,reviewer2
+T2D_035,yes,no,yes,no,none,,"Tiêu đề cha ""Values"" chỉ là nhãn chung (Min./Typ./Max. đã phân biệt sẵn) và dòng ""Operating junction temperature"" là dòng đơn không gộp, đọc thẳng một dòng là đủ.",66,2026-11-28T07:01:14.343Z,reviewer2
+T2D_036,yes,yes,yes,yes,,,,35,2026-11-28T07:01:50.694Z,reviewer2
+T2D_038,yes,yes,yes,yes,,,,41,2026-11-28T07:02:32.556Z,reviewer2
+T2D_040,yes,yes,yes,yes,,,,41,2026-11-28T07:03:15.092Z,reviewer2
+T2D_041,yes,yes,yes,yes,,,,45,2026-11-28T07:04:00.701Z,reviewer2
+T2D_043,yes,yes,yes,yes,,,,428,2026-11-28T07:11:09.864Z,reviewer2
+T2D_044,yes,yes,yes,yes,,,,1,2026-11-28T07:11:12.405Z,reviewer2
+T2D_045,yes,yes,no,yes,,,"Dưới cột Through-beam có 2 ô vật liệu Lens khác nhau: ""Denatured polyacrylate resin"" (E3Z-T62/T67, T82/T87) và ""Methacrylate resin"" (E3Z-T61/T66, T61A/T66A). Câu hỏi không chỉ rõ model nên có 2 đáp án khớp.",1,2026-11-28T07:11:15.249Z,reviewer2
+T2D_047,yes,yes,yes,no,MC,,"Bảng chỉ có 1 tầng tiêu đề cột (tên các model), không phải MLH. Ô đáp án gộp ngang qua 2 cột NX1P2-9B40DT□ và NX1P2-9B24DT□ → nhóm MC.",1,2026-11-28T07:11:17.640Z,reviewer2
+T2D_048,yes,yes,yes,yes,,,,1,2026-11-28T07:11:20.298Z,reviewer2
+T2D_049,yes,yes,yes,yes,,,,1,2026-11-28T07:11:22.615Z,reviewer2
+T2D_053,yes,yes,yes,yes,,,,1,2026-11-28T07:11:25.164Z,reviewer2
+T2D_054,yes,yes,yes,yes,,,,1,2026-11-28T07:11:27.378Z,reviewer2
+T2D_059,yes,no,yes,no,none,,"Tiêu đề con ""Real axes"" đã phân biệt rõ không cần tiêu đề cha ""Number of axes"", và giá trị ""6 axes"" nằm ngay trên cùng dòng với model NX1P2-1040DT nên đọc thẳng một dòng là đủ.",1,2026-11-28T07:11:29.507Z,reviewer2
+T2D_060,yes,no,yes,no,none,,"Giá trị ""2 axes"" nằm ngay trên cùng dòng với model NX1P2-9B40DT và cột ""Single-axis position control servo axes"" đã rõ nghĩa, không cần ô gộp (MC) hay tiêu đề cha.",1,2026-11-28T07:11:32.089Z,reviewer2
+T2D_061,yes,yes,yes,yes,,,,41,2026-11-28T07:12:14.091Z,reviewer2
+T2D_064,yes,yes,yes,yes,,,,1,2026-11-28T07:12:16.256Z,reviewer2
+T2D_065,yes,yes,yes,yes,,,,1,2026-11-28T07:12:18.247Z,reviewer2
+T2D_066,yes,no,yes,no,none,,"Model NX-PG0122 là duy nhất trên trang và nằm ngay dòng đầu cùng hàng với ""Synchronous"", đọc thẳng một dòng là đủ, không cần tra ô gộp (MC).",1,2026-11-28T07:12:20.557Z,reviewer2
+T2D_067,yes,no,yes,no,none,,"Model NX-ECS112 là duy nhất trên trang và nằm ngay dòng đầu cùng hàng với ""Synchronous/free run"", đọc thẳng một dòng là đủ, không cần tra ô gộp (MC).",1,2026-11-28T07:12:22.673Z,reviewer2
+T2D_069,yes,yes,yes,yes,,,,1,2026-11-28T07:12:25.134Z,reviewer2
+T2D_070,yes,yes,yes,yes,,,,1,2026-11-28T07:12:27.560Z,reviewer2
+T2D_073,yes,yes,yes,yes,,,,1,2026-11-28T07:12:29.587Z,reviewer2
+T2D_082,yes,yes,yes,yes,,,,1,2026-11-28T07:12:31.660Z,reviewer2
+T2D_084,yes,yes,yes,yes,,,,1,2026-11-28T07:12:33.927Z,reviewer2
+T2D_085,yes,yes,yes,yes,,,,1,2026-11-28T07:12:36.042Z,reviewer2
+T2D_087,yes,yes,yes,no,heading_scope,,"Bảng không có ô gộp (MC); trên trang có 3 bảng cấu trúc giống hệt nhau, cần dựa vào tiêu đề mục bên ngoài bảng (""Wall mounted"") để chọn đúng bảng → nhóm heading_scope.",1,2026-11-28T07:12:38.264Z,reviewer2
+T2D_089,yes,yes,yes,no,heading_scope,,"Bảng chỉ có tiêu đề cột 1 tầng, không phải MLH; cần tiêu đề mục bên ngoài bảng (""Floor mounted"") để phân biệt 3 bảng giống nhau → nhóm heading_scope.",1,2026-11-28T07:12:40.552Z,reviewer2
+T2D_090,yes,yes,yes,no,heading_scope,,"Bảng chỉ có tiêu đề cột 1 tầng, không phải MLH; cần tiêu đề mục bên ngoài bảng (""Wall mounted"") để phân biệt 3 bảng giống nhau → nhóm heading_scope.",1,2026-11-28T07:12:42.759Z,reviewer2
+T2D_091,yes,no,yes,no,none,,"Bảng chỉ có 1 tầng tiêu đề cột (""Controlled Motion"" và ""Max acceleration..."" nằm trong cùng 1 ô tiêu đề, không có tiêu đề cha gộp nhiều cột con), đọc thẳng 1 dòng là đủ.",1,2026-11-28T07:12:44.767Z,reviewer2
+T2D_092,yes,no,yes,no,none,,"Bảng chỉ có 1 tầng tiêu đề cột (""E-stop"" và ""Max acceleration..."" nằm trong cùng 1 ô tiêu đề), đọc thẳng 1 dòng là đủ.",30,2026-11-28T07:13:16.320Z,reviewer2
+T2D_093,yes,yes,yes,yes,,,,1,2026-11-28T07:13:18.469Z,reviewer2
+T2D_094,yes,yes,yes,yes,,,,1,2026-11-28T07:13:20.427Z,reviewer2
+T2D_095,yes,yes,yes,yes,,,,1,2026-11-28T07:13:22.768Z,reviewer2
+T2D_096,yes,yes,yes,yes,,,,1,2026-11-28T07:13:24.693Z,reviewer2
+T2D_097,yes,yes,yes,yes,,,,1,2026-11-28T07:13:26.613Z,reviewer2
+T2D_098,yes,yes,yes,yes,,,,1,2026-11-28T07:13:28.575Z,reviewer2
+T2D_099,yes,yes,yes,yes,,,,1,2026-11-28T07:13:30.633Z,reviewer2
+T2D_101,yes,yes,yes,yes,,,,1,2026-11-28T07:13:32.665Z,reviewer2
+T2D_102,yes,yes,yes,yes,,,,1,2026-11-28T07:13:34.782Z,reviewer2
+T2D_103,yes,yes,yes,yes,,,,1,2026-11-28T07:13:36.750Z,reviewer2
+T2D_104,yes,yes,yes,yes,,,,1,2026-11-28T07:13:38.932Z,reviewer2
+T2D_105,yes,yes,yes,yes,,,,109,2026-11-28T07:15:29.053Z,reviewer2
+T2D_107,yes,yes,yes,yes,,,,1,2026-11-28T07:15:31.253Z,reviewer2
+T2D_108,yes,yes,yes,yes,,,,1,2026-11-28T07:15:33.369Z,reviewer2
+T2D_110,yes,yes,yes,yes,,,,1,2026-11-28T07:15:35.559Z,reviewer2
+T2D_111,yes,yes,yes,yes,,,,1,2026-11-28T07:15:37.750Z,reviewer2
+T2D_113,yes,yes,yes,yes,,,,1,2026-11-28T07:15:39.642Z,reviewer2
+T2D_116,yes,yes,yes,yes,,,,1,2026-11-28T07:15:41.794Z,reviewer2
+T2D_117,yes,no,yes,no,none,,"Mã model E3Z-D61/D66 đã là duy nhất ở hàng tiêu đề cột, không cần nhìn tiêu đề cha ""Diffuse-reflective > wide-beam"" vẫn tra ra đúng ô 100 mm.",1,2026-11-28T07:15:43.900Z,reviewer2
+T2D_118,yes,no,yes,no,none,,"Mã model E3Z-D62/D67 đã là duy nhất ở hàng tiêu đề cột, không cần tiêu đề cha ""Diffuse-reflective > standard-beam"" vẫn tra ra đúng ô 1 m.",1,2026-11-28T07:15:45.975Z,reviewer2
+T2D_120,yes,no,yes,no,none,,"Model E3Z-B62/67 đã duy nhất ở hàng tiêu đề cột nên không cần tiêu đề cha MLH; lưu ý trong ô còn kèm điều kiện ""(When using the E39-R1S)"" và trang 9 không có cột tên dòng (Sensing distance ở trang 8).",1,2026-11-28T07:15:48.066Z,reviewer2
+T2D_121,yes,no,yes,no,none,,"Model E3Z-B61/66 đã duy nhất ở hàng tiêu đề cột nên không cần tiêu đề cha MLH (chú thích dấu * nằm ở trang 8, còn ""When using the E39-R1S"" in trực tiếp trong ô).",1,2026-11-28T07:15:50.091Z,reviewer2
+T2D_122,yes,no,yes,no,none,,"Tiêu đề con ""E3Z-LS"" đã là duy nhất trong bảng, che tiêu đề cha ""Application"" vẫn không thể chọn nhầm cột khác.",1,2026-11-28T07:15:52.149Z,reviewer2
+T2D_123,yes,no,yes,no,none,,"Tiêu đề con ""E3Z-G62/82"" đã là duy nhất trong bảng, che tiêu đề cha ""Application"" vẫn không thể chọn nhầm cột khác.",1,2026-11-28T07:15:54.388Z,reviewer2
+T2D_125,yes,no,yes,no,none,,"Bảng chỉ có 1 tầng tiêu đề cột (không phải MLH). Dòng ""Unit power consumption"" là duy nhất trên trang và tên model ""NX1P2-□□40DT: 7.05 W"" in thẳng trong ô, đọc thẳng 1 dòng là đủ.",1,2026-11-28T07:15:56.381Z,reviewer2
+T2D_127,yes,yes,no,yes,,,"Câu hỏi viết nhầm ""Program capacity for variables Size"", trộn lẫn 2 nhóm dòng ""Program capacity"" (Size: 1 MB) và ""Memory capacity for variables"" (Size: 2 MB / 32 KB), gây mơ hồ.",1,2026-11-28T07:15:58.447Z,reviewer2
+T2D_130,yes,yes,yes,yes,,,,1,2026-11-28T07:16:00.436Z,reviewer2
+T2D_132,yes,no,yes,no,none,,"Model NX-DA2603 là duy nhất trên trang và nằm ngay dòng đầu cùng hàng với ""1/8,000 resolution, 250 µs/channel / Free run"" và ""±10 V"", đọc thẳng một dòng là đủ, không cần tra ô gộp (MC).",1,2026-11-28T07:16:02.737Z,reviewer2
+T2D_136,yes,no,yes,no,none,,"Giá trị ""version 1.17 or higher"" in trực tiếp trong ô duy nhất của bảng Computer software; che chú thích *1 vẫn đọc ra đúng đáp án mà không thể nhầm với giá trị nào khác.",1,2026-11-28T07:16:04.886Z,reviewer2
+T2D_140,yes,yes,yes,yes,,,,38,2026-11-28T07:16:43.979Z,reviewer2
+T2D_141,yes,yes,yes,yes,,,,1,2026-11-28T07:16:46.496Z,reviewer2
+T2D_143,yes,yes,yes,yes,,,,1,2026-11-28T07:16:48.604Z,reviewer2
+T2F_003,yes,yes,yes,yes,,,,1,2026-11-28T07:16:50.687Z,reviewer2
+T2F_022,yes,yes,yes,yes,,,,1,2026-11-28T07:16:52.844Z,reviewer2
+T2F_024,yes,yes,yes,yes,,,,1,2026-11-28T07:16:54.910Z,reviewer2
+T2F_029,yes,yes,yes,yes,,,,1,2026-11-28T07:16:57.145Z,reviewer2
+T2F_030,yes,yes,yes,yes,,,,1,2026-11-28T07:16:59.177Z,reviewer2
+T2F_032,yes,yes,yes,yes,,,,1,2026-11-28T07:17:01.175Z,reviewer2
+T2F_033,yes,yes,yes,yes,,,,1,2026-11-28T07:17:03.247Z,reviewer2
+T2F_036,yes,yes,yes,yes,,,,1,2026-11-28T07:17:05.496Z,reviewer2
+T2F_039,yes,yes,yes,yes,,,,1,2026-11-28T07:17:07.630Z,reviewer2
+T2F_043,yes,yes,yes,yes,,,,1,2026-11-28T07:17:09.697Z,reviewer2
+T2F_044,yes,yes,yes,yes,,,,1,2026-11-28T07:17:11.828Z,reviewer2
+T2F_056,yes,yes,yes,yes,,,,1,2026-11-28T07:17:14.095Z,reviewer2
+T2F_058,yes,yes,yes,yes,,,,1,2026-11-28T07:17:16.136Z,reviewer2
+T2F_060,yes,yes,yes,yes,,,,1,2026-11-28T07:17:18.144Z,reviewer2
+T2F_061,yes,yes,yes,yes,,,,1,2026-11-28T07:17:20.300Z,reviewer2
+T2F_062,yes,yes,yes,yes,,,,1,2026-11-28T07:17:22.357Z,reviewer2

@@ -1,0 +1,104 @@
+draft_id,answer_correct,depends_on_structure,unambiguous,stratum_correct,corrected_stratum,corrected_answer,note,reviewer
+T2D_002,yes,yes,yes,yes,,,±1940 N khớp bảng Wall mounted; cần tiêu đề mục ngoài bảng để phân biệt với bảng Suspended.,reviewer1
+T2D_003,yes,yes,yes,yes,,,±280 Nm khớp bảng Suspended; cần tiêu đề mục ngoài bảng để phân biệt với bảng Wall mounted.,reviewer1
+T2D_004,yes,no,yes,no,none,,"0.025 mm đúng, nhưng tiêu đề cha 'Values' chỉ là nhãn chung; cột con IRB 1200-5/0.9 đã duy nhất.",reviewer1
+T2D_005,yes,yes,yes,yes,,,1100 mm/sec đúng; cần nhãn nhóm gộp Max. operating speed vì Joint #3 lặp lại dưới Repeatability.,reviewer1
+T2D_006,yes,yes,yes,yes,,,0.005 kg·m² đúng; cần nhãn nhóm gộp Joint #4 allowable moment of inertia để phân biệt với Payload Rated.,reviewer1
+T2D_007,yes,yes,yes,yes,,,0.42 sec và điều kiện đo khớp bảng + chú thích *2.,reviewer1
+T2D_008,yes,yes,yes,yes,,,120 °/s đúng; cần tiêu đề cha Maximum speed (°/s) để phân biệt với cột J1 dưới Motion range (°).,reviewer1
+T2D_009,yes,yes,yes,yes,,,360° đúng; cần tiêu đề cha Motion range (°) để phân biệt với cột J1 dưới Maximum speed (°/s).,reviewer1
+T2D_010,yes,yes,yes,yes,,,1000 mm/s (2000 mm/s in high speed mode) khớp bảng và chú thích *1.,reviewer1
+T2D_012,yes,yes,yes,yes,,,0.4 J và 0.1 J với DAMT khớp bảng và chú thích 1).,reviewer1
+T2D_014,yes,yes,yes,yes,,,High-alloy stainless steel đúng; cần nhãn nhóm [6] Spring để phân biệt với [7] Piston.,reviewer1
+T2D_015,yes,yes,yes,yes,,,70 đúng; cần tiêu đề cha A1 để phân biệt với cột max. dưới A2 (500).,reviewer1
+T2D_021,yes,yes,yes,yes,,,3660619 đúng; cần ô gộp Piston Ø 40 (cột trống ở hàng Stroke 50) và MLH With PPV cushioning.,reviewer1
+T2D_022,yes,yes,yes,yes,,,174.1 mm đúng; cần tiêu đề cha ZF để xác định tên kích thước của cột -C.,reviewer1
+T2D_023,yes,yes,yes,yes,,,526 g đúng; cần tiêu đề cha High corrosion protection để phân biệt với Basic design (536 g).,reviewer1
+T2D_024,yes,yes,yes,yes,,,235.8 mm đúng; cần tiêu đề cha XC cho cột con DSBC-...-C.,reviewer1
+T2D_026,yes,yes,yes,yes,,,196941 đúng; cần nhãn nhóm Single solenoid để phân biệt với Double solenoid (196939).,reviewer1
+T2D_027,yes,yes,yes,yes,,,196939 đúng; cần nhãn nhóm Double solenoid để phân biệt với Single solenoid (196941).,reviewer1
+T2D_029,yes,yes,yes,yes,,,40 A đúng ở Table 2 (khung đỏ khoanh nhầm Table 1 phía trên); cần ô gộp DC collector current.,reviewer1
+T2D_030,yes,no,yes,no,none,,"2.05 V đúng, nhưng tiêu đề cha 'Values' chung chung, cột Typ. duy nhất và Tvj = 25 °C nằm ngay dòng đầu.",reviewer1
+T2D_031,yes,no,yes,no,none,,"2.4 V đúng, nhưng tiêu đề cha 'Values' chung chung, cột Max. duy nhất và Tvj = 25 °C nằm ngay dòng đầu.",reviewer1
+T2D_032,yes,no,yes,no,none,,"1.8 V đúng, nhưng nằm ngay dòng đầu tiên của nhóm gộp nên đọc riêng dòng đã đủ nhãn.",reviewer1
+T2D_033,yes,no,yes,no,none,,"250 μA đúng, nhưng nằm ngay dòng đầu tiên chứa đủ nhãn và cột Max. duy nhất.",reviewer1
+T2D_034,yes,no,yes,no,none,,"355 ns đúng, nhưng nằm ngay dòng đầu tiên chứa đủ nhãn và cột Typ. duy nhất.",reviewer1
+T2D_035,yes,no,yes,no,none,,"175 °C đúng, nhưng cột Max. duy nhất không cần tiêu đề cha Values.",reviewer1
+T2D_036,yes,yes,yes,yes,,,E3Z-R66 đúng; dòng Connector type thứ 2 cần ô gộp Retroreflective model (with M.S.R. function).,reviewer1
+T2D_038,yes,yes,yes,yes,,,E3Z-B61 đúng; cần ô gộp dọc Sensor type và Sensing distance 500mm [800mm].,reviewer1
+T2D_040,yes,yes,yes,yes,,,XS3F-M422-405-A đúng; cần các ô gộp dọc M8 và L-shaped để phân biệt với các dòng 5 m khác.,reviewer1
+T2D_041,yes,yes,yes,yes,,,"XS2F-D421-DC0-A đúng; cần các ô gộp dọc M12 (for -M1J), Standard cable và Straight.",reviewer1
+T2D_043,yes,yes,yes,yes,,,E3Z-D81/D86 đúng; cần MLH Diffuse-reflective > wide-beam.,reviewer1
+T2D_044,yes,no,yes,no,none,,"65 g đúng, nhưng Pre-wired models (with 2-m cable) duy nhất và nằm ngay dòng đầu cùng Weight.",reviewer1
+T2D_045,no,yes,no,no,MLH,"Denatured polyacrylate resin (E3Z-T62/T67, E3Z-T82/T87); Methacrylate resin (E3Z-T61/T66, E3Z-T81/T86, E3Z-T61A/T66A, E3Z-T81A/T86A)",Sai và mơ hồ: dưới Through-beam hàng Lens có 2 vật liệu khác nhau theo từng cột con model; cấu trúc chính là MLH.,reviewer1
+T2D_047,yes,yes,yes,no,MC,,"4,000–8,000 μs đúng, nhưng bảng chỉ có tiêu đề 1 cấp và gộp ngang colspan=2 cho model (MC, không phải MLH).",reviewer1
+T2D_048,yes,yes,yes,yes,,,Isolation*1 và chú thích *1 khớp chính xác.,reviewer1
+T2D_049,yes,no,yes,no,none,,"Đáp án khớp nguyên văn, nhưng Structures duy nhất và nằm ngay dòng đầu cùng Function.",reviewer1
+T2D_053,yes,yes,yes,yes,,,5.8 mA typical đúng; cần MLH General-purpose input A để phân biệt với cột B.,reviewer1
+T2D_054,yes,yes,yes,yes,,,5.3 mA typical đúng; cần MLH General-purpose input B để phân biệt với cột A.,reviewer1
+T2D_059,yes,no,yes,no,none,,"6 axes đúng, nhưng cột con Real axes đã duy nhất không cần tiêu đề cha Number of axes.",reviewer1
+T2D_060,yes,no,yes,no,none,,"2 axes đúng, nhưng cả model và giá trị nằm ngay dòng đầu của nhóm 2 dòng.",reviewer1
+T2D_061,yes,yes,yes,yes,,,Khớp ký hiệu *1 và chú thích 'With the load short-circuit protection.'.,reviewer1
+T2D_064,yes,yes,yes,yes,,,10 ms/40 ms nằm trong chú thích *1 dưới bảng Digital I/O units.,reviewer1
+T2D_065,yes,yes,yes,yes,,,15 ms/15 ms nằm trong chú thích *1 dưới bảng Digital I/O units.,reviewer1
+T2D_066,yes,no,yes,no,none,,"Synchronous đúng, nhưng NX-PG0122 duy nhất và nằm ngay dòng đầu nhóm Pulse output.",reviewer1
+T2D_067,yes,no,yes,no,none,,"Synchronous/free run đúng, nhưng NX-ECS112 duy nhất và nằm ngay dòng đầu nhóm Encoder input.",reviewer1
+T2D_069,yes,yes,yes,yes,,,"245 °C đúng ở dòng 2 Infrared (10 s), cần 2 ô gộp Lead temperature và KTW package.",reviewer1
+T2D_070,yes,yes,yes,yes,,,50 °C/W đúng; cần MLH KTW (TO-263) > 5 PINS để phân biệt với NDZ (TO-220).,reviewer1
+T2D_073,yes,yes,yes,yes,,,50WQ05 đúng; cần MLH 3 cấp để phân biệt giữa 4 cột SCHOTTKY.,reviewer1
+T2D_082,yes,yes,yes,yes,,,Thermal Shutdown(1) tham chiếu chú thích (1) 'Not production tested'.,reviewer1
+T2D_084,yes,yes,yes,yes,,,0.08 mm đúng; cần MLH Positioning accuracy (mm) > Average.,reviewer1
+T2D_085,yes,yes,yes,yes,,,0.25 mm đúng; cần MLH Positioning accuracy (mm) > Max.,reviewer1
+T2D_087,yes,yes,yes,no,heading_scope,,"±1210 N đúng, nhưng Wall mounted là tiêu đề ngoài bảng (heading_scope), không phải ô gộp MC.",reviewer1
+T2D_089,yes,yes,yes,no,heading_scope,,"-550 ±980 N đúng, nhưng tiêu đề cột 1 cấp và phân biệt bằng heading Floor mounted (heading_scope).",reviewer1
+T2D_090,yes,yes,yes,no,heading_scope,,"±1650 Nm đúng, nhưng tiêu đề cột 1 cấp và phân biệt bằng heading Wall mounted (heading_scope).",reviewer1
+T2D_091,yes,no,yes,no,none,,"79 m/s² đúng, nhưng bảng chỉ có tiêu đề cột 1 cấp (không phải MLH).",reviewer1
+T2D_092,yes,no,yes,no,none,,"88 m/s² đúng, nhưng bảng chỉ có tiêu đề cột 1 cấp (không phải MLH).",reviewer1
+T2D_093,yes,yes,yes,yes,,,1102 mm đúng; cần MLH Positions at wrist center (mm) > Z.,reviewer1
+T2D_094,yes,yes,yes,yes,,,-200 degrees đúng; cần MLH Angle (degrees) > Axis 3.,reviewer1
+T2D_095,yes,yes,yes,yes,,,+90º đúng; cần MLH Angle (degrees) > Axis 2.,reviewer1
+T2D_096,yes,yes,yes,yes,,,901 mm đúng; cần MLH Positions at wrist center (mm) > X.,reviewer1
+T2D_097,yes,yes,yes,yes,,,-85 degrees đúng; cần MLH Angle (degrees) > Axis 3.,reviewer1
+T2D_098,yes,yes,yes,yes,,,70.4 mm đúng; cần MLH 80 > WH+A2 để phân biệt với cột 100 > WH+A2.,reviewer1
+T2D_099,yes,yes,yes,yes,,,74.3 mm đúng; cần MLH 100 > WH+A2 để phân biệt với cột 80 > WH+A2.,reviewer1
+T2D_101,yes,yes,yes,no,MLH,,2098969 đúng; Stroke 20 là dòng đầu nhóm 50 (không cần MC) nhưng cần MLH With PPV cushioning > Part No.,reviewer1
+T2D_102,yes,yes,yes,no,MLH,,2125490 đúng; Stroke 20 là dòng đầu nhóm 63 (không cần MC) nhưng cần MLH With PPV cushioning > Part No.,reviewer1
+T2D_103,yes,yes,yes,yes,,,DSBC-50-20-PPSA-N3 đúng; cần MLH With PPS cushioning > Type.,reviewer1
+T2D_104,yes,yes,yes,yes,,,1383634 đúng; cần MLH With PPS cushioning > Part No.,reviewer1
+T2D_105,yes,yes,yes,no,MLH,,"3656635 đúng; cả trang chỉ có 1 nhóm Ø 80 (không cần MC), cấu trúc cần thiết là MLH PPV vs PPS.",reviewer1
+T2D_107,yes,yes,yes,yes,,,187 mm đúng; cần MLH SA > -C để phân biệt với XA > -C (188.1).,reviewer1
+T2D_108,yes,yes,yes,yes,,,173.8 mm đúng; cần MLH XA > DSBC-... để phân biệt với SA > DSBC-... (170).,reviewer1
+T2D_110,yes,yes,yes,yes,,,186.1 mm đúng; cần MLH XC > -C.,reviewer1
+T2D_111,yes,yes,yes,yes,,,141.1 mm đúng; cần MLH XC > DSBC-....,reviewer1
+T2D_113,yes,yes,yes,yes,,,38 mm đúng; cần MLH 32 > D1 max. để phân biệt với các đường kính khác.,reviewer1
+T2D_116,yes,no,yes,yes,,,"II 3G đúng, nhưng bảng chỉ có 1 hàng và 1 cột Gas duy nhất nên bỏ tiêu đề cha vẫn tra đúng.",reviewer1
+T2D_117,yes,no,yes,yes,,,"100 mm (White paper 100 x 100 mm) đúng, nhưng mã E3Z-D61/D66 duy nhất không cần tiêu đề cha MLH.",reviewer1
+T2D_118,yes,no,yes,yes,,,"1 m (White paper 300 x 300 mm) đúng, nhưng mã E3Z-D62/D67 duy nhất không cần tiêu đề cha MLH.",reviewer1
+T2D_120,no,no,yes,yes,,2 m (100 mm) * (When using the E39-R1S),Đáp án thiếu điều kiện '(When using the E39-R1S)' và dấu '*' trong ô; mã E3Z-B62/67 đã duy nhất.,reviewer1
+T2D_121,yes,no,yes,yes,,,500 mm (80 mm) với E39-R1S khớp ô; mã E3Z-B61/66 đã duy nhất không cần MLH.,reviewer1
+T2D_122,yes,no,yes,yes,,,"BGS / FGS selection đúng, nhưng cột con E3Z-LS duy nhất không cần tiêu đề cha Application.",reviewer1
+T2D_123,yes,no,yes,yes,,,"Output 1 (S1) đúng, nhưng cột con E3Z-G62/82 duy nhất không cần tiêu đề cha Application.",reviewer1
+T2D_125,yes,no,yes,no,none,,"7.05 W đúng, nhưng bảng tiêu đề 1 cấp (không phải MLH) và dòng Unit power consumption duy nhất.",reviewer1
+T2D_127,yes,yes,no,yes,,,"1 MB đúng cho Program capacity > Size, nhưng câu hỏi viết 'Program capacity for variables Size' gây lẫn với Memory capacity for variables.",reviewer1
+T2D_130,yes,yes,yes,yes,,,Not supported đúng; cần 3 cấp ô gộp dọc MC (Debugging > Forced refreshing > Number of forced variables).,reviewer1
+T2D_132,yes,no,yes,yes,,,"Đáp án đúng, nhưng NX-DA2603 duy nhất và nằm ngay dòng đầu ô gộp nên không cần kế thừa MC.",reviewer1
+T2D_136,yes,no,yes,no,none,,"1.17 or higher in trực tiếp trong ô bảng, không nằm trong chú thích *1 (không phụ thuộc FN).",reviewer1
+T2D_140,yes,yes,yes,yes,,,RL-1283-22-43 đúng; cần MLH RENCO > THROUGH-HOLE (có 3 cột THROUGH-HOLE).,reviewer1
+T2D_141,yes,yes,yes,yes,,,67148790 đúng; cần MLH SCHOTT > SURFACE-MOUNT (có 4 cột SURFACE-MOUNT).,reviewer1
+T2D_143,yes,no,yes,no,none,,"470/25 µF/V đúng, nhưng max input voltage 8 V và cột PANASONIC HFQ SERIES đều duy nhất toàn bảng.",reviewer1
+T2F_003,yes,yes,yes,yes,,,Khớp dấu ■ 1) ở cột -E1/-E2/-E3 và chú thích 1) (hint ghi nhầm cột -T).,reviewer1
+T2F_022,yes,yes,yes,yes,,,31761 và chú thích 1) ATEX-compliant khớp ảnh trang 46.,reviewer1
+T2F_024,yes,yes,yes,yes,,,-10 ... +80 °C và chú thích 2) khớp ảnh trang 48.,reviewer1
+T2F_029,yes,yes,yes,yes,,,Insertable in slot lengthwise và chú thích 1) chỉ dùng với DSBC-...-D3 khớp ảnh trang 58.,reviewer1
+T2F_030,yes,yes,yes,yes,,,4 m [100 mm] và chú thích *4 khớp ảnh trang 5 (câu hỏi hơi lỗi chính tả M.R.S.).,reviewer1
+T2F_032,yes,yes,yes,yes,,,2 m [100 mm] và chú thích *4 khớp ảnh trang 5.,reviewer1
+T2F_033,yes,yes,yes,yes,,,3 m (100 mm)* và chú thích * khớp ảnh trang 8.,reviewer1
+T2F_036,yes,yes,yes,yes,,,Not provided*3 và chú thích *3 (thêm bộ nguồn I/O max 4 A) khớp ảnh trang 2.,reviewer1
+T2F_039,yes,yes,yes,yes,,,"2.5 µs max. và chú thích *1 (cộng thêm 0–32 ms, mặc định 1 ms) khớp ảnh trang 10.",reviewer1
+T2F_043,yes,yes,yes,yes,,,16 points PNP transistor*1 và chú thích *1 khớp ảnh trang 15.,reviewer1
+T2F_044,yes,yes,yes,yes,,,"125 to 10,000 µs và chú thích *1 khớp ảnh trang 15.",reviewer1
+T2F_056,yes,yes,yes,yes,,,MAX 6 V và chú thích (3) giới hạn dòng 1 mA max khớp ảnh trang 5.,reviewer1
+T2F_058,yes,yes,yes,yes,,,TYP 150 kHz và chú thích (3) khớp ảnh trang 7.,reviewer1
+T2F_060,yes,yes,yes,yes,,,TYP 500 mA và chú thích (1) Not production tested khớp ảnh trang 5.,reviewer1
+T2F_061,yes,yes,yes,yes,,,TYP 32768 Cycles và chú thích (1) Not production tested khớp ảnh trang 5.,reviewer1
+T2F_062,yes,yes,yes,yes,,,NOM 110 ns và chú thích (1) Not production tested dưới bảng 5.6 khớp ảnh trang 5.,reviewer1

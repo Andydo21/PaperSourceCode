@@ -1,0 +1,101 @@
+{
+ "seed": 20261212,
+ "items": {
+  "MMLB-05_link001": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:25303:1:0",
+   "ai_reason": "'Table 1' in the technical details paragraph is a real reference to the Table 1 caption that the gold lacks."
+  },
+  "MMLB-05_link002": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:25344:1:0",
+   "ai_reason": "'Fig. 6' is a real reference to the Fig. 6 caption that the gold lacks."
+  },
+  "MMLB-05_link003": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:25332:1:0",
+   "ai_reason": "'Figure 5' is a real reference to the Fig. 5 caption that the gold lacks."
+  },
+  "MMLB-05_link004": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:25370:1:0",
+   "ai_reason": "'table 5' is a real reference to the Table 5 caption that the gold lacks."
+  },
+  "MMLB-05_link005": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:25365:1:0",
+   "ai_reason": "'Figure 9' is a real reference to the Fig. 9 caption that the gold lacks."
+  },
+  "MMLB-08_m002": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:26375:1:0",
+   "ai_reason": "Figures 2-4 exist (Figure 2 at 26375, Figure 3 at 26388, Figure 4 at 26404), so no_target is wrong."
+  },
+  "MMLB-08_link002": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:26578:1:0",
+   "ai_reason": "Section 5.2 is a real reference to the 5.2 Image-To-Text heading that the gold lacks."
+  },
+  "MMLB-08_link003": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:26566:1:0",
+   "ai_reason": "Section 5.1 is a real reference to the 5.1 Text heading that the gold lacks."
+  },
+  "MMLB-16_m035": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:31793:1:0",
+   "ai_reason": "Tables 20-24 exist as captions (Table 20 at 31793), so no_target is wrong."
+  },
+  "MMLB-16_m036": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:31813:1:0",
+   "ai_reason": "Tables 25-27 exist as captions (Table 25 at 31813), so no_target is wrong."
+  },
+  "MMLB-16_m037": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:31825:1:0",
+   "ai_reason": "Tables 28-29 exist as captions (Table 28 at 31825), so no_target is wrong."
+  },
+  "MMLB-16_link001": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:31611:1:0",
+   "ai_reason": "Figure 5 (right) is a real reference to the Figure 5 caption that the gold lacks."
+  },
+  "MMLB-16_link002": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:31585:1:0",
+   "ai_reason": "Section 4.3 is a real reference to the 4.3 heading that the gold lacks."
+  },
+  "MMLB-16_link003": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:31698:1:0",
+   "ai_reason": "Table 6 is a real reference to the Table 6 caption that the gold lacks."
+  },
+  "MMLB-16_link004": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:31777:1:0",
+   "ai_reason": "Tables 16, 17, 18, and 19 is a real reference whose first table is Table 16, which the gold lacks."
+  },
+  "MMLB-16_r0m_block:31568:1:0_686": {
+   "ai_proposal": "target",
+   "old_gold": "none",
+   "target_block": "block:31598:1:0",
+   "ai_reason": "'Sections 5 and 6' is a real section reference; Section 5 heading exists."
+  }
+ }
+}

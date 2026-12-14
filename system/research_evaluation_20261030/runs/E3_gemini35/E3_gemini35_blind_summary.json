@@ -1,0 +1,81 @@
+{
+  "all": {
+    "n": 50,
+    "F_strict": 0.92,
+    "B_strict": 0.9,
+    "strict_mcnemar": "2 vs 1 (p=1.0000)",
+    "F_pc": 0.98,
+    "B_pc": 0.96,
+    "pc_mcnemar": "1 vs 0 (p=1.0000)",
+    "F_counts": {
+      "correct": 46,
+      "no_answer": 1,
+      "partial": 3
+    },
+    "B_counts": {
+      "correct": 45,
+      "no_answer": 2,
+      "partial": 3
+    },
+    "F_leaked": 0,
+    "B_leaked": 0
+  },
+  "G1": {
+    "n": 30,
+    "F_strict": 0.967,
+    "B_strict": 0.967,
+    "strict_mcnemar": "0 vs 0 (p=1.0000)",
+    "F_pc": 0.967,
+    "B_pc": 0.967,
+    "pc_mcnemar": "0 vs 0 (p=1.0000)",
+    "F_counts": {
+      "correct": 29,
+      "no_answer": 1
+    },
+    "B_counts": {
+      "correct": 29,
+      "no_answer": 1
+    },
+    "F_leaked": 0,
+    "B_leaked": 0
+  },
+  "G2": {
+    "n": 7,
+    "F_strict": 0.857,
+    "B_strict": 0.857,
+    "strict_mcnemar": "1 vs 1 (p=1.0000)",
+    "F_pc": 1.0,
+    "B_pc": 1.0,
+    "pc_mcnemar": "0 vs 0 (p=1.0000)",
+    "F_counts": {
+      "correct": 6,
+      "partial": 1
+    },
+    "B_counts": {
+      "correct": 6,
+      "partial": 1
+    },
+    "F_leaked": 0,
+    "B_leaked": 0
+  },
+  "G3": {
+    "n": 13,
+    "F_strict": 0.846,
+    "B_strict": 0.769,
+    "strict_mcnemar": "1 vs 0 (p=1.0000)",
+    "F_pc": 1.0,
+    "B_pc": 0.923,
+    "pc_mcnemar": "1 vs 0 (p=1.0000)",
+    "F_counts": {
+      "correct": 11,
+      "partial": 2
+    },
+    "B_counts": {
+      "correct": 10,
+      "no_answer": 1,
+      "partial": 2
+    },
+    "F_leaked": 0,
+    "B_leaked": 0
+  }
+}

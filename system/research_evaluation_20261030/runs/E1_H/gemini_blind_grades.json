@@ -1,0 +1,207 @@
+{
+  "H001": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately lists all requested interfaces and connections: TwinCAT, OPC UA, PLC connections, software wiring."
+  },
+  "H002": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly identifies Unity add-on, but omits the requested equipment library examples (conveyors and drives)."
+  },
+  "H003": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately gives IP54, approx. 17.5 kg, and clarifies it excludes the robot controller."
+  },
+  "H004": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately gives full temperature, humidity, and non-condensing limits for both operation and storage/transport."
+  },
+  "H005": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Candidate answer gives upper bounds and humidity/non-condensing, but omits lower temp limits (0C and -10C)."
+  },
+  "H006": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states 35-40 N·m for cast iron and 20-30 N·m for aluminum cylinder heads."
+  },
+  "H007": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately identifies I as Iridium, U as 10 mm thread, and XU as 12 mm thread."
+  },
+  "H008": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly identifies air in the refrigerating cycle, but completely omits the required remedy."
+  },
+  "H009": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Cause is right, but remedy garbles discharge refrigerant as 'phun hoi lanh' and omits vacuum (chan khong)."
+  },
+  "H010": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states gas leaks from bolted parts and remedy is to retighten bolts."
+  },
+  "H011": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Gives remedy (retighten bolts), but omits the requested gas leak location (from bolted parts)."
+  },
+  "H012": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states coil open as possible cause and replace as remedy."
+  },
+  "H013": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states coil open as possible cause and replace as remedy."
+  },
+  "H014": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately explains full mechanism: inaccurate evaporator outlet temp reading, valve over-opening, excess flow."
+  },
+  "H015": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Correctly covers securing on rear cooling unit low-pressure pipe and consulting manufacturer service info."
+  },
+  "H016": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly says beveled edge faces away from compressor, but omits ensuring full seating and securing stator/rotor."
+  },
+  "H017": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately gives replacement relay part number 90987-02028."
+  },
+  "H018": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly gives 2003-2004 for Matrix and Sienna, but omits the similarity condition and non-universal caveat."
+  },
+  "H019": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Candidate answer omits open-circuit meaning (faulty/replace) and imprecisely translates switch/terminal."
+  },
+  "H020": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Covers hand tools, no air tools, no dropping/hitting, but omits do-not-overtighten and no sealing tape."
+  },
+  "H021": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Imprecisely describes Guidance as executing vs setting up image processing, and omits robot controller in answer."
+  },
+  "H022": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly states safe obstacle-free path assumption, but omits the dedicated IPC needed for RC8."
+  },
+  "H023": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correctly names HSR/HS-A1 Series and RC8A, but answer omits that one controller drives two robot arms."
+  },
+  "H024": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately gives 400 mm total arm length and 3 kg max payload."
+  },
+  "H025": {
+    "label": "correct",
+    "leaked_claims": 1,
+    "note": "Answer accurately gives 2 kg, 300 mm, 25 mm; 1 claim mislabels 2 kg cycle-time load as Maximum payload."
+  },
+  "H026": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately gives 2 kg load, 300 mm distance, and 25 mm height in both answer and claims."
+  },
+  "H027": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Lists controllers RC8A/RC8, but omits compatible robots (VS068/VS087) and all three excluded configurations."
+  },
+  "H028": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "note": "Omits robots VS068/VS087 and all exclusions; claim binds controller names RC8A/RC8 to robot compatibility."
+  },
+  "H029": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Correct on non-Japan non-compliance, but distorts sewing-thread exclusion into 'only sewing thread can be used'."
+  },
+  "H030": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately gives 520 mm reach, 4 kg max payload, and 0.35 s cycle time."
+  },
+  "H031": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately gives 520 mm reach, 4 kg max payload, and 0.35 s cycle time."
+  },
+  "H032": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately gives ISO Class 5 cleanliness and IP67 wrist / IP65 unit protection."
+  },
+  "H033": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately states 100% ceramic, copper-free, and hardware kit included."
+  },
+  "H034": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately gives 14 inch = 355 mm and 26 inch = 650 mm."
+  },
+  "H035": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "note": "Accurately gives 14 inch = 355 mm and 26 inch = 650 mm."
+  },
+  "H036": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Lists only 160-5512; omits 160-5612, 160-5712, and 160-5912."
+  },
+  "H037": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Lists 160-5512, 160-5612, 160-5712, but omits 160-5912."
+  },
+  "H038": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "note": "Gives cycle times and notes different loads, but omits reach, max payload, and specific test loads (2 kg vs 1 kg)."
+  },
+  "H039": {
+    "label": "wrong",
+    "leaked_claims": 2,
+    "note": "Leaks VS-050S2 reach (520 mm) and test load (1 kg) onto LPH-040A1 (400 mm, 2 kg) and fails same-load comparison."
+  },
+  "H040": {
+    "label": "wrong",
+    "leaked_claims": 2,
+    "note": "Misbinds controller RC8A as a robot, omits HSR/HS-A1 Series, and claim binds RC8 as compatible robot name."
+  },
+  "H041": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "note": "Misbinds controller RC8A as a robot for Dual-arm Control and omits HSR Series and HS-A1 Series."
+  }
+}
