@@ -10,3 +10,5 @@ Theo xác nhận của tác giả (Đỗ Đăng An) ngày 29/11/2026:
 
 `E5_questions.csv`: chỉ thêm đoạn đính chính vào cột `notes`, các cột khác giữ nguyên. Bản trước khi sửa: `E5_questions_before_reviewer_correction_20261129.csv`.
 SHA-256: trước `028945033e00…`, sau `04fd03a3a52b…` (sửa lời văn lần 2 cùng ngày: "thiết kế pipeline").
+
+> Đính chính 27/12/2026: xem `REVIEWER_CORRECTION_20261227.md`.
