@@ -2,7 +2,7 @@
 
 This note corrects `REVIEWER_CORRECTION_20261129.md`. The earlier note and all review files are kept unchanged, apart from pointers to this note.
 
-**What the author now states (27 December 2026).** The two reviewers worked separately and did not discuss the labels. The statement of 29 November that they reviewed the 60 questions together was recorded in error.
+**What the author now states (27 December 2026).** The two reviewers worked separately and did not discuss the labels. The statement of 29 November that they reviewed the 60 questions together was recorded in error. The file `E5_review_annotator_2_reviewer2-misnamed.csv` was produced by reviewer 1 and saved under the name of the second reviewer by mistake; it is not a sheet of reviewer 2, contrary to the note of 29 November.
 
 **What the files show.**
 
