@@ -1,0 +1,32 @@
+[
+  {
+    "set": "E5",
+    "model": "gemini-3.5-flash-lite",
+    "n": 40,
+    "missing_old_labels": 0,
+    "acc_G": "38/40",
+    "acc_D": "38/40",
+    "acc_C": "37/40",
+    "mean_prompt_tokens_G": 1362.1,
+    "leaked_answers_G": 0,
+    "G vs D": "0/0 p=1.0000",
+    "G vs C": "1/0 p=1.0000",
+    "same_evidence_as_D": 6,
+    "label_changes_on_same_evidence": 0
+  },
+  {
+    "set": "E5T2",
+    "model": "gemini-3.5-flash-lite",
+    "n": 75,
+    "missing_old_labels": 0,
+    "acc_G": "56/75",
+    "acc_D": "55/75",
+    "acc_C": "47/75",
+    "mean_prompt_tokens_G": 4655.9,
+    "leaked_answers_G": 7,
+    "G vs D": "4/3 p=1.0000",
+    "G vs C": "9/0 p=0.0039",
+    "same_evidence_as_D": 27,
+    "label_changes_on_same_evidence": 1
+  }
+]

@@ -1,0 +1,116 @@
+﻿set,question_id,stratum,G,D,C,same_evidence,G_answer,D_answer
+E5,E5_021,,correct,correct,correct,False,The maximum power consumption specification for the Universal Robots UR10e is 615 W.,The maximum power consumption specification for the Universal Robots UR10e is 615 W.
+E5,E5_022,,wrong,wrong,wrong,False,±5.0 	ext{ N},±5.0 	ext{ N}
+E5,E5_023,,correct,correct,partial,True,±120°/s,±120°/s
+E5,E5_024,,correct,correct,correct,False,"33,5 kg (73.9 lbs)","33,5 kg (73.9 lbs)"
+E5,E5_025,,correct,correct,correct,False,460 mm x 449 mm x 254 mm,460 mm x 449 mm x 254 mm
+E5,E5_026,,correct,correct,correct,False,±0.01 mm,The repeatability of the Yaskawa MOTOMAN GP8 robot is ±0.01 mm.
+E5,E5_027,,correct,correct,correct,False,727,The maximum working range R of the Yaskawa MOTOMAN GP8 robot is 727 mm.
+E5,E5_028,,correct,correct,correct,False,35 kg,The weight of the Yaskawa MOTOMAN GP8 robot is 35 kg.
+E5,E5_029,,correct,correct,correct,True,The operating temperature range for the Yaskawa MOTOMAN GP8 robot is 0 to +45 °C.,The operating temperature range for the Yaskawa MOTOMAN GP8 robot is 0 to +45 °C.
+E5,E5_030,,partial,partial,partial,False,±60,±60 	ext{max.}
+E5,E5_031,,wrong,no_answer,wrong,False,standard,Based on ISO9283
+E5,E5_032,,correct,correct,correct,False,Based on ISO9283,ISO9283
+E5,E5_033,,correct,correct,correct,False,T3-B401SS,T3-B401SS
+E5,E5_034,,correct,correct,correct,False,400 mm,400 mm
+E5,E5_035,,correct,correct,correct,False,The Max Payload for the T3-B401SS robot is 3 kg.,The Max Payload for the T3-B401SS robot is 3 kg.
+E5,E5_036,,correct,partial,partial,False,± 0.020 mm,± 0.020 mm
+E5,E5_037,,correct,correct,correct,False,726 mm,726 mm
+E5,E5_038,,correct,correct,correct,False,The approximate weight of the KUKA KR 6 R700-2 is 53 kg.,The approximate weight of the KUKA KR 6 R700-2 is 53 kg.
+E5,E5_039,,correct,correct,correct,True,IP65 / IP67,IP65 / IP67
+E5,E5_040,,correct,correct,correct,True,KR C5 micro; KR C4 compact,KR C5 micro; KR C4 compact
+E5,E5_041,,correct,correct,correct,False,The maximum load capacity for the FANUC SR-6iA SCARA Robot is 6 kg.,The maximum load capacity for the FANUC SR-6iA SCARA Robot is 6 kg.
+E5,E5_042,,correct,correct,correct,False,650,650
+E5,E5_043,,no_answer,no_answer,no_answer,False,The mechanical weight for the FANUC SR-6iA SCARA Robot is not explicitly stated in the provided information.,The mechanical weight (kg) for the FANUC SR-6iA SCARA Robot is not explicitly stated in the provided evidence.
+E5,E5_044,,no_answer,no_answer,no_answer,False,The motion range for J1 (º) of the FANUC SR-6iA SCARA Robot is not specified.,The motion range for J1 (º) of the FANUC SR-6iA SCARA Robot is not explicitly stated in the provided information.
+E5,E5_045,,correct,correct,correct,False,The controlled axes count for the Yaskawa MOTOMAN GP12 robot is 6.,The controlled axes count for the Yaskawa MOTOMAN GP12 robot is 6.
+E5,E5_046,,correct,correct,correct,False,The maximum payload for the Yaskawa MOTOMAN GP12 robot is 12 kg.,The maximum payload for the Yaskawa MOTOMAN GP12 robot is 12 kg.
+E5,E5_047,,correct,correct,correct,False,±0.08,±0.08
+E5,E5_048,,correct,correct,correct,False,"1,440","1,440"
+E5,E5_049,,correct,correct,correct,False,The power rating in kVA for the Yaskawa MOTOMAN GP12 robot is 1.5.,The power rating in kVA for the Yaskawa MOTOMAN GP12 robot is 1.5.
+E5,E5_050,,correct,correct,correct,False,1101 mm,1101 mm
+E5,E5_051,,correct,correct,correct,False,10.9 kg,10.9 kg
+E5,E5_052,,correct,correct,correct,False,The approximate weight of the KUKA KR 10 R1100-2 is 56.5 kg.,The approximate weight of the KUKA KR 10 R1100-2 is 56.5 kg.
+E5,E5_053,,correct,correct,correct,False,IP65 / IP67,IP65 / IP67
+E5,E5_054,,correct,correct,correct,True,585 W,585 W
+E5,E5_055,,correct,correct,correct,False,±5.5 N,±5.5 N
+E5,E5_056,,correct,correct,correct,True,The maximum speed of the Elbow axis movement on the Universal Robots UR16e is ±180°/s.,The maximum speed of the Elbow axis movement on the Universal Robots UR16e is ±180°/s.
+E5,E5_057,,correct,correct,correct,False,Class 5 at ≤ 40%,Class 5 at ≤ 40%
+E5,E5_058,,correct,correct,correct,False,460 mm x 449 mm x 254 mm,460 mm x 449 mm x 254 mm
+E5,E5_059,,correct,correct,correct,False,The reach of the Epson Synthis T6 All-in-One SCARA Robot arm design is 600 mm.,The reach of the Epson Synthis T6 All-in-One SCARA Robot arm design is 600 mm.
+E5,E5_060,,correct,correct,correct,False,The maximum payload capacity of the Epson Synthis T6 All-in-One SCARA Robot is 6 kg.,The maximum payload capacity of the Epson Synthis T6 All-in-One SCARA Robot is 6 kg.
+E5T2,E5T2_001,heading_scope,correct,correct,correct,True,±1940 N,±1940 N
+E5T2,E5T2_002,heading_scope,correct,correct,partial,False,± 280 Nm,± 280 Nm
+E5T2,E5T2_004,MC,correct,correct,correct,True,The Maximum operating speed for Joint #3 of the LS3-B401S/C model is 1100 mm/sec.,The Maximum operating speed for Joint #3 of the LS3-B401S/C model is 1100 mm/sec.
+E5T2,E5T2_005,MC,correct,correct,correct,False,0.005 kg • m2,0.005 kg • m2
+E5T2,E5T2_006,FN,partial,partial,partial,False,The Standard cycle time for the LS3-B401S/C model is 0.42 seconds.,The Standard cycle time for the LS3-B401S/C model is 0.42 seconds.
+E5T2,E5T2_007,MLH,wrong,wrong,wrong,False,The Maximum speed for J1 axis of the CRX-10iA/L robot is 1000º/s.,The Maximum speed for J1 axis of the CRX-10iA/L robot is 1000º/s.
+E5T2,E5T2_008,MLH,no_answer,wrong,no_answer,False,The Motion range for J1 axis of the CRX-10iA/L robot is not explicitly provided in the given data.,The Motion range for J1 axis of the CRX-10iA/L robot is ± 0.04°.
+E5T2,E5T2_009,FN,partial,partial,partial,False,The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s.,The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s.
+E5T2,E5T2_010,FN,partial,partial,wrong,False,"The maximum impact energy in the end positions for DSBC-... with piston diameter 32, in combination with the trunnion mounting kit DAMT, is 0.1 J.","The maximum impact energy in the end positions for DSBC-... with piston diameter 32, in combination with the trunnion mounting kit DAMT, is 0.1 J."
+E5T2,E5T2_011,MC,correct,correct,correct,True,High-alloy stainless steel,High-alloy stainless steel
+E5T2,E5T2_012,MLH,wrong,wrong,wrong,False,The A1 max. value for the DSBC standard cylinder with a diameter of 50 mm is 16.,The A1 max. value for the DSBC standard cylinder with a diameter of 50 mm is 16.
+E5T2,E5T2_013,MC,wrong,wrong,wrong,False,The Part No. for a cylinder with a Piston diameter of 40 mm and a Stroke of 50 mm under 'With PPV cushioning' is 136950.,The Part No. for a cylinder with a Piston diameter of 40 mm and a Stroke of 50 mm under 'With PPV cushioning' is 136950.
+E5T2,E5T2_014,MLH,wrong,wrong,correct,False,The ZF dimension for DSBC-... with a piston diameter of 32 mm under the -C variant is 129.1 mm.,The ZF dimension for DSBC-... with piston diameter 32 mm under the -C variant is 129.1 mm.
+E5T2,E5T2_015,MLH,wrong,wrong,wrong,True,The weight of the High corrosion protection design for piston diameter 50 mm is 341 g.,The weight of the High corrosion protection design for piston diameter 50 mm is 341 g.
+E5T2,E5T2_016,MLH,wrong,wrong,wrong,False,The dimension for XC under DSBC-...-C for the Swivel flange SNCS with For Ø 50 mm is 168.8.,The dimension for XC under DSBC-...-C for the Swivel flange SNCS with For Ø 50 mm is 168.8.
+E5T2,E5T2_017,MC,correct,correct,correct,False,196941,196941
+E5T2,E5T2_018,MC,correct,correct,correct,False,196939,196939
+E5T2,E5T2_019,MC,correct,wrong,correct,False,"The maximum rated DC collector current, limited by T_{vjmax} for IKW40N120H3 when T_c = 100 °C, is 40 A.","The maximum rated DC collector current, limited by T_{vjmax} for IKW40N120H3 when T_c = 100 °C, is 20 A."
+E5T2,E5T2_026,MC,wrong,wrong,wrong,True,NPN output,NPN output
+E5T2,E5T2_027,MC,partial,wrong,wrong,False,The NPN output model for the 'Transparent PET bottle type Retro-reflective model (without M.S.R. function)' that uses Pre-wired models (2 m) with a sensing distance of 500mm [800mm] is E3Z-B61/66.,NPN output
+E5T2,E5T2_028,MC,correct,correct,correct,True,XS3F-M422-405-A,XS3F-M422-405-A
+E5T2,E5T2_029,MC,correct,correct,correct,True,XS2F-D421-DC0-A,XS2F-D421-DC0-A
+E5T2,E5T2_030,MLH,partial,partial,partial,True,PNP output,PNP output
+E5T2,E5T2_033,MC,wrong,wrong,wrong,False,"The Communications cycle for NX1P2-9B24DT is 125 to 10,000 μs.","The Communications cycle for NX1P2-9B24DT is 125 to 10,000 μs."
+E5T2,E5T2_034,FN,wrong,wrong,wrong,True,The isolation method for NX1W-CIF12 is 1 x RS-422A/485 (isolated).,The isolation method for NX1W-CIF12 is 1 x RS-422A/485 (isolated).
+E5T2,E5T2_036,MLH,no_answer,no_answer,no_answer,False,The input current for NX1P2-40DT under General-purpose input A is not explicitly stated in the provided information.,The input current for NX1P2-40DT under General-purpose input A is not explicitly stated in the provided information.
+E5T2,E5T2_037,MLH,no_answer,no_answer,no_answer,False,The input current for NX1P2-40DT under General-purpose input B is not explicitly stated in the provided information.,The input current for NX1P2-[]40DT[] under General-purpose input B is not explicitly stated in the provided information.
+E5T2,E5T2_040,FN,correct,correct,correct,False,The PNP transistor output models such as NX1P2-1140DT1 in the NX1P series CPU units table provide load short-circuit protection.,The PNP transistor output models such as NX1P2-1140DT1 in the NX1P series CPU units table provide load short-circuit protection.
+E5T2,E5T2_041,FN,correct,correct,correct,False,The ON/OFF delay for AC input in Digital I/O units is 10 ms/40 ms.,The ON/OFF delay for AC input in Digital I/O units is 10 ms/40 ms.
+E5T2,E5T2_042,FN,partial,partial,partial,False,The ON/OFF delay for Relay output in Digital I/O units is 15 ms.,The ON/OFF delay for Relay output in Digital I/O units is 15 ms.
+E5T2,E5T2_045,MC,correct,correct,correct,True,The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245°C.,The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245°C.
+E5T2,E5T2_046,MLH,correct,correct,correct,False,The junction-to-ambient thermal resistance for the LM2596 under KTW (TO-263) 5 PINS with See(5) is 50 °C/W.,The junction-to-ambient thermal resistance for the LM2596 under KTW (TO-263) 5 PINS with See(5) is 50 °C/W.
+E5T2,E5T2_047,MLH,wrong,wrong,wrong,True,The recommended SURFACE-MOUNT SCHOTTKY diode under the 4-A TO 6-A DIODES category for 50 V or more is SR502.,The recommended SURFACE-MOUNT SCHOTTKY diode under the 4-A TO 6-A DIODES category for 50 V or more is SR502.
+E5T2,E5T2_048,FN,correct,correct,no_answer,True,Not production tested,Not production tested
+E5T2,E5T2_049,MLH,correct,correct,correct,True,0.08,0.08
+E5T2,E5T2_050,MLH,correct,correct,correct,True,The Max Positioning accuracy for the robot IRB 1100-4/0.58 is 0.25 mm.,The Max Positioning accuracy for the robot IRB 1100-4/0.58 is 0.25 mm.
+E5T2,E5T2_051,heading_scope,correct,correct,correct,True,±1210 N,±1210 N
+E5T2,E5T2_052,heading_scope,correct,correct,correct,False,-550 ±980 N,-550 ±980 N
+E5T2,E5T2_053,heading_scope,correct,correct,correct,True,±1650 	ext{ Nm},±1650 ext{ Nm}
+E5T2,E5T2_056,MLH,correct,correct,wrong,False,1102,1102
+E5T2,E5T2_057,MLH,correct,correct,correct,False,-200°,-200°
+E5T2,E5T2_058,MLH,correct,correct,correct,False,+90°,+90°
+E5T2,E5T2_059,MLH,wrong,wrong,wrong,False,703,703
+E5T2,E5T2_060,MLH,wrong,wrong,wrong,False,-83°,-83°
+E5T2,E5T2_061,MLH,correct,correct,correct,False,70.4,70.4
+E5T2,E5T2_062,MLH,correct,wrong,correct,False,74.3,70.4
+E5T2,E5T2_063,MLH,correct,correct,correct,False,The Part No. for the Standard cylinder DSBC with a Piston diameter of 50 mm and a Stroke of 20 mm under 'With PPV cushioning' is 2098969.,The Part No. for the Standard cylinder DSBC with a Piston diameter of 50 mm and a Stroke of 20 mm under 'With PPV cushioning' is 2098969.
+E5T2,E5T2_064,MLH,correct,correct,correct,False,The Part No. for the Standard cylinder DSBC with a Piston diameter of 63 mm and a Stroke of 20 mm under 'With PPV cushioning' is 2125490.,The Part No. for the Standard cylinder DSBC with a Piston diameter of 63 mm and a Stroke of 20 mm under 'With PPV cushioning' is 2125490.
+E5T2,E5T2_065,MLH,correct,correct,correct,False,DSBC-50-20-PPSA-N3,DSBC-50-20-PPSA-N3
+E5T2,E5T2_066,MLH,wrong,wrong,wrong,False,The Part No. for the Standard cylinder DSBC with a Piston diameter of 63 mm and a Stroke of 50 mm under 'With PPS cushioning' is 138580.,The Part No. for the Standard cylinder DSBC with a Piston diameter of 63 mm and a Stroke of 50 mm under 'With PPS cushioning' is 138580.
+E5T2,E5T2_067,MLH,wrong,wrong,wrong,True,"The Part No. for the DSBC cylinder with Piston Ø 80 mm, stroke 50 mm, and With PPV cushioning is 136951.","The Part No. for the DSBC cylinder with Piston Ø 80 mm, stroke 50 mm, and With PPV cushioning is 136951."
+E5T2,E5T2_068,MLH,wrong,wrong,wrong,False,The SA dimension for DSBC-...-C with a piston diameter of 32 mm is 142 mm.,The SA dimension for DSBC-...-C with a piston diameter of 32 mm is 142 mm.
+E5T2,E5T2_069,MLH,wrong,wrong,wrong,False,The XA dimension for DSBC-... with a piston diameter of 50 mm is 143.1 mm.,The XA dimension for DSBC-... with a piston diameter of 50 mm is 143.1 mm.
+E5T2,E5T2_070,MLH,wrong,wrong,wrong,False,141.1,141.1
+E5T2,E5T2_071,MLH,correct,correct,correct,False,The XC dimension for piston diameter 32 under the DSBC-... column is 141.1.,The XC dimension for piston diameter 32 under the DSBC-... column is 141.1.
+E5T2,E5T2_072,MLH,wrong,wrong,wrong,False,The D1 max. dimension for a cylinder with a piston diameter of 32 mm and a stroke range of 10 to 50 mm is 93 mm.,The D1 max. dimension for a cylinder with a piston diameter of 32 mm and a stroke range of 10 to 50 mm is 93 mm.
+E5T2,E5T2_082,MC,wrong,no_answer,no_answer,False,The maximum number of forced variables for CJ-series is 64.,The maximum number of forced variables for CJ-series in the NX1P2-[] CPU Unit is not explicitly stated in the provided information.
+E5T2,E5T2_085,MLH,wrong,wrong,wrong,False,RL-1283-22-4,RL-1283-22-4
+E5T2,E5T2_086,MLH,correct,correct,wrong,True,The part number for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT is 67148790.,The part number for the inductor L34 under the SCHOTT manufacturer for SURFACE-MOUNT is 67148790.
+E5T2,E5T2_088,FN,wrong,wrong,wrong,True,No,No
+E5T2,E5T2_089,FN,partial,partial,partial,False,The Part No. for Clevis foot LBG-32 is 31761.,The Part No. for Clevis foot LBG-32 is 31761.
+E5T2,E5T2_090,FN,partial,partial,partial,False,-10 ... +80 °C,-10 ... +80 °C
+E5T2,E5T2_091,FN,wrong,wrong,wrong,False,The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is 'Insertable in slot from above'.,The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is 'Insertable in slot from above'.
+E5T2,E5T2_092,FN,wrong,wrong,wrong,True,The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 100 mm.,The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 100 mm.
+E5T2,E5T2_093,FN,wrong,wrong,wrong,False,The sensing distance for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) E3Z-B62 / E3Z-B82 is 500 mm (80 mm) * (When using the E39-R1S).,The sensing distance for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) E3Z-B62 / E3Z-B82 is 500 mm (80 mm) * (When using the E39-R1S).
+E5T2,E5T2_094,FN,wrong,wrong,wrong,True,The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 4 m (100 mm).,The sensing distance of the E3Z-R61/R66 with the E39-R1 reflector is 4 m (100 mm).
+E5T2,E5T2_095,FN,wrong,wrong,correct,True,The I/O power supply to NX units for the NX1P2-[] CPU Unit is 10 W max.,The I/O power supply to NX units for the NX1P2-[] CPU Unit is 10 W max.
+E5T2,E5T2_096,FN,wrong,wrong,wrong,False,The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 100 ns.,The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 100 ns.
+E5T2,E5T2_097,FN,partial,partial,partial,True,The output points specification for the NX1P2-1140DT1 model is 16 points.,The output points specification for the NX1P2-1140DT1 model is 16 points.
+E5T2,E5T2_098,FN,partial,partial,partial,False,"The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 µs.","The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 µs."
+E5T2,E5T2_099,FN,partial,partial,partial,True,The SD/SS pin input voltage for the LM2596 is 6 V.,The SD/SS pin input voltage for the LM2596 is 6 V.
+E5T2,E5T2_100,FN,partial,partial,partial,False,The typical oscillator frequency of the LM2596 at TJ = 25°C is 150 kHz.,The typical oscillator frequency of the LM2596 at TJ = 25°C is 150 kHz.
+E5T2,E5T2_101,FN,partial,partial,partial,True,The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA.,The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA.
+E5T2,E5T2_102,FN,wrong,wrong,wrong,True,The thermal shutdown hiccup time for the TPS54302 is 512 cycles.,The thermal shutdown hiccup time for the TPS54302 is 512 cycles.
+E5T2,E5T2_103,FN,partial,partial,partial,True,The minimum on time (tMIN_ON) for the TPS54302 is 110 ns.,The minimum on time (tMIN_ON) for the TPS54302 is 110 ns.
