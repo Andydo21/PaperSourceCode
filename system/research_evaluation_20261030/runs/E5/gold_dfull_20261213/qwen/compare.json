@@ -1,0 +1,9 @@
+{
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct-AWQ",
+ "n": 40,
+ "changed": 0,
+ "links_mean": 0.0,
+ "tokens_new": 497.8,
+ "tokens_old": 497.8,
+ "diff": []
+}

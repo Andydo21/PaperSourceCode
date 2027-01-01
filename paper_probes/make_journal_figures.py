@@ -3,7 +3,7 @@
   cd MultiModelAndExtract && python -X utf8 ../paper_journal/probes/make_journal_figures.py
 
 fig4_e9_crossref_robustness.png: (a) detection F1 / link P / link R / link F1 per C0-C3 on the AI-audited E9 gold
-  (E9/audit/E9_metrics_audited.csv); (b) live target recall with and without reference edges (E9/E9_query_impact.csv).
+  (E9/relink_20261213/E9_metrics_audited.csv, current linker); (b) live target recall with and without reference edges (E9/E9_query_impact.csv).
 fig6_e5_unseen_tables.png: (a) strict accuracy per format and evidence mode, (b) gold-mode subgroups, human grades
   (E5/retrieved_rerun_20261211/scored/E5_summary.csv since 2026-12-11; gold rows = human_grading_20261128).
 Old figures are kept as *_before_advisor_revision.png. Colors: validated 4-slot palette + hatching for grayscale print.
@@ -46,7 +46,7 @@ def keep_old(name):
 
 
 def fig_e9():
-    m = {(r['config_id'], r['subset']): r for r in csv.DictReader((R / 'E9/audit/E9_metrics_audited.csv').open(encoding='utf-8'))}
+    m = {(r['config_id'], r['subset']): r for r in csv.DictReader((R / 'E9/relink_20261213/E9_metrics_audited.csv').open(encoding='utf-8'))}
     cfg = ['R0', 'R1', 'R2', 'R3']  # ids in E9_metrics_audited.csv; the paper calls them C0-C3
     names = ['C0 regex', 'C1 GLiNER2', 'C2 linker v7', 'C3 C2 + confirm.']
     metr = [('det_f1', 'Detection F1'), ('link_precision', 'Link P'), ('link_recall', 'Link R'), ('link_f1', 'Link F1')]

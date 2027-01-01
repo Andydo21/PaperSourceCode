@@ -20,11 +20,13 @@ from evaluation.runners.e5_unseen_tables import build_e5_prompt
 from evaluation.runners.e6_generate_gemini import _call_gemini, _simplified_answer_schema
 
 MODEL = sys.argv[1]
-OUT = t2.T2/f'seedbase_{MODEL}'
+OUT = t2.T2/(f'seedbase_{MODEL}' + os.environ.get('E5T2_OUT_SUFFIX', ''))   # suffix: partial rerun dir (merged in build_final_results)
 OUT.mkdir(exist_ok=True)
 CONFIGS = ('E5-A', 'E5-B', 'E5-C')
 
 qs = list(csv.DictReader((t2.FROZEN/'E5_questions.csv').open(encoding='utf-8-sig')))
+ONLY = set(filter(None, os.environ.get('E5T2_ONLY', '').split(',')))   # rerun just these questions
+qs = [q for q in qs if not ONLY or q['question_id'] in ONLY]
 gold = {r['question_id']: r for r in map(json.loads, (t2.FROZEN/'E5_gold_evidence.jsonl').open(encoding='utf-8'))}
 raw_path = OUT/'raw.jsonl'
 done = {(r['config_id'], r['question_id']): r for r in (map(json.loads, raw_path.open(encoding='utf-8')) if raw_path.exists() else [])
@@ -62,6 +64,8 @@ print('generated ok', len(done), '/', len(qs)*len(CONFIGS), flush=True)
 
 rows = list(done.values())
 graded = {(r['config_id'], r['question_id']): r['grade'] for r in t2.grade(qs, rows, OUT)}
+if ONLY:
+    sys.exit()   # partial rerun: summary after merging
 full_dir = t2.T2/f'fullpods_{MODEL}'
 full_raw = {r['question_id']: r for r in map(json.loads, (full_dir/'raw.jsonl').open(encoding='utf-8')) if r['ok']}
 full_g = json.loads((full_dir/'blind_grades.json').read_text(encoding='utf-8'))

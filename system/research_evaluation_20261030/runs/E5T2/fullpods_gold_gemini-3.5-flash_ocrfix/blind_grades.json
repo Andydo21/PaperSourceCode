@@ -1,0 +1,52 @@
+{
+  "E5T2_014||For the DSBC-... cylinder with a piston diameter of 32 mm under the -C variant, the ZF dimension is 174.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the subject, variant, condition, and provides the exact matching value with unit."
+  },
+  "E5T2_103||The minimum on time (tMIN_ON) for the TPS54302 is 110 ns (measured at 90% to 90% and 1A loading) [a3:v241:r313:block:36502:1:0]. It is qualified with the note that it is not production tested [a3:v241:r313:block:36500:1:0, a3:v241:r313:block:36502:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the minimum on time value as 110 ns and mentions that it is not production tested, matching the gold answer and gold tuple."
+  },
+  "E5T2_030||The PNP output model for the Diffuse-reflective wide-beam sensor type is E3Z-D81/D86.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact PNP output model for the specified sensor type, matching the gold answer and tuple perfectly without any extra or leaked claims."
+  },
+  "E5T2_009||The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s under standard conditions, and 2000 mm/s in high speed mode.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the standard maximum linear speed (1000 mm/s) and the high speed mode speed (2000 mm/s) for the CRX-10iA/L robot, matching all details of the gold answer and tuple."
+  },
+  "E5T2_029||The model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length is XS2F-D421-DC0-A (3-wire type).": {
+    "label": "correct",
+    "leaked_claims": 1,
+    "rationale": "The candidate provides the exact correct model XS2F-D421-DC0-A as requested, but includes an extra detail about the 3-wire type which constitutes a minor leak or extra claim not strictly asked for, though it does not invalidate the core correct answer."
+  },
+  "E5T2_008||The motion range for the J1 axis of the CRX-10iA/L robot is 360º.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct motion range of 360 degrees for the J1 axis of the CRX-10iA/L robot, matching the gold answer and tuple precisely."
+  },
+  "E5T2_070||For the swivel flange SNCL with a piston diameter of 32 mm, the XC dimension under the DSBC-...-C column is 186.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately identifies the subject, piston diameter, column condition, dimension, and unit, matching the gold answer and tuple exactly."
+  },
+  "E5T2_071||For the swivel flange SNCL with a piston diameter of 32 mm, the XC dimension under the DSBC-... column is 141.1 [a3:v243:r315:block:36745:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the XC dimension as 141.1 for piston diameter 32 under the DSBC-... column for the swivel flange SNCL, matching the gold answer exactly."
+  },
+  "E5T2_028||The model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is XS3F-M422-405-A.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the model XS3F-M422-405-A matching the exact subject, attributes, and conditions specified in the gold answer and tuple."
+  },
+  "E5T2_007||The maximum speed for the J1 axis of the CRX-10iA/L robot is 120 º/s [a3:v234:r306:block:35742:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum speed for the J1 axis of the CRX-10iA/L robot as 120 degrees per second, matching the gold answer and tuple exactly."
+  }
+}

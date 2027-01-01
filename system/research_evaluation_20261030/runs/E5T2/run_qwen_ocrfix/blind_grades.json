@@ -1,0 +1,472 @@
+{
+  "E5T2_010||0.1 J": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate provides the impact energy with the trunnion mounting kit DAMT (0.1 J) but completely misses the base maximum impact energy in the end positions (0.4 J)."
+  },
+  "E5T2_009||The maximum linear speed for the CRX-10iA/L robot is 2000 mm/s.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the high-speed mode value (2000 mm/s) but omits the standard maximum linear speed of 1000 mm/s mentioned in the gold answer, making it a partial match."
+  },
+  "E5T2_007||The Maximum speed for J1 axis of the CRX-10iA/L robot is 2000 mm/s in high speed mode.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate provided an incorrect value (2000 mm/s) and condition (high speed mode) instead of the correct value of 120 °/s."
+  },
+  "E5T2_004||1100 mm/sec": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the value and unit (1100 mm/sec) matching the gold tuple's value and unit."
+  },
+  "E5T2_009||The maximum linear speed for the CRX-10iA/L robot is 34.8 mm/s.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a completely incorrect value (34.8 mm/s) compared to the gold answer (1000 mm/s, or 2000 mm/s in high speed mode)."
+  },
+  "E5T2_016||The dimension for XC under DSBC-...-C for the Swivel flange SNCS with For Ø 50 mm is 168.8 mm.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of 168.8 mm, whereas the gold answer is 235.8 mm, making the answer factually incorrect."
+  },
+  "E5T2_037||The input current for NX1P2-[]40DT[] under General-purpose input B is not explicitly stated in the provided datasheets.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly states that the answer is not available in the provided datasheets, which constitutes a refusal or lack of answer."
+  },
+  "E5T2_018||196939": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the part number 196939 as requested by the gold answer and matches the target tuple precisely."
+  },
+  "E5T2_013||The Part No. for a cylinder with a Piston diameter of 40 mm and a Stroke of 50 mm under 'With PPV cushioning' is 3660619.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the exact Part No. (3660619) corresponding to the specified conditions without any incorrect or leaked claims."
+  },
+  "E5T2_015||The weight of the High corrosion protection design for piston diameter 50 mm is 341 g.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the incorrect weight of 341 g instead of the gold answer of 526 g."
+  },
+  "E5T2_027||The NPN output model for the 'Transparent PET bottle type Retro-reflective model (without M.S.R. function)' that uses Pre-wired models (2 m) with a sensing distance of 500mm [800mm] is E3Z-B61/66.": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate provided the correct model E3Z-B61, but appended an extra model E3Z-B66 which was not requested or part of the exact gold answer tuple."
+  },
+  "E5T2_009||The maximum linear speed for the CRX-10iA/L robot is 2000 mm/s in high speed mode.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the speed in high speed mode (2000 mm/s) but omits the standard maximum linear speed of 1000 mm/s. Therefore, it is only partially correct."
+  },
+  "E5T2_040||PNP transistor": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer incorrectly states 'PNP transistor' which is part of the subject description, failing to provide the required condition 'With the load short-circuit protection'."
+  },
+  "E5T2_008||The Motion range for J1 axis of the CRX-10iA/L robot is not explicitly provided in the given data.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the information is not explicitly provided in the given data, thus failing to provide the correct value of 360 degrees."
+  },
+  "E5T2_030||The PNP output model for the Diffuse-reflective wide-beam sensor type is E3Z-D81/D86.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the exact subject, attribute, value, and condition of the gold answer."
+  },
+  "E5T2_026||E3Z-T61/T66": {
+    "label": "wrong",
+    "leaked_claims": 2,
+    "rationale": "The candidate provided E3Z-T61/T66, which corresponds to the through-beam model, whereas the gold answer is E3Z-R66 for the retroreflective model with M.S.R. function."
+  },
+  "E5T2_027||NPN": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer only provides 'NPN', which does not identify the specific model requested (E3Z-B61). Therefore, it is completely incorrect."
+  },
+  "E5T2_033||The Communications cycle for NX1P2-9B24DT is 125 to 10,000 μs in DC mode.": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer provides an incorrect communications cycle (125 to 10,000 μs in DC mode) instead of the correct range of 4,000 μs to 8,000 μs in 250-μs increments."
+  },
+  "E5T2_008||The Motion range for J1 axis of the CRX-10iA/L robot is ± 0.04°.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of ± 0.04° which is completely incorrect compared to the gold value of 360°."
+  },
+  "E5T2_010||The maximum impact energy in the end positions for DSBC-... with piston diameter 32, in combination with the trunnion mounting kit DAMT, is 0.1 J.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the impact energy with the trunnion mounting kit DAMT (0.1 J) but completely omits the standard maximum impact energy value (0.4 J) for DSBC-... with piston diameter 32 without the kit."
+  },
+  "E5T2_014||129.1": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the value 129.1, whereas the gold answer is 174.1."
+  },
+  "E5T2_030||PNP output": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the PNP output aspect of the query but fails to provide the specific model number (E3Z-D81/D86) required by the gold answer."
+  },
+  "E5T2_013||The Part No. for a cylinder with a Piston diameter of 40 mm and a Stroke of 50 mm under 'With PPV cushioning' is 136950.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect part number (136950) instead of the correct gold answer (3660619)."
+  },
+  "E5T2_064||The Part No. for the Standard cylinder DSBC with a Piston diameter of 63 mm and a Stroke of 20 mm under 'With PPV cushioning' is 2125490.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the exact Part No. 2125490 for the specified conditions without any extra or leaked claims."
+  },
+  "E5T2_007||The Maximum speed for J1 axis of the CRX-10iA/L robot is 6 °/s.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a maximum speed of 6 °/s for the J1 axis, whereas the gold answer is 120 °/s, making the value incorrect."
+  },
+  "E5T2_008||The Motion range for J1 axis of the CRX-10iA/L robot is not explicitly provided in the given evidence.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer, stating the information was not explicitly provided, which matches the 'no_answer' label."
+  },
+  "E5T2_036||The input current for NX1P2-[]40DT[] under General-purpose input A is not explicitly stated in the provided datasheets.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the information is not explicitly stated, which corresponds to a no_answer classification."
+  },
+  "E5T2_009||2000 mm/s": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the speed in high-speed mode (2000 mm/s) but misses the standard maximum linear speed (1000 mm/s) specified in the gold answer."
+  },
+  "E5T2_027||NPN output": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer only provides the output type (NPN output) instead of the specific model number (E3Z-B61), making it completely incorrect."
+  },
+  "E5T2_007||The Maximum speed for J1 axis of the CRX-10iA/L robot is 360º/s.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a maximum speed of 360 degrees per second for the J1 axis, whereas the gold answer specifies 120 degrees per second."
+  },
+  "E5T2_037||The input current for NX1P2-[]40DT[] under General-purpose input B is not explicitly stated in the provided information.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the information is not provided, resulting in a no_answer label."
+  },
+  "E5T2_028||XS3F-M422-405-A": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer exactly matches the gold answer for the requested model."
+  },
+  "E5T2_048||Not production tested": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately matches the gold answer 'Not production tested' for the requested parameter."
+  },
+  "E5T2_029||XS2F-D421-DC0-A": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer exactly for the requested model."
+  },
+  "E5T2_014||The ZF dimension for DSBC-... with a piston diameter of 32 mm under the -C variant is 174.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct ZF dimension value (174.1 mm) with the correct unit and matches all conditions from the question and gold answer."
+  },
+  "E5T2_036||The input current for NX1P2-[]40DT[] under General-purpose input A is not explicitly stated in the provided information.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the information is not provided, resulting in a no_answer label."
+  },
+  "E5T2_048||(1) Not production tested": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the production test status condition as 'Not production tested', matching the gold answer."
+  },
+  "E5T2_017||174398": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the wrong part number (174398) instead of the correct gold answer (196941)."
+  },
+  "E5T2_063||The Part No. for the Standard cylinder DSBC with a Piston diameter of 50 mm and a Stroke of 20 mm under 'With PPV cushioning' is 136950.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect part number (136950) compared to the gold answer (2098969)."
+  },
+  "E5T2_014||174.1": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the exact correct numerical value matching the gold answer."
+  },
+  "E5T2_006||The Standard cycle time for the LS3-B401S/C model is 0.42 seconds.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the correct value (0.42 seconds) and model, but completely omits the measurement conditions (round-trip arch motion, dimensions, acceleration, and payload) specified in the gold answer."
+  },
+  "E5T2_004||The Maximum operating speed for Joint #3 of the LS3-B401S/C model is 1100 mm/sec.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately matches the subject, attribute, value, and unit of the gold answer without any leaked claims."
+  },
+  "E5T2_045||The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245 °C.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum lead temperature as 245 °C for the KTW package under Infrared (10 s) soldering, matching the gold answer and tuple exactly."
+  },
+  "E5T2_015||341": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer 341 does not match the gold answer 526 for the weight of the specified design."
+  },
+  "E5T2_026||NPN output": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides 'NPN output' instead of the specific NPN output model 'E3Z-R66' requested by the gold answer."
+  },
+  "E5T2_017||196941": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the part number 196941 as requested, matching the gold answer exactly."
+  },
+  "E5T2_045||The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245°C.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the maximum lead temperature of 245°C for the KTW package under Infrared (10 s) soldering, matching the gold answer and gold tuple precisely."
+  },
+  "E5T2_008||The Motion range for J1 axis of the CRX-10iA/L robot is ± 0.04.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect value (± 0.04) instead of the correct gold value (360)."
+  },
+  "E5T2_030||Diffuse-reflective wide-beam": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the sensor type context (Diffuse-reflective wide-beam) from the question, but fails to provide the actual gold value for the PNP output model (E3Z-D81/D86)."
+  },
+  "E5T2_033||The Communications cycle for NX1P2-9B24DT is 125 to 10,000 μs.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a communications cycle of 125 to 10,000 μs, which completely conflicts with the gold answer of 4,000 μs to 8,000 μs in 250-μs increments for the specified model."
+  },
+  "E5T2_005||0.005 kg • m2": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly provides the value 0.005 with the appropriate unit matching the gold answer."
+  },
+  "E5T2_014||The ZF dimension for DSBC-... with a piston diameter of 32 mm under the -C variant is 141.1 mm.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the value 141.1 mm, which is incorrect compared to the gold answer of 174.1 mm."
+  },
+  "E5T2_040||The PNP transistor output models such as NX1P2-1140DT1 in the NX1P series CPU units table provide load short-circuit protection.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the condition/feature (load short-circuit protection) for the specified PNP transistor output models matching the gold answer."
+  },
+  "E5T2_033||The Communications cycle for NX1P2-9B24DT is 125 to 10,000 microseconds.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides an incorrect value (125 to 10,000 microseconds) compared to the gold answer (4,000 μs to 8,000 μs in 250-μs increments)."
+  },
+  "E5T2_007||The Maximum speed for J1 axis of the CRX-10iA/L robot is 1000º/s.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a maximum speed of 1000°/s for the J1 axis, which does not match the gold answer value of 120."
+  },
+  "E5T2_009||34.8 mm/s": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a speed of 34.8 mm/s, which completely contradicts the gold answer of 1000 mm/s (2000 mm/s in high speed mode)."
+  },
+  "E5T2_008||± 0.04": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of ± 0.04, which does not match the gold answer value of 360 for the J1 axis motion range of the CRX-10iA/L robot."
+  },
+  "E5T2_013||The Part No. for a cylinder with a Piston diameter of 40 mm and a Stroke of 50 mm under 'With PPV cushioning' is 3660618.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the wrong part number (3660618 instead of the gold answer 3660619)."
+  },
+  "E5T2_009||The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the standard maximum linear speed of 1000 mm/s, but omitted the conditional speed of 2000 mm/s in high-speed mode which is present in the gold answer."
+  },
+  "E5T2_007||The Maximum speed for J1 axis of the CRX-10iA/L robot is 600º/s.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answered with 600 degrees per second, whereas the gold answer states the maximum speed for the J1 axis of the CRX-10iA/L is 120 degrees per second."
+  },
+  "E5T2_007||The Maximum speed for J1 axis of the CRX-10iA/L robot is 6000º/s.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of 6000 degrees per second, which contradicts the gold answer value of 120."
+  },
+  "E5T2_036||The input current for NX1P2-[]40DT under General-purpose input A is not explicitly stated in the provided information.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the information is not provided, which qualifies as a no_answer."
+  },
+  "E5T2_016||168.8": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the value 168.8, whereas the gold answer is 235.8."
+  },
+  "E5T2_018||174398": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the wrong part number (174398) instead of the gold answer (196939)."
+  },
+  "E5T2_015||The weight of the High corrosion protection design for piston diameter 50 mm is 353 g.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided a weight of 353 g, whereas the gold answer is 526 g for the specified piston diameter and design."
+  },
+  "E5T2_007||2000 mm/s": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer provides a speed of 2000 mm/s, which is completely incorrect for the J1 axis of the CRX-10iA/L robot (the correct value is 120 °/s). Furthermore, it uses the wrong unit (mm/s instead of °/s)."
+  },
+  "E5T2_070||14": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of 14, which does not match the gold answer of 186.1 mm."
+  },
+  "E5T2_100||The typical oscillator frequency of the LM2596 at TJ = 25°C is 150 kHz.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the typical oscillator frequency of 150 kHz, but failed to mention the second part of the question regarding when it is reduced."
+  },
+  "E5T2_103||The minimum on time (tMIN_ON) for the TPS54302 is 110 ns.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the minimum on time value (110 ns), but omitted the required qualification that it is not production tested."
+  },
+  "E5T2_100||The typical oscillator frequency of the LM2596 at TJ = 25°C is 127 kHz.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect value (127 kHz instead of 150 kHz) and completely omitted the reduction condition regarding the second-stage current limit."
+  },
+  "E5T2_096||The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 100 ns for high-speed PNP/NPN input.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a completely incorrect value (100 ns for high-speed PNP/NPN input) instead of the correct response time of 2.5 Εs max. plus the configurable 0 to 32 ms software delay for General-purpose input A."
+  },
+  "E5T2_068||141.1": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer 141.1 does not match the gold answer 187."
+  },
+  "E5T2_082||The maximum number of forced variables for CJ-series in the NX1P2-[] CPU Unit is not explicitly stated in the provided information.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the information is not explicitly stated in the provided information, which is a refusal/no answer, whereas the gold answer is 'Not supported'."
+  },
+  "E5T2_096||The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 0.02 ms.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides an incorrect value (0.02 ms) and completely misses the fixed hardware time context as well as the additional software-settable delay (0 to 32 ms)."
+  },
+  "E5T2_071||141.1": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold value and unit, and correctly identifies the requested dimension without any leaked claims."
+  },
+  "E5T2_071||14": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides '14', which is incorrect compared to the gold answer '141.1 mm' and lacks the unit."
+  },
+  "E5T2_067||DSBC-80-50-D3-PPVA-N3": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided the order code (DSBC-80-50-D3-PPVA-N3) instead of the Part No. (3656635) requested by the gold answer."
+  },
+  "E5T2_070||141.1": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the value 141.1, which does not match the gold answer of 186.1 mm."
+  },
+  "E5T2_090||-10 ... +80 °C": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the correct temperature value but omitted the required condition and note regarding the operating range of the proximity sensors and the cylinder."
+  },
+  "E5T2_063||The Part No. for the Standard cylinder DSBC with a Piston diameter of 50 mm and a Stroke of 20 mm under 'With PPV cushioning' is 2098969.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 2098969, matching the gold answer exactly and satisfying all conditions."
+  },
+  "E5T2_102||The thermal shutdown hiccup time for the TPS54302 is 512 cycles.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the wrong value (512 cycles instead of 32768 cycles) and completely omits the condition that it is not production tested."
+  },
+  "E5T2_096||The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 100 ns, and it is added to the high-speed PNP/NPN input response time of 100 ns.": {
+    "label": "wrong",
+    "leaked_claims": 2,
+    "rationale": "The candidate answer provides incorrect values (100 ns instead of 2.5 μs max. plus the 0 to 32 ms software setting) and describes an incorrect addition mechanism."
+  },
+  "E5T2_066||The Part No. for the Standard cylinder DSBC with a Piston diameter of 63 mm and a Stroke of 50 mm under 'With PPS cushioning' is 138580.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect Part No. (138580) compared to the gold answer (1383634)."
+  },
+  "E5T2_102||The thermal shutdown hiccup time for the TPS54302 is 16 cycles.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect value of 16 cycles instead of the gold answer of 32768 cycles and omitted the condition."
+  },
+  "E5T2_068||24": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer 24 does not match the gold answer 187."
+  },
+  "E5T2_071||10": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a value of 10, which completely mismatches the gold answer of 141.1 mm."
+  },
+  "E5T2_101||The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the typical pulse skip mode peak inductor current value (500 mA), but omitted the qualification that it is not production tested."
+  },
+  "E5T2_067||The Part No. for the DSBC cylinder with Piston Ø 80 mm, stroke 50 mm, and With PPV cushioning is 136951.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect part number (136951) instead of the gold answer (3656635)."
+  },
+  "E5T2_067||The Part No. for the DSBC cylinder with Piston Ø 80 mm, stroke 50 mm, and With PPV cushioning is 136950.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides an incorrect part number (136950) instead of the correct gold answer (3656635)."
+  },
+  "E5T2_092||The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 100 mm (White paper 100 x 100 mm).": {
+    "label": "wrong",
+    "leaked_claims": 1,
+    "rationale": "The candidate answer provides a sensing distance of 100 mm for a White paper 100 x 100 mm, which is completely incorrect for the Retroreflective model E3Z-R66 / E3Z-R86 and confuses it with diffuse-reflective or other specifications. The correct sensing distance is 4 m with the E39-R1S reflector."
+  },
+  "E5T2_070||10": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides '10', which completely disagrees with the gold answer of '186.1 mm'."
+  },
+  "E5T2_068||The SA dimension for DSBC-...-C with a piston diameter of 32 mm is 141.1.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided an incorrect value of 141.1 instead of the gold value of 187."
+  },
+  "E5T2_092||The sensing distance for the Retroreflective model (with M.R.S. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm).": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate provides the sensing distance (4 m) and the figure in parentheses (100 mm), but fails to explicitly mention the reflector model (E39-R1S) and does not explain what the 100 mm specifies (the minimum required distance between the sensor and reflector)."
+  },
+  "E5T2_066||DSBC-63-50-PPSA-N3": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provided a descriptive part number string (DSBC-63-50-PPSA-N3) instead of the correct numerical Part No. (1383634) specified in the gold answer."
+  }
+}

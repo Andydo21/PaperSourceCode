@@ -28,7 +28,7 @@ from extraction.services.document_graph_service import read_context_graph
 from question_answering.services.knowledge_answer_service import answer_source_pods, bind_graph_context, render_source_pods
 
 E5 = EVAL_DIR/'runs'/'E5'
-OUT = E5/'retrieved_rerun_20261211'
+OUT = E5/('retrieved_rerun_20261211' + os.environ.get('E5_OUT_SUFFIX', ''))   # _ocrfix: 2026-12-13 rerun
 OUT.mkdir(exist_ok=True)
 URL, QWEN = os.environ['VLLM_BASE_URL'], os.environ.get('QWEN_MODEL_ID', 'Qwen/Qwen2.5-VL-7B-Instruct-AWQ')
 SYSTEM = ('Answer every supported part of the question directly and concisely in English, using only the supplied evidence. '
@@ -57,7 +57,7 @@ def seeds(items):
 
 
 qs = [r for r in csv.DictReader((E5/'E5_questions.csv').open(encoding='utf-8-sig')) if r['split'] == 'test']
-gold = {r['question_id']: r for r in map(json.loads, (E5/'E5_gold_evidence.jsonl').open(encoding='utf-8'))}
+gold = {r['question_id']: r for r in map(json.loads, (E5/os.environ.get('E5_GOLD_FILE', 'E5_gold_evidence.jsonl')).open(encoding='utf-8'))}
 raw_path = OUT/'raw.jsonl'
 done = {(r['config_id'], r['question_id']): r for r in (map(json.loads, raw_path.open(encoding='utf-8')) if raw_path.exists() else [])
         if r['ok']}

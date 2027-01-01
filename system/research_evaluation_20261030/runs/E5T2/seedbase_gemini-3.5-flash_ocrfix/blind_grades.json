@@ -1,0 +1,312 @@
+{
+  "E5T2_066||The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 50 mm under 'With PPS cushioning' is 138634.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides 138634, which is a wrong value compared to the gold answer 1383634."
+  },
+  "E5T2_102||{\"answer\":\"The provided evidence is insufficient to state a thermal shutdown hiccup time for the TPS54302, as hiccup time parameters are specified only under overcurrent protection (hiccup wait time of 512 Cycles and hiccup time before restart of 16384 Cycles). Thermal shutdown parameters in the evidence include a rising temperature threshold of 160 °C and hysteresis of 10 °C.\",\"claims\":[{\"subject\":\"TPS54302 thermal shutdown\",\"attribute\":\"rising temperature threshold\",\"value\":\"160 °C\",\"condition\":\"rising temperature\",\"evidence_ids\":[\"a3:v241:r313:block:36499:1:0\"]},{\"subject\":\"TPS54302 thermal shutdown\",\"attribute\":\"hysteresis\",\"value\":\"10 °C\",\"condition\":\"unspecified\",\"evidence_ids\":[\"a3:v241:r313:block:36499:1:0\"]},{\"subject\":\"TPS54302 overcurrent protection\",\"attribute\":\"hiccup wait time\",\"value\":\"512 Cycles\",\"condition\":\"overcurrent protection\",\"evidence_ids\":[\"a3:v241:r313:block:36502:1:0\"]},{\"subject\":\"TPS54302 overcurrent protection\",\"attribute\":\"h": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly states that the provided evidence is insufficient to answer the question about the thermal shutdown hiccup time for the TPS54302, thus resulting in a no_answer label."
+  },
+  "E5T2_029||The model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length (3-wire type) is XS2F-D421-DC0-A.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the model XS2F-D421-DC0-A for the specified Sensor I/O Connector configuration, matching the gold answer exactly."
+  },
+  "E5T2_007||The maximum speed for the J1 axis of the CRX-10iA/L robot is 120 º/s.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the maximum speed for the J1 axis of the CRX-10iA/L robot as 120 °/s, matching the gold answer and tuple exactly."
+  },
+  "E5T2_067||The Part No. for the DSBC cylinder with an 80 mm piston diameter, 50 mm stroke, and PPV cushioning is 3656335.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the part number 3656335, whereas the gold answer is 3656635. The value is incorrect."
+  },
+  "E5T2_030||The PNP output model for the diffuse-reflective wide-beam sensor type is E3Z-D81/D86.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the PNP output model for the diffuse-reflective wide-beam sensor type as E3Z-D81/D86, matching the gold answer exactly without any extra or leaked claims."
+  },
+  "E5T2_009||The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s, which increases to 2000 mm/s in high speed mode.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the standard maximum linear speed of 1000 mm/s and the high speed mode value of 2000 mm/s for the CRX-10iA/L robot, matching all components of the gold answer and tuple."
+  },
+  "E5T2_067||The Part No. for the DSBC cylinder with a piston Ø of 80 mm, a stroke of 50 mm, and PPV cushioning is 3656335.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the part number 3656335, whereas the gold answer is 3656635. The value is incorrect."
+  },
+  "E5T2_029||The Model for the Sensor I/O Connector with size M12 (for -M1J), Straight shape, and 2 m cable length is XS2F-D421-DC0-A (3-wire type) [a3:v240:r312:block:36469:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the model XS2F-D421-DC0-A for the specified Sensor I/O Connector and conditions. The extra details mentioned do not contradict the gold answer."
+  },
+  "E5T2_070||For the swivel flange SNCL-32 with a piston diameter of 32 mm, the XC dimension under the DSBC-...-C column is 186.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the XC dimension as 186.1 mm for the specified swivel flange and piston diameter, matching the gold answer exactly."
+  },
+  "E5T2_016||For the Swivel flange SNCS with For Ø 50 mm (SNCS-50), the XC dimension under DSBC-...-C is 235.8 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the subject, attribute, condition (Ø 50 mm / SNCS-50), and provides the exact correct value (235.8 mm) matching the gold answer."
+  },
+  "E5T2_102||The supplied evidence is insufficient to provide the thermal shutdown hiccup time or its associated condition for the TPS54302, as only the thermal shutdown rising temperature (160 °C) and hysteresis (10 °C), along with overcurrent protection hiccup times, are specified.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly states that the supplied evidence is insufficient to provide the thermal shutdown hiccup time, thus providing no answer."
+  },
+  "E5T2_064||The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm with PPV cushioning is 2125490 [a3:v243:r315:block:36646:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the part number 2125490 for the specified standard cylinder configuration."
+  },
+  "E5T2_068||For the DSBC-...-C cylinder with a piston diameter of 32 mm, the SA dimension is 187 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the SA dimension as 187 mm for the specified cylinder model and piston diameter, matching the gold answer and tuple exactly."
+  },
+  "E5T2_070||For the swivel flange SNCL with a piston diameter of 32 mm, the XC dimension under the DSBC-...-C column is 186.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact XC dimension, piston diameter, and column condition matching the gold answer and tuple without any errors or leaked claims."
+  },
+  "E5T2_026||For the Retroreflective model (with M.S.R. function), the NPN output model is listed as E3Z-R61/R66, where E3Z-R66 corresponds to the M8 connector type (and E3Z-R61 to the pre-wired type).": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate provided the correct model E3Z-R66 for the connector type, but also included E3Z-R61 which belongs to the pre-wired type, leaking a claim outside the requested condition."
+  },
+  "E5T2_028||The model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is XS3F-M422-405-A [a3:v240:r312:block:36469:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the model XS3F-M422-405-A matching the specified attributes for the Sensor I/O Connector."
+  },
+  "E5T2_029||The model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length is XS2F-D421-DC0-A (3-wire type).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the model XS2F-D421-DC0-A for the specified Sensor I/O Connector configuration, matching the gold answer exactly. The additional mention of '(3-wire type)' does not contradict or incorrectly attribute the core value."
+  },
+  "E5T2_068||{\n  \"answer\": \"The SA dimension for DSBC-...-C with a piston diameter of 32 mm is 187 mm.\",\n  \"claims\": [\n    {\n      \"subject\": \"DSBC-...-C\",\n      \"attribute": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer is cut off and incomplete, resulting in no answer provided."
+  },
+  "E5T2_028||The model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is XS3F-M422-405-A.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the model XS3F-M422-405-A matching the gold answer and gold tuple without any missing parts or errors."
+  },
+  "E5T2_009||The CRX-10iA/L robot has a maximum linear speed of 1000 mm/s, which reaches 2000 mm/s in high speed mode [a3:v234:r306:block:35742:1:0][a3:v234:r306:block:35749:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the standard maximum linear speed of 1000 mm/s and the 2000 mm/s speed in high speed mode for the CRX-10iA/L robot, matching the gold answer completely."
+  },
+  "E5T2_014||For the DSBC-... cylinder with a piston diameter of 32 mm under the -C variant, the ZF dimension is 174.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the subject, variant, condition, and provides the exact matching value with unit."
+  },
+  "E5T2_016||For the Swivel flange SNCS with For Ø 50 mm (type SNCS-50), the XC dimension under DSBC-...-C is 235.8 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct dimension value of 235.8 mm for XC under DSBC-...-C for the specified swivel flange and diameter, perfectly matching the gold answer and tuple without any leakage."
+  },
+  "E5T2_071||For the swivel flange SNCL (type SNCL-32), the XC dimension for a piston diameter of 32 mm under the DSBC-... column is 141.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the XC dimension for piston diameter 32 under the DSBC-... column as 141.1 mm, matching the gold answer exactly, with no leaked claims."
+  },
+  "E5T2_063||The Part No. for the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm with PPV cushioning is 2098969.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the part number 2098969 for the specified cylinder parameters and conditions, matching the gold answer exactly."
+  },
+  "E5T2_036||I am sorry, but the provided evidence does not contain information regarding the input current for General-purpose input A of the NX1P2-[]40DT[] model.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer, stating that the evidence did not contain the information."
+  },
+  "E5T2_014||For the DSBC-... cylinder with a 32 mm piston diameter under the -C variant, the ZF dimension is 174.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the exact ZF dimension of 174.1 mm for the specified cylinder model, piston diameter, and variant, matching the gold answer precisely."
+  },
+  "E5T2_092||For the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86, the sensing distance is 4 m (100 mm) when using the E39-R1S reflector, and 3 m (100 mm) when using the E39-R1 reflector. The footnote specifies the reflector model used (When using the E39-R1S / When using the E39-R1) [a3:v240:r312:block:36474:1:0].": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate provides the correct sensing distance for the E39-R1S reflector (4 m with 100 mm min distance) but introduces an extra, unrequested claim regarding the E39-R1 reflector (3 m), which constitutes a leaked claim. It also partially covers the footnote specifics."
+  },
+  "E5T2_092||For the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 (listed under E3Z-R61/R66 and E3Z-R81/R86), the sensing distance is 4 m (100 mm) when using the E39-R1S reflector, and 3 m (100 mm) when using the E39-R1 reflector [a3:v240:r312:block:36474:1:0]. The footnote specifies which reflector is being used for each distance: '(When using the E39-R1S)' for 4 m (100 mm) and '(When using the E39-R1)' for 3 m (100 mm) [a3:v240:r312:block:36474:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the sensing distance of 4 m with the E39-R1S reflector and the minimum required distance of 100 mm in parentheses, as well as explaining the footnote details accurately matching the gold answer and tuple."
+  },
+  "E5T2_067||The Part No. for the DSBC cylinder (version DSBC-...-D3) with a piston diameter of 80 mm, a stroke of 50 mm, and PPV cushioning is 3656335 (Type: DSBC-80-50-D3-PPVA-N3) [a3:v243:r315:block:36671:1:0].": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate provided the wrong part number (3656335 instead of the gold answer 3656635)."
+  },
+  "E5T2_103||The minimum on time (tMIN_ON) for the TPS54302 is 110 ns, which is qualified by being measured at 90% to 90% and under 1A loading.": {
+    "label": "wrong",
+    "leaked_claims": 2,
+    "rationale": "The candidate correctly states the value of 110 ns, but provides completely wrong qualifications (measured at 90% to 90% and under 1A loading) instead of the correct gold qualification that it is not production tested."
+  },
+  "E5T2_068||{\n  \"answer\": \"For the DSBC-...-C cylinder with a piston diameter of 32 mm, the SA dimension is 187 mm.\",\n  \"claims\": [\n    {\n      \"subject\": \"DSBC-...-C cylinder with 32 mm piston diameter\",\n      \"attribute\": \"": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer was cut off and incomplete, therefore it cannot be evaluated as correct."
+  },
+  "E5T2_063||The Part No. for the Standard cylinder DSBC with a Piston diameter of 50 mm and a Stroke of 20 mm under 'With PPV cushioning' is 2098969.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 2098969, matching the gold answer exactly."
+  },
+  "E5T2_071||For the swivel flange SNCL with a piston diameter of 32 mm, the XC dimension under the DSBC-... column is 141.1 [a3:v243:r315:block:36745:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the XC dimension as 141.1 for piston diameter 32 under the DSBC-... column, matching the gold answer exactly while including the necessary unit and context."
+  },
+  "E5T2_102||The supplied evidence is insufficient to determine the thermal shutdown hiccup time or any conditions applicable to it for the TPS54302. The evidence only provides thermal shutdown temperature thresholds and overcurrent protection hiccup times.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly stated that the evidence is insufficient to determine the answer and provided a refusal, which corresponds to the 'no_answer' label."
+  },
+  "E5T2_064||The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490 [a3:v243:r315:block:36646:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the exact Part No. (2125490) corresponding to the requested specifications, matching the gold answer."
+  },
+  "E5T2_036||The provided evidence is insufficient to determine the input current for the NX1P2-[]40DT[] under General-purpose input A.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answered that the provided evidence is insufficient, which constitutes a refusal or empty response regarding the specific value, thus labeled as no_answer."
+  },
+  "E5T2_008||The motion range for the J1 axis of the FANUC CRX-10iA/L robot is 360°.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the motion range of the J1 axis for the CRX-10iA/L robot as 360 degrees, matching the gold answer and tuple exactly."
+  },
+  "E5T2_008||Based on the provided evidence, the motion range for the J1 axis is 360 [a3:v234:r306:block:35742:1:0], though the provided text does not explicitly mention the CRX-10iA/L model name.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the motion range value for the J1 axis as 360, which matches the gold answer, despite mentioning that the model name was not explicitly stated in the immediate text block."
+  },
+  "E5T2_096||{\n  \"answer\": \"The provided evidence is insufficient to determine the specific ON/OFF response time for General-purpose input A of the NX1P2 CPU unit. However, for fixed response times required by the hardware, a value from 0 to 32 ms (with a default of 1 ms) set on the Support Software is added.\",\n  \"claims\": [\n    {\n      \"subject": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the provided evidence is insufficient and does not give the complete response time value (2.5 μs max.), which constitutes a refusal or lack of answer."
+  },
+  "E5T2_063||The Part No. for the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm under 'With PPV cushioning' is 2098969.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate's answer correctly identifies the exact Part No. (2098969) corresponding to the specified conditions without any errors or leaked claims."
+  },
+  "E5T2_103||The minimum on time (tMIN_ON) for the TPS54302 is 110 ns. This measurement applies under the condition of being measured at 90% to 90% and 1A loading.": {
+    "label": "partial",
+    "leaked_claims": 2,
+    "rationale": "The candidate correctly identified the minimum on time value of 110 ns, but missed the required qualification that it is 'not production tested'. Furthermore, the candidate hallucinated incorrect conditions (90% to 90% and 1A loading) which constitute leaked or false claims."
+  },
+  "E5T2_070||For the swivel flange SNCL, the XC dimension for piston diameter 32 mm under the DSBC-...-C column is 186.1 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the requested XC dimension of 186.1 mm for the specified piston diameter and column without any errors or leaked claims."
+  },
+  "E5T2_026||According to the datasheet, the NPN output models for the 'Retroreflective model (with M.S.R. function)' are listed as E3Z-R61/R66, where E3Z-R66 corresponds to the M8 connector type connection method.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the exact gold model E3Z-R66 for the connector type Retroreflective model with M.S.R. function, providing complete and accurate information matching the gold answer."
+  },
+  "E5T2_071||For the swivel flange SNCL (SNCL-32), the XC dimension for a piston diameter of 32 mm under the DSBC-... column is 141.1 mm [a3:v243:r315:block:36745:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the XC dimension for piston diameter 32 under the DSBC-... column as 141.1 mm, matching the gold answer exactly."
+  },
+  "E5T2_103||The minimum on time (tMIN_ON) for the TPS54302 is 110 ns. This measurement is qualified by being measured at 90% to 90% and 1A loading (indicated as footnote 1).": {
+    "label": "partial",
+    "leaked_claims": 2,
+    "rationale": "The candidate correctly identifies the value of 110 ns for tMIN_ON, but fails to mention the correct qualification from the gold answer (not production tested) and instead hallucinates incorrect conditions (90% to 90% and 1A loading)."
+  },
+  "E5T2_036||The supplied evidence is insufficient to determine the input current for the NX1P2-[]40DT[] under General-purpose input A.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the supplied evidence is insufficient, which constitutes a refusal to answer (no_answer)."
+  },
+  "E5T2_096||{\n  \"answer\": \"The supplied evidence does not contain specific information regarding 'General-purpose input A' or its ON/OFF response time. The evidence only provides ON/OFF delay times for High speed PNP/NPN input (100 ns / 100 ns), Standard PNP/NPN input (0.02 ms / 0.4 ms), and AC input (10 ms / 40 ms). To the fixed hardware response time, a value from 0 to": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate's answer is cut off and states that the evidence does not contain the specific information, failing to provide the requested response time and additional setting value."
+  },
+  "E5T2_009||The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s in standard mode, and 2000 mm/s in high speed mode.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides both the standard maximum linear speed of 1000 mm/s and the high speed mode speed of 2000 mm/s, perfectly matching the gold answer and gold tuple."
+  },
+  "E5T2_027||The NPN output model for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) with a sensing distance of 500 mm (80 mm) is E3Z-B61/66 (where E3Z-B61 corresponds to the pre-wired 2 m model).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the NPN output model E3Z-B61 for the specified pre-wired 2 m model variant."
+  },
+  "E5T2_026||The NPN output model for the 'Retroreflective model (with M.S.R. function)' is E3Z-R61/R66, which is available with connection methods including Pre-wired and M8 connector (Connector type).": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate provided the correct model E3Z-R66 for the connector type, but also included E3Z-R61 which corresponds to the pre-wired model, thereby leaking an incorrect claim."
+  },
+  "E5T2_030||The PNP output model for the Diffuse-reflective wide-beam sensor type is E3Z-D81/D86.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct PNP output model (E3Z-D81/D86) for the specified sensor type, matching the gold answer exactly."
+  },
+  "E5T2_027||{\n  \"answer\": \"The NPN output model for the transparent PET bottle type retro-reflective sensor (without M.S.R. function) with a sensing distance of 500 mm (80 mm) when using the E39-R1S reflector is E3Z-B61 for the pre-wired (2 m) model (part of the E3Z-B61/66 series).\",\n  \"claims\": [\n    {\n      \"subject\": \"Transparent PET bottle type Retro-reflective model (without M.S.R. function)\",\n      \"attribute\": \"NPN output pre-wired model number\",\n      \"value\": \"E3Z-B61\",\n      \"condition\": \"for 2 m pre-wired cable with 500 mm (80 mm) sensing distance using E": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the NPN output model E3Z-B61 for the specified sensor configuration and conditions."
+  },
+  "E5T2_016||For the Swivel flange SNCS with For  50 mm (Type: SNCS-50), the dimension XC under DSBC-...-C is 235.8 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the subject, attribute, condition, and provides the exact matching value of 235.8 mm with no leaked claims."
+  },
+  "E5T2_014||For the Festo DSBC cylinder with a piston diameter of 32 mm under the -C variant, the ZF dimension is 174.1 mm [a3:v243:r315:block:36705:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the ZF dimension for the DSBC cylinder with a piston diameter of 32 mm under the -C variant as 174.1 mm, matching the gold answer exactly."
+  },
+  "E5T2_096||The supplied evidence is insufficient to state the ON/OFF response time of General-purpose input A of the NX1P2 CPU unit. However, a value from 0 to 32 ms (default: 1 ms) set on the Support Software is added to the hardware's fixed response time.": {
+    "label": "partial",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identified the software-settable time added to the response, but failed to provide the primary value of 2.5 μs max. for the hardware response time, resulting in a partial answer."
+  },
+  "E5T2_064||The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 2125490 for the specified conditions without any extraneous or leaked claims."
+  },
+  "E5T2_028||The Model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is XS3F-M422-405-A [a3:v240:r312:block:36469:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the model XS3F-M422-405-A matching the gold answer for the specified Sensor I/O Connector conditions."
+  },
+  "E5T2_092||The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm) when using the E39-R1S reflector, and 3 m (100 mm) when using the E39-R1 reflector. The footnote specifies which reflector model (E39-R1S or E39-R1) is being used for each sensing distance.": {
+    "label": "partial",
+    "leaked_claims": 1,
+    "rationale": "The candidate includes extra information about the E39-R1 reflector which is not part of the gold answer for this specific model variant, and fails to explicitly state the minimum required distance of 100 mm definition from the parenthesis in the footnote."
+  },
+  "E5T2_027||The NPN output model for the 'Transparent PET bottle type Retro-reflective model (without M.S.R. function)' with a 500 mm sensing distance using a 2 m pre-wired cable is E3Z-B61.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the NPN output model as E3Z-B61 matching the specified conditions and subject."
+  },
+  "E5T2_066||The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 50 mm with PPS cushioning is 138634.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the incorrect part number (138634) instead of the gold answer (1383634), missing a digit."
+  },
+  "E5T2_008||Based on the supplied evidence, the motion range for the J1 axis is 360, although the evidence does not explicitly mention the robot model name CRX-10iA/L.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the motion range for the J1 axis as 360, matching the gold value, despite noting the missing model name in the prompt's context."
+  }
+}

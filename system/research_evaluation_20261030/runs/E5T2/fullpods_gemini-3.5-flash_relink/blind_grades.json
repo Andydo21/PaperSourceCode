@@ -1,0 +1,137 @@
+{
+  "E5T2_097||The NX1P2-1140DT1 model features an output points specification of 16 points with a PNP transistor, which includes load short-circuit protection.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately specifies the output points (16 points), the transistor type (PNP transistor), and the required condition (load short-circuit protection) for the NX1P2-1140DT1 model, matching all parts of the gold answer and tuple."
+  },
+  "E5T2_040||In the NX1P series CPU units table, PNP transistor output models such as NX1P2-1140DT1 are designated with footnote *1, which indicates that they come with load short-circuit protection.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately identifies the condition (with load short-circuit protection) and correctly references the PNP transistor output models in the NX1P series CPU units table, matching all essential aspects of the gold answer."
+  },
+  "E5T2_098||For the NX-ECC203 communication coupler, the communications cycle in DC mode is 125 to 10,000 \\mus. This cycle depends on the specifications of the EtherCAT master and the unit configuration.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the communications cycle value (125 to 10,000 us) and its dependencies (specifications of the EtherCAT master and the unit configuration) for the correct model (NX-ECC203 communication coupler), perfectly matching the gold answer and tuple."
+  },
+  "E5T2_036||I am sorry, but the provided evidence is insufficient to answer the question. There is no information regarding the input current for General-purpose input A for the NX1P2-[]40DT[] controller in the supplied sources.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that the provided evidence is insufficient and refuses to answer the question, which corresponds to the 'no_answer' label."
+  },
+  "E5T2_042||According to the Omron NX1P2 Machine Automation Controller Datasheet, the ON/OFF delay for Relay output in Digital I/O units is 15 ms/15 ms (15 ms ON delay and 15 ms OFF delay).": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact ON/OFF delay values for the Relay output in Digital I/O units as specified in the gold answer without any leaked claims."
+  },
+  "E5T2_037||The provided evidence is insufficient to specify the input current for NX1P2-[]40DT[] under General-purpose input B.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer due to insufficient evidence, which corresponds to the 'no_answer' label."
+  },
+  "E5T2_041||In Digital I/O units, the ON/OFF delay for AC input is 10 ms / 40 ms.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the exact ON/OFF delay for AC input in Digital I/O units as 10 ms / 40 ms, matching the gold answer and gold tuple without any leaked claims."
+  },
+  "E5T2_033||The built-in EtherCAT port communications cycle for the NX1P2-9B24DT is 4,000 μs to 8,000 μs in 250-μs increments [a3:v238:r310:block:36259:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct communications cycle for the NX1P2-9B24DT model matching the gold answer completely."
+  },
+  "E5T2_069||For a DSBC cylinder with a piston diameter of 50 mm, the XA dimension is 173.8 mm for the standard version (DSBC-...) and 240.8 mm for the DSBC-...-C variant.": {
+    "label": "correct",
+    "leaked_claims": 1,
+    "rationale": "The candidate correctly identifies the primary XA dimension as 173.8 mm for the requested DSBC-... configuration, matching the gold answer exactly, but includes an extra claim for the DSBC-...-C variant."
+  },
+  "E5T2_068||The SA dimension for the DSBC-...-C cylinder with a piston diameter of 32 mm is 187 mm [a3:v243:r315:block:36687:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer matches the gold answer and tuple exactly, providing the correct value of 187 mm for the specified subject and condition without any leaks."
+  },
+  "E5T2_099||The maximum SD/SS pin input voltage for the LM2596 is 6 V. If the internally clamped voltage is exceeded, the current must be limited to a maximum of 1 mA.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the maximum SD/SS pin input voltage of 6 V and the limitation that if the clamp voltage is exceeded, the current must be limited to 1 mA max, perfectly matching the gold answer."
+  },
+  "E5T2_070||{\"answer\":\"The supplied evidence is insufficient to state the XC dimension for swivel flange SNCL, as the provided tables only contain data for swivel flange type SNCS. For swivel flange SNCS-32, the XC dimension for piston diameter 32 under the DSBC-...-C column is 186.1": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate explicitly states that the evidence is insufficient and refuses to answer for the requested swivel flange SNCL, providing a no_answer response."
+  },
+  "E5T2_017||Under the Recommended solenoid valves CPE table, the Part No. for the single solenoid valve for sizes 32, 40 mm is 196941.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 196941 for the single solenoid valve with size 32, 40 mm under the specified table, matching the gold answer and tuple exactly."
+  },
+  "E5T2_091||The position transmitter SMAT-8E-S50-IU-M8 has a mounting type of \"Insertable in slot length-wise\". The restriction that applies to it is that it can only be used in combination with DSBC-...-D3.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the mounting type and the restriction matching the gold answer and tuple perfectly."
+  },
+  "E5T2_010||For DSBC-... with a piston diameter of 32 mm, the maximum impact energy in the end positions is 0.4 J. When combined with the trunnion mounting kit DAMT, the maximum impact energy is 0.1 J.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both values for the maximum impact energy (0.4 J and 0.1 J with the DAMT kit) corresponding to the exact piston diameter and conditions specified in the gold answer."
+  },
+  "E5T2_046||Under See(5) condition (with the TO-263 package tab soldered to a single-sided printed circuit board with 0.5 in² of 1-oz copper area), the junction-to-ambient thermal resistance (RθJA) for the LM2596 in the KTW (TO-263) 5 PINS package is 50 °C/W.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the junction-to-ambient thermal resistance for the LM2596 under the KTW (TO-263) 5-pin package with the See(5) condition as 50 °C/W, perfectly matching the gold answer and tuple without any incorrect or leaked claims."
+  },
+  "E5T2_089||The Part No. for Clevis foot LBG-32 is 31761, and ATEX compliance applies to it.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the Part No. (31761) for the Clevis foot LBG-32 and the compliance information (ATEX-compliant) matching the gold answer."
+  },
+  "E5T2_100||At TJ = 25°C, the typical oscillator frequency of the LM2596 is 150 kHz. The switching frequency is reduced when the second stage current limit is activated, with the extent of reduction determined by the severity of the current overload.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the typical oscillator frequency (150 kHz) at TJ = 25°C and correctly describes when and how it is reduced, matching all components of the gold answer and tuple."
+  },
+  "E5T2_071||The supplied evidence is insufficient to determine the XC dimension for swivel flange SNCL, as the context only contains data for swivel flange SNCS.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer due to insufficient evidence in the context, resulting in a no_answer label."
+  },
+  "E5T2_015||The weight of the High corrosion protection design for a piston diameter of 50 mm is 341 g.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides a weight of 341 g, which does not match the gold answer value of 526."
+  },
+  "E5T2_018||Under the Recommended solenoid valves CPE table, the Part No. for the double solenoid valve for size 32, 40 is 196939.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the Part No. as 196939 for the double solenoid valve with size 32, 40 under the Recommended solenoid valves CPE table, matching the gold answer and tuple exactly."
+  },
+  "E5T2_090||The ambient temperature for the protective bellows kit DADB-V6 is -10 ... +80 °C [a3:v243:r315:block:36765:1:0], with the condition that the operating range of proximity sensors and cylinder must be noted [a3:v243:r315:block:36766:1:0].": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct temperature value and the required condition matching the gold answer and tuple."
+  },
+  "E5T2_014||The provided evidence is insufficient to state the ZF dimension for DSBC-... with a 32 mm piston diameter under the -C variant, as dimension ZF is not present in the supplied text.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate refused to answer due to insufficient evidence, stating that the dimension ZF is not present in the supplied text."
+  },
+  "E5T2_016||For the Swivel flange SNCS with Ø 50 mm, the dimension for XC under DSBC-...-C is 235.8 mm.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately matches the subject, attribute, value, and unit of the gold answer without any leaked claims or errors."
+  },
+  "E5T2_066||The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 50 mm under 'With PPS cushioning' is 138634.": {
+    "label": "wrong",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer provides the value 138634, whereas the gold answer is 1383634. The value is incorrect."
+  },
+  "E5T2_064||The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the correct Part No. (2125490) corresponding to the specified parameters without any hallucinations, errors, or leaked claims."
+  },
+  "E5T2_013||The Part No. for a cylinder with a Piston diameter of 40 mm and a Stroke of 50 mm under 'With PPV cushioning' is 3660619.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies the part number 3660619 corresponding to the specified piston diameter, stroke, and cushioning condition, matching the gold answer exactly."
+  }
+}

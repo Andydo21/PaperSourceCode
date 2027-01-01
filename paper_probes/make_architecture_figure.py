@@ -3,7 +3,7 @@
   python -X utf8 paper_journal/probes/make_architecture_figure.py
 
 Every box paraphrases main.tex Sect. 3 (offline extraction, reference links, graph model, retrieval, pods, G4).
-Blue boxes = parts this article contributes (Table tab:components); white = reused components; orange = G4 (E6 and R3).
+Blue boxes = parts this article contributes (Table tab:components); white = reused components; orange = G4 (E6, R3 and R4).
 Writes paper_journal/latex/figures/fig1_architecture.png (old one kept as *_before_advisor_revision.png).
 """
 import shutil
@@ -86,7 +86,7 @@ ax.text(95, 38.2, 'Typed gates (E3, DENSO, MMLB, E5/E5T2 retr.):', fontsize=BODY
 ax.text(95, 35.6, 'direct: table join, figure text, REFERENCES\nreranker logit >= 0: RELATED_PASSAGE, section\nconfirmed pair: REFERENCES_UNCERTAIN',
         fontsize=BODY, color=MUTED, va='top', linespacing=1.3)
 box(95, 23.2, 44, 6.4, '', kind=ALT)
-ax.text(117, 26.4, 'G4 adaptive (E6, R3): tier 1 in scope | tier 2 sibling\nvia reranker | tier 3 confirmed pair; 6k-token budget',
+ax.text(117, 26.4, 'G4 adaptive (E6, R3, R4): tier 1 in scope | tier 2 sibling\nvia reranker | tier 3 confirmed pair; 6k-token budget',
         fontsize=4.7, color=INK, ha='center', va='center', linespacing=1.25)
 YR, HR = 4.5, 15
 b5 = box(107, YR, 34, HR, 'Rehydrate and order', 'region text from the document\nstore; deduplicate; reading\norder; cap 16 sources (MMLB)')
@@ -108,7 +108,7 @@ arrow(bottom(a6, 117), top(b4, 117), dashed=True, color=BLUE)
 ax.text(118.5, 49.6, 'graph lookup', fontsize=5.0, color=BLUE, style='italic')
 
 # legend (top right of band A)
-for i, (kind, t) in enumerate([(NEW, 'new in this article'), (OLD, 'reused component'), (ALT, 'G4, E6 and R3')]):
+for i, (kind, t) in enumerate([(NEW, 'new in this article'), (OLD, 'reused component'), (ALT, 'G4: E6, R3, R4')]):
     x = 86 + i * 19
     ax.add_patch(FancyBboxPatch((x, 95.3), 2.6, 1.6, boxstyle='round,pad=0,rounding_size=0.4', fc=kind[0], ec=kind[1], lw=0.8))
     ax.text(x + 3.4, 96.1, t, fontsize=5.0, va='center', color=INK)

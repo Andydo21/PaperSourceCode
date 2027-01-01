@@ -1,0 +1,160 @@
+{
+ "model": "gemini-3.5-flash",
+ "n": 40,
+ "changed": 25,
+ "links_mean": 0.0,
+ "tokens_new": 503.6,
+ "tokens_old": 503.6,
+ "diff": [
+  {
+   "question_id": "E5_021",
+   "old": "The maximum power consumption specification for the Universal Robots UR10e is 615 W [a3:v224:r296:block:35311:1:0].",
+   "new": "The maximum power consumption specification for the Universal Robots UR10e is 615 W.",
+   "links": 0
+  },
+  {
+   "question_id": "E5_022",
+   "old": "The precision of the force sensing tool flange for x-y-z torque on the UR10e is ± 0.2 Nm [a3:v224:r296:block:35313:1:0].",
+   "new": "The precision of the force sensing tool flange for x-y-z torque on the UR10e is \\pm 0.2 \\text{ Nm} [a3:v224:r296:block:35313:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_024",
+   "old": "The weight including cable for the Universal Robots UR10e robot arm is 33,5 kg (73.9 lbs).",
+   "new": "The weight including cable for the Universal Robots UR10e robot arm is 33,5 kg (73.9 lbs) [a3:v224:r296:block:35319:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_029",
+   "old": "The operating temperature range for the Yaskawa MOTOMAN GP8 robot is 0 to +45 °C.",
+   "new": "The operating temperature range for the Yaskawa MOTOMAN GP8 robot is 0 to +45 °C [a3:v225:r297:block:35406:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_030",
+   "old": "For the Cleanroom class 5 option, when the robot installation angle theta is between 30 and 35 degrees (30 < theta <= 35), the S-axis operating range is \u001160 max. [a3:v225:r297:block:35404:1:0]",
+   "new": "For the Cleanroom class 5 option, when the robot installation angle theta is between 30 and 35 degrees (30 < theta <= 35), the S-axis operating range is ±60 deg. max. [a3:v225:r297:block:35404:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_031",
+   "old": "In the FANUC M-10iD/10L Datasheet, standard features are represented by the symbol \"●\" [a3:v226:r298:block:35422:1:0].",
+   "new": "In the FANUC M-10iD/10L Datasheet, standard features are represented by the symbol \"●\".",
+   "links": 0
+  },
+  {
+   "question_id": "E5_032",
+   "old": "The specifications in the FANUC M-10iD/10L Datasheet are based on the ISO9283 standard.",
+   "new": "The specifications in the FANUC M-10iD/10L Datasheet are based on the ISO9283 standard [a3:v226:r298:block:35422:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_035",
+   "old": "The maximum payload for the T3-B401SS robot is 3 kg.",
+   "new": "The Max Payload for the T3-B401SS robot is 3 kg.",
+   "links": 0
+  },
+  {
+   "question_id": "E5_038",
+   "old": "The KUKA KR 6 R700-2 has an approximate weight of 53 kg [a3:v228:r300:block:35477:1:0].",
+   "new": "The KUKA KR 6 R700-2 has an approximate weight of approx. 53 kg [a3:v228:r300:block:35477:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_039",
+   "old": "The protection rating (IEC 60529) for the robot wrist of the KUKA KR 6 R700-2 is IP65 / IP67.",
+   "new": "The protection rating for the robot wrist (IEC 60529) of the KUKA KR 6 R700-2 is IP65 / IP67.",
+   "links": 0
+  },
+  {
+   "question_id": "E5_040",
+   "old": "The KUKA KR 6 R700-2 is compatible with the KR C5 micro and KR C4 compact controllers [a3:v228:r300:block:35485:1:0].",
+   "new": "The controllers compatible with the KUKA KR 6 R700-2 are the KR C5 micro and the KR C4 compact [a3:v228:r300:block:35485:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_041",
+   "old": "According to the datasheet, the maximum load capacity for the FANUC SR-6iA SCARA Robot is 6.",
+   "new": "According to the FANUC SR-6iA SCARA robot datasheet, the maximum load capacity is 6.",
+   "links": 0
+  },
+  {
+   "question_id": "E5_042",
+   "old": "The reach for the FANUC SR-6iA SCARA Robot is 650 mm.",
+   "new": "The FANUC SR-6iA SCARA Robot has a reach of 650 mm [a3:v229:r301:block:35513:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_043",
+   "old": "The mechanical weight for the FANUC SR-6iA SCARA Robot is 30 kg.",
+   "new": "The mechanical weight of the FANUC SR-6iA SCARA Robot is 30 kg.",
+   "links": 0
+  },
+  {
+   "question_id": "E5_044",
+   "old": "{\n  \"answer\": \"The J1 motion range for the FANUC SR-6iA SCARA Robot is ±148º.\",\n  \"claims\": [\n    {\n      \"subject\": \"FANUC SR-6iA SCARA Robot\",\n      \"attribute\": \"J1",
+   "new": "The motion range for J1 of the FANUC SR-6iA SCARA Robot is ±148º.",
+   "links": 0
+  },
+  {
+   "question_id": "E5_045",
+   "old": "The controlled axes count for the Yaskawa MOTOMAN GP12 robot is 6 [a3:v230:r302:block:35582:1:0].",
+   "new": "The Yaskawa MOTOMAN GP12 robot has 6 controlled axes [a3:v230:r302:block:35582:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_047",
+   "old": "The repeatability for the Yaskawa MOTOMAN GP12 robot is \\pm 0.08 mm [a3:v230:r302:block:35582:1:0].",
+   "new": "The repeatability for the Yaskawa MOTOMAN GP12 robot is ±0.08 mm [a3:v230:r302:block:35582:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_048",
+   "old": "The horizontal reach for the Yaskawa MOTOMAN GP12 robot is 1,440 mm.",
+   "new": "The horizontal reach for the Yaskawa MOTOMAN GP12 robot is 1,440 mm [a3:v230:r302:block:35582:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_051",
+   "old": "The maximum payload of the KUKA KR 10 R1100-2 is 10.9 kg.",
+   "new": "The maximum payload of the KUKA KR 10 R1100-2 is 10.9 kg [a3:v231:r303:block:35598:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_052",
+   "old": "The approximate weight of the KUKA KR 10 R1100-2 is approx. 56.5 kg.",
+   "new": "The KUKA KR 10 R1100-2 has an approximate weight of approx. 56.5 kg [a3:v231:r303:block:35598:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_054",
+   "old": "The maximum power consumption specification for the Universal Robots UR16e is 585 W [a3:v232:r304:block:35640:1:0].",
+   "new": "The maximum power consumption specification for the Universal Robots UR16e is 585 W.",
+   "links": 0
+  },
+  {
+   "question_id": "E5_055",
+   "old": "The force accuracy specification for the x-y-z axes on the Universal Robots UR16e tool flange/torque sensor is ± 5.5 N [a3:v232:r304:block:35642:1:0].",
+   "new": "The force accuracy specification for x-y-z axes on the Universal Robots UR16e tool flange/torque sensor is \\pm 5.5 \\text{ N}.",
+   "links": 0
+  },
+  {
+   "question_id": "E5_056",
+   "old": "The maximum speed of the Elbow axis movement on the Universal Robots UR16e is ±180°/s [a3:v232:r304:block:35644:1:0].",
+   "new": "The maximum speed of the Elbow axis movement on the Universal Robots UR16e is ±180°/s.",
+   "links": 0
+  },
+  {
+   "question_id": "E5_057",
+   "old": "The ISO 14644-1 Cleanroom classification for the Universal Robots UR16e at <= 40% velocity and payload is Class 5 [a3:v232:r304:block:35646:1:0].",
+   "new": "For the Universal Robots UR16e, the ISO 14644-1 Cleanroom classification at <= 40% velocity and payload is Class 5 [a3:v232:r304:block:35646:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_060",
+   "old": "The maximum payload capacity of the Epson Synthis T6 All-in-One SCARA Robot is up to 6 kg [a3:v233:r305:block:35681:1:0].",
+   "new": "The Epson Synthis T6 All-in-One SCARA Robot has a maximum payload capacity of 6 kg [a3:v233:r305:block:35681:1:0].",
+   "links": 0
+  }
+ ]
+}

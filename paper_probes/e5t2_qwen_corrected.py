@@ -32,7 +32,7 @@ SYSTEM_V2 = ('Answer in English using only the supplied evidence. The question m
              'each claim has subject, attribute, value, condition and evidence_ids.')
 PROMPT = os.environ.get('PROMPT', 'v1')
 SYSTEM = SYSTEM_V2 if PROMPT == 'v2' else t2.SYSTEM
-OUT = t2.T2/('corrected_qwen' if PROMPT == 'v1' else f'corrected_qwen_prompt_{PROMPT}')
+OUT = t2.T2/(('corrected_qwen' if PROMPT == 'v1' else f'corrected_qwen_prompt_{PROMPT}') + os.environ.get('E5T2_OUT_SUFFIX', ''))   # suffix: partial rerun dir
 OUT.mkdir(exist_ok=True)
 URL, QWEN = os.environ['VLLM_BASE_URL'], os.environ.get('QWEN_MODEL_ID', 'Qwen/Qwen2.5-VL-7B-Instruct-AWQ')
 CONFIGS = ('E5-A', 'E5-B', 'E5-C', 'E5-D')
@@ -54,6 +54,10 @@ def full_pods(question, items):
 
 
 qs = list(csv.DictReader((t2.FROZEN/'E5_questions.csv').open(encoding='utf-8-sig')))
+ONLY = set(filter(None, os.environ.get('E5T2_ONLY', '').split(',')))   # rerun just these questions
+qs = [q for q in qs if not ONLY or q['question_id'] in ONLY]
+if ONLY:
+    CONFIGS = ('E5-A', 'E5-B', 'E5-C')   # partial rerun: D comes from Full Pods only (e5t2_fullpods_rerun.py)
 gold = {r['question_id']: r for r in map(json.loads, (t2.FROZEN/'E5_gold_evidence.jsonl').open(encoding='utf-8'))}
 raw_path = OUT/'raw.jsonl'
 done = {(r['config_id'], r['question_id']): r for r in (map(json.loads, raw_path.open(encoding='utf-8')) if raw_path.exists() else [])
@@ -100,6 +104,8 @@ print('generated ok', len(done), '/', len(qs)*4, flush=True)
 
 rows = [dict(r) for r in done.values()]
 t2.grade(qs, rows, OUT)
+if ONLY:
+    sys.exit()   # partial rerun: summary after merging
 lab = {(r['config_id'], r['question_id']): r['grade'] for r in rows}
 ids = [q['question_id'] for q in qs]
 ok = {m: [lab.get((m, i)) == 'correct' for i in ids] for m in CONFIGS}

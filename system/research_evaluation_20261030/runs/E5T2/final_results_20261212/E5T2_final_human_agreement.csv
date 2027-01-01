@@ -1,8 +1,10 @@
 ﻿set,n_items,agreement,kappa,answers_overridden,labels_changed,tie_breaks
-Qwen Gold,41,0.9512,0.9176,72,0,0
-Qwen Retrieved,56,1.0,1.0,84,5,0
-Gemini Lite Gold,118,0.8814,0.6352,72,9,14
-Gemini Lite Retrieved,65,0.8769,0.8063,34,3,7
-Gemini Flash Gold,118,0.8814,0.6352,73,6,14
-Gemini Flash Retrieved,65,0.8769,0.8063,34,2,7
+Qwen Gold,41,0.9512,0.9176,108,3,0
+Qwen Retrieved,56,1.0,1.0,134,6,0
+Gemini Lite Gold,118,0.8814,0.6352,120,12,14
+Gemini Lite Retrieved,65,0.8769,0.8063,110,9,7
+Gemini Flash Gold,118,0.8814,0.6352,117,10,14
+Gemini Flash Retrieved,65,0.8769,0.8063,125,11,7
 "Gemini Gold, Full Pods D rerun",31,0.8387,0.3874,31,,5
+"All sets, relink D rerun",17,1.0,1.0,17,,0
+"All sets, OCR-fix rerun (A-D)",257,0.9105,0.8523,257,,23

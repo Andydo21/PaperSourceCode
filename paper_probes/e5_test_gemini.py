@@ -28,7 +28,7 @@ from question_answering.services.knowledge_answer_service import answer_source_p
 
 MODEL = sys.argv[1]
 E5 = EVAL_DIR/'runs'/'E5'
-OUT = E5/f'test_gemini_{MODEL}'
+OUT = E5/(f'test_gemini_{MODEL}' + os.environ.get('E5_OUT_SUFFIX', ''))   # _ocrfix: 2026-12-13 rerun
 OUT.mkdir(exist_ok=True)
 CFG = ('E5-A', 'E5-B', 'E5-C', 'E5-D')
 SYSTEM = ('Answer every supported part of the question directly and concisely in English, using only the supplied evidence. '
@@ -53,7 +53,7 @@ def full_pods(question, items):
 
 
 qs = [r for r in csv.DictReader((E5/'E5_questions.csv').open(encoding='utf-8-sig')) if r['split'] == 'test']
-gold = {r['question_id']: r for r in map(json.loads, (E5/'E5_gold_evidence.jsonl').open(encoding='utf-8'))}
+gold = {r['question_id']: r for r in map(json.loads, (E5/os.environ.get('E5_GOLD_FILE', 'E5_gold_evidence.jsonl')).open(encoding='utf-8'))}
 raw_path = OUT/'raw.jsonl'
 done = {(r['evidence_mode'], r['config_id'], r['question_id']): r
         for r in (map(json.loads, raw_path.open(encoding='utf-8')) if raw_path.exists() else []) if r['ok']}

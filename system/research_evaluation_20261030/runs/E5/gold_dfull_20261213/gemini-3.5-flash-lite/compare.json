@@ -1,0 +1,40 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "n": 40,
+ "changed": 5,
+ "links_mean": 0.0,
+ "tokens_new": 503.6,
+ "tokens_old": 503.6,
+ "diff": [
+  {
+   "question_id": "E5_022",
+   "old": "The precision of the force sensing tool flange for the x-y-z torque on the UR10e is \u0010\u0011\u0000\u00100.2 Nm.",
+   "new": "The precision of the force sensing tool flange for the x-y-z torque on the UR10e is \u0017\u0002\u0001\u0005 0.2 Nm.",
+   "links": 0
+  },
+  {
+   "question_id": "E5_023",
+   "old": "The maximum speed for the Shoulder axis of the Universal Robots UR10e is ±120°/s.",
+   "new": "The maximum speed for the Shoulder axis of the Universal Robots UR10e is ±120°/s [a3:v224:r296:block:35315:1:0].",
+   "links": 0
+  },
+  {
+   "question_id": "E5_030",
+   "old": "For the Cleanroom class 5 option when the robot installation angle theta is between 30 and 35 degrees (30 < theta <= 35), the S-axis operating range is plus or minus 60 degrees maximum.",
+   "new": "When the robot installation angle theta is between 30 and 35 degrees (30 < theta <= 35) for the Cleanroom class 5 option, the S-axis operating range is ± 60 max. degrees.",
+   "links": 0
+  },
+  {
+   "question_id": "E5_043",
+   "old": "The evidence is insufficient to determine the mechanical weight in kg for the FANUC SR-6iA SCARA Robot.",
+   "new": "The evidence does not provide the mechanical weight in kg for the FANUC SR-6iA SCARA Robot.",
+   "links": 0
+  },
+  {
+   "question_id": "E5_047",
+   "old": "The repeatability for the Yaskawa MOTOMAN GP12 robot is \\pm 0.08 mm.",
+   "new": "The repeatability for the Yaskawa MOTOMAN GP12 robot is ± 0.08 mm.",
+   "links": 0
+  }
+ ]
+}

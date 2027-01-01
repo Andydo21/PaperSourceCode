@@ -30,7 +30,8 @@ QWEN = MODEL.startswith('Qwen/')
 OLD = {'gemini-3.5-flash-lite': 'run_gemini', 'gemini-3.5-flash': 'run_gemini-3.5-flash'}.get(MODEL, 'run_qwen')
 MODE = os.environ.get('E5T2_MODE', 'retrieved')   # gold: same Full Pods render on the gold evidence
 NAME = MODEL.split('/')[-1]
-OUT = t2.T2/(f'fullpods_{NAME}' if MODE == 'retrieved' else f'fullpods_{MODE}_{NAME}')
+OUT = t2.T2/((f'fullpods_{NAME}' if MODE == 'retrieved' else f'fullpods_{MODE}_{NAME}') + os.environ.get('E5T2_OUT_SUFFIX', ''))
+ONLY = set(filter(None, os.environ.get('E5T2_ONLY', '').split(',')))   # rerun just these questions (prompt changed)
 OUT.mkdir(exist_ok=True)
 snaps = {}
 
@@ -50,6 +51,8 @@ def full_pods(question, items):
 
 
 qs = list(csv.DictReader((t2.FROZEN/'E5_questions.csv').open(encoding='utf-8-sig')))
+if ONLY:
+    qs = [q for q in qs if q['question_id'] in ONLY]
 gold = {r['question_id']: r for r in map(json.loads, (t2.FROZEN/'E5_gold_evidence.jsonl').open(encoding='utf-8'))}
 raw_path = OUT/'raw.jsonl'
 done = {r['question_id']: r for r in (map(json.loads, raw_path.open(encoding='utf-8')) if raw_path.exists() else []) if r['ok']}
@@ -97,6 +100,8 @@ with cf.ThreadPoolExecutor(int(os.environ.get('E5T2_WORKERS', 4))) as pool, raw_
 print('generated ok', len(done), '/', len(qs), flush=True)
 
 graded = {r['question_id']: r['grade'] for r in t2.grade(qs, list(done.values()), OUT)}
+if ONLY:
+    print(json.dumps(graded, indent=1)); sys.exit()   # partial rerun: merged with the full run in build_final_results
 old = {(r['config_id'], r['question_id']): r for r in map(json.loads, (t2.T2/OLD/'E5_raw_results.jsonl').open(encoding='utf-8'))
        if r['evidence_mode'] == MODE}
 ids = [q['question_id'] for q in qs]

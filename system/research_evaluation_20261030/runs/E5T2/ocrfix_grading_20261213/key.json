@@ -1,0 +1,1936 @@
+{
+ "seed": 20261213,
+ "human": {
+  "O001": {
+   "question_id": "E5T2_046",
+   "answer": "Under See(5) condition (with the TO-263 package tab soldered to a single-sided printed circuit board with 0.5 in² of 1-oz copper area), the junction-to-ambient thermal resistance (RθJA) for the LM2596 in the KTW (TO-263) 5 PINS package is 50 °C/W.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O002": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm) min. when using the E39-R1S, or 3 m (100 mm) min. when using the E39-R1. The footnote specifies that the values in parentheses indicate the setting range.",
+   "uses": [
+    "gemini_lite_retrieved|E5-B"
+   ]
+  },
+  "O003": {
+   "question_id": "E5T2_018",
+   "answer": "The Part No. for the Double solenoid valve with For [mm] size 32, 40 under the Recommended solenoid valves CPE table is 196939.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O004": {
+   "question_id": "E5T2_027",
+   "answer": "The NPN output model for the 'Transparent PET bottle type Retro-reflective model (without M.S.R. function)' that uses Pre-wired models (2 m) with a sensing distance of 500mm [800mm] is E3Z-D61/D66.",
+   "uses": [
+    "qwen_retrieved|E5-C"
+   ]
+  },
+  "O005": {
+   "question_id": "E5T2_048",
+   "answer": "Not production tested",
+   "uses": [
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O006": {
+   "question_id": "E5T2_013",
+   "answer": "The Part No. for a cylinder with a piston diameter of 40 mm and a stroke of 50 mm under 'With PPV cushioning' is 3660619.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O007": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s, and 2000 mm/s in high speed mode.",
+   "uses": [
+    "gemini_lite_gold|E5-C",
+    "gemini_lite_retrieved|E5-D",
+    "gemini_flash_gold|E5-C"
+   ]
+  },
+  "O008": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the robot is 1000 mm/s under standard mode, and 2000 mm/s in high speed mode.",
+   "uses": [
+    "gemini_flash_gold|E5-B"
+   ]
+  },
+  "O009": {
+   "question_id": "E5T2_015",
+   "answer": "The weight of the High corrosion protection design for a piston diameter of 50 mm is 341 g.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D",
+    "gemini_flash_retrieved|E5-B",
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O010": {
+   "question_id": "E5T2_068",
+   "answer": "For the DSBC-...-C cylinder with a piston diameter of 32 mm, the SA dimension is 187 mm.",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O011": {
+   "question_id": "E5T2_029",
+   "answer": "The Model for the Sensor I/O Connector with size M12 (for -M1J), Straight shape, and 2 m cable length is XS2F-D421-DC0-A (3-wire type) [a3:v240:r312:block:36469:1:0].",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O012": {
+   "question_id": "E5T2_016",
+   "answer": "For the Swivel flange SNCS with For Ø 50 mm (type SNCS-50), the XC dimension under DSBC-...-C is 235.8 mm.",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O013": {
+   "question_id": "E5T2_014",
+   "answer": "The ZF dimension for DSBC-... with piston diameter 32 mm under the -C variant is 129.1 mm.",
+   "uses": [
+    "qwen_retrieved|E5-D",
+    "gemini_lite_gold|E5-A",
+    "gemini_lite_gold|E5-B",
+    "gemini_lite_gold|E5-D"
+   ]
+  },
+  "O014": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s, and up to 2000 mm/s in high speed mode.",
+   "uses": [
+    "gemini_lite_gold|E5-B"
+   ]
+  },
+  "O015": {
+   "question_id": "E5T2_096",
+   "answer": "Evidence is insufficient to determine the ON/OFF response time of General-purpose input A of the NX1P2 CPU unit, but a value from 0 to 32 ms (default: 1 ms) set on the Support Software is added to the fixed hardware response time.",
+   "uses": [
+    "gemini_lite_retrieved|E5-C"
+   ]
+  },
+  "O016": {
+   "question_id": "E5T2_027",
+   "answer": "The NPN output model for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) with a sensing distance of 500 mm (80 mm) is E3Z-B61/66 (where E3Z-B61 corresponds to the pre-wired 2 m model).",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O017": {
+   "question_id": "E5T2_068",
+   "answer": "{\n  \"answer\": \"For the DSBC-...-C cylinder with a piston diameter of 32 mm, the SA dimension is 187 mm.\",\n  \"claims\": [\n    {\n      \"subject\": \"DSBC-...-C cylinder with 32 mm piston diameter\",\n      \"attribute\": \"",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O018": {
+   "question_id": "E5T2_070",
+   "answer": "10",
+   "uses": [
+    "qwen_gold|E5-C"
+   ]
+  },
+  "O019": {
+   "question_id": "E5T2_036",
+   "answer": "I am sorry, but the evidence is insufficient to provide the input current for NX1P2-[]40DT[] under General-purpose input A.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A"
+   ]
+  },
+  "O020": {
+   "question_id": "E5T2_101",
+   "answer": "The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA, and it is qualified by the note \"Not production tested\".",
+   "uses": [
+    "gemini_lite_gold|E5-D"
+   ]
+  },
+  "O021": {
+   "question_id": "E5T2_013",
+   "answer": "The Part No. for a cylinder with a Piston diameter of 40 mm and a Stroke of 50 mm under 'With PPV cushioning' is 3660619.",
+   "uses": [
+    "gemini_lite_gold|E5-A",
+    "gemini_lite_gold|E5-D",
+    "gemini_lite_retrieved|E5-B",
+    "gemini_flash_gold|E5-A"
+   ]
+  },
+  "O022": {
+   "question_id": "E5T2_096",
+   "answer": "The provided evidence is insufficient to state the specific ON/OFF response time for General-purpose input A of the NX1P2 CPU unit. However, the evidence specifies that a value from 0 to 32 ms (default: 1 ms) set on the Support Software is added to the fixed response time needed by the hardware.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O023": {
+   "question_id": "E5T2_068",
+   "answer": "{\n  \"answer\": \"The SA dimension for DSBC-...-C with a piston diameter of 32 mm is 187 mm.\",\n  \"claims\": [\n    {\n      \"subject\": \"DSBC-...-C\",\n      \"attribute",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O024": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm min.) when using the E39-R1S, or 3 m (100 mm min.) when using the E39-R1. The footnote specifies that values in parentheses indicate the minimum required distance between the sensor and reflector.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O025": {
+   "question_id": "E5T2_028",
+   "answer": "The Model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is XS3F-M422-405-A.",
+   "uses": [
+    "gemini_lite_gold|E5-A",
+    "gemini_lite_gold|E5-C",
+    "gemini_lite_gold|E5-D",
+    "gemini_lite_retrieved|E5-A",
+    "gemini_lite_retrieved|E5-B",
+    "gemini_lite_retrieved|E5-C",
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O026": {
+   "question_id": "E5T2_071",
+   "answer": "The XC dimension for piston diameter 32 under the DSBC-... column is 141.1.",
+   "uses": [
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O027": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s.",
+   "uses": [
+    "qwen_gold|E5-D",
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O028": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns, measured at 90% to 90% and 1A loading. The qualification that applies to it is that it is not production tested.",
+   "uses": [
+    "gemini_lite_gold|E5-A"
+   ]
+  },
+  "O029": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL, the XC dimension for piston diameter 32 under the DSBC-... column is 141.1 mm.",
+   "uses": [
+    "gemini_lite_gold|E5-B",
+    "gemini_lite_retrieved|E5-C",
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O030": {
+   "question_id": "E5T2_014",
+   "answer": "For the DSBC-... cylinder with a piston diameter of 32 mm under the -C variant, the ZF dimension is 174.1 mm.",
+   "uses": [
+    "gemini_flash_gold|E5-D",
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O031": {
+   "question_id": "E5T2_030",
+   "answer": "NPN output",
+   "uses": [
+    "qwen_retrieved|E5-A"
+   ]
+  },
+  "O032": {
+   "question_id": "E5T2_007",
+   "answer": "The maximum speed for the J1 axis of the CRX-10iA/L robot is 120 º/s. [a3:v234:r306:block:35742:1:0]",
+   "uses": [
+    "gemini_flash_gold|E5-C"
+   ]
+  },
+  "O033": {
+   "question_id": "E5T2_033",
+   "answer": "The Communications cycle for the NX1P2-9B24DT is 4,000 ΄s to 8,000 ΄s in 250-΄s increments.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O034": {
+   "question_id": "E5T2_026",
+   "answer": "The NPN output models for the Retroreflective model (with M.S.R. function) are E3Z-R61 and E3Z-R66.",
+   "uses": [
+    "gemini_lite_retrieved|E5-B"
+   ]
+  },
+  "O035": {
+   "question_id": "E5T2_030",
+   "answer": "{\n  \"answer\": \"According to the provided datasheet evidence, the PNP output models for the Diffuse-reflective sensor type are E3Z-D81/D86 and E3Z-D82/D87, corresponding to standard-beam and wide-beam sub-types.\",\n  \"claims",
+   "uses": [
+    "gemini_flash_gold|E5-C"
+   ]
+  },
+  "O036": {
+   "question_id": "E5T2_091",
+   "answer": "The position transmitter SMAT-8E-S50-IU-M8 has a mounting type of \"Insertable in slot length-wise\". The restriction that applies to it is that it can only be used in combination with DSBC-...-D3.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O037": {
+   "question_id": "E5T2_064",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm with PPV cushioning is 2125490 [a3:v243:r315:block:36646:1:0].",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O038": {
+   "question_id": "E5T2_010",
+   "answer": "For DSBC-... with a piston diameter of 32, the maximum impact energy in the end positions is 0.4 J [a3:v243:r315:block:36591:1:0, a3:v243:r315:block:36595:1:0]. In combination with the trunnion mounting kit DAMT, the maximum energy is 0.1 J [a3:v243:r315:block:36596:1:0].",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O039": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL-32 and piston diameter 32 under the DSBC-... column, the XC dimension is 141.1 mm.",
+   "uses": [
+    "gemini_lite_retrieved|E5-B"
+   ]
+  },
+  "O040": {
+   "question_id": "E5T2_070",
+   "answer": "For the swivel flange SNCL and piston diameter 32, the XC dimension under the DSBC-...-C column is 186.1 mm.",
+   "uses": [
+    "gemini_lite_gold|E5-B",
+    "gemini_lite_retrieved|E5-A",
+    "gemini_lite_retrieved|E5-C",
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O041": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns, and it is not production tested.",
+   "uses": [
+    "gemini_lite_gold|E5-D"
+   ]
+  },
+  "O042": {
+   "question_id": "E5T2_082",
+   "answer": "I am sorry, but the provided evidence does not contain information about the maximum number of forced variables for CJ-series under a \"Debugging and Forced refreshing\" section for the NX1P2-[] CPU Unit.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O043": {
+   "question_id": "E5T2_026",
+   "answer": "NPN output",
+   "uses": [
+    "qwen_retrieved|E5-B",
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O044": {
+   "question_id": "E5T2_014",
+   "answer": "129.1",
+   "uses": [
+    "qwen_gold|E5-C"
+   ]
+  },
+  "O045": {
+   "question_id": "E5T2_068",
+   "answer": "The SA dimension for DSBC-...-C with a piston diameter of 32 mm is 142 mm.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A"
+   ]
+  },
+  "O046": {
+   "question_id": "E5T2_007",
+   "answer": "The Maximum speed for J1 axis of the CRX-10iA/L robot is 120 °/s.",
+   "uses": [
+    "qwen_retrieved|E5-A",
+    "qwen_retrieved|E5-B"
+   ]
+  },
+  "O047": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL with a piston diameter of 32 mm, the XC dimension under the DSBC-... column is 141.1 [a3:v243:r315:block:36745:1:0].",
+   "uses": [
+    "gemini_flash_gold|E5-D",
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O048": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL with a piston diameter of 32 mm, the XC dimension under the DSBC-... column is 141.1 mm.",
+   "uses": [
+    "gemini_flash_gold|E5-A",
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O049": {
+   "question_id": "E5T2_030",
+   "answer": "The PNP output models for the Diffuse-reflective wide-beam sensor type are E3Z-D81 and E3Z-D86.",
+   "uses": [
+    "gemini_lite_retrieved|E5-B"
+   ]
+  },
+  "O050": {
+   "question_id": "E5T2_102",
+   "answer": "The evidence is insufficient to state the thermal shutdown hiccup time for the TPS54302.",
+   "uses": [
+    "gemini_lite_retrieved|E5-C"
+   ]
+  },
+  "O051": {
+   "question_id": "E5T2_007",
+   "answer": "The Maximum speed for J1 axis of the CRX-10iA/L robot is 360º/s.",
+   "uses": [
+    "qwen_gold|E5-C"
+   ]
+  },
+  "O052": {
+   "question_id": "E5T2_008",
+   "answer": "Insufficient evidence to determine the Motion range for the J1 axis of the CRX-10iA/L robot.",
+   "uses": [
+    "gemini_lite_gold|E5-D"
+   ]
+  },
+  "O053": {
+   "question_id": "E5T2_030",
+   "answer": "The PNP output model for the diffuse-reflective wide-beam sensor type is E3Z-D81/D86.",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O054": {
+   "question_id": "E5T2_048",
+   "answer": "The production test status condition for the Thermal Shutdown (1) parameter in the TPS54302 Electrical Characteristics table is \"Not production tested\".",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O055": {
+   "question_id": "E5T2_016",
+   "answer": "The dimension for XC under DSBC-...-C for the Swivel flange SNCS with For Ø 50 mm is 235.8.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O056": {
+   "question_id": "E5T2_071",
+   "answer": "141.1",
+   "uses": [
+    "qwen_gold|E5-A",
+    "qwen_gold|E5-B",
+    "qwen_gold|E5-D",
+    "qwen_retrieved|E5-A",
+    "qwen_retrieved|E5-B"
+   ]
+  },
+  "O057": {
+   "question_id": "E5T2_037",
+   "answer": "I am sorry, but the provided evidence is insufficient to answer the question. The supplied text does not contain specifications or input current values for General-purpose input B.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O058": {
+   "question_id": "E5T2_063",
+   "answer": "Under 'With PPV cushioning', the Part No. for the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm is 2098969.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O059": {
+   "question_id": "E5T2_064",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O060": {
+   "question_id": "E5T2_068",
+   "answer": "The SA dimension for DSBC-...-C with a piston diameter of 32 mm is 187 mm.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O061": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL (type SNCL-32), the XC dimension for a piston diameter of 32 mm under the DSBC-... column is 141.1 mm.",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O062": {
+   "question_id": "E5T2_096",
+   "answer": "The ON/OFF response time of General-purpose input A of the NX1P2 CPU unit is 100 ns.",
+   "uses": [
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O063": {
+   "question_id": "E5T2_036",
+   "answer": "The input current for NX1P2-[]40DT under General-purpose input A is not explicitly stated in the provided information.",
+   "uses": [
+    "qwen_retrieved|E5-A"
+   ]
+  },
+  "O064": {
+   "question_id": "E5T2_099",
+   "answer": "The maximum SD/SS pin input voltage for the LM2596 is 6 V. If the internally clamped voltage is exceeded, the current must be limited to a maximum of 1 mA.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O065": {
+   "question_id": "E5T2_007",
+   "answer": "The evidence is insufficient to determine the maximum speed for the J1 axis of the CRX-10iA/L robot.",
+   "uses": [
+    "gemini_lite_gold|E5-C"
+   ]
+  },
+  "O066": {
+   "question_id": "E5T2_099",
+   "answer": "The SD/SS pin input voltage for the LM2596 has a maximum rating of 6 V. If the internal clamp voltage is exceeded, the current must be limited to a maximum of 1 mA.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O067": {
+   "question_id": "E5T2_009",
+   "answer": "The CRX-10iA/L robot has a maximum linear speed of 1000 mm/s, which reaches 2000 mm/s in high speed mode [a3:v234:r306:block:35742:1:0][a3:v234:r306:block:35749:1:0].",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O068": {
+   "question_id": "E5T2_027",
+   "answer": "Evidence is insufficient to determine the NPN output model for the 'Transparent PET bottle type Retro-reflective model (without M.S.R. function)' that uses Pre-wired models (2 m) with a sensing distance of 500mm [800mm].",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O069": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s under standard conditions, and 2000 mm/s in high speed mode.",
+   "uses": [
+    "gemini_flash_gold|E5-D"
+   ]
+  },
+  "O070": {
+   "question_id": "E5T2_101",
+   "answer": "The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA, and it is not production tested.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O071": {
+   "question_id": "E5T2_063",
+   "answer": "The Part No. for the Standard cylinder DSBC with a Piston diameter of 50 mm and a Stroke of 20 mm under 'With PPV cushioning' is 2098969.",
+   "uses": [
+    "gemini_lite_retrieved|E5-C",
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O072": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns, measured at 90% to 90% and 1A loading. It is qualified as not production tested.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O073": {
+   "question_id": "E5T2_029",
+   "answer": "The model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length is XS2F-D421-DC0-A (3-wire type).",
+   "uses": [
+    "gemini_flash_gold|E5-D",
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O074": {
+   "question_id": "E5T2_026",
+   "answer": "For the Retroreflective model (with M.S.R. function), the NPN output model is listed as E3Z-R61/R66, where E3Z-R66 corresponds to the M8 connector type (and E3Z-R61 to the pre-wired type).",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O075": {
+   "question_id": "E5T2_036",
+   "answer": "I am sorry, but the provided evidence does not contain information regarding the input current for General-purpose input A of the NX1P2-[]40DT[] model.",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O076": {
+   "question_id": "E5T2_101",
+   "answer": "The typical pulse skip mode peak inductor current threshold (I(SKIP)) for the TPS54302 is 500 mA. This parameter carries the qualification that it is not production tested.",
+   "uses": [
+    "gemini_flash_gold|E5-D"
+   ]
+  },
+  "O077": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL and piston diameter 32, the XC dimension under the DSBC-... column is 141.1 mm (or 186.1 mm for the second sub-column under DSBC-...).",
+   "uses": [
+    "gemini_lite_gold|E5-C"
+   ]
+  },
+  "O078": {
+   "question_id": "E5T2_103",
+   "answer": "For the TPS54302, the minimum on time (tMIN_ON) is 110 ns measured at 90% to 90% and 1A loading [a3:v241:r313:block:36502:1:0]. This value carries the qualification note that it is not production tested [a3:v241:r313:block:36500:1:0][a3:v241:r313:block:36502:1:0].",
+   "uses": [
+    "gemini_flash_gold|E5-B"
+   ]
+  },
+  "O079": {
+   "question_id": "E5T2_067",
+   "answer": "The Part No. for the DSBC cylinder (version DSBC-...-D3) with a piston diameter of 80 mm, a stroke of 50 mm, and PPV cushioning is 3656335 (Type: DSBC-80-50-D3-PPVA-N3) [a3:v243:r315:block:36671:1:0].",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O080": {
+   "question_id": "E5T2_027",
+   "answer": "The NPN output model for the 'Transparent PET bottle type Retro-reflective model (without M.S.R. function)' with a 500 mm sensing distance using a 2 m pre-wired cable is E3Z-B61.",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O081": {
+   "question_id": "E5T2_029",
+   "answer": "The Model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length is XS2F-D421-DC0-A for the 3-wire type.",
+   "uses": [
+    "gemini_lite_gold|E5-C",
+    "gemini_lite_gold|E5-D",
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O082": {
+   "question_id": "E5T2_016",
+   "answer": "For the Swivel flange SNCS with For  50 mm (Type: SNCS-50), the dimension XC under DSBC-...-C is 235.8 mm.",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O083": {
+   "question_id": "E5T2_096",
+   "answer": "The ON/OFF response time of a standard PNP/NPN input (general-purpose input) of the NX1P2 CPU unit is 0.02 ms / 0.4 ms, and a fixed hardware response time value to which a set value from 0 to 32 ms (default: 1 ms) on the Support Software is added.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A"
+   ]
+  },
+  "O084": {
+   "question_id": "E5T2_045",
+   "answer": "The maximum lead temperature for the KTW package under Infrared (10 s) soldering is 245 °C.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O085": {
+   "question_id": "E5T2_067",
+   "answer": "The Part No. for the DSBC cylinder with an 80 mm piston diameter, 50 mm stroke, and PPV cushioning is 3656335.",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O086": {
+   "question_id": "E5T2_026",
+   "answer": "The NPN output models for the Retroreflective model (with M.S.R. function) are E3Z-R61 (pre-wired) and E3Z-R66 (connector type).",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O087": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 2000 mm/s.",
+   "uses": [
+    "qwen_gold|E5-C",
+    "qwen_retrieved|E5-C"
+   ]
+  },
+  "O088": {
+   "question_id": "E5T2_007",
+   "answer": "The Maximum speed for J1 axis of the CRX-10iA/L robot is 2000 mm/s.",
+   "uses": [
+    "qwen_retrieved|E5-C"
+   ]
+  },
+  "O089": {
+   "question_id": "E5T2_018",
+   "answer": "Under the Recommended solenoid valves CPE table, the Part No. for the double solenoid valve for size 32, 40 mm is 196939.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O090": {
+   "question_id": "E5T2_027",
+   "answer": "The NPN output model for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) with a sensing distance of 500 mm using Pre-wired models (2 m) is E3Z-B61.",
+   "uses": [
+    "gemini_lite_retrieved|E5-B"
+   ]
+  },
+  "O091": {
+   "question_id": "E5T2_091",
+   "answer": "The position transmitter SMAT-8E-S50-IU-M8 is insertable in slot length-wise (with restriction 1), meaning it can only be used in combination with DSBC-...-D3.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O092": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the robot is 1000 mm/s under standard conditions and 2000 mm/s in high speed mode.",
+   "uses": [
+    "gemini_flash_gold|E5-A"
+   ]
+  },
+  "O093": {
+   "question_id": "E5T2_033",
+   "answer": "{\"answer\":\"The built-in EtherCAT port communications cycle for the NX1P2-9B24DT controller is 4,000 μs to 8,000 μs in 250-μs increments [a3:v238:r31",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O094": {
+   "question_id": "E5T2_029",
+   "answer": "The Model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, 2 m cable length, and 3-wire type is XS2F-D421-DC0-A.",
+   "uses": [
+    "gemini_lite_gold|E5-A",
+    "gemini_lite_retrieved|E5-A",
+    "gemini_lite_retrieved|E5-B"
+   ]
+  },
+  "O095": {
+   "question_id": "E5T2_067",
+   "answer": "The Part No. for the DSBC cylinder with Piston  80 mm, stroke 50 mm, and With PPV cushioning is 3656335 for DSBC-...-D3 versions or 136952 (or similar from general tables if applicable, but specifically 3656335 is listed for 80 mm piston and 50 mm stroke with PPV cushioning under sensor slots on 3 sides).",
+   "uses": [
+    "gemini_lite_retrieved|E5-C"
+   ]
+  },
+  "O096": {
+   "question_id": "E5T2_030",
+   "answer": "The PNP output model for the Diffuse-reflective wide-beam sensor type is E3Z-D82/D87.",
+   "uses": [
+    "gemini_lite_gold|E5-C"
+   ]
+  },
+  "O097": {
+   "question_id": "E5T2_070",
+   "answer": "For the swivel flange SNCL and piston diameter 32 under the DSBC-...-C column, the XC dimension is 186.1 mm.",
+   "uses": [
+    "gemini_lite_gold|E5-C"
+   ]
+  },
+  "O098": {
+   "question_id": "E5T2_036",
+   "answer": "The input current for NX1P2-40DT under General-purpose input A is not explicitly stated in the provided datasheets.",
+   "uses": [
+    "qwen_retrieved|E5-C"
+   ]
+  },
+  "O099": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm) when using the E39-R1S reflector, and 3 m (100 mm) when using the E39-R1 reflector [a3:v240:r312:block:36474:1:0]. The footnote specifies that values in parentheses indicate the minimum required distance between the sensor and reflector [a3:v240:r312:block:36475:1:0].",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O100": {
+   "question_id": "E5T2_010",
+   "answer": "For DSBC-... with piston diameter 32, the maximum impact energy in the end positions is 0.4 J, and in combination with the trunnion mounting kit DAMT, it is 0.1 J.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O101": {
+   "question_id": "E5T2_096",
+   "answer": "Evidence is insufficient to determine the ON/OFF response time of General-purpose input A of the NX1P2 CPU unit, but fixed hardware response times have a value from 0 to 32 ms (default: 1 ms) added to them as set on the Support Software.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O102": {
+   "question_id": "E5T2_102",
+   "answer": "The supplied evidence is insufficient to provide the thermal shutdown hiccup time or its associated condition for the TPS54302, as only the thermal shutdown rising temperature (160 °C) and hysteresis (10 °C), along with overcurrent protection hiccup times, are specified.",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O103": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL-32, the XC dimension for piston diameter 32 under the DSBC-... column is 141.1 mm.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A"
+   ]
+  },
+  "O104": {
+   "question_id": "E5T2_070",
+   "answer": "For the swivel flange SNCL-32 with a piston diameter of 32 mm, the XC dimension under the DSBC-...-C column is 186.1 mm.",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O105": {
+   "question_id": "E5T2_028",
+   "answer": "XS3F-M422-405-A",
+   "uses": [
+    "qwen_gold|E5-A",
+    "qwen_gold|E5-B",
+    "qwen_gold|E5-C",
+    "qwen_gold|E5-D",
+    "qwen_retrieved|E5-A",
+    "qwen_retrieved|E5-B",
+    "qwen_retrieved|E5-C",
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O106": {
+   "question_id": "E5T2_014",
+   "answer": "For DSBC-... with a piston diameter of 32 mm, the ZF dimension under the -C variant is 174.1 mm.",
+   "uses": [
+    "gemini_flash_gold|E5-B"
+   ]
+  },
+  "O107": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s, and reaches 2000 mm/s in high speed mode.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O108": {
+   "question_id": "E5T2_068",
+   "answer": "141.1",
+   "uses": [
+    "qwen_retrieved|E5-A"
+   ]
+  },
+  "O109": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL and piston diameter 32 under the DSBC-... column, the XC dimension is 141.1 mm.",
+   "uses": [
+    "gemini_lite_gold|E5-A"
+   ]
+  },
+  "O110": {
+   "question_id": "E5T2_102",
+   "answer": "{\"answer\":\"The provided evidence is insufficient to state a thermal shutdown hiccup time for the TPS54302, as hiccup time parameters are specified only under overcurrent protection (hiccup wait time of 512 Cycles and hiccup time before restart of 16384 Cycles). Thermal shutdown parameters in the evidence include a rising temperature threshold of 160 °C and hysteresis of 10 °C.\",\"claims\":[{\"subject\":\"TPS54302 thermal shutdown\",\"attribute\":\"rising temperature threshold\",\"value\":\"160 °C\",\"condition\":\"rising temperature\",\"evidence_ids\":[\"a3:v241:r313:block:36499:1:0\"]},{\"subject\":\"TPS54302 thermal shutdown\",\"attribute\":\"hysteresis\",\"value\":\"10 °C\",\"condition\":\"unspecified\",\"evidence_ids\":[\"a3:v241:r313:block:36499:1:0\"]},{\"subject\":\"TPS54302 overcurrent protection\",\"attribute\":\"hiccup wait time\",\"value\":\"512 Cycles\",\"condition\":\"overcurrent protection\",\"evidence_ids\":[\"a3:v241:r313:block:36502:1:0\"]},{\"subject\":\"TPS54302 overcurrent protection\",\"attribute\":\"h",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O111": {
+   "question_id": "E5T2_014",
+   "answer": "For the DSBC-... cylinder with a piston diameter of 32 mm, the ZF dimension under the -C variant is 174.1 mm.",
+   "uses": [
+    "gemini_flash_gold|E5-C",
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O112": {
+   "question_id": "E5T2_067",
+   "answer": "The Part No. for the DSBC cylinder with Piston  80 mm, stroke 50 mm, and With PPV cushioning is 3656335.",
+   "uses": [
+    "gemini_lite_retrieved|E5-B"
+   ]
+  },
+  "O113": {
+   "question_id": "E5T2_014",
+   "answer": "For the DSBC-... cylinder with a 32 mm piston diameter under the -C variant, the ZF dimension is 174.1 mm.",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O114": {
+   "question_id": "E5T2_026",
+   "answer": "The NPN output model for the 'Retroreflective model (with M.S.R. function)' is E3Z-R61/R66, which is available with connection methods including Pre-wired and M8 connector (Connector type).",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O115": {
+   "question_id": "E5T2_026",
+   "answer": "The NPN output model for the Retroreflective model (with M.S.R. function) with a connector type connection method is E3Z-R66.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A"
+   ]
+  },
+  "O116": {
+   "question_id": "E5T2_101",
+   "answer": "The typical pulse skip mode peak inductor current threshold (I(SKIP)) for the TPS54302 is 500 mA, and it is qualified as not production tested.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O117": {
+   "question_id": "E5T2_102",
+   "answer": "The provided evidence is insufficient to determine a thermal shutdown hiccup time for the TPS54302. The evidence specifies thermal shutdown rising temperature (160 °C) and hysteresis (10 °C) under Temperature Protection, while hiccup wait time (512 cycles) and hiccup restart time (16384 cycles) are specified under Overcurrent Protection.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O118": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns. This measurement applies under the condition of being measured at 90% to 90% and 1A loading.",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O119": {
+   "question_id": "E5T2_096",
+   "answer": "{\n  \"answer\": \"The supplied evidence does not contain specific information regarding 'General-purpose input A' or its ON/OFF response time. The evidence only provides ON/OFF delay times for High speed PNP/NPN input (100 ns / 100 ns), Standard PNP/NPN input (0.02 ms / 0.4 ms), and AC input (10 ms / 40 ms). To the fixed hardware response time, a value from 0 to",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O120": {
+   "question_id": "E5T2_096",
+   "answer": "The supplied evidence is insufficient to state the ON/OFF response time of General-purpose input A of the NX1P2 CPU unit. However, a value from 0 to 32 ms (default: 1 ms) set on the Support Software is added to the hardware's fixed response time.",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O121": {
+   "question_id": "E5T2_067",
+   "answer": "The Part No. for the DSBC cylinder with Piston Ø 80 mm, stroke 50 mm, and With PPV cushioning is 3656335.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O122": {
+   "question_id": "E5T2_028",
+   "answer": "The model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is XS3F-M422-405-A [a3:v240:r312:block:36469:1:0].",
+   "uses": [
+    "gemini_flash_gold|E5-A",
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O123": {
+   "question_id": "E5T2_066",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 50 mm with PPS cushioning is 138634.",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O124": {
+   "question_id": "E5T2_029",
+   "answer": "The model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length is 3-wire type XS2F-D421-DC0-A.",
+   "uses": [
+    "gemini_lite_retrieved|E5-C"
+   ]
+  },
+  "O125": {
+   "question_id": "E5T2_070",
+   "answer": "For swivel flange SNCL-32 with a piston diameter of 32 mm, the XC dimension under the DSBC-...-C column is 186.1 mm [a3:v243:r315:block:36745:1:0].",
+   "uses": [
+    "gemini_flash_gold|E5-B"
+   ]
+  },
+  "O126": {
+   "question_id": "E5T2_070",
+   "answer": "141.1",
+   "uses": [
+    "qwen_gold|E5-A",
+    "qwen_gold|E5-B",
+    "qwen_gold|E5-D",
+    "qwen_retrieved|E5-A",
+    "qwen_retrieved|E5-B",
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O127": {
+   "question_id": "E5T2_092",
+   "answer": "For the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86, the sensing distance is 4 m (100 mm) when using the E39-R1S reflector, and 3 m (100 mm) when using the E39-R1 reflector. The footnote specifies the reflector model used (When using the E39-R1S / When using the E39-R1) [a3:v240:r312:block:36474:1:0].",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O128": {
+   "question_id": "E5T2_090",
+   "answer": "The ambient temperature for the protective bellows kit DADB-V6 is -10 °C to +80 °C, with the condition that the operating range of proximity sensors and cylinder must be noted.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O129": {
+   "question_id": "E5T2_009",
+   "answer": "34.8 mm/s",
+   "uses": [
+    "qwen_gold|E5-A",
+    "qwen_gold|E5-B",
+    "qwen_retrieved|E5-A",
+    "qwen_retrieved|E5-B"
+   ]
+  },
+  "O130": {
+   "question_id": "E5T2_029",
+   "answer": "The Model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, 2 m cable length, and 3-wire type is XS2F-D421-DC0-A [a3:v240:r312:block:36469:1:0].",
+   "uses": [
+    "gemini_flash_gold|E5-C"
+   ]
+  },
+  "O131": {
+   "question_id": "E5T2_005",
+   "answer": "For the LS3-B401S/C model, the rated Joint #4 allowable moment of inertia is 0.005 kg • m2.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O132": {
+   "question_id": "E5T2_036",
+   "answer": "The provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input A.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O133": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns. This measurement is qualified by being measured at 90% to 90% and 1A loading (indicated as footnote 1).",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O134": {
+   "question_id": "E5T2_030",
+   "answer": "PNP output",
+   "uses": [
+    "qwen_gold|E5-C",
+    "qwen_retrieved|E5-C",
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O135": {
+   "question_id": "E5T2_030",
+   "answer": "The PNP output models for the Diffuse-reflective wide-beam sensor type are E3Z-D81/D86 (standard-beam) and E3Z-D82/D87.",
+   "uses": [
+    "gemini_lite_retrieved|E5-C"
+   ]
+  },
+  "O136": {
+   "question_id": "E5T2_102",
+   "answer": "Evidence is insufficient to state the thermal shutdown hiccup time for the TPS54302.",
+   "uses": [
+    "gemini_lite_gold|E5-D"
+   ]
+  },
+  "O137": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm) when using the E39-R1S reflector, and 3 m (100 mm) when using the E39-R1 reflector. The footnote specifies which reflector model (E39-R1S or E39-R1) is being used for each sensing distance.",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O138": {
+   "question_id": "E5T2_008",
+   "answer": "The evidence is insufficient to state the Motion range for the J1 axis of the CRX-10iA/L robot.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O139": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL, the XC dimension for piston diameter 32 under the DSBC-... column is 141.1 mm (or 186.1 mm depending on the specific variant under DSBC-... column).",
+   "uses": [
+    "gemini_lite_gold|E5-D"
+   ]
+  },
+  "O140": {
+   "question_id": "E5T2_070",
+   "answer": "For the swivel flange SNCL with a piston diameter of 32 mm, the XC dimension under the DSBC-...-C column is 186.1 mm.",
+   "uses": [
+    "gemini_flash_gold|E5-A",
+    "gemini_flash_gold|E5-C",
+    "gemini_flash_gold|E5-D",
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O141": {
+   "question_id": "E5T2_064",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm, a stroke of 20 mm, and PPV cushioning is 2125490.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A"
+   ]
+  },
+  "O142": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s, and it can reach 2000 mm/s in high speed mode.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A",
+    "gemini_lite_retrieved|E5-B",
+    "gemini_lite_retrieved|E5-C"
+   ]
+  },
+  "O143": {
+   "question_id": "E5T2_068",
+   "answer": "The SA dimension for DSBC-...-C with a piston diameter of 32 mm is 141.1.",
+   "uses": [
+    "qwen_retrieved|E5-B"
+   ]
+  },
+  "O144": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns.",
+   "uses": [
+    "qwen_gold|E5-A",
+    "qwen_gold|E5-B",
+    "qwen_gold|E5-C",
+    "qwen_gold|E5-D",
+    "qwen_retrieved|E5-A",
+    "qwen_retrieved|E5-B",
+    "qwen_retrieved|E5-C",
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O145": {
+   "question_id": "E5T2_070",
+   "answer": "For the swivel flange SNCL, the XC dimension for piston diameter 32 mm under the DSBC-...-C column is 186.1 mm.",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O146": {
+   "question_id": "E5T2_008",
+   "answer": "The Motion range for J1 axis of the CRX-10iA/L robot is not explicitly provided in the given evidence.",
+   "uses": [
+    "qwen_gold|E5-C"
+   ]
+  },
+  "O147": {
+   "question_id": "E5T2_014",
+   "answer": "The ZF dimension for DSBC-... with a piston diameter of 32 mm under the -C variant is 174.1 mm.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A",
+    "gemini_lite_retrieved|E5-C",
+    "gemini_flash_gold|E5-A"
+   ]
+  },
+  "O148": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns, and it is qualified with the note that it is not production tested.",
+   "uses": [
+    "gemini_lite_gold|E5-C"
+   ]
+  },
+  "O149": {
+   "question_id": "E5T2_010",
+   "answer": "The maximum impact energy in the end positions for DSBC-... with piston diameter 32 is 0.4 J, and it is 0.1 J in combination with the trunnion mounting kit DAMT.",
+   "uses": [
+    "gemini_lite_gold|E5-B"
+   ]
+  },
+  "O150": {
+   "question_id": "E5T2_030",
+   "answer": "The PNP output models for the Diffuse-reflective wide-beam sensor type are E3Z-D81/D86 and E3Z-D82/D87.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O151": {
+   "question_id": "E5T2_070",
+   "answer": "For the swivel flange SNCL and piston diameter 32, the XC dimension under the DSBC-...-C column is 141.1 mm.",
+   "uses": [
+    "gemini_lite_gold|E5-A",
+    "gemini_lite_gold|E5-D"
+   ]
+  },
+  "O152": {
+   "question_id": "E5T2_008",
+   "answer": "The motion range for the J1 axis of the CRX-10iA/L robot is 360º.",
+   "uses": [
+    "gemini_flash_gold|E5-D"
+   ]
+  },
+  "O153": {
+   "question_id": "E5T2_070",
+   "answer": "For the swivel flange SNCL-32, the XC dimension for piston diameter 32 under the DSBC-...-C column is 186.1 mm.",
+   "uses": [
+    "gemini_lite_retrieved|E5-B"
+   ]
+  },
+  "O154": {
+   "question_id": "E5T2_008",
+   "answer": "Evidence is insufficient to determine the Motion range for J1 axis of the CRX-10iA/L robot.",
+   "uses": [
+    "gemini_lite_gold|E5-B",
+    "gemini_lite_retrieved|E5-B"
+   ]
+  },
+  "O155": {
+   "question_id": "E5T2_028",
+   "answer": "The Model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is XS3F-M422-405-A [a3:v240:r312:block:36469:1:0].",
+   "uses": [
+    "gemini_flash_gold|E5-C",
+    "gemini_flash_retrieved|E5-A",
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O156": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL (SNCL-32), the XC dimension for a piston diameter of 32 mm under the DSBC-... column is 141.1 mm [a3:v243:r315:block:36745:1:0].",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O157": {
+   "question_id": "E5T2_028",
+   "answer": "The model for the Sensor I/O Connector with M8 size, standard cable, L-shaped shape, and 5 m cable length is XS3F-M422-405-A.",
+   "uses": [
+    "gemini_lite_gold|E5-B"
+   ]
+  },
+  "O158": {
+   "question_id": "E5T2_030",
+   "answer": "{\n  \"answer\": \"For the Diffuse-reflective wide-beam sensor type, the PNP output model is E3Z-D82/D87 (or E3Z-D81/D86 depending on standard vs. wide beam column alignment in the specification table).\",\n  \"claims",
+   "uses": [
+    "gemini_flash_gold|E5-A"
+   ]
+  },
+  "O159": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns (measured at 90% to 90% and 1A loading), and it carries the qualification of not being production tested.",
+   "uses": [
+    "gemini_flash_gold|E5-C"
+   ]
+  },
+  "O160": {
+   "question_id": "E5T2_016",
+   "answer": "The dimension for XC under DSBC-...-C for the Swivel flange SNCS with For Ø 50 mm is 235.8 mm.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A",
+    "gemini_lite_retrieved|E5-B",
+    "gemini_lite_retrieved|E5-C"
+   ]
+  },
+  "O161": {
+   "question_id": "E5T2_067",
+   "answer": "DSBC-80-50-D3-PPVA-N3",
+   "uses": [
+    "qwen_retrieved|E5-B"
+   ]
+  },
+  "O162": {
+   "question_id": "E5T2_028",
+   "answer": "The model for the Sensor I/O Connector with M8 size, Standard cable, L-shaped shape, and 5 m cable length is XS3F-M422-405-A.",
+   "uses": [
+    "gemini_flash_gold|E5-B",
+    "gemini_flash_gold|E5-D",
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O163": {
+   "question_id": "E5T2_067",
+   "answer": "The Part No. for the DSBC cylinder with a piston Ø of 80 mm, a stroke of 50 mm, and PPV cushioning is 3656335.",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O164": {
+   "question_id": "E5T2_064",
+   "answer": "The Part No. for the Standard cylinder DSBC with a Piston diameter of 63 mm and a Stroke of 20 mm under 'With PPV cushioning' is 2125490.",
+   "uses": [
+    "qwen_retrieved|E5-A",
+    "qwen_retrieved|E5-B",
+    "qwen_retrieved|E5-C",
+    "gemini_lite_retrieved|E5-B",
+    "gemini_lite_retrieved|E5-C",
+    "qwen_retrieved|E5-D",
+    "gemini_lite_gold|E5-B",
+    "gemini_lite_gold|E5-C",
+    "gemini_lite_gold|E5-D"
+   ]
+  },
+  "O165": {
+   "question_id": "E5T2_040",
+   "answer": "The PNP transistor output models such as NX1P2-1140DT1 in the NX1P series CPU units table are subject to having load short-circuit protection.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O166": {
+   "question_id": "E5T2_029",
+   "answer": "The Model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, 3-wire type, and 2 m cable length is XS2F-D421-DC0-A.",
+   "uses": [
+    "gemini_lite_gold|E5-B"
+   ]
+  },
+  "O167": {
+   "question_id": "E5T2_069",
+   "answer": "The XA dimension for DSBC-... with a piston diameter of 50 mm is 143.1 mm.",
+   "uses": [
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O168": {
+   "question_id": "E5T2_014",
+   "answer": "The ZF dimension for DSBC-... with piston diameter 32 mm under the -C variant is 174.1 mm.",
+   "uses": [
+    "gemini_lite_gold|E5-C",
+    "gemini_lite_retrieved|E5-B",
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O169": {
+   "question_id": "E5T2_066",
+   "answer": "The Part No. for the Standard cylinder DSBC with a Piston diameter of 63 mm and a Stroke of 50 mm under 'With PPS cushioning' is 138634.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A",
+    "gemini_lite_retrieved|E5-C"
+   ]
+  },
+  "O170": {
+   "question_id": "E5T2_029",
+   "answer": "The model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length is XS2F-D421-DC0-A (3-wire type). [a3:v240:r312:block:36469:1:0]",
+   "uses": [
+    "gemini_flash_gold|E5-B"
+   ]
+  },
+  "O171": {
+   "question_id": "E5T2_030",
+   "answer": "The PNP output models for the Diffuse-reflective wide-beam sensor type are E3Z-D82 and E3Z-D87.",
+   "uses": [
+    "gemini_lite_gold|E5-B",
+    "gemini_lite_gold|E5-D"
+   ]
+  },
+  "O172": {
+   "question_id": "E5T2_016",
+   "answer": "For the Swivel flange SNCS with For Ø 50 mm (SNCS-50), the XC dimension under DSBC-...-C is 235.8 mm.",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O173": {
+   "question_id": "E5T2_007",
+   "answer": "The maximum speed for the J1 axis of the CRX-10iA/L robot is 120 º/s [a3:v234:r306:block:35742:1:0].",
+   "uses": [
+    "gemini_flash_gold|E5-D"
+   ]
+  },
+  "O174": {
+   "question_id": "E5T2_030",
+   "answer": "The PNP output model for the Diffuse-reflective wide-beam sensor type is E3Z-D81/D86.",
+   "uses": [
+    "qwen_gold|E5-D",
+    "gemini_flash_gold|E5-D",
+    "gemini_flash_retrieved|E5-B",
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O175": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns, measured at 90% to 90% and 1A loading, and it is not production tested.",
+   "uses": [
+    "gemini_lite_gold|E5-B"
+   ]
+  },
+  "O176": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s in standard mode, and 2000 mm/s in high speed mode.",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O177": {
+   "question_id": "E5T2_013",
+   "answer": "The Part No. for a cylinder with a piston diameter of 40 mm and a stroke of 50 mm under 'With PPV cushioning' is 3660619 (for the DSBC-...-D3 version).",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O178": {
+   "question_id": "E5T2_030",
+   "answer": "Diffuse-reflective wide-beam",
+   "uses": [
+    "qwen_gold|E5-A",
+    "qwen_gold|E5-B"
+   ]
+  },
+  "O179": {
+   "question_id": "E5T2_008",
+   "answer": "Evidence is insufficient to determine the Motion range for the J1 axis of the CRX-10iA/L robot.",
+   "uses": [
+    "gemini_lite_gold|E5-A",
+    "gemini_lite_gold|E5-C",
+    "gemini_lite_retrieved|E5-A"
+   ]
+  },
+  "O180": {
+   "question_id": "E5T2_029",
+   "answer": "The model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length (3-wire type) is XS2F-D421-DC0-A.",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O181": {
+   "question_id": "E5T2_008",
+   "answer": "The Motion range for J1 axis of the CRX-10iA/L robot is not explicitly provided in the given data.",
+   "uses": [
+    "qwen_gold|E5-D"
+   ]
+  },
+  "O182": {
+   "question_id": "E5T2_102",
+   "answer": "The thermal shutdown hiccup time for the TPS54302 is 16 cycles.",
+   "uses": [
+    "qwen_retrieved|E5-C"
+   ]
+  },
+  "O183": {
+   "question_id": "E5T2_008",
+   "answer": "According to the provided evidence, the motion range for the J1 axis is 360°.",
+   "uses": [
+    "gemini_flash_gold|E5-A"
+   ]
+  },
+  "O184": {
+   "question_id": "E5T2_036",
+   "answer": "I am sorry, but the provided evidence is insufficient to determine the input current for NX1P2-[]40DT[] under General-purpose input A.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O185": {
+   "question_id": "E5T2_096",
+   "answer": "The fixed response time for a high-speed PNP/NPN input is 100 ns ON and 100 ns OFF, and for a standard PNP/NPN input it is 0.02 ms ON and 0.4 ms OFF. A value from 0 to 32 ms (default: 1 ms) set on the Support Software is added to these hardware response times.",
+   "uses": [
+    "gemini_lite_retrieved|E5-B"
+   ]
+  },
+  "O186": {
+   "question_id": "E5T2_008",
+   "answer": "The Motion range for J1 axis of the CRX-10iA/L robot is ± 0.04°.",
+   "uses": [
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O187": {
+   "question_id": "E5T2_006",
+   "answer": "The Standard cycle time for the LS3-B401S/C model is 0.42 sec, measured based on round-trip arch motion (300 mm horizontal, 25 mm vertical) with Accel 120% and 2 kg payload (path coordinates optimized for maximum gravity).",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O188": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s, which increases to 2000 mm/s in high speed mode.",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O189": {
+   "question_id": "E5T2_102",
+   "answer": "The supplied evidence is insufficient to determine the thermal shutdown hiccup time or any conditions applicable to it for the TPS54302. The evidence only provides thermal shutdown temperature thresholds and overcurrent protection hiccup times.",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O190": {
+   "question_id": "E5T2_063",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm with PPV cushioning is 2098969.",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O191": {
+   "question_id": "E5T2_016",
+   "answer": "For the Swivel flange SNCS with a diameter of 50 mm, the XC dimension under DSBC-...-C is 235.8 mm.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O192": {
+   "question_id": "E5T2_027",
+   "answer": "The NPN output model for the Transparent PET bottle type Retro-reflective model (without M.S.R. function) with a sensing distance of 500mm [800mm] using Pre-wired models (2 m) is E3Z-B61.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A"
+   ]
+  },
+  "O193": {
+   "question_id": "E5T2_026",
+   "answer": "According to the datasheet, the NPN output models for the 'Retroreflective model (with M.S.R. function)' are listed as E3Z-R61/R66, where E3Z-R66 corresponds to the M8 connector type connection method.",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O194": {
+   "question_id": "E5T2_029",
+   "answer": "The Model for the Sensor I/O Connector with M12 (for -M1J) size, Straight shape, and 2 m cable length is XS2F-D421-DC0-A.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O195": {
+   "question_id": "E5T2_007",
+   "answer": "The maximum speed for the J1 axis of the FANUC CRX-10iA/L robot is 120 º/s [a3:v234:r306:block:35742:1:0]. Note that during short distance motions, the speed may not reach this maximum value [a3:v234:r306:block:35749:1:0].",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O196": {
+   "question_id": "E5T2_007",
+   "answer": "Insufficient evidence to determine the maximum speed for the J1 axis of the CRX-10iA/L robot.",
+   "uses": [
+    "gemini_lite_gold|E5-D"
+   ]
+  },
+  "O197": {
+   "question_id": "E5T2_036",
+   "answer": "The provided evidence is insufficient to determine the input current for the NX1P2-[]40DT[] under General-purpose input A.",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O198": {
+   "question_id": "E5T2_069",
+   "answer": "For a DSBC cylinder with a piston diameter of 50 mm, the XA dimension is 173.8 mm for the standard version (DSBC-...) and 240.8 mm for the DSBC-...-C variant.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O199": {
+   "question_id": "E5T2_102",
+   "answer": "The provided evidence is insufficient to determine the thermal shutdown hiccup time for the TPS54302.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O200": {
+   "question_id": "E5T2_048",
+   "answer": "According to footnote (1) of the TPS54302 Electrical Characteristics table, the Thermal Shutdown (1) parameter is not production tested.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O201": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns, and it is measured at 90% to 90% and 1A loading.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A",
+    "gemini_lite_retrieved|E5-B"
+   ]
+  },
+  "O202": {
+   "question_id": "E5T2_029",
+   "answer": "XS2F-D421-DC0-A",
+   "uses": [
+    "qwen_gold|E5-A",
+    "qwen_gold|E5-B",
+    "qwen_gold|E5-C",
+    "qwen_gold|E5-D",
+    "qwen_retrieved|E5-A",
+    "qwen_retrieved|E5-B",
+    "qwen_retrieved|E5-C",
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O203": {
+   "question_id": "E5T2_013",
+   "answer": "DSBC-40-50-D3-PPVA-N3",
+   "uses": [
+    "qwen_retrieved|E5-B"
+   ]
+  },
+  "O204": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm) when using the E39-R1S, or 3 m (100 mm) when using the E39-R1. The footnote specifies the minimum required distance between the sensor and reflector.",
+   "uses": [
+    "gemini_lite_retrieved|E5-C"
+   ]
+  },
+  "O205": {
+   "question_id": "E5T2_007",
+   "answer": "Evidence insufficient",
+   "uses": [
+    "gemini_lite_gold|E5-A"
+   ]
+  },
+  "O206": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns (measured at 90% to 90% and 1A loading) [a3:v241:r313:block:36502:1:0]. It is qualified with the note that it is not production tested [a3:v241:r313:block:36500:1:0, a3:v241:r313:block:36502:1:0].",
+   "uses": [
+    "gemini_flash_gold|E5-D"
+   ]
+  },
+  "O207": {
+   "question_id": "E5T2_014",
+   "answer": "For the Festo DSBC cylinder with a piston diameter of 32 mm under the -C variant, the ZF dimension is 174.1 mm [a3:v243:r315:block:36705:1:0].",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O208": {
+   "question_id": "E5T2_008",
+   "answer": "The motion range for the J1 axis of the FANUC CRX-10iA/L robot is 360°.",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O209": {
+   "question_id": "E5T2_027",
+   "answer": "The NPN output model for the standard-beam Retro-reflective model for PET bottles (without M.S.R. function) with a sensing distance of 500 mm (80 mm) is E3Z-B61/66, where E3Z-B61 corresponds to the 2 m pre-wired version.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O210": {
+   "question_id": "E5T2_008",
+   "answer": "Based on the supplied evidence, the motion range for the J1 axis is 360, although the evidence does not explicitly mention the robot model name CRX-10iA/L.",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O211": {
+   "question_id": "E5T2_029",
+   "answer": "The model for the Sensor I/O Connector with M12 (for -M1J) size, Standard cable, Straight shape, and 2 m cable length is XS2F-D421-DC0-A [a3:v240:r312:block:36469:1:0].",
+   "uses": [
+    "gemini_flash_gold|E5-A"
+   ]
+  },
+  "O212": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL (type SNCL-32) with a piston diameter of 32 mm, the XC dimension under the DSBC-... column is 141.1 mm.",
+   "uses": [
+    "gemini_flash_gold|E5-B"
+   ]
+  },
+  "O213": {
+   "question_id": "E5T2_092",
+   "answer": "For the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 (listed under E3Z-R61/R66 and E3Z-R81/R86), the sensing distance is 4 m (100 mm) when using the E39-R1S reflector, and 3 m (100 mm) when using the E39-R1 reflector [a3:v240:r312:block:36474:1:0]. The footnote specifies which reflector is being used for each distance: '(When using the E39-R1S)' for 4 m (100 mm) and '(When using the E39-R1)' for 3 m (100 mm) [a3:v240:r312:block:36474:1:0].",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O214": {
+   "question_id": "E5T2_064",
+   "answer": "The Part No. for the standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O215": {
+   "question_id": "E5T2_092",
+   "answer": "The sensing distance for the Retroreflective model (with M.S.R. function) E3Z-R66 / E3Z-R86 is 4 m (100 mm) when using the E39-R1S, or 3 m (100 mm) when using the E39-R1, and the footnote specifies (When using the E39-R1S) and (When using the E39-R1).",
+   "uses": [
+    "gemini_lite_retrieved|E5-A"
+   ]
+  },
+  "O216": {
+   "question_id": "E5T2_063",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 50 mm and a stroke of 20 mm under 'With PPV cushioning' is 2098969.",
+   "uses": [
+    "gemini_lite_retrieved|E5-B",
+    "gemini_lite_retrieved|E5-D",
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O217": {
+   "question_id": "E5T2_102",
+   "answer": "The provided evidence does not contain information regarding the thermal shutdown hiccup time or its associated conditions for the TPS54302.",
+   "uses": [
+    "gemini_flash_gold|E5-D"
+   ]
+  },
+  "O218": {
+   "question_id": "E5T2_009",
+   "answer": "The maximum linear speed for the CRX-10iA/L robot is 1000 mm/s (or 2000 mm/s in high speed mode).",
+   "uses": [
+    "gemini_lite_gold|E5-A",
+    "gemini_lite_gold|E5-D"
+   ]
+  },
+  "O219": {
+   "question_id": "E5T2_008",
+   "answer": "Based on the provided evidence, the motion range for the J1 axis is 360 [a3:v234:r306:block:35742:1:0], though the provided text does not explicitly mention the CRX-10iA/L model name.",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O220": {
+   "question_id": "E5T2_067",
+   "answer": "The Part No. for the DSBC cylinder with a piston diameter of 80 mm, a stroke of 50 mm, and PPV cushioning is 3656335 (Type: DSBC-80-50-D3-PPVA-N3).",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O221": {
+   "question_id": "E5T2_089",
+   "answer": "The Part No. for Clevis foot LBG-32 is 31761, and ATEX compliance applies to it.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O222": {
+   "question_id": "E5T2_017",
+   "answer": "Under the Recommended solenoid valves CPE table, the Part No. for the single solenoid valve with size 32, 40 mm is 196941.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O223": {
+   "question_id": "E5T2_007",
+   "answer": "The Maximum speed for J1 axis of the CRX-10iA/L robot is 6 °/s.",
+   "uses": [
+    "qwen_gold|E5-A",
+    "qwen_gold|E5-B",
+    "qwen_gold|E5-D"
+   ]
+  },
+  "O224": {
+   "question_id": "E5T2_036",
+   "answer": "The supplied evidence is insufficient to determine the input current for the NX1P2-[]40DT[] under General-purpose input A.",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O225": {
+   "question_id": "E5T2_027",
+   "answer": "{\n  \"answer\": \"The NPN output model for the transparent PET bottle type retro-reflective sensor (without M.S.R. function) with a sensing distance of 500 mm (80 mm) when using the E39-R1S reflector is E3Z-B61 for the pre-wired (2 m) model (part of the E3Z-B61/66 series).\",\n  \"claims\": [\n    {\n      \"subject\": \"Transparent PET bottle type Retro-reflective model (without M.S.R. function)\",\n      \"attribute\": \"NPN output pre-wired model number\",\n      \"value\": \"E3Z-B61\",\n      \"condition\": \"for 2 m pre-wired cable with 500 mm (80 mm) sensing distance using E",
+   "uses": [
+    "gemini_flash_retrieved|E5-B"
+   ]
+  },
+  "O226": {
+   "question_id": "E5T2_102",
+   "answer": "The thermal shutdown hiccup time for the TPS54302 is 512 cycles.",
+   "uses": [
+    "qwen_retrieved|E5-A",
+    "qwen_retrieved|E5-B",
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O227": {
+   "question_id": "E5T2_082",
+   "answer": "I am sorry, but the provided evidence is insufficient to determine the maximum number of forced variables for CJ-series under the Debugging and Forced refreshing row-group for the NX1P2-[] CPU Unit.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O228": {
+   "question_id": "E5T2_102",
+   "answer": "The evidence does not provide the thermal shutdown hiccup time for the TPS54302.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A"
+   ]
+  },
+  "O229": {
+   "question_id": "E5T2_070",
+   "answer": "For the swivel flange SNCL with a piston diameter of 32 mm, the XC dimension under the DSBC-...-C column is 186.1.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O230": {
+   "question_id": "E5T2_071",
+   "answer": "For the swivel flange SNCL with a piston diameter of 32 mm, the XC dimension under the DSBC-... column is 186.1 mm [a3:v243:r315:block:36745:1:0].",
+   "uses": [
+    "gemini_flash_gold|E5-C"
+   ]
+  },
+  "O231": {
+   "question_id": "E5T2_008",
+   "answer": "The motion range for the J1 axis of the CRX-10iA/L robot is 360°.",
+   "uses": [
+    "gemini_flash_gold|E5-C",
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O232": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns, which is qualified by being measured at 90% to 90% and under 1A loading.",
+   "uses": [
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O233": {
+   "question_id": "E5T2_007",
+   "answer": "The maximum speed for the J1 axis of the CRX-10iA/L robot is 450 º/s.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O234": {
+   "question_id": "E5T2_006",
+   "answer": "The Standard cycle time for the LS3-B401S/C model is 0.42 seconds [a3:v236:r308:block:35855:1:0]. It is measured based on a round-trip arch motion (300 mm horizontal, 25 mm vertical) with Accel 120% and a 2 kg payload (with path coordinates optimized for maximum gravity) [a3:v236:r308:block:35858:1:0].",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O235": {
+   "question_id": "E5T2_007",
+   "answer": "The maximum speed for the J1 axis of the CRX-10iA/L robot is 120 º/s.",
+   "uses": [
+    "gemini_lite_retrieved|E5-A",
+    "gemini_lite_retrieved|E5-B",
+    "gemini_lite_retrieved|E5-C",
+    "gemini_flash_gold|E5-A",
+    "gemini_flash_gold|E5-B",
+    "gemini_flash_retrieved|E5-A",
+    "gemini_flash_retrieved|E5-B",
+    "gemini_flash_retrieved|E5-C"
+   ]
+  },
+  "O236": {
+   "question_id": "E5T2_008",
+   "answer": "The provided evidence is insufficient to determine the motion range for the J1 axis of the CRX-10iA/L robot because neither the model name CRX-10iA/L nor the explicit attribute label \"Motion range\" is present in the text.",
+   "uses": [
+    "gemini_flash_gold|E5-B"
+   ]
+  },
+  "O237": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns (measured at 90% to 90% and 1A loading), and it is qualified as not production tested.",
+   "uses": [
+    "gemini_flash_gold|E5-A"
+   ]
+  },
+  "O238": {
+   "question_id": "E5T2_090",
+   "answer": "The ambient temperature for the protective bellows kit DADB-V6 is -10 °C to +80 °C [a3:v243:r315:block:36765:1:0], under the condition that the operating range of proximity sensors and cylinder must be noted [a3:v243:r315:block:36766:1:0].",
+   "uses": [
+    "gemini_flash_gold|E5-D"
+   ]
+  },
+  "O239": {
+   "question_id": "E5T2_027",
+   "answer": "NPN output",
+   "uses": [
+    "qwen_retrieved|E5-A",
+    "qwen_retrieved|E5-B",
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O240": {
+   "question_id": "E5T2_014",
+   "answer": "174.1",
+   "uses": [
+    "qwen_gold|E5-A",
+    "qwen_gold|E5-B",
+    "qwen_gold|E5-D",
+    "qwen_retrieved|E5-A",
+    "qwen_retrieved|E5-B",
+    "qwen_retrieved|E5-C"
+   ]
+  },
+  "O241": {
+   "question_id": "E5T2_027",
+   "answer": "The NPN output model is E3Z-B61 for the pre-wired model (2 m) and E3Z-B66 for the connector model.",
+   "uses": [
+    "gemini_lite_retrieved|E5-C"
+   ]
+  },
+  "O242": {
+   "question_id": "E5T2_007",
+   "answer": "The Maximum speed for J1 axis of the CRX-10iA/L robot is 1000º/s.",
+   "uses": [
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O243": {
+   "question_id": "E5T2_008",
+   "answer": "± 0.04",
+   "uses": [
+    "qwen_gold|E5-A",
+    "qwen_gold|E5-B",
+    "qwen_retrieved|E5-A",
+    "qwen_retrieved|E5-B"
+   ]
+  },
+  "O244": {
+   "question_id": "E5T2_096",
+   "answer": "{\n  \"answer\": \"The provided evidence is insufficient to determine the specific ON/OFF response time for General-purpose input A of the NX1P2 CPU unit. However, for fixed response times required by the hardware, a value from 0 to 32 ms (with a default of 1 ms) set on the Support Software is added.\",\n  \"claims\": [\n    {\n      \"subject",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O245": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns, measured at 90% to 90% and 1A loading.",
+   "uses": [
+    "gemini_lite_retrieved|E5-C"
+   ]
+  },
+  "O246": {
+   "question_id": "E5T2_103",
+   "answer": "The minimum on time (tMIN_ON) for the TPS54302 is 110 ns, measured at 90% to 90% and 1A loading. It is qualified by the footnote indicating that it is not production tested.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O247": {
+   "question_id": "E5T2_100",
+   "answer": "At TJ = 25°C, the typical oscillator frequency of the LM2596 is 150 kHz [a3:v242:r314:block:36531:1:0]. The switching frequency is reduced when the second stage current limit is activated, with the amount of reduction determined by the severity of the current overload [a3:v242:r314:block:36532:1:0].",
+   "uses": [
+    "gemini_flash_gold|E5-D"
+   ]
+  },
+  "O248": {
+   "question_id": "E5T2_030",
+   "answer": "The PNP output models for the Diffuse-reflective wide-beam sensor type are E3Z-D82/D87.",
+   "uses": [
+    "gemini_lite_gold|E5-A",
+    "gemini_lite_retrieved|E5-A"
+   ]
+  },
+  "O249": {
+   "question_id": "E5T2_090",
+   "answer": "The ambient temperature for the protective bellows kit DADB-V6 is - 10 ... + 80 °C, with the condition that the operating range of proximity sensors and cylinder must be noted.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D"
+   ]
+  },
+  "O250": {
+   "question_id": "E5T2_066",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 50 mm under 'With PPS cushioning' is 138634.",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  },
+  "O251": {
+   "question_id": "E5T2_030",
+   "answer": "{\n  \"answer\": \"Based on the provided specification table, the PNP output models for the Diffuse-reflective sensor type are E3Z-D81/D86 and E3Z-D82/D87 (with E3Z-D82/D87 corresponding to the wide-beam",
+   "uses": [
+    "gemini_flash_gold|E5-B"
+   ]
+  },
+  "O252": {
+   "question_id": "E5T2_100",
+   "answer": "The typical oscillator frequency of the LM2596 at T_J = 25°C is 150 kHz, and it is reduced when the second stage current limit is activated.",
+   "uses": [
+    "gemini_lite_retrieved|E5-D",
+    "gemini_lite_gold|E5-D"
+   ]
+  },
+  "O253": {
+   "question_id": "E5T2_040",
+   "answer": "The PNP transistor output models such as NX1P2-1140DT1 in the NX1P series CPU units table provide load short-circuit protection.",
+   "uses": [
+    "qwen_retrieved|E5-D"
+   ]
+  },
+  "O254": {
+   "question_id": "E5T2_100",
+   "answer": "At TJ = 25°C, the typical oscillator frequency of the LM2596 is 150 kHz. The switching frequency is reduced when the second stage current limit is activated, with the extent of the reduction determined by the severity of the current overload.",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O255": {
+   "question_id": "E5T2_026",
+   "answer": "For the 'Retroreflective model (with M.S.R. function)', the NPN output model code listed is E3Z-R61/R66, where E3Z-R66 designates the M8 connector type connection method (and E3Z-R61 designates the pre-wired version).",
+   "uses": [
+    "gemini_flash_retrieved|E5-D"
+   ]
+  },
+  "O256": {
+   "question_id": "E5T2_071",
+   "answer": "10",
+   "uses": [
+    "qwen_gold|E5-C"
+   ]
+  },
+  "O257": {
+   "question_id": "E5T2_064",
+   "answer": "The Part No. for the Standard cylinder DSBC with a piston diameter of 63 mm and a stroke of 20 mm under 'With PPV cushioning' is 2125490 [a3:v243:r315:block:36646:1:0].",
+   "uses": [
+    "gemini_flash_retrieved|E5-A"
+   ]
+  }
+ }
+}

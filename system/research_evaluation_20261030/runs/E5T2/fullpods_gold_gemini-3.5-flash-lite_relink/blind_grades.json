@@ -1,0 +1,42 @@
+{
+  "E5T2_098||The communications cycle in DC mode for the NX-ECC203 communication coupler is 125 to 10,000 us, and it depends on the specifications of the EtherCAT master and the unit configuration.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately states both the communication cycle duration (125 to 10,000 us) and its dependencies (specifications of the EtherCAT master and unit configuration) for the correct model, matching the gold answer exactly."
+  },
+  "E5T2_097||The output points specification for the NX1P2-1140DT1 model is 16 points PNP transistor, and the condition that applies to it is with the load short-circuit protection.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies the output points specification (16 points PNP transistor) and the applicable condition (with the load short-circuit protection) for the specified model, matching the gold answer."
+  },
+  "E5T2_100||The typical oscillator frequency of the LM2596 at T_J = 25°C is 150 kHz, and it is reduced when the second stage current limit is activated.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides the typical oscillator frequency of 150 kHz at TJ = 25°C and correctly states that it is reduced when the second stage current limit is activated, matching all essential aspects of the gold answer and tuple."
+  },
+  "E5T2_102||Evidence is insufficient to state the thermal shutdown hiccup time for the TPS54302.": {
+    "label": "no_answer",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer states that evidence is insufficient, thus failing to provide the thermal shutdown hiccup time or its condition, corresponding to a no_answer label."
+  },
+  "E5T2_090||The ambient temperature for the protective bellows kit DADB-V6 is - 10 ... + 80 °C, and the condition that applies to it is to note the operating range of proximity sensors and cylinder.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer correctly identifies both the ambient temperature value (-10 ... +80 °C) and the required condition (noting the operating range of proximity sensors and the cylinder) corresponding to the gold answer and tuple."
+  },
+  "E5T2_091||The mounting type for the position transmitter SMAT-8E-S50-IU-M8 is insertable in slot length-wise, and it can only be used in combination with DSBC-...-D3.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies both the mounting type and the usage restriction for the specified position transmitter without any errors or missing information."
+  },
+  "E5T2_101||The typical pulse skip mode peak inductor current (I(SKIP)) for the TPS54302 is 500 mA, and it is qualified by the note \"Not production tested\".": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate correctly identifies both the typical pulse skip mode peak inductor current value (500 mA) and the exact qualification ('Not production tested') as stated in the gold answer and tuple."
+  },
+  "E5T2_089||The Part No. for Clevis foot LBG-32 is 31761, and it is ATEX-compliant.": {
+    "label": "correct",
+    "leaked_claims": 0,
+    "rationale": "The candidate answer accurately provides both the Part No. (31761) and the compliance (ATEX-compliant) for Clevis foot LBG-32, matching the gold answer exactly."
+  }
+}
